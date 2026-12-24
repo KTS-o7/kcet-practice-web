@@ -1,0 +1,26 @@
+{
+  "id": "kcet",
+  "name": "KCET",
+  "full_label": "Full KCET",
+  "sections": [
+    { "id": "physics", "name": "Physics", "short_name": "Phy", "color": "amber" },
+    { "id": "chemistry", "name": "Chemistry", "short_name": "Chem", "color": "teal" },
+    { "id": "mathematics", "name": "Mathematics", "short_name": "Maths", "color": "purple" }
+  ],
+  "paper": { "questions": 60, "duration_s": 4200 },
+  "quick": { "seconds_per_question": 60, "counts": [10, 20, 30, 45], "default_count": 20, "max_count": 180 },
+  "past_paper_source_type": "pyq",
+  "chapter_groups": [
+    { "key": "11", "label": "Class 11" },
+    { "key": "12", "label": "Class 12" }
+  ],
+  "features": { "out_of_syllabus": true },
+  "labels": {
+    "section": "Subject",
+    "section_plural": "Subjects",
+    "chapter": "Chapter",
+    "chapter_plural": "Chapters",
+    "answer_key_kind": "official",
+    "paper_note": "like the OMR window"
+  }
+}
