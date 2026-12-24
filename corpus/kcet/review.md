@@ -1,7 +1,7 @@
 # Questions that need a human look
 
 Flagged = hidden from practice until fixed. A question is live only when a blind solver agreed with its answer key.
-Fix by editing the question's JSON in corpus/questions/ (stem/options/answer/status), committing, and deploying.
+Fix by editing the question's JSON in corpus/kcet/questions/ (stem/options/answer/status), committing, and deploying.
 Note: re-running scripts/assemble.py rebuilds PYQ/Exemplar/NEET files from work/ and would undo such hand edits; check `git diff corpus/` before committing.
 
 | Question | Status | Why | Source | Key | Checker |
