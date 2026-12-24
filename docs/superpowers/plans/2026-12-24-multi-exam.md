@@ -432,12 +432,12 @@ Every reference to `corpus/questions`, `corpus/chapters.json`, `corpus/images` a
 
 - [ ] **Step 2: Check that the pipeline still reproduces the corpus**
 
-Run: `python3 scripts/assemble.py` from the repo root, then `git status --short corpus`.
+Run: `python3 scripts/assemble.py` from the repo root, then `git status --short corpus`. `work/` is gitignored and absent from a fresh worktree; link it first with `ln -s <path to the main checkout>/work work`.
 Expected: no output from `git status`. If anything differs, stop and report the diff instead of committing it.
 
 - [ ] **Step 3: Dev corpus**
 
-Give `dev/sample-corpus` the new shape: an exam folder with `exam.json`, `chapters.json`, `questions/<section>/` and `images/`, so that `-dev -corpus <folder holding it>` starts. Check it with `go run . -dev -corpus dev -addr 127.0.0.1:8098 -db /tmp/kcet-sample.db` if `dev/` holds only that folder; otherwise move the sample to a path that works and say which.
+Give `dev/sample-corpus` the new shape: an exam folder with `exam.json`, `chapters.json`, `questions/<section>/` and `images/`, so that `-dev -corpus <folder holding it>` starts. The runtime check belongs to Task 6, because the loader lands in Task 2; here, check that every JSON file under the sample corpus parses, and say which folder `-corpus` should point at.
 
 - [ ] **Step 4: Docs**
 
