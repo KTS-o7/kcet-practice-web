@@ -1,0 +1,44 @@
+#!/bin/sh
+# Pre-commit: block new UI design drift in web/ (React Plumber, pinned in web/package.json).
+#
+# Runs only when a commit stages something under web/. It reads the code and the theme,
+# writes its own cache, and never edits source. See docs/ui-drift.md.
+#
+#   turn on after a fresh clone:  git config core.hooksPath .githooks
+#   skip once:                   git commit --no-verify   (or PLUMBER_SKIP=1 git commit)
+
+if [ "${PLUMBER_SKIP:-}" = "1" ]; then
+  exit 0
+fi
+
+# Nothing under web/ staged: nothing to check.
+if ! git diff --cached --name-only --diff-filter=ACMR | grep -q '^web/'; then
+  exit 0
+fi
+
+cd "$(git rev-parse --show-toplevel)/web" || exit 1
+
+if [ ! -f node_modules/.bin/plumber ]; then
+  echo "pre-commit: the UI drift checker is not installed (web/node_modules/.bin/plumber is missing)." >&2
+  echo "            Run 'bun install' in web/, then commit again. To skip: git commit --no-verify" >&2
+  exit 1
+fi
+
+if ! command -v node >/dev/null 2>&1; then
+  echo "pre-commit: Node 22.18 or newer is needed for the UI drift check." >&2
+  echo "            To skip: git commit --no-verify" >&2
+  exit 1
+fi
+
+status=0
+node node_modules/.bin/plumber check || status=$?
+if [ "$status" -eq 0 ]; then
+  exit 0
+fi
+
+echo "" >&2
+echo "pre-commit: the UI drift check failed (exit $status). Nothing was committed." >&2
+echo "            Fix the new findings above, or record one as intended:" >&2
+echo "              cd web && node node_modules/.bin/plumber ledger accept <key> --why \"...\" && git add .plumber/ledger.jsonl" >&2
+echo "            To commit without the check: git commit --no-verify" >&2
+exit "$status"
