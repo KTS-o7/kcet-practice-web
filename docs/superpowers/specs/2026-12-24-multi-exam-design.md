@@ -31,6 +31,7 @@ Only four-option multiple-choice exams are in scope. One mark per right answer, 
 - `scripts/deploy.sh` builds from a clean `git archive` of `main`, restarts the service, and rolls back to `kcet.prev` unless `/healthz` reports the new commit. The old binary must keep working against the migrated database, so the schema change must be additive with a default.
 - `/img/` responses are cached `immutable` for a year, so the new image URL must be a new URL.
 - Question selection is not deterministic (unseeded `math/rand/v2`, map iteration), so "no behaviour change" can only be checked structurally: counts, durations, titles, ordering rules, response shapes.
+- A pre-commit hook runs React Plumber 0.10.0 on every commit that stages `web/` (`.githooks/pre-commit`, `docs/ui-drift.md`). The refactor must not add new drift; today's drift is in the baseline ledger `web/.plumber/ledger.jsonl`.
 - Corpus: 692 files, 38 MB (26 MB of it 547 images), 7,870 questions (7,651 verified, 206 dropped, 13 flagged) in 142 question files. The server unit caps memory at `GOMEMLIMIT=200MiB` / `MemoryMax=384M`; nothing changes now, but every exam adds to the embedded corpus.
 
 ## Decisions
