@@ -14,7 +14,7 @@ import os
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CORPUS = os.path.join(ROOT, "corpus/questions")
+CORPUS = os.path.join(ROOT, "corpus/kcet/questions")
 RESULTS = os.path.join(ROOT, ".scratch/bank/verify-results")
 OUT = os.path.join(ROOT, ".scratch/bank/adjudicate")
 PER_BATCH = 12
@@ -73,7 +73,7 @@ for name, chunk in batches:
         }
         img = rec.get("images")
         if img:
-            svg = os.path.join(ROOT, "corpus/images", img[0])
+            svg = os.path.join(ROOT, "corpus/kcet/images", img[0])
             if os.path.exists(svg):
                 item["diagram"] = open(svg).read()
         payload.append(item)

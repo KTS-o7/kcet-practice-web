@@ -35,20 +35,22 @@ Headings -0.01em letter-spacing, `text-wrap: balance`; body `text-wrap: pretty`.
 | muted | #6B6256 | #A59B8A |
 | accent (indigo ink) | #4F46B5 (white text on it) | #9C94F0 (dark text on it) |
 | accent-tint | #E9E7FA | #26234A |
-| physics | #97600A | #E0A33A |
-| chemistry | #0E7C7B | #3FC1BE |
-| mathematics | #9333A0 | #D58BE0 |
+| amber | #97600A | #E0A33A |
+| teal | #0E7C7B | #3FC1BE |
+| purple | #9333A0 | #D58BE0 |
 | correct / tint | #23763F / #E3F2E5 | #5CC47F / #1E3324 |
 | wrong / tint | #C0392B / #FBE5E1 | #F27C6E / #40201C |
 | marked | #6B5FD6 | #A79CF5 |
 | unanswered border | #8A7F6E | #6F6657 |
 | timer-warn | #B42318 | #F27C6E |
+A section's colour is one of these palette names, picked in its exam profile: `amber`, `teal`, `purple`, `blue`, `rose` or
+`green` — the last three are for exams added later.
 Subject colours only for subject chips, chart lines, a 3px top edge on subject cards — never option states.
 State is never colour-only: always an icon/shape/text too.
 
 ## Layout (target viewport ~1093×614 = 1366×768 @125%; must also work on phones)
 4px spacing base (4/8/12/16/20/24/32/48). Radius 8 controls, 14 cards, 10 option cards. Shadows: light = 1px border + `0 1px 0`; dark = borders only. Top bar 48px.
-1. **Login** — centred 360px card on paper bg, big Fraunces "Kaagada" wordmark + small "KCET practice", two 44px fields, one button, inline errors, autofocus username.
+1. **Login** — centred 360px card on paper bg, big Fraunces "Kaagada" wordmark + small "<exam name> practice" line (the name comes from `GET /api/exams`), two 44px fields, one button, inline errors, autofocus username.
 2. **Home** — max-w 1040. Row 1: "Continue" strip if an unfinished test exists (72px card, time left, primary button). Row 2: three subject cards (1/3 each, ~140px, 3px subject top edge, accuracy as Fraunces 28, questions practised, Start button). Row 3: recent attempts (7/12) + weak chapters (5/12, max 5 rows, mini bars). The first screen at 614px must show the continue strip and all three subject cards.
 3. **Setup** — left: mode radio-cards (2×3 grid, ~96px) + Exam/Practice segmented control + timed toggle + out-of-syllabus toggle; right: chapter picker (scrollable checkbox list, grouped by class 11/12, counts per chapter) or year list for year-wise. Sticky footer "60 Q · 70 min · Exam" + Start.
 4. **Test** — no nav. Top bar: subject + "Q 14 / 60" left, timer (mono 18) centre, Submit right. Question column max 72ch, left-aligned in remaining space; palette right rail 280px: 5-col grid of 40px cells, 6px gap, legend below with answered/marked/unanswered counts. Sticky 56px footer: Prev, Mark for review, Clear, Next + shortcut hints (muted 12px). Question area scrolls internally, never the page. <700px: palette becomes a bottom drawer ("Q 14 / 60"), 48px footer buttons.

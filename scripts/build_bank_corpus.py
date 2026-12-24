@@ -2,8 +2,8 @@
 """Convert the raw KCET practice bank, assets into the repo's corpus question format.
 
 Input : sources/manual/bank/raw/exams__kcet__*.json  (fetched verbatim)
-Output: corpus/questions/<subject>/bank-kcet.json
-        corpus/images/examon-<id>.svg            (inline diagrams)
+Output: corpus/kcet/questions/<subject>/bank-kcet.json
+        corpus/kcet/images/examon-<id>.svg            (inline diagrams)
         .scratch/bank/verify-worklist.json     (input for the verifier agents)
 
 Usage:
@@ -26,7 +26,7 @@ from resolve_lib import decide, load_results  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "sources/manual/bank/raw")
-CORPUS = os.path.join(ROOT, "corpus")
+CORPUS = os.path.join(ROOT, "corpus/kcet")
 IMAGES = os.path.join(CORPUS, "images")
 SCRATCH = os.path.join(ROOT, ".scratch/bank")
 MANIFEST = os.path.join(ROOT, "sources/_manifests/manual-bank.json")
@@ -238,8 +238,8 @@ def build():
 def write_review(recs, now, applied, note):
     """Write the flagged-question report: every question still flagged, with both answers.
 
-    Deliberately NOT written into corpus/ — only corpus/questions/*/bank-kcet.json and
-    corpus/images/examon-* belong to this pipeline.
+    Deliberately NOT written into corpus/ — only corpus/kcet/questions/*/bank-kcet.json and
+    corpus/kcet/images/examon-* belong to this pipeline.
     """
     unverified = [(r["subject"], r) for r in recs if r["status"] != "verified"]
     lines = [
@@ -477,7 +477,7 @@ def apply_adjudication():
 
     The adjudication agents saw the key and the published solution, so their verdict
     is supporting evidence, not a decision. This never changes an answer or a status:
-    only corpus/questions/*/bank-kcet.json is touched, and only the `checks` block.
+    only corpus/kcet/questions/*/bank-kcet.json is touched, and only the `checks` block.
     """
     results = {}
     for path in sorted(glob.glob(os.path.join(SCRATCH, "adjudicate-results", "*.json"))):

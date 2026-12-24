@@ -1,4 +1,4 @@
-"""Mechanical LaTeX clean-ups applied to every question before it goes into corpus/.
+"""Mechanical LaTeX clean-ups applied to every question before it goes into corpus/kcet/.
 Fixes seen in imported data:
 - matrix/cases/array rows separated by '\\ ' (control space) instead of '\\\\' -> rendered on one line
 - '\\text{min^{-1}}' (superscript inside \\text) -> KaTeX parse error

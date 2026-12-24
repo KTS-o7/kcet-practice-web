@@ -29,7 +29,7 @@ To check that a commit builds without shipping anything, run `scripts/deploy.sh 
 
 Deploys ship `corpus/` as committed. **`scripts/assemble.py` is not part of deploying.**
 
-To fix a question, edit its JSON under `corpus/questions/` (stem, options, answer or status), open a PR, merge it, then deploy.
+To fix a question, edit its JSON under `corpus/kcet/questions/` (stem, options, answer or status), open a PR, merge it, then deploy.
 
 Run `scripts/assemble.py` only after extracting new papers into `work/`:
 
@@ -40,4 +40,4 @@ git diff --stat corpus/     # review before committing
 
 `assemble.py` rebuilds the past-paper, Exemplar and NEET files from scratch, using `work/<job>/`. That folder exists only on the machine that did the extraction, and it's gitignored. So re-running assemble **undoes hand edits** to those files. Check `git diff corpus/` and re-apply any fixes it reverts before committing.
 
-The practice-bank files (`corpus/questions/*/bank-kcet.json`) are different. Assemble only re-applies the "a blind solver must agree with the key" rule to them, so hand edits there survive.
+The practice-bank files (`corpus/kcet/questions/*/bank-kcet.json`) are different. Assemble only re-applies the "a blind solver must agree with the key" rule to them, so hand edits there survive.

@@ -58,7 +58,7 @@ def main():
 
     # every corpus record, so each one can be matched back to its work job
     records = {}
-    for path in sorted(glob.glob(os.path.join(ROOT, "corpus/questions/*/*.json"))):
+    for path in sorted(glob.glob(os.path.join(ROOT, "corpus/kcet/questions/*/*.json"))):
         for rec in json.load(open(path)):
             records[rec["id"]] = (rec, os.path.basename(path))
 

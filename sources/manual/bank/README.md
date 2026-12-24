@@ -40,7 +40,7 @@ repairNote?, hardenNote?, templateGroup?
 - `mnemonic` — the memory hook. Present on all 3,051 questions.
 - `solution` / `detailedExplanation` — worked solution. Present on all 3,051 questions.
 - `diagram` — inline SVG for the 38 questions that have a figure. Extracted to
-  `corpus/images/examon-<id>.svg` and referenced from the question's `images` array.
+  `corpus/kcet/images/examon-<id>.svg` and referenced from the question's `images` array.
 - `verified: false` on 196 questions; 178 carry `auditIssues`; 164 carry
   `auditSuggestedAnswerIndex` (Examon's own audit proposed a different key).
 
@@ -60,8 +60,8 @@ manifest if any of it is redistributed.
 sources/manual/bank/raw/*.json
         |  scripts/build_bank_corpus.py
         v
-corpus/questions/<subject>/bank-kcet.json     (repo Question schema + mnemonic/solution/explanation)
-corpus/images/examon-<id>.svg                   (38 diagrams)
+corpus/kcet/questions/<subject>/bank-kcet.json     (repo Question schema + mnemonic/solution/explanation)
+corpus/kcet/images/examon-<id>.svg                   (38 diagrams)
 ```
 
 Chapters: Examon uses ~59 coarse chapter names; the repo uses NCERT chapter ids.
@@ -125,6 +125,6 @@ python3 scripts/bank_summary.py                 # per-subject counts + flag reas
 The build is destructive on re-run: it resets `status` to `flagged` and wipes the
 verification fields. Re-run the apply steps after it to restore them.
 
-Only `corpus/questions/<subject>/bank-kcet.json` and `corpus/images/examon-*.svg` are
+Only `corpus/kcet/questions/<subject>/bank-kcet.json` and `corpus/kcet/images/examon-*.svg` are
 written by this pipeline.
 

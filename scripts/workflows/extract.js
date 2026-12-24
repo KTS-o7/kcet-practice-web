@@ -85,7 +85,7 @@ const solvePrompt = (j) => `${COMMON(j)}
 TASK: solve every question yourself, WITHOUT any answer key — this is a blind check of the key.
 First run \`python3 -I scripts/blind.py work/${j.id}\` from the repo root; it writes work/${j.id}/questions_blind.json (questions without transcriber notes). Read ONLY questions_blind.json and img/. Do NOT open questions.json, key.json, key_a.json, key_b.json, extract_*.json, anything in key/ or paper/.
 For questions with "images", look at work/${j.id}/img/<file> (a figure crop may show a stray handwritten mark — ignore it; it is a previous candidate's guess). Work each problem out properly (calculate numericals, don't guess from option patterns). If a question looks garbled, mark it low confidence rather than opening other files.
-Also tag each question with the best chapter id from ${ROOT}/corpus/chapters.json (subject: ${j.subject}). Use only ids from that list.
+Also tag each question with the best chapter id from ${ROOT}/corpus/kcet/chapters.json (subject: ${j.subject}). Use only ids from that list.
 Write ${ROOT}/work/${j.id}/solve.json: {"answers": {"1": {"choice": <0-3>, "confidence": "high|medium|low", "chapter": "<chapter id>"}, ...}} with Python json.dump. Return the summary.`
 
 const verifyPrompt = (j) => `${COMMON(j)}
