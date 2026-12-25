@@ -173,7 +173,6 @@ func spa(dist fs.FS, exams []map[string]string) http.Handler {
 		w.Header().Set("Cache-Control", "private, no-store")
 		w.Header().Add("Vary", "Cookie")
 		if _, err := r.Cookie(cookieName); err == nil {
-			w.Header().Add("Link", `</api/me>; rel=preload; as=fetch`)
 			_, _ = w.Write(returning)
 		} else {
 			_, _ = w.Write(guest)
