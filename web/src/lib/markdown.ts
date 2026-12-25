@@ -4,7 +4,23 @@ import 'katex/contrib/mhchem'
 // Tiny renderer for question stems/options: paragraphs, line breaks, **bold**,
 // $inline$ and $$display$$ math. Everything that isn't math is HTML-escaped.
 
+// Rendered stems and options are kept so moving back to a question is free. A long
+// test would otherwise grow this without limit, so the oldest entries are dropped.
+const MAX_CACHED = 400
 const cache = new Map<string, string>()
+
+function cached(key: string): string | undefined {
+  return cache.get(key)
+}
+
+function remember(key: string, html: string): string {
+  if (cache.size >= MAX_CACHED) {
+    const oldest = cache.keys().next().value
+    if (oldest !== undefined) cache.delete(oldest)
+  }
+  cache.set(key, html)
+  return html
+}
 
 function esc(s: string): string {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
@@ -71,24 +87,22 @@ function blocks(src: string): Block[] {
 /** Block-level HTML for a question stem. */
 export function renderBlock(src: string): string {
   const key = 'b' + src
-  const hit = cache.get(key)
+  const hit = cached(key)
   if (hit) return hit
   const html = blocks(src ?? '')
     .map((b) => (b.kind === 'math' ? `<div class="math-display">${tex(b.tex, true)}</div>` : `<p>${inline(b.text)}</p>`))
     .join('')
-  cache.set(key, html)
-  return html
+  return remember(key, html)
 }
 
 /** Inline HTML for an option or a one-line excerpt (display math is rendered inline). */
 export function renderInline(src: string): string {
   const key = 'i' + src
-  const hit = cache.get(key)
+  const hit = cached(key)
   if (hit) return hit
   const html = (src ?? '')
     .split(/\$\$([\s\S]+?)\$\$/g)
     .map((part, idx) => (idx % 2 === 1 ? tex(part.trim(), false) : inline(part.replace(/\n\s*\n/g, '\n'))))
     .join('')
-  cache.set(key, html)
-  return html
+  return remember(key, html)
 }

@@ -4,6 +4,7 @@ import {
   ArrowRightIcon,
   CheckCircleIcon,
   CheckIcon,
+  CircleHalfIcon,
   CloudCheckIcon,
   CloudSlashIcon,
   EraserIcon,
@@ -23,13 +24,17 @@ import { QuestionImages } from '../components/QuestionImages'
 import { ReportDialog } from '../components/ReportDialog'
 import { OptionCard, type OptionState } from '../components/test/OptionCard'
 import { counts, Legend, Palette } from '../components/test/Palette'
+import { SectionNotice } from '../components/test/SectionNotice'
 import { Timer } from '../components/test/Timer'
 import { ErrorState, Spinner, SubjectChip } from '../components/ui'
 import { api, ApiError, isTransient } from '../lib/api'
 import { useAutosave, type SaveStatus } from '../lib/autosave'
-import { clock, LETTERS, plural } from '../lib/format'
+import { acceptedOf, answeredInPart, isAnswered, normalizeChoices, optionIndexForKey, optionLabel, outcomeLine, sameChoices, toggleChoice } from '../lib/choices'
+import { clock, plural, timeAt } from '../lib/format'
+import { marksLabel } from '../lib/paper'
 import { qk } from '../lib/queries'
-import type { AttemptDetail, ResponseRow, ReviewItem } from '../lib/types'
+import type { AttemptDetail, Question, ResponseRow, ReviewItem, Scoring } from '../lib/types'
+import { firstIndexOf, lockedLine, windowState } from '../lib/windows'
 
 export default function Test({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: number }) {
   const exam = useExam()
@@ -53,14 +58,16 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
   const grouped = attempt.subject === 'all'
   const N = questions.length
   const skewMs = useMemo(() => detail.now * 1000 - fetchedAt, [detail.now, fetchedAt])
+  const windows = attempt.section_windows
+  const optionCount = useMemo(() => new Map(questions.map((qq) => [qq.id, qq.options.length])), [questions])
 
   // ---- responses (ref mirrors state so saves always read the latest) ----
   const initial = useMemo(() => {
     const m: Record<string, ResponseRow> = {}
-    for (const q of questions) m[q.id] = { qid: q.id, choice: null, marked: false, time_ms: 0, revealed: false }
-    for (const r of detail.responses) m[r.qid] = { ...r }
+    for (const q of questions) m[q.id] = { qid: q.id, choices: null, marked: false, time_ms: 0, revealed: false }
+    for (const r of detail.responses) m[r.qid] = { ...r, choices: normalizeChoices(r.choices, optionCount.get(r.qid) ?? 0) }
     return m
-  }, [detail, questions])
+  }, [detail, questions, optionCount])
   const respRef = useRef(initial)
   const [resp, setResp] = useState(initial)
   const [review, setReview] = useState<Record<string, ReviewItem>>(() => ({ ...detail.review }))
@@ -68,16 +75,51 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
     respRef.current = { ...respRef.current, [qid]: { ...respRef.current[qid], ...patch } }
     setResp(respRef.current)
   }, [])
+  /** What the server last accepted, so a refused save can be undone. */
+  const ackedInit = useMemo(
+    () => Object.fromEntries(Object.entries(initial).map(([qid, r]) => [qid, { choices: r.choices, marked: r.marked }])),
+    [initial],
+  )
+  const acked = useRef(ackedInit)
+
+  // ---- section clocks ----
+  const [win, setWin] = useState(() => windowState(windows, (Date.now() + skewMs) / 1000))
+  const winRef = useRef(win)
+  useEffect(() => {
+    if (!windows?.length) return
+    const id = window.setInterval(() => {
+      const next = windowState(windows, (Date.now() + skewMs) / 1000)
+      if (next.open?.subject === winRef.current.open?.subject && next.over === winRef.current.over) return
+      winRef.current = next
+      setWin(next)
+    }, 1000)
+    return () => window.clearInterval(id)
+  }, [windows, skewMs])
 
   // ---- current question ----
   const [idx, setIdx] = useState(() => {
     const saved = Number(localStorage.getItem(posKey(attempt.id)))
-    if (Number.isInteger(saved) && saved >= 0 && saved < N) return saved
-    return 0
+    const ok = Number.isInteger(saved) && saved >= 0 && saved < N
+    const open = windows?.length ? windowState(windows, (Date.now() + skewMs) / 1000).open?.subject : undefined
+    if (!open) return ok ? saved : 0
+    if (ok && questions[saved].subject === open) return saved // resume where the learner was, in the open section
+    const i = firstIndexOf(questions, open)
+    return i >= 0 ? i : ok ? saved : 0
   })
   const q = questions[idx]
   const r = resp[q.id]
   const rv = r.revealed ? review[q.id] : undefined
+
+  // A window opening or closing moves the learner to the section that can be answered.
+  const openRef = useRef(win.open?.subject)
+  useEffect(() => {
+    const open = win.open?.subject
+    if (open === openRef.current) return
+    openRef.current = open
+    if (!open) return
+    const i = firstIndexOf(questions, open)
+    if (i >= 0) setIdx(i)
+  }, [win, questions])
 
   // ---- time on question: counted only while it's on screen and the tab is visible ----
   const active = useRef<{ qid: string; since: number | null }>({ qid: q.id, since: performance.now() })
@@ -104,14 +146,29 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
   }, [])
 
   const [closed, setClosed] = useState(false)
+  const [timeUp, setTimeUp] = useState(false)
+  const [saveErr, setSaveErr] = useState<string | null>(null)
+  const [say, setSay] = useState('')
+  const [checking, setChecking] = useState(false)
+  const [checkErr, setCheckErr] = useState<string | null>(null)
   const doneRef = useRef(false)
   const saver = useAutosave(
     attempt.id,
     (qid) => {
       const x = respRef.current[qid]
-      return { choice: x.choice, marked: x.marked, time_ms: elapsedOf(qid) }
+      return { choices: x.choices ?? [], marked: x.marked, time_ms: elapsedOf(qid) }
     },
-    () => setClosed(true),
+    {
+      onClosed: () => setClosed(true),
+      onSaved: (qid, payload) => {
+        acked.current[qid] = { choices: payload.choices, marked: payload.marked }
+      },
+      onRejected: (qid, message) => {
+        const last = acked.current[qid]
+        if (last) update(qid, { choices: last.choices, marked: last.marked })
+        setSaveErr(message)
+      },
+    },
   )
 
   // Switch questions: bank the time on the old one, start the clock on the new one.
@@ -127,6 +184,8 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
     } catch {
       /* ignore */
     }
+    setSaveErr(null)
+    setCheckErr(null)
     scrollRef.current?.scrollTo({ top: 0 })
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [q.id])
@@ -172,39 +231,49 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
   )
 
   // ---- actions ----
-  const [say, setSay] = useState('')
-  const [checking, setChecking] = useState(false)
-  const [checkErr, setCheckErr] = useState<string | null>(null)
   const go = useCallback((i: number) => setIdx(Math.max(0, Math.min(N - 1, i))), [N])
+  const sectionLocked = !!windows?.length && win.open?.subject !== q.subject
+  const locked = closed || timeUp || sectionLocked
 
   const select = useCallback(
-    (choice: number) => {
+    (index: number) => {
       const cur = respRef.current[q.id]
-      if (cur.revealed || closed) return
-      update(q.id, { choice })
+      if (cur.revealed || locked) return
+      const choices = toggleChoice(cur.choices, index, q.selection, q.options.length)
+      if (sameChoices(choices, cur.choices)) return
+      // A limited part takes any K of its questions. Stop at the limit instead of letting the server refuse.
+      if (q.answer_limit && !isAnswered(cur) && choices.length && answeredInPart(questions, respRef.current, q) >= q.answer_limit) {
+        const message = `This part takes any ${q.answer_limit} of its questions. Clear another answer here first.`
+        setSay(message)
+        setSaveErr(message)
+        return
+      }
+      update(q.id, { choices })
       setCheckErr(null)
+      setSaveErr(null)
       saver.queue(q.id)
     },
-    [q.id, update, saver, closed],
+    [q, questions, locked, update, saver],
   )
   const clear = useCallback(() => {
     const cur = respRef.current[q.id]
-    if (cur.revealed || cur.choice == null || closed) return
-    update(q.id, { choice: null })
+    if (cur.revealed || locked || !isAnswered(cur)) return
+    update(q.id, { choices: [] })
+    setSaveErr(null)
     saver.queue(q.id)
-  }, [q.id, update, saver, closed])
+  }, [q.id, locked, update, saver])
   const toggleMark = useCallback(() => {
-    if (closed) return
+    if (locked) return
     const m = !respRef.current[q.id].marked
     update(q.id, { marked: m })
     setSay(m ? `Question ${idx + 1} marked for review` : `Question ${idx + 1} unmarked`)
     saver.queue(q.id)
-  }, [q.id, idx, update, saver, closed])
+  }, [q.id, idx, locked, update, saver])
 
   const check = useCallback(async () => {
     const cur = respRef.current[q.id]
-    if (!practice || cur.revealed || checking || closed) return
-    if (cur.choice == null) {
+    if (!practice || cur.revealed || checking || locked) return
+    if (!isAnswered(cur)) {
       setSay('Pick an option first.')
       setCheckErr('Pick an option first.')
       return
@@ -213,18 +282,19 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
     setCheckErr(null)
     commitTime()
     try {
-      const res = await api.reveal(attempt.id, q.id, { choice: cur.choice, time_ms: respRef.current[q.id].time_ms })
+      const res = await api.reveal(attempt.id, q.id, { choices: cur.choices ?? [], time_ms: respRef.current[q.id].time_ms })
+      const stored = res.choices?.length ? res.choices : (cur.choices ?? [])
       setReview((m) => ({ ...m, [q.id]: res }))
-      update(q.id, { revealed: true })
-      const ans = LETTERS[res.answer]
-      setSay(res.correct ? `Correct. ${ans} is right.` : `Not quite. The answer is ${ans}.`)
+      update(q.id, { choices: stored, revealed: true })
+      acked.current[q.id] = { choices: stored, marked: respRef.current[q.id].marked }
+      setSay(outcomeLine(q, stored, res))
     } catch (e) {
       if (e instanceof ApiError && e.status === 409) setClosed(true)
       setCheckErr(isTransient(e) ? 'Couldn’t check just now — you may be offline. Try again.' : (e as Error).message)
     } finally {
       setChecking(false)
     }
-  }, [practice, q.id, attempt.id, checking, closed, commitTime, update])
+  }, [practice, q, attempt.id, checking, locked, commitTime, update])
 
   // ---- submit ----
   const [confirmOpen, setConfirmOpen] = useState(false)
@@ -232,51 +302,89 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
   const [reportOpen, setReportOpen] = useState(false)
   const [submitting, setSubmitting] = useState<null | 'manual' | 'auto'>(null)
   const [submitErr, setSubmitErr] = useState<string | null>(null)
+  const busyRef = useRef(false)
 
-  const finish = useCallback(
-    async (why: 'manual' | 'auto') => {
-      setSubmitting(why)
-      setSubmitErr(null)
-      commitTime()
-      saver.queue(active.current.qid, 0)
-      for (let attemptNo = 0; ; attemptNo++) {
-        const saved = await saver.flush()
-        if (!saved && why === 'manual') {
-          setSubmitErr('Some answers haven’t reached the server yet. Check your connection, then try again.')
-          setSubmitting(null)
-          return
-        }
-        try {
-          await api.submit(attempt.id)
-          doneRef.current = true
-          break
-        } catch (e) {
-          if (why === 'manual' || !isTransient(e) || attemptNo > 20) {
-            setSubmitErr((e as Error).message)
-            setSubmitting(null)
-            return
-          }
-          await new Promise((res) => setTimeout(res, 3000))
-        }
-      }
+  /** Open the review on the submitted detail, without a second request. */
+  const goResults = useCallback(
+    (d?: AttemptDetail) => {
       try {
         localStorage.removeItem(posKey(attempt.id))
       } catch {
         /* ignore */
       }
-      qc.removeQueries({ queryKey: qk.attempt(attempt.id) }) // results must refetch the submitted version
+      if (d) qc.setQueryData(qk.attempt(attempt.id), d)
+      else qc.removeQueries({ queryKey: qk.attempt(attempt.id) }) // nothing to show yet: the review must fetch
       void qc.invalidateQueries({ queryKey: qk.attempts(exam.id) })
       void qc.invalidateQueries({ queryKey: qk.stats(exam.id) })
       navigate(`/results/${attempt.id}`, { replace: true })
     },
-    [attempt.id, exam.id, commitTime, navigate, qc, saver],
+    [attempt.id, exam.id, navigate, qc],
   )
-  const onExpire = useCallback(() => void finish('auto'), [finish])
 
-  // Server says it's already submitted (e.g. from another tab): go to results.
+  const finish = useCallback(
+    async (why: 'manual' | 'auto') => {
+      if (busyRef.current || doneRef.current) return // a second click or a second expiry never submits twice
+      busyRef.current = true
+      setSubmitting(why)
+      setSubmitErr(null)
+      commitTime()
+      saver.queue(active.current.qid, 0)
+      let submitted: AttemptDetail | null = null
+      for (let attemptNo = 0; ; attemptNo++) {
+        const saved = await saver.flush()
+        if (!saved) {
+          setSubmitErr(
+            why === 'manual'
+              ? 'Some answers haven’t reached the server yet. Check your connection, then try again.'
+              : 'Time’s up, and some answers could not be sent. Check your connection, then try again — the server grades only what it received.',
+          )
+          break
+        }
+        try {
+          submitted = await api.submit(attempt.id)
+          break
+        } catch (e) {
+          if (why === 'manual' || !isTransient(e) || attemptNo > 20) {
+            setSubmitErr((e as Error).message)
+            break
+          }
+          await new Promise((res) => setTimeout(res, 3000))
+        }
+      }
+      if (!submitted) {
+        busyRef.current = false
+        setSubmitting(null)
+        return
+      }
+      doneRef.current = true
+      saver.stop() // nothing may overwrite the recorded result
+      goResults(submitted)
+    },
+    [attempt.id, commitTime, goResults, saver],
+  )
+  const finishRef = useRef(finish)
+  finishRef.current = finish
+  const onExpire = useCallback(() => {
+    setTimeUp(true) // inputs freeze at zero, whatever the connection does
+    void finishRef.current('auto')
+  }, [])
+
+  // Server says it's already submitted (another tab, or the clock ran out): show the recorded result.
   useEffect(() => {
-    if (closed && !submitting) navigate(`/results/${attempt.id}`, { replace: true })
-  }, [closed, submitting, navigate, attempt.id])
+    if (!closed || submitting) return
+    let live = true
+    void (async () => {
+      try {
+        const d = await api.attempt(attempt.id)
+        if (live) goResults(d)
+      } catch {
+        if (live) goResults()
+      }
+    })()
+    return () => {
+      live = false
+    }
+  }, [closed, submitting, attempt.id, goResults])
 
   // ---- keyboard ----
   const anyDialog = confirmOpen || paletteOpen || reportOpen || submitting != null
@@ -286,20 +394,26 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
     const t = e.target as HTMLElement
     if (t.closest('input, textarea, select, [contenteditable="true"], dialog')) return
     const k = e.key
-    const lower = k.length === 1 ? k.toLowerCase() : k
-    if (/^[1-4]$/.test(k)) select(Number(k) - 1)
-    else if (/^[a-d]$/.test(lower)) select(lower.charCodeAt(0) - 97)
-    else if (lower === 'n' || k === 'ArrowRight') {
+    if (k === 'ArrowRight') {
       if (idx < N - 1) go(idx + 1)
-    } else if (lower === 'p' || k === 'ArrowLeft') go(idx - 1)
-    else if (lower === 'm') toggleMark()
-    else if (lower === 'x') clear()
-    else if (k === 'Enter' && practice) {
-      if (t.tagName === 'BUTTON' && !t.hasAttribute('data-option')) return
-      if (respRef.current[q.id].revealed) {
-        if (idx < N - 1) go(idx + 1)
-      } else void check()
-    } else return
+    } else if (k === 'ArrowLeft') {
+      go(idx - 1)
+    } else if (e.shiftKey) {
+      // Every letter a to z may be an option, so mark and clear sit behind Shift.
+      const lower = k.length === 1 ? k.toLowerCase() : k
+      if (lower === 'm') toggleMark()
+      else if (lower === 'x') clear()
+      else return
+    } else {
+      const option = optionIndexForKey(k, q.options.length)
+      if (option != null) select(option)
+      else if (k === 'Enter' && practice) {
+        if (t.tagName === 'BUTTON' && !t.hasAttribute('data-option')) return
+        if (respRef.current[q.id].revealed) {
+          if (idx < N - 1) go(idx + 1)
+        } else void check()
+      } else return
+    }
     e.preventDefault()
   }
   useEffect(() => {
@@ -312,21 +426,35 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
   const scrollRef = useRef<HTMLDivElement>(null)
   const c = useMemo(() => counts(questions, resp, review), [questions, resp, review])
   const isLast = idx === N - 1
+  const lockedSubjects = useMemo(() => {
+    if (!windows?.length) return undefined
+    return new Set(questions.map((qq) => qq.subject).filter((s) => s !== win.open?.subject))
+  }, [windows, questions, win])
+  const subsectionSizes = useMemo(() => {
+    const m = new Map<string, number>()
+    for (const qq of questions) {
+      const key = qq.subject + '/' + (qq.subsection ?? '')
+      m.set(key, (m.get(key) ?? 0) + 1)
+    }
+    return m
+  }, [questions])
+  const limitTotal = q.answer_limit ? (subsectionSizes.get(q.subject + '/' + (q.subsection ?? '')) ?? 0) : 0
+  const lockedNotice = lockedLine(windows, win, q.subject, exam.sectionName, timeAt)
 
   const optState = (i: number): OptionState => {
+    const picked = (r.choices ?? []).includes(i)
     if (rv) {
-      const acc = rv.accepted?.length ? rv.accepted : [rv.answer]
-      const isAns = acc.includes(i)
-      const picked = r.choice === i
+      const isAns = acceptedOf(rv).includes(i)
       if (picked && isAns) return 'correct-picked'
       if (picked) return 'wrong-picked'
       if (isAns) return 'correct'
       return 'dim'
     }
-    return r.choice === i ? 'selected' : 'idle'
+    return picked ? 'selected' : 'idle'
   }
 
   const deadlineMs = detail.deadline * 1000
+  const optionCountNow = q.options.length
 
   return (
     <div className="flex h-dvh flex-col overflow-hidden bg-paper">
@@ -367,10 +495,16 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
         </div>
       </header>
 
+      {!!windows?.length && (
+        <p className="flex shrink-0 flex-wrap items-center justify-center gap-x-4 gap-y-1 border-b border-line bg-surface px-3 py-1.5 text-caption text-muted">
+          <SectionNotice state={win} skewMs={skewMs} />
+        </p>
+      )}
+
       <div className="flex min-h-0 flex-1">
         {/* Question column */}
         <main ref={scrollRef} className="min-w-0 flex-1 overflow-y-auto overscroll-contain" aria-label={`Question ${idx + 1}`}>
-          <div key={q.id} className="fade-in max-w-[calc(72ch+80px)] px-4 pt-5 pb-10 sm:px-10 sm:pt-7">
+          <div key={q.id} className="max-w-[calc(72ch+80px)] px-4 pt-5 pb-10 sm:px-10 sm:pt-7">
             <div className="mb-3 flex flex-wrap items-center gap-x-2.5 gap-y-1">
               <span className="font-mono text-[13px] font-semibold text-ink num">Q{idx + 1}</span>
               {grouped && <SubjectChip subject={q.subject} />}
@@ -382,22 +516,44 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
                 </span>
               )}
             </div>
+            {/* The rule, before answering */}
+            <p className="caption mb-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-muted">
+              <span className="font-semibold text-ink">{q.selection === 'multiple' ? 'Choose all that apply' : 'Choose one'}</span>
+              <span>· {marksLabel(q.scoring)}</span>
+              {q.subsection_name && <span>· {q.subsection_name}</span>}
+              {q.answer_limit ? (
+                <span>
+                  · answer any {q.answer_limit} of {limitTotal}
+                </span>
+              ) : null}
+            </p>
+            {lockedNotice && (
+              <p role="status" className="mb-3 max-w-[72ch] rounded-[10px] border border-line-strong bg-surface px-3 py-2 text-label text-muted">
+                {lockedNotice}
+              </p>
+            )}
             <MdBlock text={q.stem} className="max-w-[72ch] text-question font-[450]" />
             <QuestionImages images={q.images} />
 
             <div role="group" aria-label="Options" className="mt-5 max-w-[72ch] space-y-2.5">
               {q.options.map((o, i) => (
-                <OptionCard key={i} index={i} text={o} state={optState(i)} onSelect={select} locked={!!rv || closed} />
+                <OptionCard key={i} index={i} text={o} state={optState(i)} onSelect={select} locked={!!rv || locked} />
               ))}
             </div>
+
+            {saveErr && (
+              <p role="alert" className="mt-3 flex max-w-[72ch] items-start gap-2 text-label font-medium text-wrong">
+                <WarningIcon size={16} className="mt-px shrink-0" aria-hidden /> {saveErr}
+              </p>
+            )}
 
             {practice && (
               <div className="mt-4 max-w-[72ch]">
                 {rv ? (
-                  <RevealPanel rv={rv} choice={r.choice} onNext={isLast ? undefined : () => go(idx + 1)} />
+                  <RevealPanel q={q} rv={rv} choices={r.choices ?? []} onNext={isLast ? undefined : () => go(idx + 1)} />
                 ) : (
                   <div className="flex flex-wrap items-center gap-3">
-                    <button type="button" className="btn btn-primary" onClick={() => void check()} disabled={checking || r.choice == null}>
+                    <button type="button" className="btn btn-primary" onClick={() => void check()} disabled={checking || !isAnswered(r) || locked}>
                       {checking ? <Spinner /> : <CheckIcon size={16} weight="bold" aria-hidden />} Check answer
                     </button>
                     <span className="caption hidden text-muted sm:inline">
@@ -424,7 +580,16 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
         {/* Palette rail */}
         <aside className="hidden w-[280px] shrink-0 flex-col border-l border-line bg-surface min-[700px]:flex" aria-label="Questions">
           <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pt-4 pb-3">
-            <Palette questions={questions} resp={resp} review={review} current={idx} onJump={go} grouped={grouped} practice={practice} />
+            <Palette
+              questions={questions}
+              resp={resp}
+              review={review}
+              current={idx}
+              onJump={go}
+              grouped={grouped}
+              practice={practice}
+              locked={lockedSubjects}
+            />
           </div>
           <div className="border-t border-line px-5 py-3">
             <Legend c={c} practice={practice} />
@@ -443,6 +608,7 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
           className={`btn h-11 min-[700px]:h-10 ${r.marked ? 'btn-secondary border-marked text-marked' : 'btn-ghost'}`}
           aria-pressed={r.marked}
           onClick={toggleMark}
+          disabled={locked}
         >
           {r.marked ? <FlagIcon size={16} weight="fill" aria-hidden /> : <FlagBannerIcon size={16} aria-hidden />}
           <span className="hidden min-[420px]:inline">{r.marked ? 'Marked' : 'Mark for review'}</span>
@@ -452,7 +618,7 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
           type="button"
           className="btn btn-ghost h-11 min-[700px]:h-10"
           onClick={clear}
-          disabled={r.choice == null || r.revealed}
+          disabled={!isAnswered(r) || r.revealed || locked}
           aria-label="Clear response"
         >
           <EraserIcon size={16} aria-hidden />
@@ -460,16 +626,16 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
         </button>
         <p className="caption hidden flex-1 items-center justify-center gap-3 text-muted lg:flex" aria-hidden>
           <span>
-            <Kbd>1</Kbd>–<Kbd>4</Kbd> choose
+            <Kbd>1</Kbd>–<Kbd>{Math.min(9, optionCountNow)}</Kbd> or <Kbd>A</Kbd>–<Kbd>{optionLabel(optionCountNow - 1)}</Kbd> choose
           </span>
           <span>
             <Kbd>←</Kbd> <Kbd>→</Kbd> move
           </span>
           <span>
-            <Kbd>M</Kbd> mark
+            <Kbd>Shift</Kbd>+<Kbd>M</Kbd> mark
           </span>
           <span>
-            <Kbd>X</Kbd> clear
+            <Kbd>Shift</Kbd>+<Kbd>X</Kbd> clear
           </span>
           {practice && (
             <span>
@@ -507,6 +673,7 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
           grouped={grouped}
           practice={practice}
           touch
+          locked={lockedSubjects}
         />
         <div className="mt-4 border-t border-line pt-3">
           <Legend c={c} practice={practice} />
@@ -521,10 +688,8 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
         }}
         c={c}
         practice={practice}
-        questionsLeft={questions
-          .map((qq, i) => ({ i, r: resp[qq.id] }))
-          .filter((x) => x.r.choice == null)
-          .map((x) => x.i)}
+        scoring={attempt.scoring}
+        questionsLeft={questions.map((qq, i) => ({ i, r: resp[qq.id] })).filter((x) => !isAnswered(x.r)).map((x) => x.i)}
         marked={questions.map((qq, i) => ({ i, r: resp[qq.id] })).filter((x) => x.r.marked).map((x) => x.i)}
         onJump={(i) => {
           go(i)
@@ -587,38 +752,18 @@ function SaveBadge({ status }: { status: SaveStatus }) {
   )
 }
 
-function RevealPanel({ rv, choice, onNext }: { rv: ReviewItem; choice: number | null; onNext?: () => void }) {
-  const acc = rv.accepted?.length ? rv.accepted : [rv.answer]
-  const bonus = acc.length === 4
-  const right = rv.correct
+function RevealPanel({ q, rv, choices, onNext }: { q: Question; rv: ReviewItem; choices: number[]; onNext?: () => void }) {
+  const full = rv.correct
+  const partial = !full && rv.marks > 0
+  const Icon = full ? CheckCircleIcon : partial ? CircleHalfIcon : XCircleIcon
   return (
     <div
       className={`rise-in flex flex-wrap items-center gap-x-4 gap-y-3 rounded-[10px] border px-4 py-3 ${
-        right ? 'border-correct/40 bg-correct-tint' : 'border-wrong/40 bg-wrong-tint'
+        full ? 'border-correct/40 bg-correct-tint' : partial ? 'border-line-strong bg-accent-tint' : 'border-wrong/40 bg-wrong-tint'
       }`}
     >
-      {right ? (
-        <CheckCircleIcon size={22} weight="fill" className="shrink-0 text-correct" aria-hidden />
-      ) : (
-        <XCircleIcon size={22} weight="fill" className="shrink-0 text-wrong" aria-hidden />
-      )}
-      <p className="min-w-0 flex-1">
-        {bonus ? (
-          <>
-            <span className="font-semibold">Bonus question.</span> Every option earns the mark.
-          </>
-        ) : right ? (
-          <>
-            <span className="font-semibold">Correct.</span> {LETTERS[choice ?? rv.answer]} is the answer
-            {acc.length > 1 ? ` (${acc.map((a) => LETTERS[a]).join(' or ')} accepted)` : ''}.
-          </>
-        ) : (
-          <>
-            <span className="font-semibold">Not this one.</span> The answer is {acc.map((a) => LETTERS[a]).join(' or ')}
-            {choice != null ? `; you chose ${LETTERS[choice]}` : ''}.
-          </>
-        )}
-      </p>
+      <Icon size={22} weight="fill" className={`shrink-0 ${full ? 'text-correct' : partial ? 'text-accent' : 'text-wrong'}`} aria-hidden />
+      <p className="min-w-0 flex-1">{outcomeLine(q, choices, rv)}</p>
       {onNext && (
         <button type="button" className="btn btn-secondary btn-sm" onClick={onNext}>
           Next question <ArrowRightIcon size={14} aria-hidden />
@@ -633,6 +778,7 @@ function SubmitDialog({
   onClose,
   c,
   practice,
+  scoring,
   questionsLeft,
   marked,
   onJump,
@@ -647,6 +793,7 @@ function SubmitDialog({
   onClose: () => void
   c: ReturnType<typeof counts>
   practice: boolean
+  scoring: Scoring
   questionsLeft: number[]
   marked: number[]
   onJump: (i: number) => void
@@ -689,7 +836,9 @@ function SubmitDialog({
       </dl>
       <p className="mt-3 text-label font-normal text-muted">
         {c.unanswered
-          ? `${plural(c.unanswered, 'question')} of ${total} still blank — there’s no negative marking, so a guess can only help.`
+          ? `${plural(c.unanswered, 'question')} of ${total} still blank — ${
+              scoring.wrong < 0 ? 'a wrong guess costs marks, so leave it if you are unsure.' : 'there’s no negative marking, so a guess can only help.'
+            }`
           : `All ${total} answered.`}
         {left != null && ` ${clock(left)} left on the clock.`}
         {practice && ` ${c.correct} correct so far.`}

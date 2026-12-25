@@ -30,6 +30,20 @@ export function qtime(ms: number): string {
   return `${Math.floor(s / 60)} m ${String(s % 60).padStart(2, '0')} s`
 }
 
+/** Marks with an explicit sign: "+2", "−0.25", "0". */
+export function marks(n: number): string {
+  const v = Math.round(n * 100) / 100
+  if (v === 0) return '0'
+  return (v < 0 ? '−' : '+') + String(Math.abs(v))
+}
+
+const atFmt = new Intl.DateTimeFormat('en-IN', { hour: 'numeric', minute: '2-digit' })
+
+/** "10:42 am" — a moment in server time, for section windows. */
+export function timeAt(unix: number): string {
+  return atFmt.format(new Date(unix * 1000)).toLowerCase()
+}
+
 export function minutesLabel(seconds: number): string {
   if (seconds <= 0) return 'Untimed'
   if (seconds < 60) return `${seconds} s`
