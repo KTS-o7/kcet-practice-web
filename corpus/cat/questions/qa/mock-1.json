@@ -1,0 +1,442 @@
+[
+  {
+    "id": "cat-m1-qa-01",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A trader marks an item 60% above cost. After two successive discounts, one of 15% and the other of x%, the profit is 19%. What is x?",
+    "options": [
+      "10",
+      "15",
+      "17.5",
+      "12.5"
+    ],
+    "answer": 3,
+    "explanation": "For a cost of 100 the price after the first discount is 136. The second reduces it by 17, which is 12.5% of 136.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 1
+    }
+  },
+  {
+    "id": "cat-m1-qa-02",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A vessel holds 80 litres of a milk and water mixture in the ratio 7:3. Twice in succession, x litres of well-mixed liquid are removed and replaced with water. If 31.5 litres of milk remain, find x.",
+    "options": [
+      "15",
+      "25",
+      "30",
+      "20"
+    ],
+    "answer": 3,
+    "explanation": "The 56 litres of milk are multiplied by (1 − x/80) twice. The remaining fraction is 31.5/56 = 9/16, so 1 − x/80 = 3/4.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 2
+    }
+  },
+  {
+    "id": "cat-m1-qa-03",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A and B together finish a job in 12 days, B and C in 15 days, and C and A in 20 days. After A and B work together for 6 days, how many more days does C alone need?",
+    "options": [
+      "15",
+      "20",
+      "30",
+      "25"
+    ],
+    "answer": 2,
+    "explanation": "The sum of the three pair rates is 1/5, so the combined rate is 1/10. C works at 1/10 − 1/12 = 1/60 per day and has half the job left.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 3
+    }
+  },
+  {
+    "id": "cat-m1-qa-04",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Two buses start simultaneously from opposite ends of a route. After meeting, they take 100 and 144 minutes respectively to reach the other end. At constant speeds, how many minutes after departure did they meet?",
+    "options": [
+      "120",
+      "110",
+      "122",
+      "125"
+    ],
+    "answer": 0,
+    "explanation": "Let the speeds be u and v, and time to meeting be t. Then vt = 100u and ut = 144v. Multiplying gives t² = 14,400.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 4
+    }
+  },
+  {
+    "id": "cat-m1-qa-05",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "In a class, the mean score is 64. The top 20% average 88 and the bottom 30% average 44. If the top group is removed, by how much does the mean of the remaining students fall short of the middle group’s mean?",
+    "options": [
+      "6",
+      "8.4",
+      "7.2",
+      "9.6"
+    ],
+    "answer": 1,
+    "explanation": "The middle 50% average (64 − 17.6 − 13.2)/0.5 = 66.4. The lower 80% average (64 − 17.6)/0.8 = 58.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 5
+    }
+  },
+  {
+    "id": "cat-m1-qa-06",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A loan of ₹21,000 is cleared in two equal payments, one after each year. Interest is 10% per year compounded annually on the balance. What is each payment?",
+    "options": [
+      "₹11,550",
+      "₹12,000",
+      "₹12,100",
+      "₹12,705"
+    ],
+    "answer": 2,
+    "explanation": "At the end of year two the loan would be ₹25,410 without payments. The two payments contribute 1.1x + x, giving x = 12,100.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 6
+    }
+  },
+  {
+    "id": "cat-m1-qa-07",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "For how many integer values of k does the equation x² − kx + 36 = 0 have two distinct positive integer roots?",
+    "options": [
+      "3",
+      "5",
+      "8",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "Distinct positive factor pairs of 36 are (1,36), (2,18), (3,12) and (4,9). Their sums give four distinct values of k.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 7
+    }
+  },
+  {
+    "id": "cat-m1-qa-08",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "What is the minimum of 2|x − 1| + 3|x − 5| + |x − 11| over real x?",
+    "options": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "The expression is piecewise linear. At the breakpoints 1, 5 and 11 the values are 22, 14 and 38. It increases beyond the outer breakpoints.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 8
+    }
+  },
+  {
+    "id": "cat-m1-qa-09",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "If x is positive and x + 1/x = 4, what is x⁵ + 1/x⁵?",
+    "options": [
+      "724",
+      "720",
+      "728",
+      "732"
+    ],
+    "answer": 0,
+    "explanation": "With S₀ = 2 and S₁ = 4, multiply each sum by 4 and subtract the previous sum. The next values are 14, 52, 194 and 724.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 9
+    }
+  },
+  {
+    "id": "cat-m1-qa-10",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "For real x greater than 1, log base 2 of (x − 1) plus log base 2 of (x + 3) equals 3. Find x.",
+    "options": [
+      "√11 − 1",
+      "2√3 − 1",
+      "2√2 + 1",
+      "3"
+    ],
+    "answer": 1,
+    "explanation": "The product (x − 1)(x + 3) is 8, so (x + 1)² = 12. The domain leaves only 2√3 − 1.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 10
+    }
+  },
+  {
+    "id": "cat-m1-qa-11",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "An arithmetic progression has positive first term and common difference. Its first 10 terms sum to 145 and its next 10 sum to 345. Which term is 101?",
+    "options": [
+      "49th",
+      "48th",
+      "50th",
+      "51st"
+    ],
+    "answer": 0,
+    "explanation": "The two sums differ by 100 times the common difference, so d = 2. The first term is 14.5 − 9 = 5. Solve 5 + 2(n − 1) = 101.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 11
+    }
+  },
+  {
+    "id": "cat-m1-qa-12",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "For how many integers n is n² − 5n − 14 strictly negative and n² − 4n + 3 nonnegative?",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "The first condition gives −2 < n < 7, eight integers. The second excludes only the integer 2 from this set.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 12
+    }
+  },
+  {
+    "id": "cat-m1-qa-13",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "The sides of a triangle are 13, 14 and 15 cm. What is the distance in cm from its incenter to its longest side?",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "The semiperimeter is 21. Heron’s formula gives area √(21 × 8 × 7 × 6) = 84. Divide the area by 21 for the inradius.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 13
+    }
+  },
+  {
+    "id": "cat-m1-qa-14",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "A rectangle is inscribed in a circle of radius 10 cm. If the perimeter of the rectangle is 56 cm, what is its area in square centimetres?",
+    "options": [
+      "168",
+      "192",
+      "180",
+      "196"
+    ],
+    "answer": 1,
+    "explanation": "The diagonal is 20, so a² + b² = 400. Since a + b = 28, twice the area is 784 − 400 = 384.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 14
+    }
+  },
+  {
+    "id": "cat-m1-qa-15",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "A right circular cone of height 18 cm is cut parallel to its base. The smaller cone removed from the top has one eighth the original volume. What fraction of the original curved surface remains on the frustum?",
+    "options": [
+      "7/8",
+      "1/2",
+      "5/8",
+      "3/4"
+    ],
+    "answer": 3,
+    "explanation": "Similar cones have volume ratio equal to the cube of the length ratio. Half the linear scale means a quarter of the curved area is removed.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 15
+    }
+  },
+  {
+    "id": "cat-m1-qa-16",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "A line through (2, 3) cuts the positive coordinate axes at P and Q. What is the minimum possible area of triangle OPQ, where O is the origin?",
+    "options": [
+      "12",
+      "6",
+      "18",
+      "24"
+    ],
+    "answer": 0,
+    "explanation": "For intercepts a and b, 2/a + 3/b = 1. Their two summands have product at most 1/4, so ab ≥ 24. Equality holds for a = 4 and b = 6.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 16
+    }
+  },
+  {
+    "id": "cat-m1-qa-17",
+    "subject": "qa",
+    "chapter": "numbers",
+    "stem": "How many positive divisors of 7,200 are multiples of 12 but not of 18?",
+    "options": [
+      "8",
+      "16",
+      "12",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "7,200 = 2⁵ × 3² × 5². The exponent of 2 can be 2 through 5, the exponent of 3 must be 1, and the exponent of 5 can be 0 through 2. This gives 4 × 1 × 3.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 17
+    }
+  },
+  {
+    "id": "cat-m1-qa-18",
+    "subject": "qa",
+    "chapter": "numbers",
+    "stem": "What is the smallest positive integer that leaves remainders 3, 5 and 7 on division by 5, 7 and 9 respectively and is divisible by 4?",
+    "options": [
+      "313",
+      "943",
+      "628",
+      "1,258"
+    ],
+    "answer": 2,
+    "explanation": "Adding 2 produces a multiple of 315. The first two candidates are 313 and 628, and the latter is divisible by 4.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 18
+    }
+  },
+  {
+    "id": "cat-m1-qa-19",
+    "subject": "qa",
+    "chapter": "numbers",
+    "stem": "How many trailing zeros does the product of all even integers from 2 through 200 have in decimal notation?",
+    "options": [
+      "24",
+      "20",
+      "25",
+      "49"
+    ],
+    "answer": 0,
+    "explanation": "The product is 2¹⁰⁰ × 100!. Fives are limiting, with 20 from multiples of 5 and 4 more from multiples of 25.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 19
+    }
+  },
+  {
+    "id": "cat-m1-qa-20",
+    "subject": "qa",
+    "chapter": "counting",
+    "stem": "How many distinct arrangements of the letters in BANANA have no two As adjacent?",
+    "options": [
+      "6",
+      "18",
+      "24",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "BNN can be arranged in three ways. Choose three of the four gaps around these letters for the As. This gives 3 × 4.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 20
+    }
+  },
+  {
+    "id": "cat-m1-qa-21",
+    "subject": "qa",
+    "chapter": "counting",
+    "stem": "Four different numbers are chosen uniformly at random from 1 through 10. What is the probability that no two chosen numbers are consecutive?",
+    "options": [
+      "1/5",
+      "1/6",
+      "2/15",
+      "1/7"
+    ],
+    "answer": 1,
+    "explanation": "Subtract 0, 1, 2 and 3 from the four increasing choices respectively. This gives four distinct numbers from 1 through 7. The ratio of counts is 35/210.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 21
+    }
+  },
+  {
+    "id": "cat-m1-qa-22",
+    "subject": "qa",
+    "chapter": "counting",
+    "stem": "A committee of four is to be formed from five engineers and four designers. It must have at least two engineers and at least one designer. One particular engineer and one particular designer cannot both serve. How many committees are possible?",
+    "options": [
+      "82",
+      "78",
+      "84",
+      "88"
+    ],
+    "answer": 0,
+    "explanation": "There are 10 × 6 + 10 × 4 = 100 committees before the restriction. The forbidden pair can be joined by one of each in 4 × 3 ways or two engineers in 6 ways. Subtract 18.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 22
+    }
+  }
+]

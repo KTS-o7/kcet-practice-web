@@ -1,0 +1,27 @@
+{
+  "id": "cat",
+  "name": "CAT",
+  "full_label": "Full CAT (MCQ)",
+  "practice_note": "One original mock based on the 2025 section pattern. All questions are multiple choice. The actual CAT also includes typed answers. Retakes reuse this question bank.",
+  "resources": [
+    { "label": "Past papers by slot · 2IIM", "url": "https://online.2iim.com/CAT-question-paper/" },
+    { "label": "2025 Slot 1 solutions · Career Launcher (PDF)", "url": "https://www.careerlauncher.com/blogs/wp-content/uploads/2025/11/CAT-Actual-Paper-2025-Slot-1-Q-Sol.pdf" }
+  ],
+  "sections": [
+    { "id": "varc", "name": "VARC", "short_name": "VARC", "color": "purple", "paper": { "questions": 24, "duration_s": 2400 } },
+    { "id": "dilr", "name": "DILR", "short_name": "DILR", "color": "teal" },
+    { "id": "qa", "name": "Quantitative Aptitude", "short_name": "QA", "color": "amber" }
+  ],
+  "paper": { "questions": 22, "duration_s": 2400 },
+  "quick": { "seconds_per_question": 100, "counts": [5, 10, 15, 20], "default_count": 10, "max_count": 24 },
+  "past_paper_source_type": "pyq",
+  "scoring": { "correct": 3, "wrong": -1 },
+  "timing": "section",
+  "labels": {
+    "section": "Section",
+    "section_plural": "Sections",
+    "chapter": "Topic",
+    "chapter_plural": "Topics",
+    "answer_key_kind": "practice"
+  }
+}

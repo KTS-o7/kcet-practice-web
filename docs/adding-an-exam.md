@@ -37,6 +37,8 @@ One object. **Unknown keys are rejected**, so a typo is an error, not a silent n
 | `full_label` | string | required | Title of a full test, e.g. `"Full KCET"`. |
 | `sections` | array | required | One entry per section, in the order the paper runs. Not empty. |
 | `paper` | object | required | `{questions, duration_s}`. The default paper for the exam and for every section without its own. Both numbers must be positive. |
+| `practice_note` | string | empty | Short disclosure shown on the exam home and setup screens. Use it to explain any format differences or repeated content. |
+| `resources` | array | empty | Optional external references on the exam home page. Each entry needs a nonempty `label` and an HTTPS `url` without credentials. |
 | `quick` | object | required | `{seconds_per_question, counts, default_count, max_count}` for quick drills. |
 | `past_paper_source_type` | string | required | The `source.type` that builds year papers, e.g. `"pyq"`. Must not be blank. |
 | `scoring` | object | `{correct: 1, wrong: 0}` | Marks for the exam. See [Scoring](#scoring). |
@@ -139,6 +141,7 @@ Each entry of a question file is one question.
 | `source` | object | `{}` | `{type, name, year, version, number, file, page, key_file}`. |
 | `selection` | string | inherit | Per-question `"single"` or `"multiple"`. |
 | `scoring` | object | inherit | Per-question marks. |
+| `explanation` | string | empty | Plain text solution returned only after a practice reveal or submission. |
 | `checks` | anything | — | Extra notes. The loader keeps them and ignores them. |
 
 A question's rules are resolved in this order, each step overriding the one before:

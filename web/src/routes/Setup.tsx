@@ -212,6 +212,7 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
               ? detailed ? `${plural(layout.count, 'question')} · ${minutesLabel(layout.seconds)} · ${timedSections ? 'Each section has its own timer' : 'One sitting'}` : `${new Intl.ListFormat('en-GB').format(names)}${names.length > 1 ? ' back to back' : ''} — ${config.questions} questions each, ${minutesLabel(layout.seconds)}.`
               : `${plural(sm?.count ?? 0, 'question')} in the bank${pyq ? ` · ${pyq} from past ${exam.name} papers` : ''}`}
           </p>
+          {exam.practice_note && <p className="caption mt-2 text-muted">{exam.practice_note}</p>}
         </div>
       </header>
 

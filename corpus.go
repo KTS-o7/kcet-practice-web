@@ -14,22 +14,23 @@ type Source struct {
 }
 
 type Question struct {
-	ID         string          `json:"id"`
-	Subject    string          `json:"subject"`
-	Chapter    string          `json:"chapter"`
-	Source     Source          `json:"source"`
-	Stem       string          `json:"stem"`
-	Options    []string        `json:"options"`
-	Answer     *int            `json:"answer"`
-	Accepted   []int           `json:"accepted"`
-	Images     []string        `json:"images"`
-	Status     string          `json:"status"`
-	InSyllabus bool            `json:"in_syllabus"`
-	Checks     json.RawMessage `json:"checks,omitempty"`
-	Selection  string          `json:"selection,omitempty"`
-	Scoring    *Scoring        `json:"scoring,omitempty"`
-	Subsection string          `json:"subsection,omitempty"`
-	rule       QuestionRule
+	ID          string          `json:"id"`
+	Subject     string          `json:"subject"`
+	Chapter     string          `json:"chapter"`
+	Source      Source          `json:"source"`
+	Explanation string          `json:"explanation,omitempty"`
+	Stem        string          `json:"stem"`
+	Options     []string        `json:"options"`
+	Answer      *int            `json:"answer"`
+	Accepted    []int           `json:"accepted"`
+	Images      []string        `json:"images"`
+	Status      string          `json:"status"`
+	InSyllabus  bool            `json:"in_syllabus"`
+	Checks      json.RawMessage `json:"checks,omitempty"`
+	Selection   string          `json:"selection,omitempty"`
+	Scoring     *Scoring        `json:"scoring,omitempty"`
+	Subsection  string          `json:"subsection,omitempty"`
+	rule        QuestionRule
 }
 
 func (q *Question) UnmarshalJSON(b []byte) error {

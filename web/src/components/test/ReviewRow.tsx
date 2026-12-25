@@ -131,6 +131,7 @@ export const ReviewRow = memo(function ReviewRow({
               <OptionCard key={i} index={i} text={o} state={stateOf(i)} compact />
             ))}
           </div>
+          {rv?.explanation && <p className="mt-4 max-w-[72ch]"><strong>Explanation</strong> · {rv.explanation}</p>}
           <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
             <p className="caption text-muted">{outcomeLine(q, choices, rv)}</p>
             <button type="button" className="caption text-muted underline-offset-[3px] hover:text-ink hover:underline" onClick={() => onReport(row)}>
