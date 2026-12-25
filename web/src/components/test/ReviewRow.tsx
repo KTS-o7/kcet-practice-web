@@ -93,7 +93,7 @@ export const ReviewRow = memo(function ReviewRow({
   const panelId = `rev-${q.id}`
   const excerpt = q.stem.split('\n')[0]
   return (
-    <li ref={ref}>
+    <li ref={ref} className="review-row">
       <button
         type="button"
         onClick={() => onToggle(row.i)}
