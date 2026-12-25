@@ -20,12 +20,22 @@ type Question struct {
 	Source     Source          `json:"source"`
 	Stem       string          `json:"stem"`
 	Options    []string        `json:"options"`
-	Answer     int             `json:"answer"`
+	Answer     *int            `json:"answer"`
 	Accepted   []int           `json:"accepted"`
 	Images     []string        `json:"images"`
 	Status     string          `json:"status"`
 	InSyllabus bool            `json:"in_syllabus"`
 	Checks     json.RawMessage `json:"checks,omitempty"`
+	Selection  string          `json:"selection,omitempty"`
+	Scoring    *Scoring        `json:"scoring,omitempty"`
+	Subsection string          `json:"subsection,omitempty"`
+	rule       QuestionRule
+}
+
+func (q *Question) UnmarshalJSON(b []byte) error {
+	type raw Question
+	q.InSyllabus = true
+	return json.Unmarshal(b, (*raw)(q))
 }
 
 func (q *Question) IsCorrect(choice int) bool {
@@ -56,8 +66,8 @@ type Paper struct {
 
 // PublicQuestion is what the client sees during a test: no answer.
 type PublicQuestion struct {
+	QuestionRule
 	ID          string   `json:"id"`
-	Subject     string   `json:"subject"`
 	Chapter     string   `json:"chapter"`
 	ChapterName string   `json:"chapter_name"`
 	Stem        string   `json:"stem"`

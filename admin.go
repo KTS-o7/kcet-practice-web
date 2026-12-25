@@ -124,8 +124,8 @@ type adminStudent struct {
 	LastActive int64  `json:"last_active"`
 	Tests      int    `json:"tests"`
 	Answered   int    `json:"answered"`
-	Score      int    `json:"score"` // sum over finished tests
-	Total      int    `json:"total"`
+	Score      Marks  `json:"score"` // marks over finished tests
+	Total      Marks  `json:"total"`
 }
 
 const (
@@ -146,6 +146,9 @@ func (app *App) adminOverview(w http.ResponseWriter, r *http.Request, _ User) {
 }
 
 func (app *App) buildOverview(now time.Time) (map[string]any, error) {
+	if err := app.finishExpired(0, ""); err != nil {
+		return nil, err
+	}
 	db := app.store.db
 	students := map[int64]*adminStudent{}
 	order := []*adminStudent{}
@@ -202,7 +205,8 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 		}
 	}
 
-	rows, err = db.Query(`SELECT user_id, exam, mode, subject, practice, started_at, submitted_at, score, total FROM attempts`)
+	rows, err = db.Query(`SELECT user_id, exam, mode, subject, practice, started_at, submitted_at,
+		COALESCE(marks,score*100),COALESCE(max_marks,total*100) FROM attempts`)
 	if err != nil {
 		return nil, err
 	}
@@ -211,8 +215,8 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 		var exam, mode, subject string
 		var practice bool
 		var submitted *int64
-		var score *int
-		var total int
+		var score *Marks
+		var total Marks
 		if err := rows.Scan(&uid, &exam, &mode, &subject, &practice, &started, &submitted, &score, &total); err != nil {
 			rows.Close()
 			return nil, err
@@ -344,19 +348,26 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 
 	// Per-question picks: students per option (a student counts once per option),
 	// plus raw answers for chapter difficulty. Finished tests only.
-	type qstat struct{ picks [4]int }
+	type qstat struct {
+		picks []int
+		lastPick []int64
+		lastStudent, lastCorrect int64
+		students,correct int
+	}
 	qs := map[string]*qstat{}
 	chapters := map[string]*adminChapter{}
-	rows, err = db.Query(`SELECT a.exam, r.qid, r.choice, COUNT(DISTINCT a.user_id), COUNT(*) FROM responses r
+	rows, err = db.Query(`SELECT a.exam, r.qid, r.choice, r.choices, a.user_id FROM responses r
 		JOIN attempts a ON a.id = r.attempt_id
-		WHERE a.submitted_at IS NOT NULL AND r.choice IS NOT NULL GROUP BY a.exam, r.qid, r.choice`)
+		WHERE a.submitted_at IS NOT NULL AND r.choice IS NOT NULL ORDER BY a.user_id`)
 	if err != nil {
 		return nil, err
 	}
 	for rows.Next() {
 		var examID, qid string
-		var choice, users, n int
-		if err := rows.Scan(&examID, &qid, &choice, &users, &n); err != nil {
+		var choice int
+		var raw *string
+		var uid int64
+		if err := rows.Scan(&examID, &qid, &choice, &raw, &uid); err != nil {
 			rows.Close()
 			return nil, err
 		}
@@ -365,24 +376,36 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 			continue
 		}
 		q := exam.Questions[qid]
-		if q == nil || choice < 0 || choice > 3 {
+		if q == nil || choice < 0 || choice >=len(q.Options) {
 			continue
 		}
+		choices,err:=savedChoices(&choice,raw)
+		if err!=nil {rows.Close();return nil,err}
+		// Responses are ordered by account. Count each student once per
+		// question and once per selected option, including multiple selections.
 		st := qs[qid]
 		if st == nil {
-			st = &qstat{}
+			st = &qstat{picks:make([]int,len(q.Options)), lastPick:make([]int64,len(q.Options))}
 			qs[qid] = st
 		}
-		st.picks[choice] += users
+		if st.lastStudent!=uid {st.students++;st.lastStudent=uid}
+		for _,index:=range choices {
+			if index>=0 && index<len(st.picks) && st.lastPick[index]!=uid {
+				st.picks[index]++
+				st.lastPick[index]=uid
+			}
+		}
 		k := examID + "/" + q.Subject + "/" + q.Chapter
 		c := chapters[k]
 		if c == nil {
 			c = &adminChapter{Exam: examID, Subject: q.Subject, Chapter: q.Chapter, Name: exam.ChapterLabel(q.Subject, q.Chapter)}
 			chapters[k] = c
 		}
-		c.Answered += n
-		if q.IsCorrect(choice) {
-			c.Correct += n
+		c.Answered++
+		answer:=HistRow{Choices:choices,Multiple:raw!=nil}
+		if answer.correct(q) {
+			c.Correct++
+			if st.lastCorrect!=uid {st.correct++;st.lastCorrect=uid}
 		}
 	}
 	rows.Close()
@@ -402,12 +425,9 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 	suspects := []adminSuspect{}
 	for qid, st := range qs {
 		q := app.exams.Questions[qid]
-		total, correct, top := 0, 0, -1
+		total,correct,top:=st.students,st.correct,-1
 		for c, n := range st.picks {
-			total += n
-			if q.IsCorrect(c) {
-				correct += n
-			} else if top < 0 || n > st.picks[top] {
+			if !q.IsCorrect(c) && (top < 0 || n > st.picks[top]) {
 				top = c
 			}
 		}
@@ -423,7 +443,7 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 		}
 		suspects = append(suspects, adminSuspect{
 			Exam: app.exams.ExamOf(qid).Profile.ID, ID: q.ID, Subject: q.Subject, Chapter: app.exams.ExamOf(qid).ChapterLabel(q.Subject, q.Chapter), Source: label,
-			Stem: q.Stem, Options: q.Options, Accepted: q.Accepted, Picks: st.picks[:], Students: total, Top: top,
+			Stem: q.Stem, Options: q.Options, Accepted: q.Accepted, Picks: st.picks, Students: total, Top: top,
 			Live: q.Status == "verified",
 		})
 	}
