@@ -1,3 +1,4 @@
+import { useFirstExam } from '../lib/exam'
 import { ArrowLeftIcon, ArrowRightIcon } from "@phosphor-icons/react";
 import { useQueryClient } from "@tanstack/react-query";
 import { useState, type FormEvent } from "react";
@@ -14,6 +15,7 @@ type Mode = "login" | "signup" | "reset";
 type Field = "username" | "code" | "password" | "confirm" | "form";
 
 export default function Login() {
+  const { first } = useFirstExam()
   const [params] = useSearchParams();
   const navigate = useNavigate();
   const qc = useQueryClient();
@@ -172,7 +174,7 @@ export default function Login() {
             <Wordmark />
           </h1>
           <p className="mt-1 text-label text-muted">
-            <span lang="kn">ಕಾಗದ</span> · KCET practice
+            <span lang="kn">ಕಾಗದ</span>{first && ` · ${first.name} practice`}
           </p>
         </div>
         {saved ? (

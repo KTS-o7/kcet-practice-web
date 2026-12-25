@@ -1,12 +1,13 @@
+import { useExam } from '../lib/exam'
 import { ArrowClockwiseIcon, CheckIcon, CopyIcon, WarningIcon } from '@phosphor-icons/react'
 import { useMemo, useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { MdBlock, MdInline } from '../components/Md'
 import { EmptyState, ErrorState, Meter, Segmented, Skeleton, SubjectChip } from '../components/ui'
 import { ApiError } from '../lib/api'
-import { LETTERS, modeName, pct, plural, relDay, subjectName } from '../lib/format'
-import { useAdminOverview } from '../lib/queries'
-import type { AdminCount, AdminDay, AdminOverview, AdminStudent, AdminSuspect, AttemptSubject, Mode } from '../lib/types'
+import { LETTERS, pct, plural, relDay } from '../lib/format'
+import { useAdminOverview, useExams } from '../lib/queries'
+import type { AdminCount, AdminDay, AdminOverview, AdminStudent, AdminSuspect, Mode } from '../lib/types'
 
 /** Owner dashboard. The API answers 404 for anyone not listed in KCET_ADMINS. */
 export default function Admin() {
@@ -298,7 +299,7 @@ function Retention({ d }: { d: AdminOverview }) {
 
 /* ---------------- What people use ---------------- */
 
-function MixList({ title, rows, label }: { title: string; rows: AdminCount[]; label: (k: string) => string }) {
+function MixList({ title, rows }: { title: string; rows: (AdminCount & { label: string })[] }) {
   const max = Math.max(1, ...rows.map((r) => r.started))
   return (
     <div>
@@ -310,7 +311,7 @@ function MixList({ title, rows, label }: { title: string; rows: AdminCount[]; la
           {rows.map((r) => (
             <li key={r.key}>
               <div className="flex items-baseline justify-between gap-3 text-label">
-                <span className="font-semibold">{label(r.key)}</span>
+                <span className="font-semibold">{r.label}</span>
                 <span className="text-muted num">
                   {r.started} started · {r.finished} finished
                 </span>
@@ -325,12 +326,23 @@ function MixList({ title, rows, label }: { title: string; rows: AdminCount[]; la
 }
 
 function UsageMix({ d }: { d: AdminOverview }) {
+  const exam = useExam()
+  const { data: exams } = useExams()
+  const examName = (id: string) => exams?.find(e => e.id === id)?.name ?? id
+  const subjects = d.subjects.map(row => ({
+    ...row,
+    key: JSON.stringify([row.exam, row.subject]),
+    label: row.exam === exam.id ? exam.sectionName(row.subject) : `${examName(row.exam)} · ${row.subject}`,
+  }))
   return (
     <Section id="mix-h" title="What they use">
       <div className="card space-y-5 p-5">
-        <MixList title="Mode" rows={d.modes} label={(k) => modeName[k as Mode] ?? k} />
-        <MixList title="Subject" rows={d.subjects} label={(k) => subjectName[k as AttemptSubject] ?? k} />
-        <MixList title="Kind" rows={d.kinds} label={(k) => (k === 'practice' ? 'Practice (instant answers)' : 'Timed test')} />
+        {d.exams.length > 1 && <MixList title="Exam" rows={d.exams.map(r => ({ ...r, label: examName(r.key) }))} />}
+        <MixList title="Mode" rows={d.modes.map(r => ({ ...r, label: exam.modeName[r.key as Mode] ?? r.key }))} />
+        <MixList title={exam.labels.section} rows={subjects} />
+        <MixList title="Kind" rows={d.kinds.map(r => ({
+          ...r, label: r.key === 'practice' ? 'Practice (instant answers)' : 'Timed test',
+        }))} />
       </div>
     </Section>
   )
@@ -383,10 +395,15 @@ function CopyId({ id }: { id: string }) {
 }
 
 function SuspectCard({ s }: { s: AdminSuspect }) {
+  const exam = useExam()
   return (
     <li className="card p-4 sm:p-5">
       <div className="mb-3 flex flex-wrap items-center gap-2">
-        <SubjectChip subject={s.subject} />
+        {s.exam === exam.id ? (
+          <SubjectChip subject={s.subject} />
+        ) : (
+          <span className="chip">{s.exam} · {s.subject}</span>
+        )}
         <span className="chip">{s.chapter_name}</span>
         {s.source && <span className="chip">{s.source}</span>}
         <span className="chip">{s.live ? 'Live' : 'Hidden'}</span>
@@ -439,19 +456,20 @@ function SuspectCard({ s }: { s: AdminSuspect }) {
 /* ---------------- Hardest chapters & student reports ---------------- */
 
 function Hardest({ d }: { d: AdminOverview }) {
+  const exam = useExam()
   return (
-    <Section id="hard-h" title="Hardest chapters" aside={`${d.thresholds.hard_min_answers}+ answers`}>
+    <Section id="hard-h" title={`Hardest ${exam.labels.chapter_plural.toLowerCase()}`} aside={`${d.thresholds.hard_min_answers}+ answers`}>
       {d.hardest.length === 0 ? (
-        <EmptyState title="Not enough answers yet">Chapters show up once students have answered enough of them.</EmptyState>
+        <EmptyState title="Not enough answers yet">{exam.labels.chapter_plural} show up once students have answered enough of them.</EmptyState>
       ) : (
         <ul className="card divide-y divide-line p-0">
           {d.hardest.map((c) => {
             const p = pct(c.correct, c.answered) ?? 0
             return (
-              <li key={c.subject + c.chapter} className="px-4 py-3">
+              <li key={JSON.stringify([c.exam, c.subject, c.chapter])} className="px-4 py-3">
                 <div className="flex items-baseline justify-between gap-3 text-label">
                   <span className="min-w-0 truncate font-semibold">
-                    {c.name} <span className="font-normal text-muted">· {subjectName[c.subject]}</span>
+                    {c.name} <span className="font-normal text-muted">· {c.exam === exam.id ? exam.sectionName(c.subject) : `${c.exam} · ${c.subject}`}</span>
                   </span>
                   <span className="shrink-0 text-muted num">
                     <span className="font-semibold text-ink">{p}%</span> of {c.answered.toLocaleString('en-IN')}
@@ -468,6 +486,7 @@ function Hardest({ d }: { d: AdminOverview }) {
 }
 
 function Reports({ d }: { d: AdminOverview }) {
+  const exam = useExam()
   return (
     <Section id="rep-h" title="Flagged by students" aside={d.reports.length ? `latest ${d.reports.length}` : undefined}>
       {d.reports.length === 0 ? (
@@ -478,6 +497,7 @@ function Reports({ d }: { d: AdminOverview }) {
             <li key={r.id} className="px-4 py-3">
               <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
                 <CopyId id={r.qid} />
+                {r.exam && r.exam !== exam.id && <span className="chip">{r.exam} · {r.subject}</span>}
                 {r.chapter_name && <span className="caption text-muted">{r.chapter_name}</span>}
                 <span className="caption ml-auto text-muted">
                   {r.user} · {relDay(r.created_at, true)}
