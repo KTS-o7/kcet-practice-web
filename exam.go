@@ -6,6 +6,7 @@ import (
 	"errors"
 	"fmt"
 	"io/fs"
+	"net/url"
 	"path"
 	"regexp"
 	"sort"
@@ -62,8 +63,15 @@ type Labels struct {
 	PaperNote     string `json:"paper_note"`
 }
 
+type Resource struct {
+	Label string `json:"label"`
+	URL   string `json:"url"`
+}
+
 // Profile is an exam's exam.json: everything about the exam that is not a question.
 type Profile struct {
+	PracticeNote        string         `json:"practice_note,omitempty"`
+	Resources           []Resource     `json:"resources,omitempty"`
 	ID                  string         `json:"id"`
 	Name                string         `json:"name"`
 	FullLabel           string         `json:"full_label"`
@@ -208,6 +216,12 @@ func checkProfile(dir string, p Profile) error {
 	for _, label := range []string{p.Labels.Section, p.Labels.SectionPlural, p.Labels.Chapter, p.Labels.ChapterPlural, p.Labels.AnswerKeyKind} {
 		if strings.TrimSpace(label) == "" {
 			return errors.New("labels must not be blank")
+		}
+	}
+	for _, r := range p.Resources {
+		u, err := url.Parse(r.URL)
+		if err != nil || u.Scheme != "https" || u.Hostname() == "" || u.User != nil || strings.TrimSpace(r.Label) == "" {
+			return errors.New("resources need a label and an HTTPS URL without credentials")
 		}
 	}
 	groups := map[string]bool{}

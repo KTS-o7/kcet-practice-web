@@ -1,0 +1,442 @@
+[
+  {
+    "id": "cat-m1-dilr-01",
+    "subject": "dilr",
+    "chapter": "orders",
+    "stem": "**Dispatches**\nFour depots sent out 1,200 parcels. The figures below show the number dispatched and the percentage delivered on time.\n\nNorth — 240, 75%\nEast — 360, 85%\nSouth — 400, 90%\nWest — the remainder, 80%.\n\nWhat percentage of all parcels arrived on time?",
+    "options": [
+      "82½%",
+      "84⅓%",
+      "83⅚%",
+      "85%"
+    ],
+    "answer": 2,
+    "explanation": "On-time deliveries total 180 + 306 + 360 + 160 = 1,006. Divide by 1,200 and multiply by 100.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 1
+    }
+  },
+  {
+    "id": "cat-m1-dilr-02",
+    "subject": "dilr",
+    "chapter": "orders",
+    "stem": "**Dispatches**\nFour depots sent out 1,200 parcels. The figures below show the number dispatched and the percentage delivered on time.\n\nNorth — 240, 75%\nEast — 360, 85%\nSouth — 400, 90%\nWest — the remainder, 80%.\n\nWhat fraction of all late parcels came from North and East combined?",
+    "options": [
+      "57/97",
+      "19/32",
+      "11/20",
+      "53/97"
+    ],
+    "answer": 0,
+    "explanation": "North had 60 late and East 54. There were 194 late in total, so the fraction is 114/194.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 2
+    }
+  },
+  {
+    "id": "cat-m1-dilr-03",
+    "subject": "dilr",
+    "chapter": "orders",
+    "stem": "**Dispatches**\nFour depots sent out 1,200 parcels. The figures below show the number dispatched and the percentage delivered on time.\n\nNorth — 240, 75%\nEast — 360, 85%\nSouth — 400, 90%\nWest — the remainder, 80%.\n\nIf South alone improved, how many of its late parcels would have had to arrive on time for the network to reach 86%?",
+    "options": [
+      "24",
+      "28",
+      "32",
+      "26"
+    ],
+    "answer": 3,
+    "explanation": "The target is 1,032 on-time deliveries. The current figure is 1,006.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 3
+    }
+  },
+  {
+    "id": "cat-m1-dilr-04",
+    "subject": "dilr",
+    "chapter": "orders",
+    "stem": "**Dispatches**\nFour depots sent out 1,200 parcels. The figures below show the number dispatched and the percentage delivered on time.\n\nNorth — 240, 75%\nEast — 360, 85%\nSouth — 400, 90%\nWest — the remainder, 80%.\n\nEvery late parcel costs ₹30 and every on-time parcel earns ₹12. Which depot made the second-highest net contribution?",
+    "options": [
+      "North",
+      "East",
+      "West",
+      "South"
+    ],
+    "answer": 1,
+    "explanation": "Net contributions in rupees were North 360, East 2,052, South 3,120 and West 720.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 4
+    }
+  },
+  {
+    "id": "cat-m1-dilr-05",
+    "subject": "dilr",
+    "chapter": "slots",
+    "stem": "**Film festival**\nSix films A, B, C, D, E and F occupy six successive slots, one per slot. D starts exactly two slots after A. C immediately follows F. E is earlier than B. E and D are not adjacent.\n\nHow many schedules are possible?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "Treat FC as a block and place A and D two slots apart. Filling E before B and rejecting E next to D leaves EABDFC, EFCABD and FCEABD.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 5
+    }
+  },
+  {
+    "id": "cat-m1-dilr-06",
+    "subject": "dilr",
+    "chapter": "slots",
+    "stem": "**Film festival**\nSix films A, B, C, D, E and F occupy six successive slots, one per slot. D starts exactly two slots after A. C immediately follows F. E is earlier than B. E and D are not adjacent.\n\nWhich film can occupy the fourth slot besides D?",
+    "options": [
+      "B",
+      "C",
+      "A",
+      "F"
+    ],
+    "answer": 2,
+    "explanation": "Treat FC as a block and place A and D two slots apart. Filling E before B and rejecting E next to D leaves EABDFC, EFCABD and FCEABD. Slot four is D, A or A.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 6
+    }
+  },
+  {
+    "id": "cat-m1-dilr-07",
+    "subject": "dilr",
+    "chapter": "slots",
+    "stem": "**Film festival**\nSix films A, B, C, D, E and F occupy six successive slots, one per slot. D starts exactly two slots after A. C immediately follows F. E is earlier than B. E and D are not adjacent.\n\nIf E is not first, which two films immediately precede D, in order?",
+    "options": [
+      "F, C",
+      "A, B",
+      "B, A",
+      "E, A"
+    ],
+    "answer": 1,
+    "explanation": "Treat FC as a block and place A and D two slots apart. Filling E before B and rejecting E next to D leaves EABDFC, EFCABD and FCEABD. Only FCEABD starts with another film.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 7
+    }
+  },
+  {
+    "id": "cat-m1-dilr-08",
+    "subject": "dilr",
+    "chapter": "slots",
+    "stem": "**Film festival**\nSix films A, B, C, D, E and F occupy six successive slots, one per slot. D starts exactly two slots after A. C immediately follows F. E is earlier than B. E and D are not adjacent.\n\nIf B follows A immediately, which of the first three slots can E never occupy?",
+    "options": [
+      "First",
+      "Third",
+      "None of the first three",
+      "Second"
+    ],
+    "answer": 3,
+    "explanation": "Treat FC as a block and place A and D two slots apart. Filling E before B and rejecting E next to D leaves EABDFC, EFCABD and FCEABD. E occurs in slot one or three.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 8
+    }
+  },
+  {
+    "id": "cat-m1-dilr-09",
+    "subject": "dilr",
+    "chapter": "slots",
+    "stem": "**Film festival**\nSix films A, B, C, D, E and F occupy six successive slots, one per slot. D starts exactly two slots after A. C immediately follows F. E is earlier than B. E and D are not adjacent.\n\nWhich additional condition determines a unique schedule?",
+    "options": [
+      "D is last",
+      "E is first",
+      "A is fourth",
+      "C is third"
+    ],
+    "answer": 3,
+    "explanation": "Treat FC as a block and place A and D two slots apart. Filling E before B and rejecting E next to D leaves EABDFC, EFCABD and FCEABD. Only EFCABD has C third. Each other condition allows two schedules.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 9
+    }
+  },
+  {
+    "id": "cat-m1-dilr-10",
+    "subject": "dilr",
+    "chapter": "sets",
+    "stem": "**Clubs**\nOf 150 residents, 82 joined music, 70 joined theatre and 58 joined chess. Pair counts, including those in all three, are 36 for music and theatre, 28 for music and chess, and 24 for theatre and chess. Exactly 16 joined none.\n\nHow many joined exactly two clubs?",
+    "options": [
+      "64",
+      "76",
+      "52",
+      "40"
+    ],
+    "answer": 2,
+    "explanation": "By inclusion–exclusion, 134 = 210 − 88 + x, so 12 joined all three. Subtract three copies of 12 from 88.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 10
+    }
+  },
+  {
+    "id": "cat-m1-dilr-11",
+    "subject": "dilr",
+    "chapter": "sets",
+    "stem": "**Clubs**\nOf 150 residents, 82 joined music, 70 joined theatre and 58 joined chess. Pair counts, including those in all three, are 36 for music and theatre, 28 for music and chess, and 24 for theatre and chess. Exactly 16 joined none.\n\nHow many joined music alone?",
+    "options": [
+      "30",
+      "18",
+      "42",
+      "24"
+    ],
+    "answer": 0,
+    "explanation": "By inclusion–exclusion, 134 = 210 − 88 + x, so 12 joined all three. Music alone is 82 − 36 − 28 + 12.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 11
+    }
+  },
+  {
+    "id": "cat-m1-dilr-12",
+    "subject": "dilr",
+    "chapter": "sets",
+    "stem": "**Clubs**\nOf 150 residents, 82 joined music, 70 joined theatre and 58 joined chess. Pair counts, including those in all three, are 36 for music and theatre, 28 for music and chess, and 24 for theatre and chess. Exactly 16 joined none.\n\nAmong chess members, what fraction joined exactly one other club?",
+    "options": [
+      "16/29",
+      "14/29",
+      "12/29",
+      "13/29"
+    ],
+    "answer": 1,
+    "explanation": "By inclusion–exclusion, 134 = 210 − 88 + x, so 12 joined all three. There are 16 music-and-chess only and 12 theatre-and-chess only, giving 28/58.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 12
+    }
+  },
+  {
+    "id": "cat-m1-dilr-13",
+    "subject": "dilr",
+    "chapter": "sets",
+    "stem": "**Clubs**\nOf 150 residents, 82 joined music, 70 joined theatre and 58 joined chess. Pair counts, including those in all three, are 36 for music and theatre, 28 for music and chess, and 24 for theatre and chess. Exactly 16 joined none.\n\nHow many people must add one club each if everyone in exactly one club is to be in two clubs?",
+    "options": [
+      "58",
+      "82",
+      "70",
+      "64"
+    ],
+    "answer": 2,
+    "explanation": "By inclusion–exclusion, 134 = 210 − 88 + x, so 12 joined all three. Exactly two accounts for 88 − 36 = 52 people, leaving 134 − 52 − 12 = 70 in exactly one.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 13
+    }
+  },
+  {
+    "id": "cat-m1-dilr-14",
+    "subject": "dilr",
+    "chapter": "league",
+    "stem": "**A five-team league**\nA, B, C, D and E each played every other team once. There were no draws. A won three matches and E won one. Each other team won two. E defeated A, and B defeated C.\n\nWhich team beat B besides A?",
+    "options": [
+      "C",
+      "E",
+      "No other team",
+      "D"
+    ],
+    "answer": 3,
+    "explanation": "E lost to B, C and D, and A beat all three. Each of B, C and D must therefore win one match within that trio. B beat C, so C beat D and D beat B.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 14
+    }
+  },
+  {
+    "id": "cat-m1-dilr-15",
+    "subject": "dilr",
+    "chapter": "league",
+    "stem": "**A five-team league**\nA, B, C, D and E each played every other team once. There were no draws. A won three matches and E won one. Each other team won two. E defeated A, and B defeated C.\n\nWhich pair lost to C?",
+    "options": [
+      "B and E",
+      "D and E",
+      "A and D",
+      "B and D"
+    ],
+    "answer": 1,
+    "explanation": "E lost to B, C and D, and A beat all three. Each of B, C and D must therefore win one match within that trio. B beat C, so C beat D and D beat B.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 15
+    }
+  },
+  {
+    "id": "cat-m1-dilr-16",
+    "subject": "dilr",
+    "chapter": "league",
+    "stem": "**A five-team league**\nA, B, C, D and E each played every other team once. There were no draws. A won three matches and E won one. Each other team won two. E defeated A, and B defeated C.\n\nHow many groups of three teams form a cycle, with each beating one of the other two?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "E lost to B, C and D, and A beat all three. Each of B, C and D must therefore win one match within that trio. B beat C, so C beat D and D beat B. The cycles are BCD and the three trios containing A, E and one of B, C or D.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 16
+    }
+  },
+  {
+    "id": "cat-m1-dilr-17",
+    "subject": "dilr",
+    "chapter": "league",
+    "stem": "**A five-team league**\nA, B, C, D and E each played every other team once. There were no draws. A won three matches and E won one. Each other team won two. E defeated A, and B defeated C.\n\nIf the result of just one match is reversed, which reversal would give all five teams two wins each?",
+    "options": [
+      "A versus E",
+      "None is possible",
+      "B versus E",
+      "A versus D"
+    ],
+    "answer": 1,
+    "explanation": "E lost to B, C and D, and A beat all three. Each of B, C and D must therefore win one match within that trio. B beat C, so C beat D and D beat B. A would have to lose a win to E, but E already won that match.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 17
+    }
+  },
+  {
+    "id": "cat-m1-dilr-18",
+    "subject": "dilr",
+    "chapter": "league",
+    "stem": "**A five-team league**\nA, B, C, D and E each played every other team once. There were no draws. A won three matches and E won one. Each other team won two. E defeated A, and B defeated C.\n\nIf E is removed and its matches discarded, what fraction of the remaining matches were won by A or B?",
+    "options": [
+      "2/3",
+      "1/2",
+      "5/6",
+      "3/4"
+    ],
+    "answer": 0,
+    "explanation": "E lost to B, C and D, and A beat all three. Each of B, C and D must therefore win one match within that trio. B beat C, so C beat D and D beat B. A has three wins and B has one in the six remaining matches.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 18
+    }
+  },
+  {
+    "id": "cat-m1-dilr-19",
+    "subject": "dilr",
+    "chapter": "batches",
+    "stem": "**Workshop**\nA workshop makes only whole batches of P and Q. One P uses 3 machine-hours and 2 labour-hours. One Q uses 2 machine-hours and 4 labour-hours. The daily limits are 42 machine-hours and 44 labour-hours. Profits per batch are ₹500 for P and ₹600 for Q.\n\nIf both resources are fully used, how many batches of P are made?",
+    "options": [
+      "8",
+      "9",
+      "12",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "Subtract P + 2Q = 22 from 3P + 2Q = 42 to get 2P = 20.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 19
+    }
+  },
+  {
+    "id": "cat-m1-dilr-20",
+    "subject": "dilr",
+    "chapter": "batches",
+    "stem": "**Workshop**\nA workshop makes only whole batches of P and Q. One P uses 3 machine-hours and 2 labour-hours. One Q uses 2 machine-hours and 4 labour-hours. The daily limits are 42 machine-hours and 44 labour-hours. Profits per batch are ₹500 for P and ₹600 for Q.\n\nWhat is the maximum daily profit?",
+    "options": [
+      "₹8,400",
+      "₹8,800",
+      "₹8,600",
+      "₹9,000"
+    ],
+    "answer": 2,
+    "explanation": "Profit equals ₹100 per machine-hour plus ₹100 per labour-hour used. The upper bound ₹8,600 is attained by 10 P and 6 Q.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 20
+    }
+  },
+  {
+    "id": "cat-m1-dilr-21",
+    "subject": "dilr",
+    "chapter": "batches",
+    "stem": "**Workshop**\nA workshop makes only whole batches of P and Q. One P uses 3 machine-hours and 2 labour-hours. One Q uses 2 machine-hours and 4 labour-hours. The daily limits are 42 machine-hours and 44 labour-hours. Profits per batch are ₹500 for P and ₹600 for Q.\n\nIf at least eight batches of Q are required, what is the maximum possible number of P batches?",
+    "options": [
+      "7",
+      "6",
+      "8",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "Eight Q use 32 labour-hours, leaving 12 for six P. This combination uses only 34 machine-hours.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 21
+    }
+  },
+  {
+    "id": "cat-m1-dilr-22",
+    "subject": "dilr",
+    "chapter": "batches",
+    "stem": "**Workshop**\nA workshop makes only whole batches of P and Q. One P uses 3 machine-hours and 2 labour-hours. One Q uses 2 machine-hours and 4 labour-hours. The daily limits are 42 machine-hours and 44 labour-hours. Profits per batch are ₹500 for P and ₹600 for Q.\n\nWhat is the greatest number of batches that can be made in a day?",
+    "options": [
+      "15",
+      "17",
+      "18",
+      "16"
+    ],
+    "answer": 3,
+    "explanation": "Twice the machine constraint plus the labour constraint gives 8(P + Q) ≤ 128. Ten P and six Q attain the bound.",
+    "status": "verified",
+    "source": {
+      "name": "Kaagada · Original MCQ mock 1",
+      "type": "original",
+      "number": 22
+    }
+  }
+]

@@ -556,17 +556,18 @@ func (app *App) createAttempt(w http.ResponseWriter, r *http.Request, u User) {
 }
 
 type reviewItem struct {
-	QID      string `json:"qid"`
-	Answer   int    `json:"answer"`
-	Accepted []int  `json:"accepted"`
-	Correct  bool   `json:"correct"`
-	Choice   *int   `json:"choice"`
-	Choices  []int  `json:"choices"`
-	Marks    Marks  `json:"marks"`
+	Explanation string `json:"explanation,omitempty"`
+	QID         string `json:"qid"`
+	Answer      int    `json:"answer"`
+	Accepted    []int  `json:"accepted"`
+	Correct     bool   `json:"correct"`
+	Choice      *int   `json:"choice"`
+	Choices     []int  `json:"choices"`
+	Marks       Marks  `json:"marks"`
 }
 
 func review(q *Question, rule QuestionRule, r *Response) reviewItem {
-	item := reviewItem{QID: q.ID, Accepted: q.Accepted, Choices: []int{}}
+	item := reviewItem{Explanation: q.Explanation, QID: q.ID, Accepted: q.Accepted, Choices: []int{}}
 	if q.Answer != nil {
 		item.Answer = *q.Answer
 	}

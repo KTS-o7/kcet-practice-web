@@ -28,6 +28,8 @@ export interface SectionProfile {
   scoring?: Scoring
 }
 export interface ExamProfile {
+  practice_note?: string
+  resources?: { label: string; url: string }[]
   id: string
   name: string
   full_label: string
@@ -150,6 +152,7 @@ export interface ResponseRow {
 }
 
 export interface ReviewItem {
+  explanation?: string
   qid: string
   answer: number
   accepted: number[] | null

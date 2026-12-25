@@ -135,3 +135,23 @@ func TestLoadExamsRejectsUnknownSectionOnQuestion(t *testing.T) {
 		t.Fatal("LoadExams accepted a question whose subject is not a section")
 	}
 }
+
+func TestRejectInvalidResource(t *testing.T) {
+	for _, r := range []Resource{{"Paper", "http://example.org"}, {"Paper", "https://student@example.org"}, {"", "https://example.org"}, {"Paper", "javascript:alert(1)"}} {
+		m := testCorpus(t)
+		f := m["alpha/exam.json"]
+		var p map[string]any
+		if err := json.Unmarshal(f.Data, &p); err != nil {
+			t.Fatal(err)
+		}
+		p["resources"] = []Resource{r}
+		b, err := json.Marshal(p)
+		if err != nil {
+			t.Fatal(err)
+		}
+		f.Data = b
+		if _, err := LoadExams(m); err == nil || !strings.Contains(err.Error(), "resources need") {
+			t.Fatalf("bad resource %+v: %v", r, err)
+		}
+	}
+}

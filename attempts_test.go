@@ -64,7 +64,7 @@ type testAPI struct {
 	student, admin *http.Cookie
 }
 
-func newTestAPI(t *testing.T, corpus fstest.MapFS) *testAPI {
+func newTestAPI(t *testing.T, corpus fs.FS) *testAPI {
 	t.Helper()
 	exams, err := LoadExams(corpus)
 	if err != nil {

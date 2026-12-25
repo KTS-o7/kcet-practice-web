@@ -79,6 +79,19 @@ export default function Home() {
 
       {meta.data && <FullExamRow meta={meta.data} />}
 
+      {(exam.practice_note || !!exam.resources?.length) && (
+        <aside aria-label="Practice resources" className="mt-4 space-y-2 text-label text-muted">
+          {exam.practice_note && <p>{exam.practice_note}</p>}
+          <div className="flex flex-wrap gap-x-5 gap-y-2">
+            {exam.resources?.map(({ url, label }) => (
+              <a key={url} className="font-semibold underline underline-offset-4 hover:text-ink" href={url} target="_blank" rel="noopener noreferrer">
+                {label} ↗
+              </a>
+            ))}
+          </div>
+        </aside>
+      )}
+
       <div className="mt-8 grid gap-x-8 gap-y-8 lg:grid-cols-12">
         <section aria-labelledby="recent-h" className="lg:col-span-7">
           <div className="mb-3 flex items-baseline justify-between">
@@ -243,7 +256,7 @@ function FullExamRow({ meta }: { meta: Meta }) {
       </div>
       <div className="min-w-0 flex-1 basis-[260px]">
         <p className="font-semibold">
-          {exam.full_label} <span className="font-normal text-muted">· {plan.count} questions, {minutesLabel(plan.seconds)}{plan.sections.length > 1 && !missing.length && `, all ${exam.paperCount} papers back to back`}</span>
+          {exam.full_label} <span className="font-normal text-muted">· {plan.count} questions, {minutesLabel(plan.seconds)}{plan.sections.length > 1 && !missing.length && `, all ${exam.paperCount} ${exam.labels.section_plural.toLowerCase()} back to back`}</span>
         </p>
         {missing.length > 0 && (
           <p className="caption text-muted">

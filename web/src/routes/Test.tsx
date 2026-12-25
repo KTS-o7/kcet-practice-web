@@ -763,7 +763,10 @@ function RevealPanel({ q, rv, choices, onNext }: { q: Question; rv: ReviewItem; 
       }`}
     >
       <Icon size={22} weight="fill" className={`shrink-0 ${full ? 'text-correct' : partial ? 'text-accent' : 'text-wrong'}`} aria-hidden />
-      <p className="min-w-0 flex-1">{outcomeLine(q, choices, rv)}</p>
+      <div className="min-w-0 flex-1">
+        <p>{outcomeLine(q, choices, rv)}</p>
+        {rv.explanation && <p className="mt-2 text-ink">{rv.explanation}</p>}
+      </div>
       {onNext && (
         <button type="button" className="btn btn-secondary btn-sm" onClick={onNext}>
           Next question <ArrowRightIcon size={14} aria-hidden />
