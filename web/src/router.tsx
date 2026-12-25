@@ -1,17 +1,49 @@
-import { lazy } from 'react'
-import { createBrowserRouter, Link, useRouteError } from 'react-router'
+import { lazy, useEffect } from 'react'
+import { useQuery } from '@tanstack/react-query'
+import { ErrorState, Skeleton } from './components/ui'
+import { ExamProvider } from './lib/ExamProvider'
+import { pages, warmPage } from './lib/pages'
+import { attemptQuery } from './lib/queries'
+import Exams from './routes/Exams'
+import { createBrowserRouter, Link, Navigate, useLocation, useParams, useRouteError } from 'react-router'
 import { AppShell, RequireAuth } from './components/Shell'
 import Home from './routes/Home'
 import Login from './routes/Login'
 
-const Setup = lazy(() => import('./routes/Setup'))
-const Test = lazy(() => import('./routes/Test'))
-const Results = lazy(() => import('./routes/Results'))
-const Progress = lazy(() => import('./routes/Progress'))
-const History = lazy(() => import('./routes/History'))
-const Admin = lazy(() => import('./routes/Admin'))
-const AdminStudent = lazy(() => import('./routes/AdminStudent'))
-const Account = lazy(() => import('./routes/Account'))
+const Setup = lazy(pages.setup)
+const Test = lazy(pages.test)
+const Results = lazy(pages.results)
+const Progress = lazy(pages.progress)
+const History = lazy(pages.history)
+const Admin = lazy(pages.admin)
+const AdminStudent = lazy(pages.student)
+const Account = lazy(pages.account)
+
+function AttemptPage({ results = false }: { results?: boolean }) {
+  const { id = '' } = useParams()
+  const { pathname } = useLocation()
+  const detail = useQuery({ ...attemptQuery(id), gcTime: 0 })
+  useEffect(() => { warmPage(pathname) }, [pathname])
+  if (detail.isPending) return <div className="p-4" aria-busy="true"><Skeleton className="h-12 w-full" /></div>
+  if (detail.error) return (
+    <main className="mx-auto max-w-lg px-4 py-24">
+      <ErrorState error={detail.error} title="Couldn’t open this test." onRetry={() => detail.refetch()} />
+      <Link to="/history" className="btn btn-secondary mt-4">All tests</Link>
+    </main>
+  )
+  const a = detail.data.attempt
+  const submitted = a.submitted_at != null
+  if (submitted !== results) return <Navigate to={`/${submitted ? 'results' : 'test'}/${a.id}`} replace />
+  return (
+    <ExamProvider id={a.exam}>
+      {results ? (
+        <AppShell><Results key={id} d={detail.data} /></AppShell>
+      ) : (
+        <Test key={id} detail={detail.data} fetchedAt={detail.dataUpdatedAt} />
+      )}
+    </ExamProvider>
+  )
+}
 
 function RouteError() {
   const err = useRouteError()
@@ -51,19 +83,25 @@ export const router = createBrowserRouter([
     element: <RequireAuth />,
     errorElement: <RouteError />,
     children: [
-      { path: '/test/:id', element: <Test /> },
+      { path: '/test/:id', element: <AttemptPage /> },
+      { path: '/results/:id', element: <AttemptPage results /> },
+      { path: '/exams', element: <Exams /> },
       {
-        element: <AppShell />,
+        element: <Exams />,
         children: [
-          { index: true, element: <Home /> },
-          { path: '/practice/:subject', element: <Setup /> },
-          { path: '/results/:id', element: <Results /> },
-          { path: '/progress', element: <Progress /> },
-          { path: '/history', element: <History /> },
-          { path: '/account', element: <Account /> },
-          { path: '/admin', element: <Admin /> },
-          { path: '/admin/students/:id', element: <AdminStudent /> },
-          { path: '*', element: <NotFound /> },
+          {
+            element: <AppShell />,
+            children: [
+              { index: true, element: <Home /> },
+              { path: '/practice/:subject', element: <Setup /> },
+              { path: '/progress', element: <Progress /> },
+              { path: '/history', element: <History /> },
+              { path: '/account', element: <Account /> },
+              { path: '/admin', element: <Admin /> },
+              { path: '/admin/students/:id', element: <AdminStudent /> },
+              { path: '*', element: <NotFound /> },
+            ],
+          },
         ],
       },
     ],

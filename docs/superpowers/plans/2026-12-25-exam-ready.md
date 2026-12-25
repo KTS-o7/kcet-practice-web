@@ -12,7 +12,7 @@
 
 ## Global Constraints
 
-- Production ships only KCET and keeps its data, URLs and default +1/0 grading. Four options, one choice, zero for skipped. No new dependency or CI workflow. Keep authentication, CSP, consent and student data private. Keep the shared full-test timer and 10 s final-save grace.
+- Production ships only KCET and keeps its data, URLs and default +1/0 grading. 2–26 options, single or multiple selection, zero for skipped. No new dependency or CI workflow. Keep authentication, CSP, consent and student data private. Default to the shared full-test timer with an option for section clocks. Keep 10 s final-save grace.
 - Use signed Git commits after checking git config user.email matches shentharkrishnatejaswi@gmail.com. Never add attribution trailers, bypass the UI hook or push a worktree. One verified PR from the integration branch.
 - Local test traffic uses disposable accounts and scratch databases. No live sign-ups or analytics events from automation.
 
@@ -31,7 +31,9 @@
 **Files:** Go backend files except main.go, new Go tests and optional extra Go files. No frontend edits.
 
 **Interfaces:**
-- Profile adds optional `scoring: {correct: number, wrong: number}` in marks (positive correct, non-positive wrong, up to two decimals, defaults 1/0). Optional section `paper: {questions: number, duration_s: number}` overrides the shared paper object. Both fields may be absent on old data. Expose normalized scoring in meta.
+- Profile adds optional `scoring: {correct: number, wrong: number, partial?: number}` in marks (positive correct, non-positive wrong, up to two decimals, defaults 1/0). Optional section `paper: {questions: number, duration_s: number}` overrides the shared paper object. Both fields may be absent on old data. Expose normalized scoring in meta.
+- Profile `timing` is shared or section. For separately timed full attempts return `section_windows: {subject,starts_at,ends_at}[]` with Unix seconds. Enforce windows on write and in the UI. Cover resume, advancing, deadlines and late saves.
+- `selection` (single or multiple) and `scoring` inherit from profile through section and optional subsection to question. Ordered section.subsections carry id, name, questions and optional answer_limit. The learner can select any K questions when limited. Enforce limits and return 422 for invalid saves. Resolve per-question policy and show it in the runner. Responses use choices arrays, retaining legacy choice compatibility. Review includes marks. Test exact sets, partial subsets and over-limit or wrong choices.
 - Attempt keeps `total` as question count. API `score` is marks or null. Add `max_score` and `scoring` plus `paper` (year id), `chapters` (chapter selection), `include_oos` for retakes as applicable. Persist the settings at creation. Existing attempts remain +1/0. Preserve integer correct counts internally for rollback. Admin student aggregate score/total are earned/possible marks. Raw correct/answered counts still represent accuracy. Skips include questions never visited. Full tests count in each section's progress.
 - POST create and submit accept `?detail=1` to return the same AttemptDetail as GET (including server time and review with no answers before reveal/submit), avoiding a second request. Legacy response shapes without the flag. Reveal returns the locked `choice` in addition to the existing review fields. Preserve exam catalog schema.
 

@@ -1,10 +1,41 @@
 export type SectionColor = 'amber' | 'teal' | 'purple' | 'blue' | 'rose' | 'green'
+export type Selection = 'single' | 'multiple'
+export interface Scoring {
+  correct: number
+  wrong: number
+  partial?: number
+}
+export interface PaperSpec {
+  questions: number
+  duration_s: number
+}
+export interface Subsection {
+  id: string
+  name: string
+  questions: number
+  answer_limit?: number
+  selection?: Selection
+  scoring?: Scoring
+}
+export interface SectionProfile {
+  id: string
+  name: string
+  short_name: string
+  color: SectionColor
+  paper?: PaperSpec
+  subsections?: Subsection[]
+  selection?: Selection
+  scoring?: Scoring
+}
 export interface ExamProfile {
   id: string
   name: string
   full_label: string
-  sections: { id: string; name: string; short_name: string; color: SectionColor }[]
-  paper: { questions: number; duration_s: number }
+  sections: SectionProfile[]
+  paper: PaperSpec
+  scoring: Scoring
+  selection?: Selection
+  timing?: 'shared' | 'section'
   quick: { seconds_per_question: number; counts: number[]; default_count: number; max_count: number }
   past_paper_source_type: string
   chapter_groups: { key: string; label: string }[]
@@ -53,6 +84,8 @@ export interface SubjectMeta {
   count: number
   pyq: number
   chapters: ChapterMeta[] | null
+  subsections?: { id: string; count: number; out_of_syllabus: number }[]
+  mixed_scoring?: boolean
 }
 
 export interface Paper {
@@ -81,6 +114,13 @@ export interface Attempt {
   started_at: number
   submitted_at: number | null
   score: number | null
+  max_score: number
+  scoring: Scoring
+  paper?: string
+  chapters?: string[]
+  include_oos?: boolean
+  section_windows?: { subject: string; starts_at: number; ends_at: number }[]
+  section_scores?: Record<string, { score: number; max_score: number; total: number }>
   total: number
   answered?: number
 }
@@ -94,13 +134,16 @@ export interface Question {
   options: string[]
   images: string[] | null
   source_label: string
+  selection: Selection
+  scoring: Scoring
+  subsection?: string
+  subsection_name?: string
+  answer_limit?: number
 }
-
-export type Choice = 0 | 1 | 2 | 3
 
 export interface ResponseRow {
   qid: string
-  choice: number | null
+  choices: number[] | null
   marked: boolean
   time_ms: number
   revealed: boolean
@@ -111,6 +154,8 @@ export interface ReviewItem {
   answer: number
   accepted: number[] | null
   correct: boolean
+  choices: number[] | null
+  marks: number
 }
 
 export interface AttemptDetail {

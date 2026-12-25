@@ -5,7 +5,7 @@ import type { Attempt } from '../lib/types'
 
 export function AttemptRow({ a }: { a: Attempt }) {
   const exam = useExam()
-  const p = a.score != null ? pct(a.score, a.total) : null
+  const p = a.score != null ? pct(a.score, a.max_score) : null
   return (
     <li>
       <Link
@@ -22,7 +22,7 @@ export function AttemptRow({ a }: { a: Attempt }) {
         <div className="text-right">
           <p className="font-semibold num">
             {a.score ?? 0}
-            <span className="text-muted">/{a.total}</span>
+            <span className="text-muted">/{a.max_score}</span>
           </p>
           <p className="caption text-muted num">{p != null ? `${p}%` : ''}</p>
         </div>
@@ -30,4 +30,3 @@ export function AttemptRow({ a }: { a: Attempt }) {
     </li>
   )
 }
-

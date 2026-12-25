@@ -1,8 +1,10 @@
 package main
 
 import (
+	"bytes"
 	"crypto/rand"
 	"embed"
+	"encoding/json"
 	"flag"
 	"io/fs"
 	"log"
@@ -78,7 +80,7 @@ func main() {
 	}))
 
 	dist, _ := fs.Sub(webFS, "web/dist")
-	mux.Handle("GET /", spa(dist))
+	mux.Handle("GET /", spa(dist, app.examSummaries()))
 
 	srv := &http.Server{Addr: *addr, Handler: securityHeaders(mux), ReadHeaderTimeout: 10 * time.Second}
 	log.Printf("listening on http://%s", *addr)
@@ -96,9 +98,16 @@ func (app *App) authedHandler(h http.HandlerFunc) http.HandlerFunc {
 }
 
 // spa serves built assets; unknown paths get index.html so client routing works.
-func spa(dist fs.FS) http.Handler {
+func spa(dist fs.FS, exams []map[string]string) http.Handler {
 	files := http.FileServer(http.FS(dist))
 	index, _ := fs.ReadFile(dist, "index.html")
+	// Only public data is embedded. A cookie saves a round trip for guests,
+	// but every protected endpoint still verifies the session itself.
+	shell := func(hasCookie bool) []byte {
+		data, _ := json.Marshal(map[string]any{"exams": exams, "hasCookie": hasCookie})
+		return bytes.Replace(index, []byte(`id="kaagada-catalog">null`), append([]byte(`id="kaagada-catalog">`), data...), 1)
+	}
+	guest, returning := shell(false), shell(true)
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		p := strings.TrimPrefix(path.Clean(r.URL.Path), "/")
 		if p == "robots.txt" {
@@ -120,8 +129,14 @@ func spa(dist fs.FS) http.Handler {
 			}
 		}
 		w.Header().Set("Content-Type", "text/html; charset=utf-8")
-		w.Header().Set("Cache-Control", "no-cache")
-		_, _ = w.Write(index)
+		w.Header().Set("Cache-Control", "private, no-store")
+		w.Header().Add("Vary", "Cookie")
+		if _, err := r.Cookie(cookieName); err == nil {
+			w.Header().Add("Link", `</api/me>; rel=preload; as=fetch; crossorigin=anonymous`)
+			_, _ = w.Write(returning)
+		} else {
+			_, _ = w.Write(guest)
+		}
 	})
 }
 

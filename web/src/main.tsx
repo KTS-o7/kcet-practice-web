@@ -9,7 +9,9 @@ import { createRoot } from 'react-dom/client'
 import { RouterProvider } from 'react-router/dom'
 import { syncAnalyticsUser } from './lib/analytics'
 import { ApiError, setUnauthorizedHandler } from './lib/api'
-import { qk } from './lib/queries'
+import { chooseExam } from './lib/catalog'
+import { warmPage } from './lib/pages'
+import { attemptQuery, qk, shell, warmExam } from './lib/queries'
 import { router } from './router'
 import type { User } from './lib/types'
 
@@ -28,13 +30,12 @@ setUnauthorizedHandler(() => {
   const here = window.location.pathname + window.location.search
   if (window.location.pathname.startsWith('/login')) return
   queryClient.clear()
-  queryClient.setQueryData(qk.me, undefined)
+  queryClient.setQueryData(qk.me, null)
   void router.navigate(`/login?next=${encodeURIComponent(here)}`, { replace: true })
 })
 
 // Analytics follow who's logged in (see lib/analytics.ts). On the login page nobody is; elsewhere we
 // wait for /api/me so a student who hasn't allowed analytics is never tracked, not even briefly.
-if (window.location.pathname.startsWith('/login')) syncAnalyticsUser(null)
 queryClient.getQueryCache().subscribe((e) => {
   // only real updates: a 'removed' event (sign-out clears the cache) still carries the old user
   if (e.type !== 'updated' || e.query.queryKey[0] !== qk.me[0] || e.query.queryKey.length !== 1) return
@@ -42,6 +43,21 @@ queryClient.getQueryCache().subscribe((e) => {
   if (st.status === 'success') syncAnalyticsUser(st.data as User | undefined)
   else if (st.status === 'error' && st.error instanceof ApiError && st.error.status === 401) syncAnalyticsUser(null)
 })
+
+const path = location.pathname
+if (shell && !shell.hasCookie) {
+  // A guest needs neither a failed /me request nor a round trip for the catalog.
+  queryClient.setQueryData(qk.me, null)
+} else if (shell) {
+  const attempt = path.match(/^\/(?:test|results)\/([a-f0-9]+)$/)
+  warmPage(path)
+  if (attempt) {
+    void queryClient.prefetchQuery(attemptQuery(attempt[1]))
+  } else if (path !== '/login' && path !== '/exams') {
+    const exam = chooseExam(shell.exams, new URLSearchParams(location.search).get('exam'), null)
+    if (exam) warmExam(queryClient, exam.id, path)
+  }
+}
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

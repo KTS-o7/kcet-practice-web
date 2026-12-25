@@ -1,4 +1,6 @@
-import { ExamProvider } from '../lib/ExamProvider'
+import { useExam } from '../lib/exam'
+import { scopedHref } from '../lib/catalog'
+import { warmLink } from '../lib/pages'
 import { CaretDownIcon, ChartBarIcon, DesktopIcon, KeyIcon, MoonIcon, SignOutIcon, SunIcon } from '@phosphor-icons/react'
 import { useQueryClient } from '@tanstack/react-query'
 import { Suspense, useEffect, useRef, useState } from 'react'
@@ -33,7 +35,7 @@ export function ThemeToggle() {
   )
 }
 
-function UserMenu({ name, admin = false }: { name: string; admin?: boolean }) {
+export function UserMenu({ name, admin = false, examId }: { name: string; admin?: boolean; examId?: string }) {
   const [open, setOpen] = useState(false)
   const ref = useRef<HTMLDivElement>(null)
   const qc = useQueryClient()
@@ -62,6 +64,7 @@ function UserMenu({ name, admin = false }: { name: string; admin?: boolean }) {
     } finally {
       syncAnalyticsUser(null)
       qc.clear()
+      qc.setQueryData(['me'], null)
       navigate('/login', { replace: true })
     }
   }
@@ -98,7 +101,7 @@ function UserMenu({ name, admin = false }: { name: string; admin?: boolean }) {
             className="flex h-9 w-full items-center gap-2.5 rounded-md px-2.5 text-left hover:bg-paper"
             onClick={() => {
               setOpen(false)
-              navigate('/account')
+              navigate(scopedHref('/account', examId))
             }}
           >
             <KeyIcon size={16} aria-hidden /> Account and password
@@ -110,7 +113,7 @@ function UserMenu({ name, admin = false }: { name: string; admin?: boolean }) {
               className="flex h-9 w-full items-center gap-2.5 rounded-md px-2.5 text-left hover:bg-paper sm:hidden"
               onClick={() => {
                 setOpen(false)
-                navigate('/admin')
+                navigate(scopedHref('/admin', examId))
               }}
             >
               <ChartBarIcon size={16} aria-hidden /> Admin
@@ -151,31 +154,42 @@ const navCls = ({ isActive }: { isActive: boolean }) =>
   }`
 
 export function TopBar({ name, admin = false }: { name: string; admin?: boolean }) {
+  const exam = useExam()
   return (
-    <header className="sticky top-0 z-20 border-b border-line bg-paper/92 backdrop-blur-[6px]">
-      <div className="mx-auto flex h-12 max-w-[1120px] items-center gap-3 px-3 sm:gap-6 sm:px-6">
-        <NavLink to="/" className="text-[19px] leading-none" aria-label="Kaagada home">
+    <header className="sticky top-0 z-20 border-b border-line bg-paper">
+      <div className="mx-auto flex h-12 max-w-[1120px] items-center gap-2 px-3 sm:gap-6 sm:px-6">
+        <NavLink to={exam.href('/')} className={`text-[19px] leading-none ${exam.multiple ? 'hidden md:inline' : ''}`} aria-label="Kaagada home">
           <Wordmark />
         </NavLink>
+        {exam.multiple && (
+          <NavLink
+            to={exam.href('/exams')}
+            aria-label={`Change exam, currently ${exam.name}`}
+            className="btn btn-secondary btn-sm min-w-0 gap-1 px-2"
+          >
+            <span className="max-w-[15ch] truncate">{exam.name}</span>
+            <CaretDownIcon size={14} aria-hidden />
+          </NavLink>
+        )}
         <nav aria-label="Main" className="flex items-center gap-3 sm:gap-5">
-          <NavLink to="/" end className={navCls}>
+          <NavLink to={exam.href('/')} end className={navCls}>
             Home
           </NavLink>
-          <NavLink to="/progress" className={navCls}>
+          <NavLink to={exam.href('/progress')} className={navCls}>
             Progress
           </NavLink>
-          <NavLink to="/history" className={navCls}>
+          <NavLink to={exam.href('/history')} className={navCls}>
             History
           </NavLink>
           {admin && (
-            <NavLink to="/admin" className={(a) => `${navCls(a)} max-sm:hidden`}>
+            <NavLink to={exam.href('/admin')} className={(a) => `${navCls(a)} max-sm:hidden`}>
               Admin
             </NavLink>
           )}
         </nav>
         <div className="ml-auto flex shrink-0 items-center gap-0.5 sm:gap-1">
           <ThemeToggle />
-          <UserMenu name={name} admin={admin} />
+          <UserMenu name={name} admin={admin} examId={exam.multiple ? exam.id : undefined} />
         </div>
       </div>
     </header>
@@ -201,6 +215,10 @@ export function RequireAuth() {
   const me = useMe()
   const loc = useLocation()
   if (me.isPending) return <BootSkeleton />
+  if (!me.data && !me.error) {
+    const next = loc.pathname + loc.search + loc.hash
+    return <Navigate to={next === '/' ? '/login' : `/login?next=${encodeURIComponent(next)}`} replace />
+  }
   if (me.error) {
     if (me.error instanceof ApiError && me.error.status === 401) {
       const next = loc.pathname + loc.search
@@ -217,8 +235,8 @@ export function RequireAuth() {
     )
   }
   return (
-    <Suspense fallback={<div className="min-h-dvh" />}>
-      <ExamProvider><Outlet /></ExamProvider>
+    <Suspense fallback={<BootSkeleton />}>
+      <Outlet />
     </Suspense>
   )
 }
@@ -232,14 +250,14 @@ function BootSkeleton() {
   )
 }
 
-export function AppShell() {
+export function AppShell({ children }: { children?: React.ReactNode }) {
   const me = useMe()
   const { pathname } = useLocation()
   useEffect(() => {
     window.scrollTo(0, 0)
   }, [pathname])
   return (
-    <div className="min-h-dvh">
+    <div className="min-h-dvh" onPointerOver={warmLink} onFocus={warmLink} onTouchStart={warmLink}>
       <a
         href="#main"
         className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-md focus:bg-raised focus:px-3 focus:py-2"
@@ -249,7 +267,7 @@ export function AppShell() {
       <TopBar name={me.data?.name ?? ''} admin={me.data?.admin} />
       <main id="main" className="mx-auto max-w-[1120px] px-4 pt-6 pb-16 sm:px-6 sm:pt-8">
         <Suspense fallback={<FullSkeletonInner />}>
-          <Outlet />
+          {children ?? <Outlet />}
         </Suspense>
       </main>
     </div>
@@ -265,4 +283,3 @@ function FullSkeletonInner() {
     </div>
   )
 }
-

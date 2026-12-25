@@ -1,4 +1,3 @@
-import { ExamProvider } from '../lib/ExamProvider'
 import { useExam } from '../lib/exam'
 import {
   ArrowLeftIcon,
@@ -15,9 +14,9 @@ import {
   WarningIcon,
   XCircleIcon,
 } from '@phosphor-icons/react'
-import { useQuery, useQueryClient } from '@tanstack/react-query'
+import { useQueryClient } from '@tanstack/react-query'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { Navigate, useNavigate, useParams } from 'react-router'
+import { useNavigate } from 'react-router'
 import { Dialog } from '../components/Dialog'
 import { MdBlock } from '../components/Md'
 import { QuestionImages } from '../components/QuestionImages'
@@ -25,74 +24,22 @@ import { ReportDialog } from '../components/ReportDialog'
 import { OptionCard, type OptionState } from '../components/test/OptionCard'
 import { counts, Legend, Palette } from '../components/test/Palette'
 import { Timer } from '../components/test/Timer'
-import { ErrorState, Skeleton, Spinner, SubjectChip } from '../components/ui'
+import { ErrorState, Spinner, SubjectChip } from '../components/ui'
 import { api, ApiError, isTransient } from '../lib/api'
 import { useAutosave, type SaveStatus } from '../lib/autosave'
 import { clock, LETTERS, plural } from '../lib/format'
 import { qk } from '../lib/queries'
 import type { AttemptDetail, ResponseRow, ReviewItem } from '../lib/types'
 
-export default function Test() {
-  const { id = '' } = useParams()
-  const q = useQuery({
-    queryKey: qk.attempt(id),
-    queryFn: () => api.attempt(id),
-    staleTime: Infinity,
-    gcTime: 0,
-    refetchOnWindowFocus: false,
-    refetchOnReconnect: false,
-  })
-  if (q.isPending) return <TestSkeleton />
-  if (q.error) {
-    if (q.error instanceof ApiError && q.error.status === 404) return <Navigate to="/" replace />
-    return (
-      <div className="mx-auto max-w-lg px-4 py-24">
-        <ErrorState error={q.error} title="Couldn’t open this test." onRetry={() => q.refetch()} />
-      </div>
-    )
-  }
-  if (q.data.attempt.submitted_at != null) return <Navigate to={`/results/${id}`} replace />
-  if (!q.data.questions.length)
-    return (
-      <div className="mx-auto max-w-lg px-4 py-24">
-        <ErrorState error={new Error('Its questions were removed from the bank.')} title="This test is empty." />
-      </div>
-    )
-  return <ExamProvider id={q.data.attempt.exam}><Runner key={id} detail={q.data} fetchedAt={q.dataUpdatedAt} /></ExamProvider>
-}
-
-function TestSkeleton() {
-  return (
-    <div className="flex h-dvh flex-col">
-      <div className="flex h-12 items-center justify-between border-b border-line px-4">
-        <Skeleton className="h-4 w-40" />
-        <Skeleton className="h-6 w-20" />
-        <Skeleton className="h-8 w-20" />
-      </div>
-      <div className="flex min-h-0 flex-1">
-        <div className="flex-1 px-6 py-8 sm:px-10">
-          <div className="max-w-[72ch] space-y-3">
-            <Skeleton className="h-3 w-32" />
-            <Skeleton className="h-5 w-full" />
-            <Skeleton className="h-5 w-4/5" />
-            <div className="space-y-2.5 pt-5">
-              {[0, 1, 2, 3].map((i) => (
-                <Skeleton key={i} className="h-14 rounded-[10px]" />
-              ))}
-            </div>
-          </div>
-        </div>
-        <div className="hidden w-[280px] border-l border-line p-5 min-[700px]:block">
-          <div className="grid grid-cols-5 gap-1.5">
-            {Array.from({ length: 30 }, (_, i) => (
-              <Skeleton key={i} className="h-9 rounded-[8px]" />
-            ))}
-          </div>
-        </div>
-      </div>
-      <div className="h-14 border-t border-line" />
-    </div>
+export default function Test({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: number }) {
+  const exam = useExam()
+  if (!detail.questions.length) return (
+    <main className="mx-auto max-w-lg px-4 py-24">
+      <ErrorState error={new Error('Its questions were removed from the bank.')} title="This test is empty." />
+      <a className="btn btn-secondary mt-4" href={exam.href('/')}>Go home</a>
+    </main>
   )
+  return <Runner detail={detail} fetchedAt={fetchedAt} />
 }
 
 const posKey = (id: string) => `kaagada:pos:${id}`
@@ -389,7 +336,7 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
           <button
             type="button"
             className="btn btn-ghost btn-icon btn-sm text-muted"
-            onClick={() => navigate('/')}
+            onClick={() => navigate(exam.href('/'))}
             aria-label="Leave test (it stays saved; the timer keeps running)"
             title="Leave — your answers stay saved, the timer keeps running"
           >

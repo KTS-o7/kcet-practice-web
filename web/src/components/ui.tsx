@@ -60,7 +60,7 @@ export function SubjectChip({ subject, short = false }: { subject: AttemptSubjec
   return (
     <span className="chip">
       <span aria-hidden className={`h-2 w-2 rounded-full ${exam.sectionBg(subject)}`} />
-      <span className={short ? '' : ''}>{short ? exam.sectionShort(subject) : exam.sectionName(subject)}</span>
+      <span className="truncate">{short ? exam.sectionShort(subject) : exam.sectionName(subject)}</span>
     </span>
   )
 }
@@ -85,7 +85,7 @@ export function Segmented<T extends string>({
     <div
       role="radiogroup"
       aria-label={label}
-      className={`inline-flex rounded-[10px] border border-line bg-paper p-1 ${className}`}
+      className={`inline-flex max-w-full flex-wrap rounded-[10px] border border-line bg-paper p-1 ${className}`}
       onKeyDown={(e) => {
         if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return
         const enabled = options.filter((o) => !o.disabled)

@@ -37,6 +37,11 @@
   --font-sans: 'Instrument Sans Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-mono: 'JetBrains Mono Variable', ui-monospace, 'SF Mono', Menlo, monospace;
 
+  /* The three weights the interface uses. Same values as Tailwind's defaults, declared here so they are ours. */
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+
   --text-display: 40px;
   --text-display--line-height: 44px;
   --text-h1: 28px;

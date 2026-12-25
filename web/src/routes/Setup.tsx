@@ -11,11 +11,13 @@ import {
   TimerIcon,
 } from '@phosphor-icons/react'
 import { useMutation, useQueryClient } from '@tanstack/react-query'
-import { useMemo, useState, type ReactNode } from 'react'
+import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, Navigate, useNavigate, useParams, useSearchParams } from 'react-router'
 import { EmptyState, ErrorState, Segmented, Skeleton, Switch } from '../components/ui'
 import { api } from '../lib/api'
 import { minutesLabel, plural } from '../lib/format'
+import { examPlan, marksLabel, secondsForYear } from '../lib/paper'
+import { warmPage, whenIdle } from '../lib/pages'
 import { qk, useMeta } from '../lib/queries'
 import type { ChapterMeta, CreateAttemptInput, Meta, Mode, SubjectId } from '../lib/types'
 
@@ -25,7 +27,7 @@ export default function Setup() {
   const exam = useExam()
   const { subject = '' } = useParams()
   const meta = useMeta(exam.id)
-  if (subject !== 'all' && !exam.isSection(subject)) return <Navigate to="/" replace />
+  if (subject !== 'all' && !exam.isSection(subject)) return <Navigate to={exam.href('/')} replace />
   if (meta.isPending) return <SetupSkeleton />
   if (meta.error) return <ErrorState error={meta.error} onRetry={() => meta.refetch()} />
   return <SetupForm key={subject} subject={subject as SubjectId | 'all'} meta={meta.data} />
@@ -51,8 +53,9 @@ function SetupSkeleton() {
 
 function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }) {
   const exam = useExam()
-  const { paper: config, quick, labels, sectionIds } = exam
-  const names = exam.sections.map(s => s.name)
+  const { quick, labels } = exam
+  const config = exam.paperFor(subject)
+  useEffect(() => whenIdle(() => warmPage('/test')), [])
   const chaptersLabel = labels.chapter_plural.toLowerCase()
   const paperTime = minutesLabel(config.duration_s)
   const pace = Math.round(config.duration_s / config.questions)
@@ -75,15 +78,25 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
   const [mode, setMode] = useState<SubjectMode>(initialMode)
   const [practice, setPractice] = useState(params.get('practice') === '1')
   const [timedPref, setTimed] = useState(params.get('timed') === '1')
-  const [includeOOS, setIncludeOOS] = useState(false)
+  const [includeOOS, setIncludeOOS] = useState(exam.features.out_of_syllabus && params.get('oos') === '1')
   const [count, setCount] = useState<number>(() => {
     const c = Number(params.get('count'))
     return Number.isInteger(c) && c > 0 ? Math.min(c, quick.max_count) : quick.default_count
   })
-  const [picked, setPicked] = useState<Set<string>>(() => new Set((params.get('chapters') ?? '').split(',').filter(Boolean)))
-  const [paper, setPaper] = useState<string>(() => params.get('paper') ?? papers[0]?.id ?? '')
+  const [picked, setPicked] = useState<Set<string>>(() => new Set((params.get('chapters') ?? '').split(',').filter(id => chapters.some(c => c.id === id))))
+  const [paper, setPaper] = useState<string>(() => papers.find(p => p.id === params.get('paper'))?.id ?? papers[0]?.id ?? '')
 
-  const oosTotal = exam.features.out_of_syllabus ? chapters.reduce((a, c) => a + c.out_of_syllabus, 0) : 0
+  const oosTotal = exam.features.out_of_syllabus
+    ? (isFull ? meta.subjects.flatMap(s => s.chapters ?? []) : chapters).reduce((a, c) => a + c.out_of_syllabus, 0)
+    : 0
+  const layout = useMemo(() => examPlan(meta, includeOOS), [meta, includeOOS])
+  const section = layout.sections.find(s => s.id === subject)
+  const structured = isFull || mode === 'mock' || mode === 'year'
+  const sections = section ? [section] : layout.sections
+  const timedSections = isFull && exam.timing === 'section' && (!practice || timedPref)
+  const detailed = timedSections || sections.some(s => s.parts.length || s.paper || s.scoring || s.selection || s.count !== s.config.questions) ||
+    exam.scoring.correct !== 1 || !!exam.scoring.wrong || exam.selection === 'multiple' || meta.subjects.some(s => s.mixed_scoring)
+  const names = sections.filter(s => s.count).map(s => s.name)
   const avail = (c: ChapterMeta) => c.count + (includeOOS ? c.out_of_syllabus : 0)
   const subjectAvail = (sm?.count ?? 0) + (includeOOS ? oosTotal : 0)
   const chapterAvail = chapters.filter((c) => picked.has(c.id)).reduce((a, c) => a + avail(c), 0)
@@ -91,16 +104,11 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
   // Live summary of what the server will build.
   const plan = useMemo(() => {
     if (isFull) {
-      const n = meta.subjects.reduce((a, s) => {
-        const extra = includeOOS ? (s.chapters ?? []).reduce((t, c) => t + c.out_of_syllabus, 0) : 0
-        return a + Math.min(config.questions, s.count + extra)
-      }, 0)
-      const timed = !practice || timedPref
-      return { n, seconds: timed ? sectionIds.length * config.duration_s : 0, mode: 'full' as Mode }
+      return { n: layout.count, seconds: !practice || timedPref ? layout.seconds : 0, mode: 'full' as Mode }
     }
     switch (mode) {
       case 'mock': {
-        const n = Math.min(config.questions, subjectAvail)
+        const n = section?.count ?? 0
         return { n, seconds: !practice || timedPref ? config.duration_s : 0, mode }
       }
       case 'quick': {
@@ -114,17 +122,20 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
       case 'year': {
         const p = papers.find((x) => x.id === paper)
         const n = p?.count ?? 0
-        return { n, seconds: !practice || timedPref ? Math.floor((config.duration_s * n) / config.questions) : 0, mode }
+        return { n, seconds: !practice || timedPref ? secondsForYear(config, n) : 0, mode }
       }
     }
-  }, [isFull, mode, practice, timedPref, count, subjectAvail, chapterAvail, papers, paper, meta.subjects, includeOOS, config, quickTime, sectionIds.length])
+  }, [isFull, mode, practice, timedPref, count, subjectAvail, chapterAvail, papers, paper, layout, section, config, quickTime])
 
   const timerLocked = !practice && (isFull || mode !== 'chapter') // exam papers are always timed
   const timedShown = timerLocked ? true : timedPref
 
   const create = useMutation({
     mutationFn: (input: CreateAttemptInput) => api.createAttempt(exam.id, input),
-    onSuccess: ({ id }) => {
+    onSuccess: (detail) => {
+      const { id } = detail.attempt
+      qc.setQueryData(qk.attempt(id), detail)
+      void qc.invalidateQueries({ queryKey: qk.admin })
       void qc.invalidateQueries({ queryKey: qk.attempts(exam.id) })
       navigate(`/test/${id}`)
     },
@@ -148,7 +159,7 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
           subject: subject as SubjectId,
           practice,
           timed: timedShown,
-          include_oos: includeOOS,
+          include_oos: mode !== 'year' && includeOOS,
           ...(mode === 'quick' || mode === 'chapter' ? { count } : {}),
           ...(mode === 'chapter' ? { chapters: [...picked] } : {}),
           ...(mode === 'year' ? { paper } : {}),
@@ -156,7 +167,7 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
     create.mutate(input)
   }
 
-  if (!isFull && (sm?.count ?? 0) === 0 && oosTotal === 0) {
+  if (!isFull && (sm?.count ?? 0) === 0 && oosTotal === 0 && !papers.length) {
     return (
       <div className="mx-auto max-w-[1040px]">
         <BackLink />
@@ -165,7 +176,7 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
           className="mt-6"
           title={`${exam.sectionName(subject)} questions are coming soon`}
           action={
-            <Link to="/" className="btn btn-secondary">
+            <Link to={exam.href('/')} className="btn btn-secondary">
               Back to home
             </Link>
           }
@@ -198,7 +209,7 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
           </h1>
           <p className="mt-1 text-muted">
             {isFull
-              ? `${new Intl.ListFormat('en-GB').format(names)}${names.length > 1 ? ' back to back' : ''} — ${config.questions} questions each, ${minutesLabel(names.length * config.duration_s)}.`
+              ? detailed ? `${plural(layout.count, 'question')} · ${minutesLabel(layout.seconds)} · ${timedSections ? 'Each section has its own timer' : 'One sitting'}` : `${new Intl.ListFormat('en-GB').format(names)}${names.length > 1 ? ' back to back' : ''} — ${config.questions} questions each, ${minutesLabel(layout.seconds)}.`
               : `${plural(sm?.count ?? 0, 'question')} in the bank${pyq ? ` · ${pyq} from past ${exam.name} papers` : ''}`}
           </p>
         </div>
@@ -215,7 +226,7 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
                   onClick={() => setMode('mock')}
                   icon={<StackIcon size={20} />}
                   title="Full mock"
-                  desc={`${config.questions} questions · ${paperTime}`}
+                  desc={`${plural(section?.count ?? 0, 'question')} · ${paperTime}`}
                   hint={`Real exam pace — ${paperTime} to answer${labels.paper_note ? ', ' + labels.paper_note : ''}.`}
                 />
                 <ModeCard
@@ -295,16 +306,16 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
                     : 'No countdown — you’ll see elapsed time instead.'
               }
             />
-            {exam.features.out_of_syllabus && (
+            {exam.features.out_of_syllabus && (isFull || mode !== 'year') && (
               <>
                 <div className="h-px bg-line" />
                 <Switch
                   checked={includeOOS}
                   onChange={setIncludeOOS}
-                  disabled={isFull ? false : oosTotal === 0}
+                  disabled={oosTotal === 0}
                   label="Include out-of-syllabus"
                   description={
-                    !isFull && oosTotal === 0
+                    oosTotal === 0
                       ? 'Nothing in the bank is out of syllabus.'
                       : `Questions from topics dropped from the current ${exam.name} syllabus.` +
                         (!isFull && oosTotal ? ` Adds up to ${oosTotal}.` : '')
@@ -315,8 +326,17 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
           </div>
         </div>
 
-        <div className="min-w-0">
-          {isFull ? (
+        <div className="min-w-0 space-y-4">
+          {detailed && (
+            <PaperRules
+              sections={sections}
+              meta={meta}
+              windows={timedSections}
+              structured={structured}
+              year={!isFull && mode === 'year'}
+            />
+          )}
+          {detailed && (isFull || mode === 'mock') ? null : isFull ? (
             <InfoPanel
               title="How the paper is built"
               lines={[
@@ -352,10 +372,13 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
       </div>
 
       {/* Sticky summary footer */}
-      <div className="sticky bottom-0 z-10 -mx-4 mt-8 border-t border-line bg-paper/95 px-4 py-3 backdrop-blur-[6px] sm:-mx-6 sm:px-6">
+      <div className="sticky bottom-0 z-10 -mx-4 mt-8 border-t border-line bg-paper px-4 py-3 sm:-mx-6 sm:px-6">
         <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
           <p className="min-w-0 flex-1 font-semibold num" aria-live="polite">
-            {plan.n} Q · {minutesLabel(plan.seconds)} · {practice ? 'Practice' : 'Exam'}
+            {plan.n} Q
+            {structured && (isFull || mode === 'mock') && (section ?? layout).answerable < plan.n && (
+              <> · answer up to {(section ?? layout).answerable}</>
+            )} · {minutesLabel(plan.seconds)} · {practice ? 'Practice' : 'Exam'}
             {mode === 'chapter' && !isFull && picked.size > 0 && (
               <span className="font-normal text-muted"> · {plural(picked.size, labels.chapter.toLowerCase(), chaptersLabel)}</span>
             )}
@@ -376,9 +399,59 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
   )
 }
 
-function BackLink() {
+function PaperRules({ sections, meta, windows, structured, year }: {
+  sections: ReturnType<typeof examPlan>['sections']
+  meta: Meta
+  windows: boolean
+  structured: boolean
+  year: boolean
+}) {
+  const exam = useExam()
   return (
-    <Link to="/" className="mb-3 inline-flex items-center gap-1.5 text-label text-muted hover:text-ink">
+    <section className="card p-5" aria-label="Test rules">
+      <h2 className="text-h2">{structured ? 'Paper and marking' : 'Marking'}</h2>
+      {windows && <p className="mt-2 text-muted">Each timer starts automatically. When it ends, the section locks and the next one opens.</p>}
+      {sections.map(s => {
+        const mixed = meta.subjects.find(m => m.id === s.id)?.mixed_scoring
+        const scoring = exam.scoringFor(s.id)
+        const selection = s.selection ?? exam.selection
+        return (
+          <div key={s.id} className="mt-4 space-y-1">
+            <p className="font-semibold">
+              {s.name}{structured && !year && ` · ${plural(s.count, 'question')}${s.seconds ? ' · ' + minutesLabel(s.seconds) : ''}`}
+            </p>
+            {mixed && <p className="text-label text-muted">Marks vary by question. Check the rule shown with each one.</p>}
+            {s.parts.length ? (
+              <ul className="divide-y divide-line">
+                {s.parts.map(p => (
+                  <li className="py-2" key={p.id}>
+                    <p className="font-semibold">
+                      {p.name}
+                      {structured && !year && (p.count > p.answerable ? ` · answer any ${p.answerable} of ${p.count}` : ` · ${plural(p.count, 'question')}`)}
+                      {year && p.answer_limit && ` · answer up to ${p.answer_limit}`}
+                    </p>
+                    <p className="text-label text-muted">
+                      {(p.selection ?? selection) === 'multiple' ? 'Select all that apply' : 'Single choice'} · {marksLabel(p.scoring ?? scoring)}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p className="text-label text-muted">
+                {selection === 'multiple' ? 'Select all that apply' : 'Single choice'} · {marksLabel(scoring)}
+              </p>
+            )}
+          </div>
+        )
+      })}
+    </section>
+  )
+}
+
+function BackLink() {
+  const exam = useExam()
+  return (
+    <Link to={exam.href('/')} className="mb-3 inline-flex items-center gap-1.5 text-label text-muted hover:text-ink">
       <ArrowLeftIcon size={14} aria-hidden /> Home
     </Link>
   )

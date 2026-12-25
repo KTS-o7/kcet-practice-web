@@ -1,4 +1,3 @@
-import { ExamProvider } from '../lib/ExamProvider'
 import { useExam } from '../lib/exam'
 import {
   ArrowClockwiseIcon,
@@ -11,17 +10,14 @@ import {
   MinusIcon,
   XIcon,
 } from '@phosphor-icons/react'
-import { useQuery } from '@tanstack/react-query'
 import { useEffect, useMemo, useState } from 'react'
-import { Link, Navigate, useParams } from 'react-router'
+import { Link } from 'react-router'
 import { MdBlock, MdInline } from '../components/Md'
 import { QuestionImages } from '../components/QuestionImages'
 import { ReportDialog } from '../components/ReportDialog'
 import { OptionCard, type OptionState } from '../components/test/OptionCard'
-import { EmptyState, ErrorState, Skeleton, SubjectChip } from '../components/ui'
-import { api, ApiError } from '../lib/api'
+import { EmptyState, SubjectChip } from '../components/ui'
 import { duration, LETTERS, pct, qtime, relDay, retakeHref } from '../lib/format'
-import { qk } from '../lib/queries'
 import type { AttemptDetail, Question, ResponseRow, ReviewItem, SubjectId } from '../lib/types'
 
 type Status = 'correct' | 'wrong' | 'skipped'
@@ -34,35 +30,6 @@ interface Row {
   time: number
 }
 type Filter = 'all' | 'wrong' | 'skipped' | 'marked' | 'slow'
-
-export default function Results() {
-  const { id = '' } = useParams()
-  const q = useQuery({ queryKey: qk.attempt(id), queryFn: () => api.attempt(id), staleTime: 60_000 })
-  if (q.isPending) return <ResultsSkeleton />
-  if (q.error) {
-    if (q.error instanceof ApiError && q.error.status === 404)
-      return (
-        <EmptyState title="This test doesn’t exist" action={<Link to="/history" className="btn btn-secondary">All tests</Link>}>
-          It may have been discarded.
-        </EmptyState>
-      )
-    return <ErrorState error={q.error} onRetry={() => q.refetch()} />
-  }
-  if (q.data.attempt.submitted_at == null) return <Navigate to={`/test/${id}`} replace />
-  return <ExamProvider id={q.data.attempt.exam}><ResultsView d={q.data} /></ExamProvider>
-}
-
-function ResultsSkeleton() {
-  return (
-    <div className="mx-auto max-w-[1040px]">
-      <Skeleton className="h-4 w-20" />
-      <Skeleton className="mt-4 h-8 w-72" />
-      <Skeleton className="mt-6 h-[132px] rounded-[14px]" />
-      <Skeleton className="mt-8 h-6 w-48" />
-      <Skeleton className="mt-3 h-48 rounded-[14px]" />
-    </div>
-  )
-}
 
 function useCountUp(target: number, ms = 600) {
   const reduce = typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -86,7 +53,7 @@ function useCountUp(target: number, ms = 600) {
   return v
 }
 
-function ResultsView({ d }: { d: AttemptDetail }) {
+export default function Results({ d }: { d: AttemptDetail }) {
   const exam = useExam()
   const a = d.attempt
   const rows: Row[] = useMemo(() => {

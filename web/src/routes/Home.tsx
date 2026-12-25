@@ -6,6 +6,8 @@ import { Link, useNavigate } from 'react-router'
 import { Dialog } from '../components/Dialog'
 import { AttemptRow } from '../components/AttemptRow'
 import { EmptyState, ErrorState, Meter, Skeleton, SubjectChip } from '../components/ui'
+import { examPlan } from '../lib/paper'
+import { warmPage, whenIdle } from '../lib/pages'
 import { api } from '../lib/api'
 import {
   minutesLabel,
@@ -24,6 +26,8 @@ export default function Home() {
   const stats = useStats(exam.id)
   const attempts = useAttempts(exam.id)
 
+  useEffect(() => whenIdle(() => warmPage('/practice')), [])
+
   const first = me.data?.name.split(' ')[0] ?? ''
   const name = first ? first.charAt(0).toUpperCase() + first.slice(1) : ''
 
@@ -39,7 +43,7 @@ export default function Home() {
 
       {me.data?.has_recovery === false && (
         <Link
-          to="/account#recovery"
+          to={exam.href('/account#recovery')}
           className="card mb-6 flex items-center gap-3 px-4 py-3 shadow-[0_0_0_1px_var(--color-marked)] transition-colors hover:bg-raised"
         >
           <LifebuoyIcon size={22} weight="duotone" className="shrink-0 text-marked" aria-hidden />
@@ -53,11 +57,12 @@ export default function Home() {
 
       {me.data?.analytics === null && <AnalyticsAsk />}
 
+      {attempts.error && <ErrorState className="mb-4" error={attempts.error} title="Couldn’t check for unfinished tests." onRetry={() => attempts.refetch()} />}
       {attempts.data && <ContinueStrip attempts={attempts.data} />}
 
-      <section aria-label={exam.labels.section_plural} className="grid gap-4 md:grid-cols-3">
+      <section aria-label={exam.labels.section_plural} className={`grid gap-4 ${exam.sections.length === 1 ? '' : exam.sections.length === 2 || exam.sections.length === 4 ? 'md:grid-cols-2' : 'md:grid-cols-3'}`}>
         {meta.isPending || stats.isPending ? (
-          [0, 1, 2].map((i) => <Skeleton key={i} className="h-[148px] rounded-[14px]" />)
+          exam.sectionIds.map((i) => <Skeleton key={i} className="h-[148px] rounded-[14px]" />)
         ) : meta.error || stats.error ? (
           <ErrorState
             className="md:col-span-3"
@@ -80,7 +85,7 @@ export default function Home() {
             <h2 id="recent-h" className="text-h2">
               Recent tests
             </h2>
-            <Link to="/history" className="link text-label">
+            <Link to={exam.href('/history')} className="link text-label">
               All tests
             </Link>
           </div>
@@ -91,7 +96,7 @@ export default function Home() {
             <h2 id="weak-h" className="text-h2">
               Weak {exam.labels.chapter_plural.toLowerCase()}
             </h2>
-            <Link to="/progress" className="link text-label">
+            <Link to={exam.href('/progress')} className="link text-label">
               Progress
             </Link>
           </div>
@@ -146,14 +151,14 @@ function ContinueStrip({ attempts }: { attempts: Attempt[] }) {
       </p>
       <div className="flex items-center gap-2">
         {live.length > 1 && (
-          <Link to="/history" className="link mr-2 text-label">
+          <Link to={exam.href('/history')} className="link mr-2 text-label">
             +{live.length - 1} more
           </Link>
         )}
         <button type="button" className="btn btn-ghost btn-sm text-muted" onClick={() => setConfirm(true)}>
           <TrashIcon size={16} aria-hidden /> Discard
         </button>
-        <button type="button" className="btn btn-primary" onClick={() => navigate(`/test/${a.id}`)}>
+        <button type="button" className="btn btn-primary" onFocus={() => warmPage("/test")} onPointerEnter={() => warmPage("/test")} onClick={() => navigate(`/test/${a.id}`)}>
           <PlayIcon size={16} weight="fill" aria-hidden /> Continue
         </button>
       </div>
@@ -212,7 +217,7 @@ function SubjectCard({ subject, meta, stats }: { subject: SubjectId; meta: Meta;
               {acc == null ? 'Not started yet' : `accuracy · ${st.unique} practised`}
             </p>
           </div>
-          <Link to={`/practice/${subject}`} className="btn btn-secondary" aria-label={`Start ${exam.sectionName(subject)}`}>
+          <Link to={exam.href(`/practice/${subject}`)} className="btn btn-secondary" aria-label={`Start ${exam.sectionName(subject)}`}>
             Start <ArrowRightIcon size={16} aria-hidden />
           </Link>
         </div>
@@ -223,10 +228,9 @@ function SubjectCard({ subject, meta, stats }: { subject: SubjectId; meta: Meta;
 
 function FullExamRow({ meta }: { meta: Meta }) {
   const exam = useExam()
-  const per = exam.sectionIds.map((s) => ({ s, n: Math.min(exam.paper.questions, meta.subjects.find((x) => x.id === s)?.count ?? 0) }))
-  const total = per.reduce((a, b) => a + b.n, 0)
-  const missing = per.filter((p) => p.n < exam.paper.questions).map((p) => exam.sectionName(p.s))
-  if (total === 0) return null
+  const plan = examPlan(meta, false)
+  const missing = plan.sections.filter(s => s.count < s.config.questions).map(s => s.name)
+  if (!plan.count) return null
   return (
     <section
       aria-label={exam.full_label}
@@ -239,16 +243,16 @@ function FullExamRow({ meta }: { meta: Meta }) {
       </div>
       <div className="min-w-0 flex-1 basis-[260px]">
         <p className="font-semibold">
-          {exam.full_label} <span className="font-normal text-muted">· {exam.paper.questions * per.length} questions, {minutesLabel(exam.paper.duration_s * per.length)}{per.length > 1 && `, all ${exam.paperCount} papers back to back`}</span>
+          {exam.full_label} <span className="font-normal text-muted">· {plan.count} questions, {minutesLabel(plan.seconds)}{plan.sections.length > 1 && !missing.length && `, all ${exam.paperCount} papers back to back`}</span>
         </p>
         {missing.length > 0 && (
           <p className="caption text-muted">
-            For now it has {total} questions — {missing.join(' and ')} {missing.length > 1 ? 'aren’t' : 'isn’t'} complete in
+            For now {missing.join(' and ')} {missing.length > 1 ? 'aren’t' : 'isn’t'} complete in
             the bank yet.
           </p>
         )}
       </div>
-      <Link to="/practice/all" className="btn btn-secondary btn-sm">
+      <Link to={exam.href('/practice/all')} className="btn btn-secondary btn-sm">
         Set up <ArrowRightIcon size={14} aria-hidden />
       </Link>
     </section>
@@ -271,13 +275,16 @@ function RecentList({ stats, loading, meta }: { stats?: Stats; loading: boolean;
   }
   const list = stats?.attempts.slice(0, 5) ?? []
   if (!list.length) {
-    const firstSubject = meta?.subjects.find((s) => s.count > 0)?.id ?? exam.sectionIds[0]
+    const first = meta?.subjects.find(s => s.count > 0)
+    if (!first) return <EmptyState title="No finished tests yet">Your results will appear here.</EmptyState>
+    const firstSubject = first.id
+    const count = Math.min(first.count, exam.quick.counts[0])
     return (
       <EmptyState
         title="No finished tests yet"
         action={
-          <Link to={`/practice/${firstSubject}?mode=quick&count=${exam.quick.counts[0]}&practice=1`} className="btn btn-primary">
-            Warm up with {exam.quick.counts[0]} questions
+          <Link to={exam.href(`/practice/${firstSubject}?mode=quick&count=${count}&practice=1`)} className="btn btn-primary">
+            Warm up with {count} {count === 1 ? 'question' : 'questions'}
           </Link>
         }
       >
@@ -326,7 +333,7 @@ function WeakChapters({ stats, loading }: { stats?: Stats; loading: boolean }) {
       {weak.map((c) => (
         <li key={c.subject + c.chapter}>
           <Link
-            to={`/practice/${c.subject}?mode=chapter&chapters=${encodeURIComponent(c.chapter)}&practice=1`}
+            to={exam.href(`/practice/${c.subject}?mode=chapter&chapters=${encodeURIComponent(c.chapter)}&practice=1`)}
             className="group block px-4 py-3 transition-colors duration-150 hover:bg-raised focus-visible:outline-offset-[-2px]"
             title={`Practise ${c.name}`}
           >
