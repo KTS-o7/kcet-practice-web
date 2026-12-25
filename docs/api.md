@@ -1,6 +1,6 @@
 # API (Go server, same origin, JSON, cookie session)
 
-All `/api/*` except login and `GET /api/exams` return 401 `{"error"}` when not logged in. Errors: `{"error": "human readable message"}`.
+All `/api/*` except signup, login, reset and `GET /api/exams` return 401 `{"error"}` when not logged in. Errors: `{"error": "human readable message"}`.
 
 ## Auth
 - `POST /api/signup` `{username, password}` → 201 `User {id, name}` (sets HttpOnly cookie). 409 name taken, 400 bad name / password < 6 chars, 429 too many tries.
@@ -36,7 +36,7 @@ questions stay behind a session.
 ```ts
 {
   exam: Profile,
-  subjects: { id: "physics"|"chemistry"|"mathematics", count: number /*in-syllabus verified*/, pyq: number,
+  subjects: { id: string /*section id*/, count: number /*in-syllabus verified*/, pyq: number,
               chapters: { id, name, class: 11|12, in_syllabus: boolean, count, pyq, out_of_syllabus }[] }[],
   papers: { id: string /*"kcet-2024-physics"*/, subject, year, name /*"KCET 2024"*/, count }[],  // newest first
   flagged: number
@@ -77,7 +77,7 @@ Profile = {
   review: Record<qid, { qid, answer: number, accepted: number[], correct: boolean }>,  // all Qs once submitted; revealed Qs in practice mode
   deadline: number /*unix s, 0 = untimed*/, now: number /*server unix s, use to correct clock skew*/
 }
-Attempt = { id, exam: string /*"kcet"*/, subject: "physics"|"chemistry"|"mathematics"|"all", mode, practice, title, duration_s, started_at, submitted_at: number|null, score: number|null, total }
+Attempt = { id, exam: string /*"kcet"*/, subject: string /*section id or all*/, mode, practice, title, duration_s, started_at, submitted_at: number|null, score: number|null, total }
 ```
   Attempt-by-id routes stay flat: the attempt carries its `exam` and the handler resolves questions in that exam. A
   question id that is not in it is treated as removed, exactly like a deleted question.
