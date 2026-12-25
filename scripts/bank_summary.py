@@ -6,7 +6,7 @@ import os
 from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CORPUS = os.path.join(ROOT, "corpus/questions")
+CORPUS = os.path.join(ROOT, "corpus/kcet/questions")
 
 recs = []
 for subject in ("physics", "chemistry", "mathematics"):

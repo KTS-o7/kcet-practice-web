@@ -5,14 +5,14 @@ The second solver must be independent of Examon's key, so these batches contain
 only the id, the stem, the four options and the diagram. No answer key, no
 published solution, no mnemonic, no topic hints.
 
-Input : corpus/questions/<subject>/bank-kcet.json (after --apply)
+Input : corpus/kcet/questions/<subject>/bank-kcet.json (after --apply)
 Output: .scratch/bank/verify2/<batch>.json
 """
 import json
 import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CORPUS = os.path.join(ROOT, "corpus/questions")
+CORPUS = os.path.join(ROOT, "corpus/kcet/questions")
 OUT = os.path.join(ROOT, ".scratch/bank/verify2")
 PER_BATCH = 14
 
@@ -31,7 +31,7 @@ for subject in ("physics", "chemistry", "mathematics"):
             "options": rec["options"],
         }
         for img in rec.get("images", []):
-            svg = os.path.join(ROOT, "corpus/images", img)
+            svg = os.path.join(ROOT, "corpus/kcet/images", img)
             if os.path.exists(svg):
                 item["diagram"] = open(svg).read()
                 break

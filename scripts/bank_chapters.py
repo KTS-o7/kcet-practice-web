@@ -1,4 +1,4 @@
-"""Map Examon's chapter/topic labels onto the repo's corpus/chapters.json ids.
+"""Map Examon's chapter/topic labels onto the repo's corpus/kcet/chapters.json ids.
 
 Examon groups 3,000+ KCET questions into ~59 coarse chapters ("Electrostatics",
 "Redox & Electrochemistry"). The repo uses NCERT chapter granularity, so a few

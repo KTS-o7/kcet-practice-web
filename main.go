@@ -37,11 +37,13 @@ func main() {
 	if *dev {
 		cfs = os.DirFS(*corpusDir) // pick up corpus edits without rebuilding
 	}
-	corpus, err := LoadCorpus(cfs)
+	exams, err := LoadExams(cfs)
 	if err != nil {
 		log.Fatalf("corpus: %v", err)
 	}
-	log.Printf("corpus: %d questions (%d flagged), %d papers", len(corpus.Questions), corpus.Flagged, len(corpus.Papers))
+	for _, e := range exams.List {
+		log.Printf("exam %s: %d questions (%d flagged), %d papers", e.Profile.ID, len(e.Questions), e.Flagged, len(e.Papers))
+	}
 
 	store, err := OpenStore(*dbPath)
 	if err != nil {
@@ -57,16 +59,22 @@ func main() {
 		_, _ = rand.Read(secret)
 	}
 
-	app := &App{corpus: corpus, store: store, auth: &Auth{secret: secret, secure: !*dev, failures: map[string][]time.Time{}}, admins: parseAdmins(os.Getenv("KCET_ADMINS"))}
+	app := &App{exams: exams, store: store, auth: &Auth{secret: secret, secure: !*dev, failures: map[string][]time.Time{}}, admins: parseAdmins(os.Getenv("KCET_ADMINS"))}
 	log.Printf("version %s, admins: %d", version, len(app.admins))
 	mux := http.NewServeMux()
 	app.routes(mux)
 
-	imgFS, _ := fs.Sub(cfs, "images")
-	imgs := http.StripPrefix("/img/", http.FileServer(http.FS(imgFS)))
-	mux.Handle("GET /img/", app.authedHandler(func(w http.ResponseWriter, r *http.Request) {
+	// Images are served per exam, from that exam's images folder. A folder that does not exist
+	// has no files, so an exam without images simply 404s.
+	mux.Handle("GET /img/{exam}/{name}", app.authedHandler(func(w http.ResponseWriter, r *http.Request) {
+		exam := app.exams.ByID[r.PathValue("exam")]
+		if exam == nil {
+			http.NotFound(w, r)
+			return
+		}
+		imgs, _ := fs.Sub(cfs, path.Join(exam.Profile.ID, "images"))
 		w.Header().Set("Cache-Control", "private, max-age=31536000, immutable")
-		imgs.ServeHTTP(w, r)
+		http.StripPrefix("/img/"+exam.Profile.ID+"/", http.FileServer(http.FS(imgs))).ServeHTTP(w, r)
 	}))
 
 	dist, _ := fs.Sub(webFS, "web/dist")

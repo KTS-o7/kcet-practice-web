@@ -1,5 +1,26 @@
-export type SubjectId = 'physics' | 'chemistry' | 'mathematics'
-export type AttemptSubject = SubjectId | 'all'
+export type SectionColor = 'amber' | 'teal' | 'purple' | 'blue' | 'rose' | 'green'
+export interface ExamProfile {
+  id: string
+  name: string
+  full_label: string
+  sections: { id: string; name: string; short_name: string; color: SectionColor }[]
+  paper: { questions: number; duration_s: number }
+  quick: { seconds_per_question: number; counts: number[]; default_count: number; max_count: number }
+  past_paper_source_type: string
+  chapter_groups: { key: string; label: string }[]
+  features: { out_of_syllabus: boolean }
+  labels: {
+    section: string
+    section_plural: string
+    chapter: string
+    chapter_plural: string
+    answer_key_kind: string
+    paper_note: string
+  }
+}
+export interface ExamSummary { id: string; name: string; full_label: string }
+export type SubjectId = string
+export type AttemptSubject = string
 export type Mode = 'mock' | 'full' | 'quick' | 'chapter' | 'year'
 
 export interface User {
@@ -20,7 +41,7 @@ export interface WithRecovery extends User {
 export interface ChapterMeta {
   id: string
   name: string
-  class: 11 | 12 | number
+  class: number
   in_syllabus: boolean
   count: number
   pyq: number
@@ -43,12 +64,14 @@ export interface Paper {
 }
 
 export interface Meta {
+  exam: ExamProfile
   subjects: SubjectMeta[]
   papers: Paper[]
   flagged: number
 }
 
 export interface Attempt {
+  exam: string
   id: string
   subject: AttemptSubject
   mode: Mode
@@ -160,7 +183,13 @@ export interface AdminCount {
   finished: number
 }
 
+export interface AdminSubjectCount extends Omit<AdminCount, 'key'> {
+  exam: string
+  subject: AttemptSubject
+}
+
 export interface AdminChapter {
+  exam: string
   subject: SubjectId
   chapter: string
   name: string
@@ -169,6 +198,7 @@ export interface AdminChapter {
 }
 
 export interface AdminSuspect {
+  exam: string
   id: string
   subject: SubjectId
   chapter_name: string
@@ -183,6 +213,7 @@ export interface AdminSuspect {
 }
 
 export interface AdminReport {
+  exam: string
   id: number
   user: string
   qid: string
@@ -211,7 +242,8 @@ export interface AdminOverview {
   days: AdminDay[]
   retention: AdminCohort[]
   modes: AdminCount[]
-  subjects: AdminCount[]
+  exams: AdminCount[]
+  subjects: AdminSubjectCount[]
   kinds: AdminCount[]
   hardest: AdminChapter[]
   suspects: AdminSuspect[]

@@ -15,9 +15,9 @@ The project lives in PostHog's **EU cloud**. Its public project key is in `web/s
 - **Events:**
   - `signup_completed` `{analytics_consent}`
   - `logged_in`
-  - `test_started` `{mode, subject, count, chapters, paper, practice, timed, include_out_of_syllabus}`
-  - `test_submitted` `{mode, subject, practice, score, total, percent, minutes}`
-  - `question_reported` `{qid}`
+  - `test_started` `{exam, mode, subject, count, chapters, paper, practice, timed, include_out_of_syllabus}`
+  - `test_submitted` `{exam, mode, subject, practice, score, total, percent, minutes}`
+  - `question_reported` `{qid, exam}`
   - `password_changed`
   - `password_reset_with_code`
   - `recovery_code_made`

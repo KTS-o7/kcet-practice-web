@@ -1,3 +1,5 @@
+import { ExamProvider } from '../lib/ExamProvider'
+import { useExam } from '../lib/exam'
 import {
   ArrowClockwiseIcon,
   ArrowLeftIcon,
@@ -18,7 +20,7 @@ import { ReportDialog } from '../components/ReportDialog'
 import { OptionCard, type OptionState } from '../components/test/OptionCard'
 import { EmptyState, ErrorState, Skeleton, SubjectChip } from '../components/ui'
 import { api, ApiError } from '../lib/api'
-import { attemptMeta, duration, LETTERS, pct, qtime, relDay, retakeHref, SUBJECTS, subjectName } from '../lib/format'
+import { duration, LETTERS, pct, qtime, relDay, retakeHref } from '../lib/format'
 import { qk } from '../lib/queries'
 import type { AttemptDetail, Question, ResponseRow, ReviewItem, SubjectId } from '../lib/types'
 
@@ -47,7 +49,7 @@ export default function Results() {
     return <ErrorState error={q.error} onRetry={() => q.refetch()} />
   }
   if (q.data.attempt.submitted_at == null) return <Navigate to={`/test/${id}`} replace />
-  return <ResultsView d={q.data} />
+  return <ExamProvider id={q.data.attempt.exam}><ResultsView d={q.data} /></ExamProvider>
 }
 
 function ResultsSkeleton() {
@@ -85,6 +87,7 @@ function useCountUp(target: number, ms = 600) {
 }
 
 function ResultsView({ d }: { d: AttemptDetail }) {
+  const exam = useExam()
   const a = d.attempt
   const rows: Row[] = useMemo(() => {
     const rmap = new Map(d.responses.map((r) => [r.qid, r]))
@@ -117,7 +120,7 @@ function ResultsView({ d }: { d: AttemptDetail }) {
   }, [rows])
 
   const perSubject = a.subject === 'all'
-    ? SUBJECTS.map((s) => {
+    ? exam.sectionIds.map((s) => {
         const rs = rows.filter((r) => r.q.subject === s)
         return { s, n: rs.length, c: rs.filter((r) => r.status === 'correct').length }
       }).filter((x) => x.n > 0)
@@ -136,7 +139,7 @@ function ResultsView({ d }: { d: AttemptDetail }) {
           <p className="mt-1 flex flex-wrap items-center gap-2 text-muted">
             <SubjectChip subject={a.subject} />
             <span>
-              {attemptMeta(a)} · {relDay(a.submitted_at ?? a.started_at, true)}
+              {exam.attemptMeta(a)} · {relDay(a.submitted_at ?? a.started_at, true)}
             </span>
           </p>
         </div>
@@ -170,7 +173,7 @@ function ResultsView({ d }: { d: AttemptDetail }) {
           <div className="flex w-full flex-wrap gap-2 border-t border-line pt-4">
             {perSubject.map((x) => (
               <span key={x.s} className="chip h-7 px-3 text-label">
-                {subjectName[x.s]}{' '}
+                {exam.sectionName(x.s)}{' '}
                 <span className="font-semibold text-ink num">
                   {x.c}/{x.n}
                 </span>
@@ -187,13 +190,13 @@ function ResultsView({ d }: { d: AttemptDetail }) {
       {chaptersPracticed.length > 0 && a.subject !== 'all' && (
         <div className="mt-8 flex flex-wrap items-center justify-between gap-3 rounded-[14px] border border-line px-5 py-4">
           <p className="text-muted">
-            Missed questions came from {chaptersPracticed.length === 1 ? 'one chapter' : `${chaptersPracticed.length} chapters`}.
+            Missed questions came from {chaptersPracticed.length === 1 ? `one ${exam.labels.chapter.toLowerCase()}` : `${chaptersPracticed.length} ${exam.labels.chapter_plural.toLowerCase()}`}.
           </p>
           <Link
             to={`/practice/${a.subject}?mode=chapter&practice=1&chapters=${encodeURIComponent(chaptersPracticed.join(','))}`}
             className="btn btn-secondary btn-sm"
           >
-            Practise those chapters <ArrowRightIcon size={14} aria-hidden />
+            Practise those {exam.labels.chapter_plural.toLowerCase()} <ArrowRightIcon size={14} aria-hidden />
           </Link>
         </div>
       )}
@@ -215,6 +218,7 @@ function Stat({ icon, label, value, sub }: { icon: React.ReactNode; label: strin
 }
 
 function ChapterTable({ rows, subject }: { rows: Row[]; subject: SubjectId | null }) {
+  const exam = useExam()
   const groups = useMemo(() => {
     const m = new Map<string, { key: string; subject: SubjectId; chapter: string; name: string; n: number; c: number; w: number; t: number }>()
     for (const r of rows) {
@@ -236,7 +240,7 @@ function ChapterTable({ rows, subject }: { rows: Row[]; subject: SubjectId | nul
     <section aria-labelledby="ch-h" className="mt-8">
       <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2">
         <h2 id="ch-h" className="text-h2">
-          By chapter
+          By {exam.labels.chapter.toLowerCase()}
         </h2>
         <p className="caption flex items-center gap-3 text-muted" aria-hidden>
           <span className="flex items-center gap-1.5">
@@ -255,7 +259,7 @@ function ChapterTable({ rows, subject }: { rows: Row[]; subject: SubjectId | nul
           <thead className="caption text-muted">
             <tr className="border-b border-line">
               <th scope="col" className="px-4 py-2.5 font-medium">
-                Chapter
+                {exam.labels.chapter}
               </th>
               <th scope="col" className="w-[30%] px-2 py-2.5 font-medium max-sm:hidden">
                 <span className="sr-only">Breakdown</span>

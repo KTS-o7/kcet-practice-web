@@ -1,4 +1,4 @@
-"""Build corpus/questions/*.json, corpus/images and corpus/review.md from finished work/<job>/ dirs.
+"""Build corpus/kcet/questions/*.json, corpus/kcet/images and corpus/kcet/review.md from finished work/<job>/ dirs.
 Usage: python3 -I scripts/assemble.py            (all jobs with a verify.json)
 
 Status rules:
@@ -14,7 +14,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from latex_fix import fix as latex_fix  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-chapters = json.load(open(os.path.join(ROOT, "corpus/chapters.json")))
+chapters = json.load(open(os.path.join(ROOT, "corpus/kcet/chapters.json")))
 chapter_ok = {s: {c["id"]: c for c in cs} for s, cs in chapters.items()}
 
 
@@ -77,7 +77,7 @@ def main():
     jobs = sorted(glob.glob(os.path.join(ROOT, "work/*/verify.json")))
     # PYQs first so they win dedup
     jobs.sort(key=lambda p: (0 if os.path.basename(os.path.dirname(p)).startswith("pyq-") else 1, p))
-    img_dir = os.path.join(ROOT, "corpus/images")
+    img_dir = os.path.join(ROOT, "corpus/kcet/images")
     os.makedirs(img_dir, exist_ok=True)
     for vpath in jobs:
         wd = os.path.dirname(vpath)
@@ -203,7 +203,7 @@ def main():
     # Final gate for the examon import: live only when a blind solver agreed with examon's own key.
     # Questions whose key was wrong and got corrected (formula / external source) are hidden under the strict rule.
     # An authoritative outside source (official paper, NCERT) may confirm a key on its own.
-    for ep in sorted(glob.glob(os.path.join(ROOT, "corpus/questions/*/bank-kcet.json"))):
+    for ep in sorted(glob.glob(os.path.join(ROOT, "corpus/kcet/questions/*/bank-kcet.json"))):
         recs = json.load(open(ep))
         changed = False
         for rec in recs:
@@ -229,17 +229,17 @@ def main():
 
     totals = {}
     for (subj, jid), rows in out_by_file.items():
-        d = os.path.join(ROOT, "corpus/questions", subj)
+        d = os.path.join(ROOT, "corpus/kcet/questions", subj)
         os.makedirs(d, exist_ok=True)
         json.dump(rows, open(os.path.join(d, f"{jid}.json"), "w"), indent=1, ensure_ascii=False)
         for r in rows:
             totals.setdefault(subj, {}).setdefault(r["status"], 0)
             totals[subj][r["status"]] += 1
 
-    with open(os.path.join(ROOT, "corpus/review.md"), "w") as f:
+    with open(os.path.join(ROOT, "corpus/kcet/review.md"), "w") as f:
         f.write("# Questions that need a human look\n\n")
         f.write("Flagged = hidden from practice until fixed. A question is live only when a blind solver agreed with its answer key.\n")
-        f.write("Fix by editing the question's JSON in corpus/questions/ (stem/options/answer/status), committing, and deploying.\n")
+        f.write("Fix by editing the question's JSON in corpus/kcet/questions/ (stem/options/answer/status), committing, and deploying.\n")
         f.write("Note: re-running scripts/assemble.py rebuilds PYQ/Exemplar/NEET files from work/ and would undo such hand edits; check `git diff corpus/` before committing.\n\n")
         f.write("| Question | Status | Why | Source | Key | Checker |\n|---|---|---|---|---|---|\n")
         for qid, status, reason, src, k, v in sorted(review, key=lambda r: r[0]):

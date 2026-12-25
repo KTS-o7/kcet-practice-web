@@ -29,7 +29,7 @@ To check that a commit builds without shipping anything, run `scripts/deploy.sh 
 
 Deploys ship `corpus/` as committed. **`scripts/assemble.py` is not part of deploying.**
 
-To fix a question, edit its JSON under `corpus/questions/` (stem, options, answer or status), open a PR, merge it, then deploy.
+To fix a question, edit its JSON under `corpus/kcet/questions/` (stem, options, answer or status), open a PR, merge it, then deploy.
 
 Run `scripts/assemble.py` only after extracting new papers into `work/`:
 
@@ -40,4 +40,14 @@ git diff --stat corpus/     # review before committing
 
 `assemble.py` rebuilds the past-paper, Exemplar and NEET files from scratch, using `work/<job>/`. That folder exists only on the machine that did the extraction, and it's gitignored. So re-running assemble **undoes hand edits** to those files. Check `git diff corpus/` and re-apply any fixes it reverts before committing.
 
-The practice-bank files (`corpus/questions/*/bank-kcet.json`) are different. Assemble only re-applies the "a blind solver must agree with the key" rule to them, so hand edits there survive.
+The practice-bank files (`corpus/kcet/questions/*/bank-kcet.json`) are different. Assemble only re-applies the "a blind solver must agree with the key" rule to them, so hand edits there survive.
+
+## Adding a four-option MCQ exam
+
+Use `dev/sample-corpus/kcet/` as a small working example. Start a local build with
+`-dev -corpus dev/sample-corpus -db /tmp/kaagada-sample.db` to try it.
+
+1. Create `corpus/<id>/exam.json` using the [profile fields](api.md#meta). Match the folder name to the id using lowercase letters, digits and dashes. Reserve `all` for full attempts.
+2. Add a `questions/<section-id>/` folder for each section. Use a JSON file containing `[]` to keep an empty section in Git. Each question needs a globally unique id and a matching `subject`. Only verified questions with four options enter the draw.
+3. Put chapter metadata in `chapters.json` and diagrams in `images/`. Use bare filenames in question JSON. Give replacement diagrams new filenames because browsers cache them for a year.
+4. Check `GET /api/exams` and create a full attempt locally. The UI selects the first exam in id order. Add a picker before making a second exam available to students.

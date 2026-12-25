@@ -7,8 +7,8 @@ import re
 from collections import Counter, defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CORPUS = os.path.join(ROOT, "corpus/questions")
-CHAPTERS = json.load(open(os.path.join(ROOT, "corpus/chapters.json")))
+CORPUS = os.path.join(ROOT, "corpus/kcet/questions")
+CHAPTERS = json.load(open(os.path.join(ROOT, "corpus/kcet/chapters.json")))
 names = {c["id"]: c["name"] for sub in CHAPTERS.values() for c in sub}
 
 recs = []

@@ -1,5 +1,5 @@
 import { track } from './analytics'
-import type { AdminOverview, AdminStudentDetail, Attempt, WithRecovery, AttemptDetail, CreateAttemptInput, Meta, ReviewItem, Stats, User } from './types'
+import type { ExamSummary, AdminOverview, AdminStudentDetail, Attempt, WithRecovery, AttemptDetail, CreateAttemptInput, Meta, ReviewItem, Stats, User } from './types'
 
 export class ApiError extends Error {
   status: number
@@ -83,18 +83,20 @@ export const api = {
   logout: () => request<{ ok: boolean }>('POST', '/api/logout'),
   changePassword: (current: string, password: string) =>
     request<{ ok: boolean }>('POST', '/api/account/password', { current, password }).then(tap(() => track('password_changed'))),
-  meta: () => request<Meta>('GET', '/api/meta'),
-  stats: () => request<Stats>('GET', '/api/stats'),
+  exams: () => request<ExamSummary[]>('GET', '/api/exams'),
+  meta: (exam: string) => request<Meta>('GET', `/api/exams/${encodeURIComponent(exam)}/meta`),
+  stats: (exam: string) => request<Stats>('GET', `/api/exams/${encodeURIComponent(exam)}/stats`),
   adminOverview: () => request<AdminOverview>('GET', '/api/admin/overview'),
   adminNewRecovery: (id: number) =>
     request<{ name: string; recovery_code: string }>('POST', `/api/admin/students/${id}/recovery`),
-  adminStudent: (id: string) => request<AdminStudentDetail>('GET', `/api/admin/students/${encodeURIComponent(id)}`),
-  attempts: () => request<Attempt[]>('GET', '/api/attempts'),
+  adminStudent: (exam: string, id: string) => request<AdminStudentDetail>('GET', `/api/admin/students/${encodeURIComponent(id)}?exam=${encodeURIComponent(exam)}`),
+  attempts: (exam: string) => request<Attempt[]>('GET', `/api/exams/${encodeURIComponent(exam)}/attempts`),
   attempt: (id: string) => request<AttemptDetail>('GET', `/api/attempts/${encodeURIComponent(id)}`),
-  createAttempt: (input: CreateAttemptInput) =>
-    request<{ id: string }>('POST', '/api/attempts', input).then(
+  createAttempt: (exam: string, input: CreateAttemptInput) =>
+    request<{ id: string }>('POST', `/api/exams/${encodeURIComponent(exam)}/attempts`, input).then(
       tap(() =>
         track('test_started', {
+          exam,
           mode: input.mode,
           subject: input.subject ?? 'all',
           count: input.count,
@@ -125,6 +127,7 @@ export const api = {
     request<Attempt>('POST', `/api/attempts/${encodeURIComponent(id)}/submit`).then(
       tap((a) =>
         track('test_submitted', {
+          exam: a.exam,
           mode: a.mode,
           subject: a.subject,
           practice: a.practice,
@@ -135,6 +138,6 @@ export const api = {
         }),
       ),
     ),
-  report: (qid: string, note: string) =>
-    request<{ ok: boolean }>('POST', '/api/reports', { qid, note }).then(tap(() => track('question_reported', { qid }))),
+  report: (exam: string, qid: string, note: string) =>
+    request<{ ok: boolean }>('POST', '/api/reports', { qid, note }).then(tap(() => track('question_reported', { exam, qid }))),
 }

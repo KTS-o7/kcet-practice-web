@@ -1,32 +1,4 @@
-import type { Attempt, AttemptSubject, Mode, SubjectId } from './types'
-
-export const SUBJECTS: SubjectId[] = ['physics', 'chemistry', 'mathematics']
-
-export const subjectName: Record<AttemptSubject, string> = {
-  physics: 'Physics',
-  chemistry: 'Chemistry',
-  mathematics: 'Mathematics',
-  all: 'Full KCET',
-}
-
-export const subjectShort: Record<AttemptSubject, string> = {
-  physics: 'Phy',
-  chemistry: 'Chem',
-  mathematics: 'Maths',
-  all: 'KCET',
-}
-
-export const modeName: Record<Mode, string> = {
-  mock: 'Full mock',
-  full: 'Full KCET',
-  quick: 'Quick set',
-  chapter: 'Chapter-wise',
-  year: 'Year-wise',
-}
-
-export function isSubject(s: string | undefined): s is SubjectId {
-  return s === 'physics' || s === 'chemistry' || s === 'mathematics'
-}
+import type { Attempt } from './types'
 
 export const LETTERS = ['A', 'B', 'C', 'D'] as const
 
@@ -123,12 +95,6 @@ export function plural(n: number, one: string, many = one + 's'): string {
 /** Unfinished = not submitted and either untimed or still before the deadline. */
 export function isLive(a: Attempt, nowS = Date.now() / 1000): boolean {
   return a.submitted_at == null && (a.duration_s === 0 || a.started_at + a.duration_s > nowS)
-}
-
-export function attemptMeta(a: Attempt): string {
-  const parts: string[] = [modeName[a.mode]]
-  parts.push(a.practice ? 'Practice' : 'Exam')
-  return parts.join(' · ')
 }
 
 /** Setup URL that recreates a similar attempt. */

@@ -1,3 +1,4 @@
+import { useExam } from '../lib/exam'
 import {
   ArrowLeftIcon,
   ArrowRightIcon,
@@ -12,19 +13,19 @@ import {
 import { useMutation, useQueryClient } from '@tanstack/react-query'
 import { useMemo, useState, type ReactNode } from 'react'
 import { Link, Navigate, useNavigate, useParams, useSearchParams } from 'react-router'
-import { EmptyState, ErrorState, Segmented, Skeleton, Switch, subjectBgClass } from '../components/ui'
+import { EmptyState, ErrorState, Segmented, Skeleton, Switch } from '../components/ui'
 import { api } from '../lib/api'
-import { isSubject, minutesLabel, plural, SUBJECTS, subjectName } from '../lib/format'
+import { minutesLabel, plural } from '../lib/format'
 import { qk, useMeta } from '../lib/queries'
 import type { ChapterMeta, CreateAttemptInput, Meta, Mode, SubjectId } from '../lib/types'
 
 type SubjectMode = Exclude<Mode, 'full'>
-const COUNTS = [10, 20, 30, 45] as const
 
 export default function Setup() {
+  const exam = useExam()
   const { subject = '' } = useParams()
-  const meta = useMeta()
-  if (subject !== 'all' && !isSubject(subject)) return <Navigate to="/" replace />
+  const meta = useMeta(exam.id)
+  if (subject !== 'all' && !exam.isSection(subject)) return <Navigate to="/" replace />
   if (meta.isPending) return <SetupSkeleton />
   if (meta.error) return <ErrorState error={meta.error} onRetry={() => meta.refetch()} />
   return <SetupForm key={subject} subject={subject as SubjectId | 'all'} meta={meta.data} />
@@ -49,6 +50,14 @@ function SetupSkeleton() {
 }
 
 function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }) {
+  const exam = useExam()
+  const { paper: config, quick, labels, sectionIds } = exam
+  const names = exam.sections.map(s => s.name)
+  const chaptersLabel = labels.chapter_plural.toLowerCase()
+  const paperTime = minutesLabel(config.duration_s)
+  const pace = Math.round(config.duration_s / config.questions)
+  const quickTime = quick.seconds_per_question
+  const quickRange = quick.counts.length === 1 ? quick.counts[0] : `${quick.counts[0]}–${quick.counts.at(-1)}`
   const [params] = useSearchParams()
   const navigate = useNavigate()
   const qc = useQueryClient()
@@ -69,12 +78,12 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
   const [includeOOS, setIncludeOOS] = useState(false)
   const [count, setCount] = useState<number>(() => {
     const c = Number(params.get('count'))
-    return (COUNTS as readonly number[]).includes(c) ? c : c > 0 ? Math.min(c, 180) : 20
+    return Number.isInteger(c) && c > 0 ? Math.min(c, quick.max_count) : quick.default_count
   })
   const [picked, setPicked] = useState<Set<string>>(() => new Set((params.get('chapters') ?? '').split(',').filter(Boolean)))
   const [paper, setPaper] = useState<string>(() => params.get('paper') ?? papers[0]?.id ?? '')
 
-  const oosTotal = chapters.reduce((a, c) => a + c.out_of_syllabus, 0)
+  const oosTotal = exam.features.out_of_syllabus ? chapters.reduce((a, c) => a + c.out_of_syllabus, 0) : 0
   const avail = (c: ChapterMeta) => c.count + (includeOOS ? c.out_of_syllabus : 0)
   const subjectAvail = (sm?.count ?? 0) + (includeOOS ? oosTotal : 0)
   const chapterAvail = chapters.filter((c) => picked.has(c.id)).reduce((a, c) => a + avail(c), 0)
@@ -82,41 +91,41 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
   // Live summary of what the server will build.
   const plan = useMemo(() => {
     if (isFull) {
-      const n = SUBJECTS.reduce(
-        (a, s) => a + Math.min(60, meta.subjects.find((x) => x.id === s)?.count ?? 0),
-        0,
-      )
+      const n = meta.subjects.reduce((a, s) => {
+        const extra = includeOOS ? (s.chapters ?? []).reduce((t, c) => t + c.out_of_syllabus, 0) : 0
+        return a + Math.min(config.questions, s.count + extra)
+      }, 0)
       const timed = !practice || timedPref
-      return { n, seconds: timed ? 210 * 60 : 0, mode: 'full' as Mode }
+      return { n, seconds: timed ? sectionIds.length * config.duration_s : 0, mode: 'full' as Mode }
     }
     switch (mode) {
       case 'mock': {
-        const n = Math.min(60, subjectAvail)
-        return { n, seconds: !practice || timedPref ? 70 * 60 : 0, mode }
+        const n = Math.min(config.questions, subjectAvail)
+        return { n, seconds: !practice || timedPref ? config.duration_s : 0, mode }
       }
       case 'quick': {
         const n = Math.min(count, subjectAvail)
-        return { n, seconds: !practice || timedPref ? n * 60 : 0, mode }
+        return { n, seconds: !practice || timedPref ? n * quickTime : 0, mode }
       }
       case 'chapter': {
         const n = Math.min(count, chapterAvail)
-        return { n, seconds: timedPref ? n * 60 : 0, mode }
+        return { n, seconds: timedPref ? n * quickTime : 0, mode }
       }
       case 'year': {
         const p = papers.find((x) => x.id === paper)
         const n = p?.count ?? 0
-        return { n, seconds: !practice || timedPref ? Math.round((70 * 60 * n) / 60) : 0, mode }
+        return { n, seconds: !practice || timedPref ? Math.floor((config.duration_s * n) / config.questions) : 0, mode }
       }
     }
-  }, [isFull, mode, practice, timedPref, count, subjectAvail, chapterAvail, papers, paper, meta.subjects])
+  }, [isFull, mode, practice, timedPref, count, subjectAvail, chapterAvail, papers, paper, meta.subjects, includeOOS, config, quickTime, sectionIds.length])
 
   const timerLocked = !practice && (isFull || mode !== 'chapter') // exam papers are always timed
   const timedShown = timerLocked ? true : timedPref
 
   const create = useMutation({
-    mutationFn: (input: CreateAttemptInput) => api.createAttempt(input),
+    mutationFn: (input: CreateAttemptInput) => api.createAttempt(exam.id, input),
     onSuccess: ({ id }) => {
-      void qc.invalidateQueries({ queryKey: qk.attempts })
+      void qc.invalidateQueries({ queryKey: qk.attempts(exam.id) })
       navigate(`/test/${id}`)
     },
   })
@@ -124,7 +133,7 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
   const blocker =
     plan.n === 0
       ? mode === 'chapter' && !isFull && picked.size === 0
-        ? 'Pick at least one chapter.'
+        ? `Pick at least one ${labels.chapter.toLowerCase()}.`
         : mode === 'year' && !isFull && !paper
           ? 'Pick a paper.'
           : 'No questions match these settings yet.'
@@ -151,17 +160,17 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
     return (
       <div className="mx-auto max-w-[1040px]">
         <BackLink />
-        <h1 className="text-h1">{subjectName[subject]}</h1>
+        <h1 className="text-h1">{exam.sectionName(subject)}</h1>
         <EmptyState
           className="mt-6"
-          title={`${subjectName[subject]} questions are coming soon`}
+          title={`${exam.sectionName(subject)} questions are coming soon`}
           action={
             <Link to="/" className="btn btn-secondary">
               Back to home
             </Link>
           }
         >
-          Every question is checked against the official answer key before it shows up here. They’ll appear as soon as
+          Every question is checked against the {exam.labels.answer_key_kind} answer key before it shows up here. They’ll appear as soon as
           that’s done.
         </EmptyState>
       </div>
@@ -178,19 +187,19 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
           <h1 className="flex items-center gap-3 text-h1">
             {isFull ? (
               <span aria-hidden className="flex gap-1">
-                {SUBJECTS.map((s) => (
-                  <span key={s} className={`h-2.5 w-2.5 rounded-full ${subjectBgClass(s)}`} />
+                {exam.sectionIds.map((s) => (
+                  <span key={s} className={`h-2.5 w-2.5 rounded-full ${exam.sectionBg(s)}`} />
                 ))}
               </span>
             ) : (
-              <span aria-hidden className={`h-2.5 w-2.5 rounded-full ${subjectBgClass(subject)}`} />
+              <span aria-hidden className={`h-2.5 w-2.5 rounded-full ${exam.sectionBg(subject)}`} />
             )}
-            {isFull ? 'Full KCET' : subjectName[subject]}
+            {isFull ? exam.full_label : exam.sectionName(subject)}
           </h1>
           <p className="mt-1 text-muted">
             {isFull
-              ? 'Physics, Chemistry and Mathematics back to back — 60 questions each, 3 h 30 min.'
-              : `${plural(sm?.count ?? 0, 'question')} in the bank${pyq ? ` · ${pyq} from past KCET papers` : ''}`}
+              ? `${new Intl.ListFormat('en-GB').format(names)}${names.length > 1 ? ' back to back' : ''} — ${config.questions} questions each, ${minutesLabel(names.length * config.duration_s)}.`
+              : `${plural(sm?.count ?? 0, 'question')} in the bank${pyq ? ` · ${pyq} from past ${exam.name} papers` : ''}`}
           </p>
         </div>
       </header>
@@ -206,22 +215,22 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
                   onClick={() => setMode('mock')}
                   icon={<StackIcon size={20} />}
                   title="Full mock"
-                  desc="60 questions · 70 min"
-                  hint="Real exam pace — 70 min to answer, like the OMR window."
+                  desc={`${config.questions} questions · ${paperTime}`}
+                  hint={`Real exam pace — ${paperTime} to answer${labels.paper_note ? ', ' + labels.paper_note : ''}.`}
                 />
                 <ModeCard
                   on={mode === 'quick'}
                   onClick={() => setMode('quick')}
                   icon={<LightningIcon size={20} />}
                   title="Quick set"
-                  desc="10–45 questions · 1 min each"
+                  desc={`${quickRange} questions · ${quickTime % 60 ? quickTime + " s" : minutesLabel(quickTime)} each`}
                 />
                 <ModeCard
                   on={mode === 'chapter'}
                   onClick={() => setMode('chapter')}
                   icon={<BooksIcon size={20} />}
-                  title="Chapter-wise"
-                  desc="Choose the chapters"
+                  title={exam.modeName.chapter}
+                  desc={`Choose the ${chaptersLabel}`}
                 />
                 <ModeCard
                   on={mode === 'year'}
@@ -263,7 +272,7 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
                 label="Number of questions"
                 value={String(count)}
                 onChange={(v) => setCount(Number(v))}
-                options={COUNTS.map((c) => ({ value: String(c), label: <span className="num">{c}</span> }))}
+                options={quick.counts.map((c) => ({ value: String(c), label: <span className="num">{c}</span> }))}
               />
             </div>
           )}
@@ -286,19 +295,23 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
                     : 'No countdown — you’ll see elapsed time instead.'
               }
             />
-            <div className="h-px bg-line" />
-            <Switch
-              checked={includeOOS}
-              onChange={setIncludeOOS}
-              disabled={isFull ? false : oosTotal === 0}
-              label="Include out-of-syllabus"
-              description={
-                !isFull && oosTotal === 0
-                  ? 'Nothing in the bank is out of syllabus.'
-                  : 'Questions from topics dropped from the current KCET syllabus.' +
-                    (!isFull && oosTotal ? ` Adds up to ${oosTotal}.` : '')
-              }
-            />
+            {exam.features.out_of_syllabus && (
+              <>
+                <div className="h-px bg-line" />
+                <Switch
+                  checked={includeOOS}
+                  onChange={setIncludeOOS}
+                  disabled={isFull ? false : oosTotal === 0}
+                  label="Include out-of-syllabus"
+                  description={
+                    !isFull && oosTotal === 0
+                      ? 'Nothing in the bank is out of syllabus.'
+                      : `Questions from topics dropped from the current ${exam.name} syllabus.` +
+                        (!isFull && oosTotal ? ` Adds up to ${oosTotal}.` : '')
+                  }
+                />
+              </>
+            )}
           </div>
         </div>
 
@@ -307,8 +320,8 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
             <InfoPanel
               title="How the paper is built"
               lines={[
-                'Three 60-question papers, Physics then Chemistry then Mathematics, in one sitting.',
-                'Each paper is spread across chapters the way past KCET papers are.',
+                `${exam.paperCount[0].toUpperCase() + exam.paperCount.slice(1)} ${config.questions}-question ${names.length > 1 ? 'papers' : 'paper'}, ${names.join(' then ')}, in one sitting.`,
+                `Each paper is spread across ${chaptersLabel} the way past ${exam.name} papers are.`,
                 'Questions you haven’t seen come first, then ones you got wrong before.',
               ]}
             />
@@ -320,7 +333,7 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
             <InfoPanel
               title="How the mock is built"
               lines={[
-                '60 questions spread across chapters in the same proportion as past KCET papers.',
+                `${config.questions} questions spread across ${chaptersLabel} in the same proportion as past ${exam.name} papers.`,
                 'Questions you haven’t seen come first, then ones you got wrong before.',
                 'One mark each, no negative marking — just like the real exam.',
               ]}
@@ -329,8 +342,8 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
             <InfoPanel
               title="How the set is picked"
               lines={[
-                'Drawn from the whole subject, unseen questions first.',
-                'A minute per question when timed — a touch faster than the KCET pace of 70 seconds.',
+                `Drawn from the whole ${labels.section.toLowerCase()}, unseen questions first.`,
+                `${quickTime === 60 ? 'A minute' : plural(quickTime, 'second')} per question when timed — ${quickTime < pace ? 'a touch faster than' : quickTime > pace ? 'slower than' : 'matching'} the ${exam.name} pace of ${plural(pace, 'second')}.`,
                 'Good for a short daily session or a warm-up before a mock.',
               ]}
             />
@@ -344,7 +357,7 @@ function SetupForm({ subject, meta }: { subject: SubjectId | 'all'; meta: Meta }
           <p className="min-w-0 flex-1 font-semibold num" aria-live="polite">
             {plan.n} Q · {minutesLabel(plan.seconds)} · {practice ? 'Practice' : 'Exam'}
             {mode === 'chapter' && !isFull && picked.size > 0 && (
-              <span className="font-normal text-muted"> · {plural(picked.size, 'chapter')}</span>
+              <span className="font-normal text-muted"> · {plural(picked.size, labels.chapter.toLowerCase(), chaptersLabel)}</span>
             )}
             {create.error ? (
               <span role="alert" className="mt-0.5 block text-label font-medium text-wrong">
@@ -457,9 +470,13 @@ function ChapterPicker({
   setPicked: (s: Set<string>) => void
   includeOOS: boolean
 }) {
-  const groups = [11, 12].map((cls) => ({ cls, list: chapters.filter((c) => c.class === cls) })).filter((g) => g.list.length)
-  const other = chapters.filter((c) => c.class !== 11 && c.class !== 12)
-  if (other.length) groups.push({ cls: 0, list: other })
+  const { chapter_groups, labels } = useExam()
+  const configured = chapter_groups ?? []
+  const groups = configured.map(({ key, label }) => ({
+    key, label, list: chapters.filter(c => String(c.class) === key),
+  })).filter(g => g.list.length)
+  const other = chapters.filter(c => !configured.some(g => String(c.class) === g.key))
+  if (other.length) groups.push({ key: '', label: configured.length ? 'Other' : '', list: other })
   const usable = (c: ChapterMeta) => c.count + (includeOOS ? c.out_of_syllabus : 0) > 0
 
   const toggle = (id: string) => {
@@ -473,7 +490,7 @@ function ChapterPicker({
     <div className="card flex max-h-[min(460px,calc(100dvh-220px))] min-h-[280px] flex-col overflow-hidden">
       <div className="flex items-center justify-between gap-3 border-b border-line px-4 py-3">
         <h2 className="label">
-          Chapters <span className="font-normal text-muted num">· {picked.size} picked</span>
+          {labels.chapter_plural} <span className="font-normal text-muted num">· {picked.size} picked</span>
         </h2>
         {picked.size > 0 && (
           <button type="button" className="link text-label" onClick={() => setPicked(new Set())}>
@@ -487,22 +504,24 @@ function ChapterPicker({
           const n = ids.filter((id) => picked.has(id)).length
           const state = n === 0 ? 'off' : n === ids.length ? 'on' : 'some'
           return (
-            <div key={g.cls} role="group" aria-label={g.cls ? `Class ${g.cls}` : 'Other'}>
-              <button
-                type="button"
-                className="sticky top-0 z-[1] flex w-full items-center gap-3 bg-surface px-2 pt-3 pb-2 text-left"
-                onClick={() => {
-                  const s = new Set(picked)
-                  if (state === 'on') ids.forEach((id) => s.delete(id))
-                  else ids.forEach((id) => s.add(id))
-                  setPicked(s)
-                }}
-                aria-pressed={state === 'on'}
-                aria-label={`Select all class ${g.cls} chapters`}
-              >
-                <Checkbox state={state} />
-                <span className="label text-muted">{g.cls ? `Class ${g.cls}` : 'Other'}</span>
-              </button>
+            <div key={g.key} role="group" aria-label={g.label}>
+              {g.label && (
+                <button
+                  type="button"
+                  className="sticky top-0 z-[1] flex w-full items-center gap-3 bg-surface px-2 pt-3 pb-2 text-left"
+                  onClick={() => {
+                    const s = new Set(picked)
+                    if (state === 'on') ids.forEach((id) => s.delete(id))
+                    else ids.forEach((id) => s.add(id))
+                    setPicked(s)
+                  }}
+                  aria-pressed={state === 'on'}
+                  aria-label={`Select all ${g.label.toLowerCase()} ${labels.chapter_plural.toLowerCase()}`}
+                >
+                  <Checkbox state={state} />
+                  <span className="label text-muted">{g.label}</span>
+                </button>
+              )}
               <ul>
                 {g.list.map((c) => {
                   const ok = usable(c)
@@ -538,8 +557,9 @@ function ChapterPicker({
 }
 
 function PaperList({ papers, value, onChange }: { papers: Meta['papers']; value: string; onChange: (v: string) => void }) {
+  const exam = useExam()
   if (!papers.length)
-    return <EmptyState title="No past papers yet">Past KCET papers appear here once they’re checked.</EmptyState>
+    return <EmptyState title="No past papers yet">Past {exam.name} papers appear here once they’re checked.</EmptyState>
   return (
     <div className="card flex max-h-[min(460px,calc(100dvh-220px))] flex-col overflow-hidden">
       <div className="border-b border-line px-4 py-3">
