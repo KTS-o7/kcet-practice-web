@@ -75,12 +75,15 @@ type adminCohort struct {
 }
 
 type adminCount struct {
-	Key      string `json:"key"`
+	Key      string `json:"key,omitempty"`
+	Exam     string `json:"exam,omitempty"`
+	Subject  string `json:"subject,omitempty"`
 	Started  int    `json:"started"`
 	Finished int    `json:"finished"`
 }
 
 type adminChapter struct {
+	Exam     string `json:"exam"`
 	Subject  string `json:"subject"`
 	Chapter  string `json:"chapter"`
 	Name     string `json:"name"`
@@ -89,6 +92,7 @@ type adminChapter struct {
 }
 
 type adminSuspect struct {
+	Exam     string   `json:"exam"`
 	ID       string   `json:"id"`
 	Subject  string   `json:"subject"`
 	Chapter  string   `json:"chapter_name"`
@@ -103,6 +107,7 @@ type adminSuspect struct {
 }
 
 type adminReport struct {
+	Exam      string `json:"exam"`
 	ID        int64  `json:"id"`
 	User      string `json:"user"`
 	QID       string `json:"qid"`
@@ -182,6 +187,7 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 		signupsByDay[dayOf(s.Joined)]++
 	}
 	modes := map[string]*adminCount{}
+	exams := map[string]*adminCount{}
 	subjectsMix := map[string]*adminCount{}
 	kinds := map[string]*adminCount{}
 	bump := func(m map[string]*adminCount, k string, finished bool) {
@@ -196,25 +202,29 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 		}
 	}
 
-	rows, err = db.Query(`SELECT user_id, mode, subject, practice, started_at, submitted_at, score, total FROM attempts`)
+	rows, err = db.Query(`SELECT user_id, exam, mode, subject, practice, started_at, submitted_at, score, total FROM attempts`)
 	if err != nil {
 		return nil, err
 	}
 	for rows.Next() {
 		var uid, started int64
-		var mode, subject string
+		var exam, mode, subject string
 		var practice bool
 		var submitted *int64
 		var score *int
 		var total int
-		if err := rows.Scan(&uid, &mode, &subject, &practice, &started, &submitted, &score, &total); err != nil {
+		if err := rows.Scan(&uid, &exam, &mode, &subject, &practice, &started, &submitted, &score, &total); err != nil {
 			rows.Close()
 			return nil, err
 		}
 		touch(uid, started)
 		done := submitted != nil
 		bump(modes, mode, done)
-		bump(subjectsMix, subject, done)
+		bump(exams, exam, done)
+		key := exam + "/" + subject
+		bump(subjectsMix, key, done)
+		subjectsMix[key].Key = ""
+		subjectsMix[key].Exam, subjectsMix[key].Subject = exam, subject
 		kind := "timed"
 		if practice {
 			kind = "practice"
@@ -337,20 +347,24 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 	type qstat struct{ picks [4]int }
 	qs := map[string]*qstat{}
 	chapters := map[string]*adminChapter{}
-	rows, err = db.Query(`SELECT r.qid, r.choice, COUNT(DISTINCT a.user_id), COUNT(*) FROM responses r
+	rows, err = db.Query(`SELECT a.exam, r.qid, r.choice, COUNT(DISTINCT a.user_id), COUNT(*) FROM responses r
 		JOIN attempts a ON a.id = r.attempt_id
-		WHERE a.submitted_at IS NOT NULL AND r.choice IS NOT NULL GROUP BY r.qid, r.choice`)
+		WHERE a.submitted_at IS NOT NULL AND r.choice IS NOT NULL GROUP BY a.exam, r.qid, r.choice`)
 	if err != nil {
 		return nil, err
 	}
 	for rows.Next() {
-		var qid string
+		var examID, qid string
 		var choice, users, n int
-		if err := rows.Scan(&qid, &choice, &users, &n); err != nil {
+		if err := rows.Scan(&examID, &qid, &choice, &users, &n); err != nil {
 			rows.Close()
 			return nil, err
 		}
-		q := app.corpus.Questions[qid]
+		exam := app.exams.ByID[examID]
+		if exam == nil {
+			continue
+		}
+		q := exam.Questions[qid]
 		if q == nil || choice < 0 || choice > 3 {
 			continue
 		}
@@ -360,10 +374,10 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 			qs[qid] = st
 		}
 		st.picks[choice] += users
-		k := q.Subject + "/" + q.Chapter
+		k := examID + "/" + q.Subject + "/" + q.Chapter
 		c := chapters[k]
 		if c == nil {
-			c = &adminChapter{Subject: q.Subject, Chapter: q.Chapter, Name: app.corpus.chapterLabel(q.Chapter)}
+			c = &adminChapter{Exam: examID, Subject: q.Subject, Chapter: q.Chapter, Name: exam.ChapterLabel(q.Subject, q.Chapter)}
 			chapters[k] = c
 		}
 		c.Answered += n
@@ -387,7 +401,7 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 
 	suspects := []adminSuspect{}
 	for qid, st := range qs {
-		q := app.corpus.Questions[qid]
+		q := app.exams.Questions[qid]
 		total, correct, top := 0, 0, -1
 		for c, n := range st.picks {
 			total += n
@@ -408,7 +422,7 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 			label += " · Q" + strconv.Itoa(q.Source.Number)
 		}
 		suspects = append(suspects, adminSuspect{
-			ID: q.ID, Subject: q.Subject, Chapter: app.corpus.chapterLabel(q.Chapter), Source: label,
+			Exam: app.exams.ExamOf(qid).Profile.ID, ID: q.ID, Subject: q.Subject, Chapter: app.exams.ExamOf(qid).ChapterLabel(q.Subject, q.Chapter), Source: label,
 			Stem: q.Stem, Options: q.Options, Accepted: q.Accepted, Picks: st.picks[:], Students: total, Top: top,
 			Live: q.Status == "verified",
 		})
@@ -427,8 +441,9 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 			rows.Close()
 			return nil, err
 		}
-		if q := app.corpus.Questions[rp.QID]; q != nil {
-			rp.Subject, rp.Chapter = q.Subject, app.corpus.chapterLabel(q.Chapter)
+		if q := app.exams.Questions[rp.QID]; q != nil {
+			exam := app.exams.ExamOf(rp.QID)
+			rp.Exam, rp.Subject, rp.Chapter = exam.Profile.ID, q.Subject, exam.ChapterLabel(q.Subject, q.Chapter)
 		}
 		reports = append(reports, rp)
 	}
@@ -452,6 +467,7 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 		"days":           days,
 		"retention":      retention,
 		"modes":          list(modes),
+		"exams":          list(exams),
 		"subjects":       list(subjectsMix),
 		"kinds":          list(kinds),
 		"hardest":        hardest,
@@ -473,6 +489,11 @@ func (app *App) adminStudent(w http.ResponseWriter, r *http.Request, _ User) {
 		http.NotFound(w, r)
 		return
 	}
+	exam := app.exams.ByID[r.URL.Query().Get("exam")]
+	if exam == nil {
+		fail(w, 400, "unknown exam")
+		return
+	}
 	info, err := app.store.UserInfoByID(id)
 	if errors.Is(err, errNotFound) {
 		fail(w, 404, "No such student.")
@@ -483,13 +504,13 @@ func (app *App) adminStudent(w http.ResponseWriter, r *http.Request, _ User) {
 		fail(w, 500, "server error")
 		return
 	}
-	stats, err := app.statsFor(id)
+	stats, err := app.statsFor(id, exam)
 	if err != nil {
 		log.Printf("admin student stats: %v", err)
 		fail(w, 500, "server error")
 		return
 	}
-	tests, err := app.store.ListAttempts(id, 500)
+	tests, err := app.store.ListAttempts(id, 500, exam.Profile.ID)
 	if err != nil {
 		fail(w, 500, "server error")
 		return

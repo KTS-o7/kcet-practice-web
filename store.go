@@ -80,6 +80,10 @@ func OpenStore(path string) (*Store, error) {
 	if err := addColumn(db, "users", "analytics_consent", "INTEGER"); err != nil {
 		return nil, err
 	}
+	// v7: all attempts made before multi-exam support belong to the original exam.
+	if err := addColumn(db, "attempts", "exam", "TEXT NOT NULL DEFAULT 'kcet'"); err != nil {
+		return nil, err
+	}
 	return &Store{db}, nil
 }
 
@@ -210,6 +214,7 @@ func (s *Store) UserInfoByID(id int64) (*UserInfo, error) {
 }
 
 type Attempt struct {
+	Exam        string   `json:"exam"`
 	ID          string   `json:"id"`
 	UserID      int64    `json:"-"`
 	Subject     string   `json:"subject"`
@@ -238,18 +243,18 @@ func (a *Attempt) Expired(now int64) bool {
 
 func (s *Store) CreateAttempt(a *Attempt) error {
 	ids, _ := json.Marshal(a.QuestionIDs)
-	_, err := s.db.Exec(`INSERT INTO attempts(id,user_id,subject,mode,practice,title,question_ids,duration_s,started_at,total)
-		VALUES(?,?,?,?,?,?,?,?,?,?)`, a.ID, a.UserID, a.Subject, a.Mode, a.Practice, a.Title, string(ids), a.DurationS, a.StartedAt, a.Total)
+	_, err := s.db.Exec(`INSERT INTO attempts(id,user_id,exam,subject,mode,practice,title,question_ids,duration_s,started_at,total)
+		VALUES(?,?,?,?,?,?,?,?,?,?,?)`, a.ID, a.UserID, a.Exam, a.Subject, a.Mode, a.Practice, a.Title, string(ids), a.DurationS, a.StartedAt, a.Total)
 	return err
 }
 
-const attemptCols = `id,user_id,subject,mode,practice,title,question_ids,duration_s,started_at,submitted_at,score,total,
+const attemptCols = `id,user_id,exam,subject,mode,practice,title,question_ids,duration_s,started_at,submitted_at,score,total,
   (SELECT COUNT(*) FROM responses r WHERE r.attempt_id = attempts.id AND r.choice IS NOT NULL)`
 
 func scanAttempt(row interface{ Scan(...any) error }) (*Attempt, error) {
 	var a Attempt
 	var ids string
-	if err := row.Scan(&a.ID, &a.UserID, &a.Subject, &a.Mode, &a.Practice, &a.Title, &ids, &a.DurationS, &a.StartedAt, &a.SubmittedAt, &a.Score, &a.Total, &a.Answered); err != nil {
+	if err := row.Scan(&a.ID, &a.UserID, &a.Exam, &a.Subject, &a.Mode, &a.Practice, &a.Title, &ids, &a.DurationS, &a.StartedAt, &a.SubmittedAt, &a.Score, &a.Total, &a.Answered); err != nil {
 		return nil, err
 	}
 	if err := json.Unmarshal([]byte(ids), &a.QuestionIDs); err != nil {
@@ -268,8 +273,8 @@ func (s *Store) GetAttempt(id string, userID int64) (*Attempt, error) {
 	return a, err
 }
 
-func (s *Store) ListAttempts(userID int64, limit int) ([]*Attempt, error) {
-	rows, err := s.db.Query(`SELECT `+attemptCols+` FROM attempts WHERE user_id = ? ORDER BY started_at DESC LIMIT ?`, userID, limit)
+func (s *Store) ListAttempts(userID int64, limit int, exam string) ([]*Attempt, error) {
+	rows, err := s.db.Query(`SELECT `+attemptCols+` FROM attempts WHERE user_id = ? AND (? = '' OR exam = ?) ORDER BY started_at DESC LIMIT ?`, userID, exam, exam, limit)
 	if err != nil {
 		return nil, err
 	}
@@ -343,9 +348,9 @@ type HistRow struct {
 	Submitted int64
 }
 
-func (s *Store) History(userID int64) ([]HistRow, error) {
+func (s *Store) History(userID int64, exam string) ([]HistRow, error) {
 	rows, err := s.db.Query(`SELECT r.qid, r.choice, r.time_ms, a.submitted_at FROM responses r
-		JOIN attempts a ON a.id = r.attempt_id WHERE a.user_id = ? AND a.submitted_at IS NOT NULL ORDER BY a.submitted_at`, userID)
+		JOIN attempts a ON a.id = r.attempt_id WHERE a.user_id = ? AND (? = '' OR a.exam = ?) AND a.submitted_at IS NOT NULL ORDER BY a.submitted_at`, userID, exam, exam)
 	if err != nil {
 		return nil, err
 	}
@@ -361,8 +366,8 @@ func (s *Store) History(userID int64) ([]HistRow, error) {
 	return out, rows.Err()
 }
 
-func (s *Store) SeenInAttempts(userID int64) (map[string]bool, error) {
-	rows, err := s.db.Query(`SELECT question_ids FROM attempts WHERE user_id = ?`, userID)
+func (s *Store) SeenInAttempts(userID int64, exam string) (map[string]bool, error) {
+	rows, err := s.db.Query(`SELECT question_ids FROM attempts WHERE user_id = ? AND (? = '' OR exam = ?)`, userID, exam, exam)
 	if err != nil {
 		return nil, err
 	}
