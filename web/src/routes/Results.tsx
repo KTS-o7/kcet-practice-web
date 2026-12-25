@@ -1,4 +1,5 @@
-import { ExamProvider, useExam } from '../lib/exam'
+import { ExamProvider } from '../lib/ExamProvider'
+import { useExam } from '../lib/exam'
 import {
   ArrowClockwiseIcon,
   ArrowLeftIcon,

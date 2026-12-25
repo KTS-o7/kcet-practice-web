@@ -183,7 +183,13 @@ export interface AdminCount {
   finished: number
 }
 
+export interface AdminSubjectCount extends Omit<AdminCount, 'key'> {
+  exam: string
+  subject: AttemptSubject
+}
+
 export interface AdminChapter {
+  exam: string
   subject: SubjectId
   chapter: string
   name: string
@@ -192,6 +198,7 @@ export interface AdminChapter {
 }
 
 export interface AdminSuspect {
+  exam: string
   id: string
   subject: SubjectId
   chapter_name: string
@@ -206,6 +213,7 @@ export interface AdminSuspect {
 }
 
 export interface AdminReport {
+  exam: string
   id: number
   user: string
   qid: string
@@ -234,7 +242,8 @@ export interface AdminOverview {
   days: AdminDay[]
   retention: AdminCohort[]
   modes: AdminCount[]
-  subjects: AdminCount[]
+  exams: AdminCount[]
+  subjects: AdminSubjectCount[]
   kinds: AdminCount[]
   hardest: AdminChapter[]
   suspects: AdminSuspect[]

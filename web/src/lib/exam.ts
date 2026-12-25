@@ -1,6 +1,5 @@
-import { createContext, useContext, useEffect, useMemo, type ReactNode } from 'react'
-import { ErrorState, Skeleton } from '../components/ui'
-import { useExams, useMeta } from './queries'
+import { createContext, useContext, useEffect } from 'react'
+import { useExams } from './queries'
 import type { Attempt, ExamProfile, Mode, SectionColor } from './types'
 
 const colors: Record<SectionColor, [string, string]> = {
@@ -12,7 +11,7 @@ const colors: Record<SectionColor, [string, string]> = {
   green: ['bg-green', 'text-green'],
 }
 
-function examView(profile: ExamProfile) {
+export function examView(profile: ExamProfile) {
   const sections = new Map(profile.sections.map(s => [s.id, s]))
   const sectionIds = Array.from(sections.keys())
   const color = (id: string) => sections.get(id)?.color
@@ -44,7 +43,7 @@ function examView(profile: ExamProfile) {
   }
 }
 
-const ExamContext = createContext<ReturnType<typeof examView> | null>(null)
+export const ExamContext = createContext<ReturnType<typeof examView> | null>(null)
 
 export function useExam() {
   const exam = useContext(ExamContext)
@@ -59,16 +58,4 @@ export function useFirstExam() {
     if (first) document.title = `Kaagada · ${first.name} practice`
   }, [first])
   return { exams, first }
-}
-
-export function ExamProvider({ children, id }: { children: ReactNode; id?: string }) {
-  const { exams, first } = useFirstExam()
-  const meta = useMeta(id ?? first?.id ?? '')
-  const profile = meta.data?.exam
-  const value = useMemo(() => profile && examView(profile), [profile])
-  if (exams.error) return <ErrorState error={exams.error} onRetry={() => exams.refetch()} />
-  if (meta.error) return <ErrorState error={meta.error} onRetry={() => meta.refetch()} />
-  if (!exams.isPending && !first) return <p>No exams available.</p>
-  if (!value) return <Skeleton className="h-12 w-full" />
-  return <ExamContext.Provider value={value}>{children}</ExamContext.Provider>
 }

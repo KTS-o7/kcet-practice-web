@@ -1,4 +1,4 @@
-import { ExamProvider } from '../lib/exam'
+import { ExamProvider } from '../lib/ExamProvider'
 import { CaretDownIcon, ChartBarIcon, DesktopIcon, KeyIcon, MoonIcon, SignOutIcon, SunIcon } from '@phosphor-icons/react'
 import { useQueryClient } from '@tanstack/react-query'
 import { Suspense, useEffect, useRef, useState } from 'react'
