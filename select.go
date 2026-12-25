@@ -41,10 +41,30 @@ func eligible(e *Exam, section string, chapters map[string]bool, includeOOS bool
 	return out
 }
 
-// pickMock draws n questions spread over chapters in proportion to how often
-// each chapter appears in past papers.
-func pickMock(e *Exam, section string, n int, includeOOS bool, h pickHistory) []*Question {
-	pool := eligible(e, section, nil, includeOOS)
+// Each subsection has its own quota. Sparse subsections don't borrow questions
+// from the next one, and the profile determines their order in a mock.
+func pickMock(e *Exam, sec Section, includeOOS bool, h pickHistory) []*Question {
+	pool := eligible(e, sec.ID, nil, includeOOS)
+	if len(sec.Subsections) == 0 {
+		return pickWeighted(e, sec.ID, pool, sec.paper(e.Profile.Paper).Questions, h)
+	}
+	groups := map[string][]*Question{}
+	for _, q := range pool {
+		groups[q.Subsection] = append(groups[q.Subsection], q)
+	}
+	var out []*Question
+	for _, sub := range sec.Subsections {
+		out = append(out, pickWeighted(e, sec.ID, groups[sub.ID], sub.Questions, h)...)
+	}
+	return out
+}
+
+// Spread questions over chapters in proportion to their past-paper occurrence.
+func pickWeighted(e *Exam, section string, pool []*Question, n int, h pickHistory) []*Question {
+	n = min(n, len(pool))
+	if n == 0 {
+		return nil
+	}
 	byCh := map[string][]*Question{}
 	weight := map[string]float64{}
 	var totalW float64
@@ -94,14 +114,13 @@ func pickMock(e *Exam, section string, n int, includeOOS bool, h pickHistory) []
 		}
 	}
 	if len(out) < n { // top up from anything left
-		for _, q := range rank(pool, h) {
-			if len(out) >= n {
-				break
-			}
+		var left []*Question
+		for _, q := range pool {
 			if !picked[q.ID] {
-				out = append(out, q)
+				left = append(left, q)
 			}
 		}
+		out = append(out, rank(left, h)[:n-len(out)]...)
 	}
 	// Group by chapter order in the syllabus, like a real paper roughly does.
 	order := map[string]int{}

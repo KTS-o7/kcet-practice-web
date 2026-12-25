@@ -37,7 +37,8 @@ questions stay behind a session.
 {
   exam: Profile,
   subjects: { id: string /*section id*/, count: number /*in-syllabus verified*/, pyq: number,
-              chapters: { id, name, class: 11|12, in_syllabus: boolean, count, pyq, out_of_syllabus }[] }[],
+              chapters: { id, name, class: 11|12, in_syllabus: boolean, count, pyq, out_of_syllabus }[],
+              subsections?: { id, count, out_of_syllabus }[], mixed_scoring?: boolean }[],
   papers: { id: string /*"kcet-2024-physics"*/, subject, year, name /*"KCET 2024"*/, count }[],  // newest first
   flagged: number
 }
@@ -46,15 +47,28 @@ questions stay behind a session.
 ```ts
 Profile = {
   id: string /*folder name, e.g. "kcet"*/, name /*"KCET"*/, full_label /*"Full KCET"*/,
-  sections: { id, name, short_name, color: "amber"|"teal"|"purple"|"blue"|"rose"|"green" }[] /*paper order*/,
+  sections: { id, name, short_name, color: "amber"|"teal"|"purple"|"blue"|"rose"|"green",
+              selection?: "single"|"multiple" /*absent = the exam's*/,
+              scoring?: { correct: number, wrong: number, partial?: number } /*absent = the exam's*/,
+              paper?: { questions: number, duration_s: number } /*absent = the exam's paper*/,
+              subsections?: { id, name, questions: number, answer_limit?: number /*answer any K of them*/,
+                              selection?: "single"|"multiple",
+                              scoring?: { correct: number, wrong: number, partial?: number } }[] /*in paper order*/ }[] /*paper order*/,
   paper: { questions: number /*60*/, duration_s: number /*4200 = 70 min*/ },
   quick: { seconds_per_question: number /*60*/, counts: number[] /*[10,20,30,45]*/, default_count: number /*20*/, max_count: number /*180*/ },
   past_paper_source_type: string /*"pyq": which questions build year papers*/,
   chapter_groups: { key: string /*compared with String(chapter.class)*/, label: string }[] /*absent = flat list*/,
   features: { out_of_syllabus: boolean },
-  labels: { section, section_plural, chapter, chapter_plural, answer_key_kind, paper_note: string }
+  labels: { section, section_plural, chapter, chapter_plural, answer_key_kind, paper_note: string },
+  scoring: { correct: number /*1*/, wrong: number /*0*/, partial?: number /*0*/ } /*marks*/,
+  selection: "single"|"multiple" /*the exam's default*/,
+  timing: "shared"|"section" /*one clock for the test, or one clock per section*/
 }
 ```
+Marks are numbers with at most two decimals. A rule is resolved exam → section → subsection →
+question, each step overriding the one before; `answer_limit` comes from the subsection only.
+`timing: "section"` gives a full attempt one `section_windows` entry per section. The full data
+contract is in [adding-an-exam.md](adding-an-exam.md).
 
 ## Attempts
 - `POST /api/exams/{exam}/attempts` →
@@ -66,25 +80,37 @@ Profile = {
     `chapters`; timed only if `timed`.
   - year: `paper` id; the real paper in original order; `paper.duration_s × N ÷ paper.questions` (KCET: 70 min) unless
     practice && !timed.
+  - `?detail=1` → 201 with the whole attempt detail (the same body as `GET /api/attempts/{id}`), so the runner needs
+    no second request. Without it → 201 `{id}`.
 - `GET /api/exams/{exam}/attempts` → `Attempt[]` (incl. `answered` count) newest first (expired ones are auto-submitted).
 - `GET /api/attempts/{id}` →
 ```ts
 {
   attempt: Attempt,
-  questions: { id, subject, chapter, chapter_name, stem /*markdown + $latex$ / $$latex$$*/, options: string[4] /*same format*/,
-               images: string[] /*served at /img/<exam>/<name>*/, source_label /*"KCET 2024 · Q17"*/ }[],
-  responses: { qid, choice: 0|1|2|3|null, marked: boolean, time_ms: number, revealed: boolean }[],
-  review: Record<qid, { qid, answer: number, accepted: number[], correct: boolean }>,  // all Qs once submitted; revealed Qs in practice mode
+  questions: { id, subject, chapter, chapter_name, stem /*markdown + $latex$ / $$latex$$*/, options: string[] /*2 to 26, same format*/,
+               images: string[] /*served at /img/<exam>/<name>*/, source_label /*"KCET 2024 · Q17"*/,
+               selection: "single"|"multiple", scoring: { correct, wrong, partial? },
+               subsection?: string, subsection_name?: string, answer_limit?: number }[],
+  responses: { qid, choice: 0|1|2|3|null, choices: number[] /*every option the student picked*/, marked: boolean, time_ms: number, revealed: boolean }[],
+  review: Record<qid, { qid, answer: number, accepted: number[], correct: boolean, choice: number|null, choices: number[], marks: number }>,  // all Qs once submitted; revealed Qs in practice mode
   deadline: number /*unix s, 0 = untimed*/, now: number /*server unix s, use to correct clock skew*/
 }
-Attempt = { id, exam: string /*"kcet"*/, subject: string /*section id or all*/, mode, practice, title, duration_s, started_at, submitted_at: number|null, score: number|null, total }
+Attempt = { id, exam: string /*"kcet"*/, subject: string /*section id or all*/, mode, practice, title, duration_s, started_at, submitted_at: number|null, score: number|null, max_score: number /*marks*/, total, answered,
+            scoring: { correct, wrong, partial? } /*the attempt's marks, frozen at creation*/,
+            paper?: string /*the year paper's id*/, chapters?: string[] /*the chapters picked*/, include_oos: boolean,
+            section_windows?: { subject, starts_at, ends_at }[] /*unix s; only when the exam's timing is "section"*/,
+            section_scores?: Record<section, { score, max_score, total }> /*per section marks of a submitted full test*/ }
 ```
+  `choice` is the first option the student picked and is kept for older clients; `choices` holds them all. Marks are
+  numbers with at most two decimals. A skipped question is worth zero and a wrong answer can be negative.
+  `max_score` and `section_scores` are marks, not the number of right answers.
   Attempt-by-id routes stay flat: the attempt carries its `exam` and the handler resolves questions in that exam. A
   question id that is not in it is treated as removed, exactly like a deleted question.
 - `DELETE /api/attempts/{id}` → discard an unsubmitted attempt.
-- `PUT /api/attempts/{id}/responses/{qid}` `{choice: number|null, marked: boolean, time_ms: number /*cumulative on this question*/}` → `{ok}`. 409 after submit. Revealed answers can't change.
-- `POST /api/attempts/{id}/reveal/{qid}` `{choice, time_ms}` (practice only) → `{qid, answer, accepted, correct}`; locks that answer.
+- `PUT /api/attempts/{id}/responses/{qid}` `{choices: number[], choice?: number, marked: boolean, time_ms: number /*cumulative on this question*/}` → `{ok}`. 409 after submit. Revealed answers can't change. 400 when a single-choice question gets more than one choice, 422 when the subsection's `answer_limit` is reached.
+- `POST /api/attempts/{id}/reveal/{qid}` `{choices, time_ms}` (practice only) → `{qid, answer, accepted, correct, choice, choices, marks}`; locks that answer.
 - `POST /api/attempts/{id}/submit` → `Attempt` (with score). Server auto-submits once the deadline passes (10 s grace).
+  `?detail=1` → 200 with the whole attempt detail (the same body as `GET /api/attempts/{id}`); without it → 200 `Attempt`.
 
 ## Stats
 `GET /api/exams/{exam}/stats` →

@@ -1,6 +1,7 @@
 import { useExam } from '../../lib/exam'
 import { CheckIcon, XIcon } from '@phosphor-icons/react'
 import { memo } from 'react'
+import { isAnswered } from '../../lib/choices'
 import type { Question, ResponseRow, ReviewItem, SubjectId } from '../../lib/types'
 
 export interface Section {
@@ -28,7 +29,7 @@ export function counts(questions: Question[], resp: Resp, review: Record<string,
   let wrong = 0
   for (const q of questions) {
     const r = resp[q.id]
-    if (r?.choice != null) answered++
+    if (isAnswered(r)) answered++
     if (r?.marked) marked++
     const rv = review[q.id]
     if (rv && r?.revealed) {
@@ -48,6 +49,7 @@ export const Palette = memo(function Palette({
   grouped,
   practice,
   touch = false,
+  locked,
 }: {
   questions: Question[]
   resp: Resp
@@ -57,6 +59,8 @@ export const Palette = memo(function Palette({
   grouped: boolean
   practice: boolean
   touch?: boolean
+  /** Sections whose window is not open: readable, not answerable. */
+  locked?: ReadonlySet<string>
 }) {
   const exam = useExam()
   const sections = grouped ? sectionsOf(questions) : [{ subject: questions[0]?.subject, start: 0, end: questions.length } as Section]
@@ -64,13 +68,15 @@ export const Palette = memo(function Palette({
     <nav aria-label="Question palette" className="space-y-4">
       {sections.map((s) => {
         const slice = questions.slice(s.start, s.end)
-        const done = slice.filter((q) => resp[q.id]?.choice != null).length
+        const done = slice.filter((q) => isAnswered(resp[q.id])).length
+        const shut = locked?.has(s.subject) ?? false
         return (
           <div key={s.start}>
             {grouped && (
               <h3 className="sticky top-0 z-[1] -mx-1 mb-2 flex items-center gap-2 bg-surface px-1 py-1 font-sans text-label font-semibold tracking-[0.02em]">
                 <span aria-hidden className={`h-2 w-2 rounded-full ${exam.sectionBg(s.subject)}`} />
                 {exam.sectionName(s.subject)}
+                {shut && <span className="caption font-normal text-muted">· not open</span>}
                 <span className="ml-auto font-normal text-muted num">
                   {done}/{slice.length}
                 </span>
@@ -80,7 +86,7 @@ export const Palette = memo(function Palette({
               {slice.map((q, k) => {
                 const i = s.start + k
                 const r = resp[q.id]
-                const answered = r?.choice != null
+                const answered = isAnswered(r)
                 const rv = practice && r?.revealed ? review[q.id] : undefined
                 const isCur = i === current
                 const base = rv
@@ -94,6 +100,7 @@ export const Palette = memo(function Palette({
                   `Question ${i + 1}`,
                   rv ? (rv.correct ? 'correct' : 'wrong') : answered ? 'answered' : 'not answered',
                   r?.marked ? 'marked for review' : '',
+                  shut ? 'section not open' : '',
                 ]
                   .filter(Boolean)
                   .join(', ')
@@ -106,7 +113,7 @@ export const Palette = memo(function Palette({
                     aria-current={isCur ? 'step' : undefined}
                     className={`pal-cell relative grid place-items-center overflow-hidden rounded-[8px] font-mono text-[13px] num transition-[background-color,color] duration-[120ms] ease-k hover:brightness-[0.97] ${base} ${
                       isCur ? 'shadow-[0_0_0_3px_var(--color-surface),0_0_0_5px_var(--color-ink)]' : ''
-                    }`}
+                    } ${shut ? 'opacity-55' : ''}`}
                   >
                     {i + 1}
                     {r?.marked && (

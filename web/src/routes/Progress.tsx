@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import { EmptyState, ErrorState, Meter, Segmented, Skeleton, Switch } from '../components/ui'
 import { dateKey, duration, pct, plural, relDay, shortDate } from '../lib/format'
+import { sectionTests } from '../lib/paper'
 import { useMeta, useStats } from '../lib/queries'
 import type { Attempt, Meta, Stats, SubjectId } from '../lib/types'
 
@@ -25,7 +26,7 @@ export default function Progress() {
         <Segmented
           label={exam.labels.section}
           value={subject}
-          onChange={(v) => setParams({ s: v }, { replace: true })}
+          onChange={(v) => setParams({ ...Object.fromEntries(params), s: v }, { replace: true })}
           options={exam.sectionIds.map((x) => ({ value: x, label: exam.sectionName(x) }))}
         />
       </div>
@@ -69,7 +70,7 @@ export function SubjectProgress({ subject, stats, meta, admin = false }: { subje
   const exam = useExam()
   const st = stats.subjects[subject]
   const bank = meta.subjects.find((x) => x.id === subject)
-  const tests = stats.attempts.filter((a) => a.subject === subject)
+  const tests = sectionTests(stats.attempts, subject)
   const acc = st ? pct(st.correct, st.answered) : null
 
   if ((bank?.count ?? 0) === 0 && !st?.answered) {
@@ -115,7 +116,7 @@ export function SubjectProgress({ subject, stats, meta, admin = false }: { subje
 
       {!admin && (
         <div className="flex justify-end">
-          <Link to="/history" className="link inline-flex items-center gap-1.5 text-label">
+          <Link to={exam.href('/history')} className="link inline-flex items-center gap-1.5 text-label">
             Every test you’ve taken <ArrowRightIcon size={14} aria-hidden />
           </Link>
         </div>
@@ -158,7 +159,7 @@ function TrendCard({ subject, tests, admin = false }: { subject: SubjectId; test
       tests
         .slice(0, 30)
         .reverse()
-        .map((a) => ({ a, v: a.total ? ((a.score ?? 0) / a.total) * 100 : 0 })),
+        .map((a) => ({ a, v: a.max_score ? ((a.score ?? 0) / a.max_score) * 100 : 0 })),
     [tests],
   )
   const [ref, width] = useWidth<HTMLDivElement>()
@@ -170,7 +171,7 @@ function TrendCard({ subject, tests, admin = false }: { subject: SubjectId; test
         title={pts.length ? `One test so far: ${Math.round(pts[0].v)}%` : 'No finished tests yet'}
         action={
           admin ? undefined : (
-            <Link to={`/practice/${subject}`} className="btn btn-secondary">
+            <Link to={exam.href(`/practice/${subject}`)} className="btn btn-secondary">
               Start a {exam.sectionName(subject)} test
             </Link>
           )
@@ -192,14 +193,15 @@ function TrendCard({ subject, tests, admin = false }: { subject: SubjectId; test
   const iw = W - padL - padR
   const ih = H - padT - padB
   const x = (i: number) => padL + (pts.length === 1 ? iw / 2 : (i / (pts.length - 1)) * iw)
-  const y = (v: number) => padT + ih - (v / 100) * ih
+  const floor = Math.min(0, ...pts.map(p => Math.floor(p.v / 25) * 25))
+  const y = (v: number) => padT + ((100 - v) / (100 - floor)) * ih
   const d = pts.map((p, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(p.v).toFixed(1)}`).join('')
   const last = pts[pts.length - 1]
   const h = hover != null ? pts[hover] : null
   const avg = pts.reduce((s, p) => s + p.v, 0) / pts.length
 
   return (
-    <div className="card p-4 pt-3" ref={ref}>
+    <div className="card p-4 pt-3" ref={ref} data-chart="scores">
       <div className="relative" style={{ height: H }}>
         {width > 0 && (
           <svg
@@ -217,7 +219,7 @@ function TrendCard({ subject, tests, admin = false }: { subject: SubjectId; test
               setHover(Math.max(0, Math.min(pts.length - 1, i)))
             }}
           >
-            {[25, 50, 75].map((g) => (
+            {(floor < 0 ? [floor, 0, 50] : [25, 50, 75]).map((g) => (
               <g key={g}>
                 <line x1={padL} x2={padL + iw} y1={y(g)} y2={y(g)} stroke="var(--color-line-strong)" strokeDasharray="3 4" strokeWidth={1} opacity={0.7} />
                 <text x={padL - 8} y={y(g) + 4} textAnchor="end" fontSize={11} fill="var(--color-muted)" style={{ fontVariantNumeric: 'tabular-nums' }}>
@@ -258,7 +260,7 @@ function TrendCard({ subject, tests, admin = false }: { subject: SubjectId; test
             style={{ left: `${(x(hover) / W) * 100}%` }}
           >
             <p className="text-label num">
-              {h.a.score}/{h.a.total} <span className="font-normal text-muted">· {Math.round(h.v)}%</span>
+              {h.a.score}/{h.a.max_score} <span className="font-normal text-muted">· {Math.round(h.v)}%</span>
             </p>
             <p className="caption truncate text-muted">
               {h.a.title} · {relDay(h.a.submitted_at ?? h.a.started_at)}
@@ -316,7 +318,7 @@ function ChapterSection({ subject, stats, meta, admin = false }: { subject: Subj
               <MaybeLink
                 key={c.id}
                 admin={admin}
-                to={`/practice/${subject}?mode=chapter&practice=1&chapters=${encodeURIComponent(c.id)}`}
+                to={exam.href(`/practice/${subject}?mode=chapter&practice=1&chapters=${encodeURIComponent(c.id)}`)}
                 className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 gap-y-1.5 px-4 py-3 transition-colors hover:bg-raised sm:grid-cols-[minmax(0,1fr)_200px_96px] focus-visible:outline-offset-[-2px]"
               >
                 <span className="truncate font-medium">{c.name}</span>
@@ -343,7 +345,7 @@ function ChapterSection({ subject, stats, meta, admin = false }: { subject: Subj
               <li key={c.id}>
                 <MaybeLink
                   admin={admin}
-                  to={`/practice/${subject}?mode=chapter&practice=1&chapters=${encodeURIComponent(c.id)}`}
+                  to={exam.href(`/practice/${subject}?mode=chapter&practice=1&chapters=${encodeURIComponent(c.id)}`)}
                   title={`${c.name}: ${has ? `${Math.round(t * 100)}% of ${c.answered}` : 'not practised yet'}`}
                   aria-label={`${c.name}, ${has ? `${Math.round(t * 100)} percent of ${c.answered} answered` : 'not practised yet'}${admin ? '' : `. Practise this ${exam.labels.chapter.toLowerCase()}`}`}
                   className={`flex h-16 flex-col justify-between rounded-[10px] px-2.5 py-2 transition-transform duration-150 ease-k hover:-translate-y-px ${

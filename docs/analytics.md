@@ -15,13 +15,19 @@ The project lives in PostHog's **EU cloud**. Its public project key is in `web/s
 - **Events:**
   - `signup_completed` `{analytics_consent}`
   - `logged_in`
-  - `test_started` `{exam, mode, subject, count, chapters, paper, practice, timed, include_out_of_syllabus}`
-  - `test_submitted` `{exam, mode, subject, practice, score, total, percent, minutes}`
+  - `exam_selected` `{exam}` — the student clicked an exam in the chooser.
+  - `test_started` `{exam, mode, subject, count, max_score, chapters, paper, practice, timed, include_out_of_syllabus}`
+  - `test_submitted` `{exam, mode, subject, practice, score, total, max_score, percent, minutes}`
   - `question_reported` `{qid, exam}`
   - `password_changed`
   - `password_reset_with_code`
   - `recovery_code_made`
 - **Sign-out** resets PostHog, so the next visitor on that device starts with a new anonymous ID.
+
+`exam` is the exam id (`"kcet"`). `count` is the number of questions drawn, `chapters` the number of
+chapters picked. `score`, `total` and `max_score` are the attempt's marks: `score` is what the
+student earned, `max_score` what the paper was worth, `total` the number of questions. `percent` is
+`score ÷ max_score`, so it is `null` when the attempt had no marks to divide by.
 
 ## Opting out
 

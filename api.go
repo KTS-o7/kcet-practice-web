@@ -9,6 +9,7 @@ import (
 	"log"
 	"net/http"
 	"regexp"
+	"slices"
 	"sort"
 	"strings"
 	"time"
@@ -69,13 +70,20 @@ func (app *App) session(w http.ResponseWriter, r *http.Request) (User, bool) {
 	return u, true
 }
 
-func (app *App) routes(mux *http.ServeMux) {
-	ids := []string{}
+func (app *App) examSummaries() []map[string]string {
 	summaries := []map[string]string{}
 	for _, exam := range app.exams.List {
 		p := exam.Profile
-		ids = append(ids, p.ID)
 		summaries = append(summaries, map[string]string{"id": p.ID, "name": p.Name, "full_label": p.FullLabel})
+	}
+	return summaries
+}
+
+func (app *App) routes(mux *http.ServeMux) {
+	summaries := app.examSummaries()
+	ids := make([]string, len(summaries))
+	for i, exam := range summaries {
+		ids[i] = exam["id"]
 	}
 	mux.HandleFunc("GET /api/exams", func(w http.ResponseWriter, r *http.Request) { writeJSON(w, 200, summaries) })
 	mux.HandleFunc("GET /healthz", func(w http.ResponseWriter, r *http.Request) {
@@ -264,17 +272,30 @@ func (app *App) meta(w http.ResponseWriter, r *http.Request, u User) {
 	if exam == nil {
 		return
 	}
+	w.Header().Set("Content-Type", "application/json")
+	w.Header().Set("Cache-Control", "no-store")
+	_, _ = w.Write(exam.metadata)
+}
+
+func (exam *Exam) buildMetadata() []byte {
 	type chapterMeta struct {
 		Chapter
 		Count     int `json:"count"`
 		PYQ       int `json:"pyq"`
 		OutOfSyll int `json:"out_of_syllabus"`
 	}
+	type subsectionMeta struct {
+		ID        string `json:"id"`
+		Count     int    `json:"count"`
+		OutOfSyll int    `json:"out_of_syllabus"`
+	}
 	type subjectMeta struct {
-		ID       string        `json:"id"`
-		Count    int           `json:"count"`
-		PYQ      int           `json:"pyq"`
-		Chapters []chapterMeta `json:"chapters"`
+		ID           string           `json:"id"`
+		Count        int              `json:"count"`
+		PYQ          int              `json:"pyq"`
+		Chapters     []chapterMeta    `json:"chapters"`
+		Subsections  []subsectionMeta `json:"subsections,omitempty"`
+		MixedScoring bool             `json:"mixed_scoring,omitempty"`
 	}
 
 	var out []subjectMeta
@@ -282,15 +303,35 @@ func (app *App) meta(w http.ResponseWriter, r *http.Request, u User) {
 		s := sec.ID
 		counts := map[string]*chapterMeta{}
 		sm := subjectMeta{ID: s, Chapters: []chapterMeta{}}
+		subIndex := map[string]int{}
+		for _, sub := range sec.Subsections {
+			subIndex[sub.ID] = len(sm.Subsections)
+			sm.Subsections = append(sm.Subsections, subsectionMeta{ID: sub.ID})
+		}
+		scoring := exam.Profile.Scoring
+		if sec.Scoring != nil {
+			scoring = *sec.Scoring
+		}
 		var order []string
 		for _, ch := range exam.Chapters[s] {
 			counts[ch.ID] = &chapterMeta{Chapter: ch}
 			order = append(order, ch.ID)
 		}
 		for _, q := range exam.BySection[s] {
+			if q.rule.Scoring != scoring {
+				sm.MixedScoring = true
+			}
+			if q.Subsection != "" {
+				sub := &sm.Subsections[subIndex[q.Subsection]]
+				if q.InSyllabus {
+					sub.Count++
+				} else {
+					sub.OutOfSyll++
+				}
+			}
 			cm := counts[q.Chapter]
 			if cm == nil {
-				cm = &chapterMeta{Chapter: Chapter{ID: q.Chapter, Name: exam.ChapterLabel(s, q.Chapter)}}
+				cm = &chapterMeta{Chapter: Chapter{ID: q.Chapter, Name: exam.ChapterLabel(s, q.Chapter), InSyllabus: q.InSyllabus}}
 				counts[q.Chapter] = cm
 				order = append(order, q.Chapter)
 			}
@@ -316,7 +357,8 @@ func (app *App) meta(w http.ResponseWriter, r *http.Request, u User) {
 	if papers == nil {
 		papers = []Paper{}
 	}
-	writeJSON(w, 200, map[string]any{"exam": exam.Profile, "subjects": out, "papers": papers, "flagged": exam.Flagged})
+	b, _ := json.Marshal(map[string]any{"exam": exam.Profile, "subjects": out, "papers": papers, "flagged": exam.Flagged})
+	return b
 }
 
 func newID() string {
@@ -325,20 +367,32 @@ func newID() string {
 	return hex.EncodeToString(b)
 }
 
+func (app *App) finishExpired(userID int64, examID string) error {
+	expired, err := app.store.expiredAttempts(userID, examID, time.Now().Unix())
+	if err != nil {
+		return err
+	}
+	for _, a := range expired {
+		if exam := app.exams.ByID[a.Exam]; exam != nil {
+			if err := app.store.Submit(a, exam); err != nil {
+				return err
+			}
+		}
+	}
+	return nil
+}
+
 func (app *App) history(userID int64, exam *Exam) (pickHistory, error) {
-	h := pickHistory{wrong: map[string]bool{}}
-	seen, err := app.store.SeenInAttempts(userID, exam.Profile.ID)
+	h := pickHistory{seen: map[string]bool{}, wrong: map[string]bool{}}
+	rows, err := app.store.History(userID, exam.Profile.ID, true)
 	if err != nil {
 		return h, err
 	}
-	h.seen = seen
-	rows, err := app.store.History(userID, exam.Profile.ID)
-	if err != nil {
-		return h, err
-	}
-	for _, r := range rows { // ordered by time; last answer wins
-		q := exam.Questions[r.QID]
-		h.wrong[r.QID] = q == nil || r.Choice == nil || !q.IsCorrect(*r.Choice)
+	for _, r := range rows { // ordered by time; last submitted answer wins
+		h.seen[r.QID] = true
+		if r.Submitted != 0 {
+			h.wrong[r.QID] = !r.correct(exam.Questions[r.QID])
+		}
 	}
 	return h, nil
 }
@@ -362,107 +416,140 @@ func (app *App) createAttempt(w http.ResponseWriter, r *http.Request, u User) {
 		fail(w, 400, "bad request")
 		return
 	}
-	h, err := app.history(u.ID, exam)
-	if err != nil {
-		fail(w, 500, "server error")
-		return
-	}
-
 	p := exam.Profile
 	section, validSubject := exam.Section(in.Subject)
-	if !validSubject && in.Subject != "" && !(in.Mode == "full" && in.Subject == allSections) {
-		fail(w, 400, "pick a "+strings.ToLower(p.Labels.Section))
-		return
-	}
-	if in.Count < 1 || in.Count > p.Quick.MaxCount {
-		in.Count = p.Quick.DefaultCount
-	}
-	chapters := map[string]bool{}
-	for _, c := range in.Chapters {
-		chapters[c] = true
-	}
-	var qs []*Question
-	var title string
-	duration := 0
 	switch in.Mode {
-	case "mock":
+	case "mock", "quick", "chapter":
 		if !validSubject {
 			fail(w, 400, "pick a "+strings.ToLower(p.Labels.Section))
 			return
 		}
-		qs = pickMock(exam, in.Subject, p.Paper.Questions, in.IncludeOOS, h)
-		title, duration = section.Name+" mock", p.Paper.DurationS
 	case "full":
-		in.Subject = "all"
-		for _, sec := range exam.Profile.Sections {
-			qs = append(qs, pickMock(exam, sec.ID, p.Paper.Questions, in.IncludeOOS, h)...)
-		}
-		title, duration = p.FullLabel+" mock", len(p.Sections)*p.Paper.DurationS
-	case "quick", "chapter":
-		if !validSubject {
-			fail(w, 400, "pick a "+strings.ToLower(p.Labels.Section))
+		if in.Subject != "" && in.Subject != allSections {
+			fail(w, 400, "a full test covers all sections")
 			return
 		}
-		if in.Mode == "chapter" && len(chapters) == 0 {
-			fail(w, 400, "pick at least one "+strings.ToLower(p.Labels.Chapter))
-			return
-		}
-		qs = pickRandom(exam, in.Subject, chapters, in.Count, in.IncludeOOS, h)
-		title = fmt.Sprintf("%s · %d question%s", section.Name, len(qs), map[bool]string{true: "", false: "s"}[len(qs) == 1])
-		if in.Mode == "chapter" {
-			names := []string{}
-			for _, c := range in.Chapters {
-				names = append(names, exam.ChapterLabel(in.Subject, c))
-			}
-			sort.Strings(names)
-			title = strings.Join(names, ", ")
-			if len(names) > 2 {
-				title = fmt.Sprintf("%s +%d more", names[0], len(names)-1)
-			}
-		}
-		if in.Timed || in.Mode == "quick" && !in.Practice {
-			duration = len(qs) * p.Quick.SecondsPerQuestion
-		}
+		in.Subject = allSections
 	case "year":
-		for _, p := range exam.Papers {
-			if p.ID == in.Paper {
-				in.Subject = p.Subject
-				for _, id := range p.QuestionIDs {
-					qs = append(qs, exam.Questions[id])
-				}
-				if sec, ok := exam.Section(p.Subject); ok {
-					title = fmt.Sprintf("%s %s", p.Name, sec.Name)
-				}
-			}
-		}
-		if qs == nil {
-			fail(w, 404, "paper not found")
+		if !validSubject && in.Subject != "" {
+			fail(w, 400, "unknown section")
 			return
-		}
-		if !in.Practice || in.Timed {
-			duration = p.Paper.DurationS * len(qs) / p.Paper.Questions
 		}
 	default:
 		fail(w, 400, "unknown mode")
 		return
 	}
+	if in.Mode == "chapter" && len(in.Chapters) == 0 {
+		fail(w, 400, "pick at least one "+strings.ToLower(p.Labels.Chapter))
+		return
+	}
+
+	var h pickHistory
+	if in.Mode != "year" {
+		var err error
+		h, err = app.history(u.ID, exam)
+		if err != nil {
+			fail(w, 500, "server error")
+			return
+		}
+	}
+
+	a := &Attempt{ID: newID(), Exam: p.ID, UserID: u.ID, Subject: in.Subject, Mode: in.Mode, Practice: in.Practice, StartedAt: time.Now().Unix()}
+	a.Scoring = p.Scoring
+	a.IncludeOOS = in.IncludeOOS
+	timed := in.Timed || !in.Practice && in.Mode != "chapter"
+	var qs []*Question
+	switch in.Mode {
+	case "mock":
+		qs = pickMock(exam, section, in.IncludeOOS, h)
+		a.Title = section.Name + " mock"
+		if timed {
+			a.DurationS = section.paper(p.Paper).DurationS
+		}
+	case "full":
+		for _, sec := range p.Sections {
+			draw := pickMock(exam, sec, in.IncludeOOS, h)
+			if len(draw) == 0 {
+				continue
+			}
+			qs = append(qs, draw...)
+			if timed {
+				start := a.StartedAt + int64(a.DurationS)
+				a.DurationS += sec.paper(p.Paper).DurationS
+				if p.Timing == "section" {
+					a.SectionWindows = append(a.SectionWindows, SectionWindow{Subject: sec.ID, StartsAt: start, EndsAt: a.Deadline()})
+				}
+			}
+		}
+		a.Title = p.FullLabel + " mock"
+	case "quick", "chapter":
+		if in.Count < 1 || in.Count > p.Quick.MaxCount {
+			in.Count = p.Quick.DefaultCount
+		}
+		chapters := map[string]bool{}
+		for _, c := range in.Chapters {
+			if !chapters[c] {
+				a.Chapters = append(a.Chapters, c)
+			}
+			chapters[c] = true
+		}
+		qs = pickRandom(exam, in.Subject, chapters, in.Count, in.IncludeOOS, h)
+		a.Title = fmt.Sprintf("%s · %d question%s", section.Name, len(qs), map[bool]string{true: "", false: "s"}[len(qs) == 1])
+		if in.Mode == "chapter" {
+			names := []string{}
+			for _, c := range a.Chapters {
+				names = append(names, exam.ChapterLabel(in.Subject, c))
+			}
+			sort.Strings(names)
+			a.Title = strings.Join(names, ", ")
+			if len(names) > 2 {
+				a.Title = fmt.Sprintf("%s +%d more", names[0], len(names)-1)
+			}
+		}
+		if timed {
+			a.DurationS = len(qs) * p.Quick.SecondsPerQuestion
+		}
+	case "year":
+		for _, paper := range exam.Papers {
+			if paper.ID != in.Paper {
+				continue
+			}
+			if in.Subject != "" && in.Subject != paper.Subject {
+				fail(w, 400, "paper belongs to another section")
+				return
+			}
+			a.Subject, a.Paper = paper.Subject, paper.ID
+			section, _ = exam.Section(paper.Subject)
+			a.Title = fmt.Sprintf("%s %s", paper.Name, section.Name)
+			for _, id := range paper.QuestionIDs {
+				qs = append(qs, exam.Questions[id])
+			}
+			if timed {
+				spec := section.paper(p.Paper)
+				a.DurationS = max(1, spec.DurationS*len(qs)/spec.Questions)
+			}
+			break
+		}
+		if qs == nil {
+			fail(w, 404, "paper not found")
+			return
+		}
+	}
+	if section.Scoring != nil {
+		a.Scoring = *section.Scoring
+	}
 	if len(qs) == 0 {
 		fail(w, 409, "No questions available for that yet.")
 		return
 	}
-	if in.Mode == "mock" || in.Mode == "full" {
-		if in.Practice && !in.Timed {
-			duration = 0
-		}
-	}
-	a := &Attempt{ID: newID(), Exam: p.ID, UserID: u.ID, Subject: in.Subject, Mode: in.Mode, Practice: in.Practice, Title: title,
-		DurationS: duration, StartedAt: time.Now().Unix(), Total: len(qs)}
-	for _, q := range qs {
-		a.QuestionIDs = append(a.QuestionIDs, q.ID)
-	}
+	a.snapshot(qs)
 	if err := app.store.CreateAttempt(a); err != nil {
 		log.Printf("create attempt: %v", err)
 		fail(w, 500, "server error")
+		return
+	}
+	if r.URL.Query().Get("detail") == "1" {
+		app.attemptDetail(w, 201, a)
 		return
 	}
 	writeJSON(w, 201, map[string]string{"id": a.ID})
@@ -473,6 +560,22 @@ type reviewItem struct {
 	Answer   int    `json:"answer"`
 	Accepted []int  `json:"accepted"`
 	Correct  bool   `json:"correct"`
+	Choice   *int   `json:"choice"`
+	Choices  []int  `json:"choices"`
+	Marks    Marks  `json:"marks"`
+}
+
+func review(q *Question, rule QuestionRule, r *Response) reviewItem {
+	item := reviewItem{QID: q.ID, Accepted: q.Accepted, Choices: []int{}}
+	if q.Answer != nil {
+		item.Answer = *q.Answer
+	}
+	if r != nil {
+		item.Choice = r.Choice
+		item.Choices = r.Choices
+		item.Correct, item.Marks = rule.grade(q, r.Choices)
+	}
+	return item
 }
 
 func (app *App) loadAttempt(w http.ResponseWriter, r *http.Request, u User) (*Attempt, bool) {
@@ -485,12 +588,13 @@ func (app *App) loadAttempt(w http.ResponseWriter, r *http.Request, u User) (*At
 		fail(w, 500, "server error")
 		return nil, false
 	}
-	if app.exams.ByID[a.Exam] == nil {
+	exam := app.exams.ByID[a.Exam]
+	if exam == nil {
 		fail(w, 404, "unknown exam")
 		return nil, false
 	}
 	if a.SubmittedAt == nil && a.Expired(time.Now().Unix()) {
-		if err := app.finish(a); err != nil {
+		if err := app.store.Submit(a, exam); err != nil {
 			fail(w, 500, "server error")
 			return nil, false
 		}
@@ -498,57 +602,44 @@ func (app *App) loadAttempt(w http.ResponseWriter, r *http.Request, u User) (*At
 	return a, true
 }
 
-func (app *App) finish(a *Attempt) error {
-	resp, err := app.store.Responses(a.ID)
-	if err != nil {
-		return err
-	}
-	score := 0
-	for _, id := range a.QuestionIDs {
-		if q, rr := app.exams.ByID[a.Exam].Questions[id], resp[id]; q != nil && rr != nil && rr.Choice != nil && q.IsCorrect(*rr.Choice) {
-			score++
-		}
-	}
-	at := time.Now().Unix()
-	if a.DurationS > 0 && at > a.Deadline() {
-		at = a.Deadline()
-	}
-	if err := app.store.Submit(a.ID, score, at); err != nil {
-		return err
-	}
-	a.SubmittedAt, a.Score = &at, &score
-	return nil
-}
-
 func (app *App) getAttempt(w http.ResponseWriter, r *http.Request, u User) {
 	a, ok := app.loadAttempt(w, r, u)
-	if !ok {
-		return
+	if ok {
+		app.attemptDetail(w, 200, a)
 	}
-	resp, err := app.store.Responses(a.ID)
-	if err != nil {
-		fail(w, 500, "server error")
-		return
+}
+
+func (app *App) attemptDetail(w http.ResponseWriter, status int, a *Attempt) {
+	var saved map[string]*Response
+	if status != http.StatusCreated {
+		var err error
+		saved, err = responses(app.store.db, a.ID)
+		if err != nil {
+			fail(w, 500, "server error")
+			return
+		}
 	}
-	qs := []PublicQuestion{}
-	responses := []Response{}
+	exam := app.exams.ByID[a.Exam]
+	qs := make([]PublicQuestion, 0, len(a.QuestionIDs))
+	rows := []Response{}
 	reviews := map[string]reviewItem{}
 	for _, id := range a.QuestionIDs {
-		q := app.exams.ByID[a.Exam].Questions[id]
-		if q == nil { // question removed from corpus since; skip it
+		q := exam.Questions[id]
+		if q == nil {
 			continue
-		}
-		qs = append(qs, app.exams.ByID[a.Exam].Public(q))
-		rr := resp[id]
+		} // question removed from corpus
+		rule := a.rule(q)
+		qs = append(qs, exam.Public(q, rule))
+		rr := saved[id]
 		if rr != nil {
-			responses = append(responses, *rr)
+			rows = append(rows, *rr)
 		}
 		if a.SubmittedAt != nil || (rr != nil && rr.Revealed) {
-			reviews[id] = reviewItem{id, q.Answer, q.Accepted, rr != nil && rr.Choice != nil && q.IsCorrect(*rr.Choice)}
+			reviews[id] = review(q, rule, rr)
 		}
 	}
-	writeJSON(w, 200, map[string]any{
-		"attempt": a, "questions": qs, "responses": responses, "review": reviews,
+	writeJSON(w, status, map[string]any{
+		"attempt": a, "questions": qs, "responses": rows, "review": reviews,
 		"deadline": a.Deadline(), "now": time.Now().Unix(),
 	})
 }
@@ -566,96 +657,91 @@ func (app *App) listAttempts(w http.ResponseWriter, r *http.Request, u User) {
 	if exam == nil {
 		return
 	}
+	if err := app.finishExpired(u.ID, exam.Profile.ID); err != nil {
+		fail(w, 500, "server error")
+		return
+	}
 	list, err := app.store.ListAttempts(u.ID, 200, exam.Profile.ID)
 	if err != nil {
 		fail(w, 500, "server error")
 		return
 	}
-	now := time.Now().Unix()
-	out := []*Attempt{}
-	for _, a := range list {
-		if a.SubmittedAt == nil && a.Expired(now) {
-			_ = app.finish(a)
-		}
-		out = append(out, a)
-	}
-	writeJSON(w, 200, out)
-}
-
-func inAttempt(a *Attempt, qid string) bool {
-	for _, id := range a.QuestionIDs {
-		if id == qid {
-			return true
-		}
-	}
-	return false
+	writeJSON(w, 200, list)
 }
 
 func (app *App) saveResponse(w http.ResponseWriter, r *http.Request, u User) {
+	app.save(w, r, u, false)
+}
+
+func (app *App) reveal(w http.ResponseWriter, r *http.Request, u User) {
+	app.save(w, r, u, true)
+}
+
+func (app *App) save(w http.ResponseWriter, r *http.Request, u User, reveal bool) {
 	a, ok := app.loadAttempt(w, r, u)
 	if !ok {
 		return
 	}
 	if a.SubmittedAt != nil {
-		fail(w, 409, "This test is already submitted.")
-		return
-	}
-	qid := r.PathValue("qid")
-	if !inAttempt(a, qid) || app.exams.ByID[a.Exam].Questions[qid] == nil {
-		fail(w, 404, "not in this test")
-		return
-	}
-	var in struct {
-		Choice *int  `json:"choice"`
-		Marked bool  `json:"marked"`
-		TimeMS int64 `json:"time_ms"`
-	}
-	if err := readJSON(r, &in); err != nil || (in.Choice != nil && (*in.Choice < 0 || *in.Choice > 3)) {
-		fail(w, 400, "bad request")
-		return
-	}
-	if err := app.store.SaveResponse(a.ID, &Response{QID: qid, Choice: in.Choice, Marked: in.Marked, TimeMS: in.TimeMS}); err != nil {
-		fail(w, 500, "server error")
-		return
-	}
-	writeJSON(w, 200, map[string]bool{"ok": true})
-}
-
-func (app *App) reveal(w http.ResponseWriter, r *http.Request, u User) {
-	a, ok := app.loadAttempt(w, r, u)
-	if !ok {
+		fail(w, 409, errClosed.Error())
 		return
 	}
 	qid := r.PathValue("qid")
 	q := app.exams.ByID[a.Exam].Questions[qid]
-	if q == nil {
+	if q == nil || !slices.Contains(a.QuestionIDs, qid) {
 		fail(w, 404, "not in this test")
 		return
 	}
-	if !a.Practice || a.SubmittedAt != nil || !inAttempt(a, qid) {
+	if reveal && !a.Practice {
 		fail(w, 409, "not allowed")
 		return
 	}
+	rule := a.rule(q)
 	var in struct {
-		Choice int   `json:"choice"`
-		TimeMS int64 `json:"time_ms"`
+		Choice  *int   `json:"choice"`
+		Choices []*int `json:"choices"`
+		Marked  bool   `json:"marked"`
+		TimeMS  int64  `json:"time_ms"`
 	}
-	if err := readJSON(r, &in); err != nil || in.Choice < 0 || in.Choice > 3 {
+	if err := readJSON(r, &in); err != nil || in.TimeMS < 0 {
 		fail(w, 400, "bad request")
 		return
 	}
-	resp, _ := app.store.Responses(a.ID)
-	choice := in.Choice
-	if prev := resp[qid]; prev != nil && prev.Revealed && prev.Choice != nil {
-		choice = *prev.Choice // first answer sticks
+	if in.Choices == nil && in.Choice != nil {
+		in.Choices = []*int{in.Choice}
 	}
-	marked := resp[qid] != nil && resp[qid].Marked
-	if err := app.store.SaveResponse(a.ID, &Response{QID: qid, Choice: &choice, Marked: marked, TimeMS: in.TimeMS, Revealed: true}); err != nil {
-		fail(w, 500, "server error")
+	if (reveal && len(in.Choices) == 0) || (rule.Selection == "single" && len(in.Choices) > 1) {
+		fail(w, 400, "invalid number of choices")
 		return
 	}
-
-	writeJSON(w, 200, reviewItem{qid, q.Answer, q.Accepted, q.IsCorrect(choice)})
+	row := &Response{QID: qid, Choices: []int{}, Marked: in.Marked, TimeMS: in.TimeMS, Revealed: reveal}
+	for _, c := range in.Choices {
+		if c == nil || *c < 0 || *c >= len(q.Options) || slices.Contains(row.Choices, *c) {
+			fail(w, 400, "invalid choice")
+			return
+		}
+		row.Choices = append(row.Choices, *c)
+	}
+	if len(row.Choices) > 0 {
+		row.Choice = &row.Choices[0]
+	}
+	if in.Choice != nil && (row.Choice == nil || *in.Choice != *row.Choice) {
+		fail(w, 400, "conflicting choices")
+		return
+	}
+	err := app.store.SaveResponse(a, rule, row)
+	switch {
+	case errors.Is(err, errClosed):
+		fail(w, 409, err.Error())
+	case errors.Is(err, errSectionLocked), errors.Is(err, errAnswerLimit):
+		fail(w, 422, err.Error())
+	case err != nil:
+		fail(w, 500, "server error")
+	case reveal:
+		writeJSON(w, 200, review(q, rule, row))
+	default:
+		writeJSON(w, 200, map[string]bool{"ok": true})
+	}
 }
 
 func (app *App) submit(w http.ResponseWriter, r *http.Request, u User) {
@@ -664,10 +750,14 @@ func (app *App) submit(w http.ResponseWriter, r *http.Request, u User) {
 		return
 	}
 	if a.SubmittedAt == nil {
-		if err := app.finish(a); err != nil {
+		if err := app.store.Submit(a, app.exams.ByID[a.Exam]); err != nil {
 			fail(w, 500, "server error")
 			return
 		}
+	}
+	if r.URL.Query().Get("detail") == "1" {
+		app.attemptDetail(w, 200, a)
+		return
 	}
 	writeJSON(w, 200, a)
 }
@@ -687,7 +777,10 @@ func (app *App) stats(w http.ResponseWriter, r *http.Request, u User) {
 
 // statsFor is one student's progress: per-subject and per-chapter accuracy, finished tests, daily activity.
 func (app *App) statsFor(userID int64, exam *Exam) (map[string]any, error) {
-	rows, err := app.store.History(userID, exam.Profile.ID)
+	if err := app.finishExpired(userID, exam.Profile.ID); err != nil {
+		return nil, err
+	}
+	rows, err := app.store.History(userID, exam.Profile.ID, false)
 	if err != nil {
 		return nil, err
 	}
@@ -715,6 +808,22 @@ func (app *App) statsFor(userID int64, exam *Exam) (map[string]any, error) {
 		subj[sec.ID] = &subjStat{}
 	}
 	days := map[string]int{}
+	attempts, err := app.store.ListAttempts(userID, 500, exam.Profile.ID)
+	if err != nil {
+		return nil, err
+	}
+	done := []*Attempt{}
+	legacyFull := map[string]*Attempt{}
+	for _, a := range attempts {
+		if a.SubmittedAt == nil {
+			continue
+		}
+		done = append(done, a)
+		if a.Mode == "full" && a.SectionScores == nil {
+			a.SectionScores = map[string]SectionScore{}
+			legacyFull[a.ID] = a
+		}
+	}
 	for _, h := range rows {
 		q := exam.Questions[h.QID]
 		if q == nil {
@@ -729,19 +838,31 @@ func (app *App) statsFor(userID int64, exam *Exam) (map[string]any, error) {
 		s := subj[q.Subject]
 		c.TimeMS += h.TimeMS
 		s.TimeMS += h.TimeMS
-		if !uniq[h.QID] {
-			uniq[h.QID] = true
-			s.Unique++
+		correct := h.correct(q)
+		if old := legacyFull[h.AttemptID]; old != nil {
+			part := old.SectionScores[q.Subject]
+			part.Total++
+			part.MaxScore += defaultScoring.Correct
+			if correct {
+				part.Score += defaultScoring.Correct
+			}
+			old.SectionScores[q.Subject] = part
 		}
-		if h.Choice == nil {
+		if len(h.Choices) == 0 {
 			c.Skipped++
 			s.Skipped++
 			continue
 		}
 		c.Answered++
 		s.Answered++
+		// "Questions practised" counts what the student answered, as it always has; a question
+		// they skipped is not practice.
+		if !uniq[h.QID] {
+			uniq[h.QID] = true
+			s.Unique++
+		}
 		days[time.Unix(h.Submitted, 0).Format("2006-01-02")]++
-		if q.IsCorrect(*h.Choice) {
+		if correct {
 			c.Correct++
 			s.Correct++
 		}
@@ -751,16 +872,6 @@ func (app *App) statsFor(userID int64, exam *Exam) (map[string]any, error) {
 		chList = append(chList, c)
 	}
 	sort.Slice(chList, func(i, j int) bool { return chList[i].Subject+chList[i].Name < chList[j].Subject+chList[j].Name })
-	attempts, err := app.store.ListAttempts(userID, 500, exam.Profile.ID)
-	if err != nil {
-		return nil, err
-	}
-	done := []*Attempt{}
-	for _, a := range attempts {
-		if a.SubmittedAt != nil {
-			done = append(done, a)
-		}
-	}
 	return map[string]any{"subjects": subj, "chapters": chList, "attempts": done, "days": days}, nil
 }
 

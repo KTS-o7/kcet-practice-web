@@ -1,0 +1,48 @@
+{
+  "id": "demo-exam",
+  "name": "Demo Exam",
+  "full_label": "Full Demo Exam",
+  "sections": [
+    {
+      "id": "physics",
+      "name": "Physics",
+      "short_name": "Phy",
+      "color": "blue",
+      "paper": { "questions": 4, "duration_s": 240 },
+      "subsections": [
+        { "id": "part-a", "name": "Part A", "questions": 2 },
+        {
+          "id": "part-b",
+          "name": "Part B",
+          "questions": 2,
+          "answer_limit": 1,
+          "selection": "multiple",
+          "scoring": { "correct": 4, "wrong": -1, "partial": 1 }
+        }
+      ]
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "short_name": "Chem",
+      "color": "rose",
+      "paper": { "questions": 3, "duration_s": 180 }
+    }
+  ],
+  "paper": { "questions": 7, "duration_s": 420 },
+  "quick": { "seconds_per_question": 60, "counts": [5, 10, 20], "default_count": 10, "max_count": 40 },
+  "past_paper_source_type": "pyq",
+  "scoring": { "correct": 1, "wrong": 0 },
+  "selection": "single",
+  "timing": "section",
+  "chapter_groups": [{ "key": "11", "label": "Class 11" }],
+  "features": { "out_of_syllabus": true },
+  "labels": {
+    "section": "Section",
+    "section_plural": "Sections",
+    "chapter": "Chapter",
+    "chapter_plural": "Chapters",
+    "answer_key_kind": "official",
+    "paper_note": "like the real paper"
+  }
+}

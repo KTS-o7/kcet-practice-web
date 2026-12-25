@@ -1,5 +1,5 @@
-import { createContext, useContext, useEffect } from 'react'
-import { useExams } from './queries'
+import { createContext, useContext } from 'react'
+import { scopedHref } from './catalog'
 import type { Attempt, ExamProfile, Mode, SectionColor } from './types'
 
 const colors: Record<SectionColor, [string, string]> = {
@@ -11,7 +11,7 @@ const colors: Record<SectionColor, [string, string]> = {
   green: ['bg-green', 'text-green'],
 }
 
-export function examView(profile: ExamProfile) {
+export function examView(profile: ExamProfile, multiple: boolean) {
   const sections = new Map(profile.sections.map(s => [s.id, s]))
   const sectionIds = Array.from(sections.keys())
   const color = (id: string) => sections.get(id)?.color
@@ -30,6 +30,10 @@ export function examView(profile: ExamProfile) {
   const n = sections.size
   return {
     ...profile,
+    multiple,
+    href: (path: string) => scopedHref(path, multiple ? profile.id : undefined),
+    paperFor: (id: string) => sections.get(id)?.paper ?? profile.paper,
+    scoringFor: (id: string) => sections.get(id)?.scoring ?? profile.scoring,
     sectionIds,
     paperCount: ['zero', 'one', 'two', 'three', 'four', 'five'][n] ?? String(n),
     isSection: (id?: string) => !!id && sections.has(id),
@@ -49,13 +53,4 @@ export function useExam() {
   const exam = useContext(ExamContext)
   if (!exam) throw new Error('Missing exam provider')
   return exam
-}
-
-export function useFirstExam() {
-  const exams = useExams()
-  const first = exams.data?.[0]
-  useEffect(() => {
-    if (first) document.title = `Kaagada · ${first.name} practice`
-  }, [first])
-  return { exams, first }
 }

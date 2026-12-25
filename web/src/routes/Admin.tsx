@@ -11,6 +11,7 @@ import type { AdminCount, AdminDay, AdminOverview, AdminStudent, AdminSuspect, M
 
 /** Owner dashboard. The API answers 404 for anyone not listed in KCET_ADMINS. */
 export default function Admin() {
+  const exam = useExam()
   const q = useAdminOverview()
 
   if (q.error instanceof ApiError && q.error.status === 404) {
@@ -18,7 +19,7 @@ export default function Admin() {
       <div className="mx-auto max-w-md py-20 text-center">
         <p className="font-display text-h1">Nothing on this page.</p>
         <p className="mt-2 text-muted">The link may be old.</p>
-        <Link to="/" className="btn btn-secondary mt-6">
+        <Link to={exam.href('/')} className="btn btn-secondary mt-6">
           Go home
         </Link>
       </div>
@@ -515,9 +516,10 @@ function Reports({ d }: { d: AdminOverview }) {
 /* ---------------- Students ---------------- */
 
 type SortKey = 'name' | 'joined' | 'last_active' | 'tests' | 'answered' | 'avg'
-const avgOf = (s: AdminStudent) => (s.total ? s.score / s.total : -1)
+const avgOf = (s: AdminStudent) => (s.total ? s.score / s.total : -Infinity)
 
 function Students({ students }: { students: AdminStudent[] }) {
+  const exam = useExam()
   const [sort, setSort] = useState<{ key: SortKey; desc: boolean }>({ key: 'last_active', desc: true })
   const rows = useMemo(() => {
     const val = (s: AdminStudent): number | string =>
@@ -569,7 +571,7 @@ function Students({ students }: { students: AdminStudent[] }) {
                 return (
                   <tr key={s.id} className="border-t border-line">
                     <td className="max-w-[18ch] truncate px-3 py-2.5 font-semibold">
-                      <Link to={`/admin/students/${s.id}`} className="link">
+                      <Link to={exam.href(`/admin/students/${s.id}`)} className="link">
                         {s.name}
                       </Link>
                     </td>

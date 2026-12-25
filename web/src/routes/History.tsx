@@ -8,15 +8,15 @@ import { isLive, relDay } from '../lib/format'
 import { useAttempts } from '../lib/queries'
 import type { Attempt, AttemptSubject } from '../lib/types'
 
-type F = 'any' | AttemptSubject
+type F = '__any__' | AttemptSubject
 
 export default function History() {
   const exam = useExam()
   const q = useAttempts(exam.id)
-  const [f, setF] = useState<F>('any')
+  const [f, setF] = useState<F>('__any__')
 
   const groups = useMemo(() => {
-    const list = (q.data ?? []).filter((a) => f === 'any' || a.subject === f)
+    const list = (q.data ?? []).filter((a) => f === '__any__' || a.subject === f)
     const out: { day: string; items: Attempt[] }[] = []
     for (const a of list) {
       const day = relDay(a.started_at)
@@ -40,7 +40,7 @@ export default function History() {
           value={f}
           onChange={setF}
           options={[
-            { value: 'any', label: 'All' },
+            { value: '__any__', label: 'All' },
             ...exam.sectionIds.map((s) => ({
               value: s as F,
               label: (
@@ -67,9 +67,9 @@ export default function History() {
         <ErrorState error={q.error} onRetry={() => q.refetch()} />
       ) : !groups.length ? (
         <EmptyState
-          title={f === 'any' ? 'No tests yet' : `No ${exam.sectionName(f as AttemptSubject)} tests yet`}
+          title={f === '__any__' ? 'No tests yet' : `No ${exam.sectionName(f as AttemptSubject)} tests yet`}
           action={
-            <Link to="/" className="btn btn-primary">
+            <Link to={exam.href('/')} className="btn btn-primary">
               Pick a {exam.labels.section.toLowerCase()}
             </Link>
           }

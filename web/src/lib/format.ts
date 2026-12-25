@@ -1,6 +1,6 @@
 import type { Attempt } from './types'
 
-export const LETTERS = ['A', 'B', 'C', 'D'] as const
+export const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
 
 /** mm:ss up to 99:59 (a 70-minute paper reads 69:59), h:mm:ss beyond. */
 export function clock(totalSeconds: number): string {
@@ -30,9 +30,25 @@ export function qtime(ms: number): string {
   return `${Math.floor(s / 60)} m ${String(s % 60).padStart(2, '0')} s`
 }
 
+/** Marks with an explicit sign: "+2", "−0.25", "0". */
+export function marks(n: number): string {
+  const v = Math.round(n * 100) / 100
+  if (v === 0) return '0'
+  return (v < 0 ? '−' : '+') + String(Math.abs(v))
+}
+
+const atFmt = new Intl.DateTimeFormat('en-IN', { hour: 'numeric', minute: '2-digit' })
+
+/** "10:42 am" — a moment in server time, for section windows. */
+export function timeAt(unix: number): string {
+  return atFmt.format(new Date(unix * 1000)).toLowerCase()
+}
+
 export function minutesLabel(seconds: number): string {
   if (seconds <= 0) return 'Untimed'
-  const m = Math.round(seconds / 60)
+  if (seconds < 60) return `${seconds} s`
+  if (seconds % 60) return `${minutesLabel(seconds - (seconds % 60))} ${seconds % 60} s`
+  const m = seconds / 60
   if (m < 120) return `${m} min`
   const h = Math.floor(m / 60)
   const rm = m % 60
@@ -98,10 +114,13 @@ export function isLive(a: Attempt, nowS = Date.now() / 1000): boolean {
 }
 
 /** Setup URL that recreates a similar attempt. */
-export function retakeHref(a: Attempt, chapters?: string[]): string {
+export function retakeHref(a: Attempt, chapters = a.chapters): string {
   const p = new URLSearchParams()
   p.set('mode', a.mode)
   if (a.practice) p.set('practice', '1')
+  if (a.duration_s > 0) p.set('timed', '1')
+  if (a.include_oos) p.set('oos', '1')
+  if (a.mode === 'year' && a.paper) p.set('paper', a.paper)
   if (a.mode === 'quick' || a.mode === 'chapter') p.set('count', String(a.total))
   if (chapters?.length) p.set('chapters', chapters.join(','))
   const subject = a.subject === 'all' || a.mode === 'full' ? 'all' : a.subject

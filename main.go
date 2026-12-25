@@ -1,9 +1,12 @@
 package main
 
 import (
+	"bytes"
 	"crypto/rand"
 	"embed"
+	"encoding/json"
 	"flag"
+	"fmt"
 	"io/fs"
 	"log"
 	"net/http"
@@ -29,11 +32,23 @@ func main() {
 	addr := flag.String("addr", "127.0.0.1:8080", "listen address")
 	dbPath := flag.String("db", "kcet.db", "SQLite database path")
 	dev := flag.Bool("dev", false, "dev mode: random session secret, cookies not Secure, serve corpus from disk")
-	corpusDir := flag.String("corpus", "corpus", "corpus directory to read in dev mode")
+	corpusDir := flag.String("corpus", "corpus", "corpus directory to read in dev mode, or to validate with -check-corpus")
+	validate := flag.Bool("check-corpus", false, "validate the corpus and exit: no database, no server")
 	flag.Parse()
 
-	var cfs fs.FS
-	cfs, _ = fs.Sub(corpusFS, "corpus")
+	embedded, _ := fs.Sub(corpusFS, "corpus")
+
+	// -check-corpus is for contributors: it loads the corpus and stops. No database, no server,
+	// no account. Without -corpus it checks the corpus embedded in the binary.
+	if *validate {
+		cfs := embedded
+		if corpusFlagSet() {
+			cfs = os.DirFS(*corpusDir)
+		}
+		os.Exit(checkCorpus(cfs))
+	}
+
+	cfs := embedded
 	if *dev {
 		cfs = os.DirFS(*corpusDir) // pick up corpus edits without rebuilding
 	}
@@ -78,11 +93,39 @@ func main() {
 	}))
 
 	dist, _ := fs.Sub(webFS, "web/dist")
-	mux.Handle("GET /", spa(dist))
+	mux.Handle("GET /", spa(dist, app.examSummaries()))
 
 	srv := &http.Server{Addr: *addr, Handler: securityHeaders(mux), ReadHeaderTimeout: 10 * time.Second}
 	log.Printf("listening on http://%s", *addr)
 	log.Fatal(srv.ListenAndServe())
+}
+
+// corpusFlagSet reports whether -corpus was given on the command line. The flag has a default
+// (the corpus folder beside the binary), and -check-corpus must tell "the embedded corpus" from
+// "that folder on disk".
+func corpusFlagSet() bool {
+	set := false
+	flag.Visit(func(f *flag.Flag) {
+		if f.Name == "corpus" {
+			set = true
+		}
+	})
+	return set
+}
+
+// checkCorpus loads a corpus and reports what it found, one line per exam. It returns the exit
+// code: 0 when every exam loads, 1 when one does not, with the loader's error on stderr.
+func checkCorpus(cfs fs.FS) int {
+	exams, err := LoadExams(cfs)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "corpus: %v\n", err)
+		return 1
+	}
+	for _, e := range exams.List {
+		fmt.Printf("%s: %d sections, %d questions (%d flagged), %d papers\n",
+			e.Profile.ID, len(e.Profile.Sections), len(e.Questions), e.Flagged, len(e.Papers))
+	}
+	return 0
 }
 
 func (app *App) authedHandler(h http.HandlerFunc) http.HandlerFunc {
@@ -96,9 +139,16 @@ func (app *App) authedHandler(h http.HandlerFunc) http.HandlerFunc {
 }
 
 // spa serves built assets; unknown paths get index.html so client routing works.
-func spa(dist fs.FS) http.Handler {
+func spa(dist fs.FS, exams []map[string]string) http.Handler {
 	files := http.FileServer(http.FS(dist))
 	index, _ := fs.ReadFile(dist, "index.html")
+	// Only public data is embedded. A cookie saves a round trip for guests,
+	// but every protected endpoint still verifies the session itself.
+	shell := func(hasCookie bool) []byte {
+		data, _ := json.Marshal(map[string]any{"exams": exams, "hasCookie": hasCookie})
+		return bytes.Replace(index, []byte(`id="kaagada-catalog">null`), append([]byte(`id="kaagada-catalog">`), data...), 1)
+	}
+	guest, returning := shell(false), shell(true)
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		p := strings.TrimPrefix(path.Clean(r.URL.Path), "/")
 		if p == "robots.txt" {
@@ -120,8 +170,13 @@ func spa(dist fs.FS) http.Handler {
 			}
 		}
 		w.Header().Set("Content-Type", "text/html; charset=utf-8")
-		w.Header().Set("Cache-Control", "no-cache")
-		_, _ = w.Write(index)
+		w.Header().Set("Cache-Control", "private, no-store")
+		w.Header().Add("Vary", "Cookie")
+		if _, err := r.Cookie(cookieName); err == nil {
+			_, _ = w.Write(returning)
+		} else {
+			_, _ = w.Write(guest)
+		}
 	})
 }
 

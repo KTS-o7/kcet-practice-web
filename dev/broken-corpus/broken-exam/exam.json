@@ -1,0 +1,13 @@
+{
+  "id": "broken-exam",
+  "name": "Broken Exam",
+  "full_label": "Full Broken Exam",
+  "sections": [
+    { "id": "science", "name": "Science", "short_name": "Sci", "color": "green" }
+  ],
+  "paper": { "questions": 2, "duration_s": 120 },
+  "quick": { "seconds_per_question": 60, "counts": [1, 2], "default_count": 1, "max_count": 5 },
+  "past_paper_source_type": "pyq",
+  "scoring": { "correct": 1, "wrong": 0 },
+  "selection": "multiple"
+}

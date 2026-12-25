@@ -1,21 +1,25 @@
-import { useFirstExam } from '../lib/exam'
 import { ArrowLeftIcon, ArrowRightIcon } from "@phosphor-icons/react";
 import { useQueryClient } from "@tanstack/react-query";
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import { useNavigate, useSearchParams } from "react-router";
 import { RecoveryCodeCard } from "../components/RecoveryCode";
 import { ThemeToggle, Wordmark } from "../components/Shell";
 import { Spinner } from "../components/ui";
 import { api, ApiError } from "../lib/api";
 import { CONTACT_EMAIL, contactHref } from "../lib/contact";
-import { qk } from "../lib/queries";
+import { qk, useExams, useMe } from "../lib/queries";
 import type { User } from "../lib/types";
 
 type Mode = "login" | "signup" | "reset";
 type Field = "username" | "code" | "password" | "confirm" | "form";
 
 export default function Login() {
-  const { first } = useFirstExam()
+  const exams = useExams().data;
+  const first = exams?.length === 1 ? exams[0] : undefined;
+  useMe();
+  useEffect(() => {
+    document.title = first ? `Kaagada · ${first.name} practice` : 'Kaagada · Exam practice';
+  }, [first]);
   const [params] = useSearchParams();
   const navigate = useNavigate();
   const qc = useQueryClient();
@@ -57,7 +61,7 @@ export default function Login() {
   const goOn = () => {
     const next = params.get("next");
     navigate(
-      next && next.startsWith("/") && !next.startsWith("//") ? next : "/",
+      next && next.startsWith("/") && !next.startsWith("//") && !next.includes("\\") ? next : "/",
       { replace: true },
     );
   };
@@ -108,8 +112,8 @@ export default function Login() {
           analytics: res.analytics,
           analytics_id: res.analytics_id,
         };
-        if (signup) qc.setQueryData(qk.me, user);
-        else await qc.invalidateQueries({ queryKey: qk.me });
+        qc.clear();
+        qc.setQueryData(qk.me, user);
         setSaved({
           code: res.recovery_code,
           name: res.name,
@@ -118,9 +122,8 @@ export default function Login() {
       } else {
         const user = await api.login(username.trim(), password);
         remember(user.name);
+        qc.clear();
         qc.setQueryData(qk.me, user);
-        // login doesn't say whether a recovery code exists; let /api/me fill it in
-        void qc.invalidateQueries({ queryKey: qk.me });
         goOn();
       }
     } catch (err) {
@@ -174,7 +177,7 @@ export default function Login() {
             <Wordmark />
           </h1>
           <p className="mt-1 text-label text-muted">
-            <span lang="kn">ಕಾಗದ</span>{first && ` · ${first.name} practice`}
+            <span lang="kn">ಕಾಗದ</span>{first ? ` · ${first.name} practice` : ' · Exam practice'}
           </p>
         </div>
         {saved ? (

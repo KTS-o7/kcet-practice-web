@@ -93,17 +93,18 @@ export const api = {
   attempts: (exam: string) => request<Attempt[]>('GET', `/api/exams/${encodeURIComponent(exam)}/attempts`),
   attempt: (id: string) => request<AttemptDetail>('GET', `/api/attempts/${encodeURIComponent(id)}`),
   createAttempt: (exam: string, input: CreateAttemptInput) =>
-    request<{ id: string }>('POST', `/api/exams/${encodeURIComponent(exam)}/attempts`, input).then(
-      tap(() =>
+    request<AttemptDetail>('POST', `/api/exams/${encodeURIComponent(exam)}/attempts?detail=1`, input).then(
+      tap(({ attempt }) =>
         track('test_started', {
           exam,
           mode: input.mode,
-          subject: input.subject ?? 'all',
-          count: input.count,
+          subject: attempt.subject,
+          count: attempt.total,
+          max_score: attempt.max_score,
           chapters: input.chapters?.length ?? 0,
           paper: input.paper,
           practice: input.practice,
-          timed: input.timed,
+          timed: attempt.duration_s > 0,
           include_out_of_syllabus: input.include_oos,
         }),
       ),
@@ -112,7 +113,7 @@ export const api = {
   saveResponse: (
     id: string,
     qid: string,
-    body: { choice: number | null; marked: boolean; time_ms: number },
+    body: { choices: number[]; marked: boolean; time_ms: number },
     keepalive = false,
   ) =>
     request<{ ok: boolean }>(
@@ -121,11 +122,11 @@ export const api = {
       body,
       { keepalive },
     ),
-  reveal: (id: string, qid: string, body: { choice: number; time_ms: number }) =>
+  reveal: (id: string, qid: string, body: { choices: number[]; time_ms: number }) =>
     request<ReviewItem>('POST', `/api/attempts/${encodeURIComponent(id)}/reveal/${encodeURIComponent(qid)}`, body),
   submit: (id: string) =>
-    request<Attempt>('POST', `/api/attempts/${encodeURIComponent(id)}/submit`).then(
-      tap((a) =>
+    request<AttemptDetail>('POST', `/api/attempts/${encodeURIComponent(id)}/submit?detail=1`).then(
+      tap(({ attempt: a }) =>
         track('test_submitted', {
           exam: a.exam,
           mode: a.mode,
@@ -133,7 +134,8 @@ export const api = {
           practice: a.practice,
           score: a.score,
           total: a.total,
-          percent: a.total ? Math.round(((a.score ?? 0) / a.total) * 100) : null,
+          max_score: a.max_score,
+          percent: a.max_score ? Math.round(((a.score ?? 0) / a.max_score) * 100) : null,
           minutes: a.submitted_at ? Math.round((a.submitted_at - a.started_at) / 60) : null,
         }),
       ),

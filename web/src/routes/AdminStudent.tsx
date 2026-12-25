@@ -23,7 +23,8 @@ import {
   plural,
   relDay,
 } from "../lib/format";
-import { useAdminStudent, useMe, useMeta } from "../lib/queries";
+import { sectionTests } from "../lib/paper";
+import { useAdminStudent, useExams, useMe, useMeta } from "../lib/queries";
 import type {
   AdminStudentDetail,
   Attempt,
@@ -46,7 +47,7 @@ export default function AdminStudent() {
       <div className="mx-auto max-w-md py-20 text-center">
         <p className="font-display text-h1">Nothing on this page.</p>
         <p className="mt-2 text-muted">The link may be old.</p>
-        <Link to="/" className="btn btn-secondary mt-6">
+        <Link to={exam.href('/')} className="btn btn-secondary mt-6">
           Go home
         </Link>
       </div>
@@ -56,7 +57,7 @@ export default function AdminStudent() {
     return (
       <div className="mx-auto max-w-md py-20 text-center">
         <p className="font-display text-h1">No such student.</p>
-        <Link to="/admin" className="btn btn-secondary mt-6">
+        <Link to={exam.href('/admin')} className="btn btn-secondary mt-6">
           Back to admin
         </Link>
       </div>
@@ -66,7 +67,7 @@ export default function AdminStudent() {
   return (
     <div className="mx-auto max-w-[1040px]">
       <Link
-        to="/admin"
+        to={exam.href('/admin')}
         className="link mb-4 inline-flex items-center gap-1.5 text-label"
       >
         <ArrowLeftIcon size={14} aria-hidden /> All students
@@ -113,6 +114,7 @@ function Detail({
   fetching: boolean;
 }) {
   const exam = useExam()
+  const exams = useExams().data ?? [];
   const [params, setParams] = useSearchParams();
   const s = params.get("s");
   const { student, stats, tests } = d;
@@ -160,7 +162,17 @@ function Detail({
             )}
           </p>
         </div>
-        <div className="flex gap-2">
+        <div className="flex max-w-full flex-wrap items-center gap-2">
+          {exam.multiple && (
+            <select
+              aria-label="Student exam"
+              value={exam.id}
+              className="btn btn-secondary btn-sm max-w-full"
+              onChange={(event) => setParams({ exam: event.target.value })}
+            >
+              {exams.map((e) => <option key={e.id} value={e.id}>{e.name}</option>)}
+            </select>
+          )}
           <ResetPassword id={student.id} name={student.name} />
           <button
             type="button"
@@ -230,14 +242,14 @@ function Detail({
           {exam.sectionIds.map((x) => {
             const st = stats.subjects[x];
             const p = st ? pct(st.correct, st.answered) : null;
-            const n = finished.filter((t) => t.subject === x).length;
+            const n = sectionTests(finished, x).length;
             const on = x === subject;
             return (
               <button
                 key={x}
                 type="button"
                 aria-pressed={on}
-                onClick={() => setParams({ s: x }, { replace: true })}
+                onClick={() => setParams({ ...Object.fromEntries(params), s: x }, { replace: true })}
                 className={`card px-4 py-3.5 text-left transition-shadow duration-150 ease-k ${
                   on
                     ? "shadow-[0_0_0_2px_var(--color-accent)]"
@@ -327,7 +339,7 @@ function Tile({
 function TestRow({ t }: { t: Attempt }) {
   const exam = useExam()
   const done = t.submitted_at != null;
-  const p = done && t.score != null ? pct(t.score, t.total) : null;
+  const p = done && t.score != null ? pct(t.score, t.max_score) : null;
   const taken = done
     ? Math.min((t.submitted_at ?? 0) - t.started_at, t.duration_s || Infinity)
     : 0;
@@ -350,7 +362,7 @@ function TestRow({ t }: { t: Attempt }) {
           <>
             <p className="font-semibold num">
               {t.score ?? 0}
-              <span className="text-muted">/{t.total}</span>
+              <span className="text-muted">/{t.max_score}</span>
             </p>
             <p className="caption text-muted num">{p != null ? `${p}%` : ""}</p>
           </>
