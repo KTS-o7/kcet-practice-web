@@ -349,6 +349,14 @@
     font-size: 1.08em;
   }
 
+  /* A full 180-question review mounts every row at once. Rows that start collapsed are 56px
+     (min-h-14) and single-line, so the ones below the fold can skip layout and paint until
+     they are scrolled near; `auto` keeps each row's real height once it has been rendered. */
+  .review-row {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto 3.5rem;
+  }
+
   .fade-in {
     animation: fade-in 120ms var(--ease-k);
   }

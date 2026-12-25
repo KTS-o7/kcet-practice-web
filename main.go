@@ -12,6 +12,7 @@ import (
 	"net/http"
 	"os"
 	"path"
+	"regexp"
 	"strings"
 	"time"
 )
@@ -138,6 +139,31 @@ func (app *App) authedHandler(h http.HandlerFunc) http.HandlerFunc {
 	}
 }
 
+var reviewPath = regexp.MustCompile("^/results/([0-9a-f]{18})$")
+
+// Fetch only what the signed-in page will immediately request. Anonymous
+// CORS matches fetch with same-origin credentials, allowing preload reuse.
+// The cookie is a hint only. Every endpoint still checks the session.
+func preloadPage(h http.Header, r *http.Request, exams []map[string]string) {
+	preload := func(endpoint string) {
+		h.Add("Link", "<"+endpoint+">; rel=preload; as=fetch; crossorigin=anonymous")
+	}
+	if r.URL.Path == "/" && len(exams) == 1 && !r.URL.Query().Has("exam") {
+		base := "/api/exams/" + exams[0]["id"]
+		preload("/api/me")
+		preload(base + "/meta")
+		preload(base + "/stats")
+		preload(base + "/attempts")
+	} else if match := reviewPath.FindStringSubmatch(r.URL.Path); match != nil {
+		preload("/api/me")
+		preload("/api/attempts/" + match[1])
+		// With multiple exams only the attempt knows the correct profile.
+		if len(exams) == 1 {
+			preload("/api/exams/" + exams[0]["id"] + "/meta")
+		}
+	}
+}
+
 // spa serves built assets; unknown paths get index.html so client routing works.
 func spa(dist fs.FS, exams []map[string]string) http.Handler {
 	files := http.FileServer(http.FS(dist))
@@ -173,6 +199,7 @@ func spa(dist fs.FS, exams []map[string]string) http.Handler {
 		w.Header().Set("Cache-Control", "private, no-store")
 		w.Header().Add("Vary", "Cookie")
 		if _, err := r.Cookie(cookieName); err == nil {
+			preloadPage(w.Header(), r, exams)
 			_, _ = w.Write(returning)
 		} else {
 			_, _ = w.Write(guest)

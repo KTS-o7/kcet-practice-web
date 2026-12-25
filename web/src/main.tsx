@@ -53,6 +53,10 @@ if (shell && !shell.hasCookie) {
   warmPage(path)
   if (attempt) {
     void queryClient.prefetchQuery(attemptQuery(attempt[1]))
+    // The exam profile gates the page (ExamProvider) and its id only arrives with the attempt, so
+    // it would otherwise start a round trip after it. One exam in the catalog means nothing to guess.
+    const only = shell.exams.length === 1 ? shell.exams[0] : null
+    if (only) warmExam(queryClient, only.id, path)
   } else if (path !== '/login' && path !== '/exams') {
     const exam = chooseExam(shell.exams, new URLSearchParams(location.search).get('exam'), null)
     if (exam) warmExam(queryClient, exam.id, path)
