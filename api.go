@@ -17,7 +17,7 @@ import (
 )
 
 type App struct {
-	corpus *Corpus
+	exams  *Exams
 	store  *Store
 	auth   *Auth
 	admins map[int64]bool // account ids from KCET_ADMINS
@@ -71,7 +71,7 @@ func (app *App) session(w http.ResponseWriter, r *http.Request) (User, bool) {
 
 func (app *App) routes(mux *http.ServeMux) {
 	mux.HandleFunc("GET /healthz", func(w http.ResponseWriter, r *http.Request) {
-		writeJSON(w, 200, map[string]any{"ok": true, "questions": len(app.corpus.Questions), "version": version})
+		writeJSON(w, 200, map[string]any{"ok": true, "questions": len(app.exams.Questions), "version": version})
 	})
 	mux.HandleFunc("POST /api/login", app.login)
 	mux.HandleFunc("POST /api/signup", app.signup)
@@ -256,19 +256,21 @@ func (app *App) meta(w http.ResponseWriter, r *http.Request, u User) {
 		PYQ      int           `json:"pyq"`
 		Chapters []chapterMeta `json:"chapters"`
 	}
+	exam := app.exams.List[0]
 	var out []subjectMeta
-	for _, s := range subjects {
+	for _, sec := range exam.Profile.Sections {
+		s := sec.ID
 		counts := map[string]*chapterMeta{}
 		sm := subjectMeta{ID: s, Chapters: []chapterMeta{}}
 		var order []string
-		for _, ch := range app.corpus.Chapters[s] {
+		for _, ch := range exam.Chapters[s] {
 			counts[ch.ID] = &chapterMeta{Chapter: ch}
 			order = append(order, ch.ID)
 		}
-		for _, q := range app.corpus.BySubject[s] {
+		for _, q := range exam.BySection[s] {
 			cm := counts[q.Chapter]
 			if cm == nil {
-				cm = &chapterMeta{Chapter: Chapter{ID: q.Chapter, Name: app.corpus.chapterLabel(q.Chapter)}}
+				cm = &chapterMeta{Chapter: Chapter{ID: q.Chapter, Name: exam.ChapterLabel(s, q.Chapter)}}
 				counts[q.Chapter] = cm
 				order = append(order, q.Chapter)
 			}
@@ -290,11 +292,11 @@ func (app *App) meta(w http.ResponseWriter, r *http.Request, u User) {
 		}
 		out = append(out, sm)
 	}
-	papers := app.corpus.Papers
+	papers := exam.Papers
 	if papers == nil {
 		papers = []Paper{}
 	}
-	writeJSON(w, 200, map[string]any{"subjects": out, "papers": papers, "flagged": app.corpus.Flagged})
+	writeJSON(w, 200, map[string]any{"subjects": out, "papers": papers, "flagged": exam.Flagged})
 }
 
 func newID() string {
@@ -315,13 +317,11 @@ func (app *App) history(userID int64) (pickHistory, error) {
 		return h, err
 	}
 	for _, r := range rows { // ordered by time; last answer wins
-		q := app.corpus.Questions[r.QID]
+		q := app.exams.Questions[r.QID]
 		h.wrong[r.QID] = q == nil || r.Choice == nil || !q.IsCorrect(*r.Choice)
 	}
 	return h, nil
 }
-
-var subjectName = map[string]string{"physics": "Physics", "chemistry": "Chemistry", "mathematics": "Mathematics", "all": "Full KCET"}
 
 func (app *App) createAttempt(w http.ResponseWriter, r *http.Request, u User) {
 	var in struct {
@@ -343,7 +343,8 @@ func (app *App) createAttempt(w http.ResponseWriter, r *http.Request, u User) {
 		fail(w, 500, "server error")
 		return
 	}
-	validSubject := in.Subject == "physics" || in.Subject == "chemistry" || in.Subject == "mathematics"
+	exam := app.exams.List[0]
+	section, validSubject := exam.Section(in.Subject)
 	if in.Count < 1 || in.Count > 180 {
 		in.Count = 20
 	}
@@ -360,12 +361,12 @@ func (app *App) createAttempt(w http.ResponseWriter, r *http.Request, u User) {
 			fail(w, 400, "pick a subject")
 			return
 		}
-		qs = pickMock(app.corpus, in.Subject, 60, in.IncludeOOS, h)
-		title, duration = subjectName[in.Subject]+" mock", 70*60 // KCET: 80 min paper, first 10 for OMR details, 70 to answer
+		qs = pickMock(exam, in.Subject, 60, in.IncludeOOS, h)
+		title, duration = section.Name+" mock", 70*60 // KCET: 80 min paper, first 10 for OMR details, 70 to answer
 	case "full":
 		in.Subject = "all"
-		for _, s := range subjects {
-			qs = append(qs, pickMock(app.corpus, s, 60, in.IncludeOOS, h)...)
+		for _, sec := range exam.Profile.Sections {
+			qs = append(qs, pickMock(exam, sec.ID, 60, in.IncludeOOS, h)...)
 		}
 		title, duration = "Full KCET mock", 3*70*60
 	case "quick", "chapter":
@@ -377,12 +378,12 @@ func (app *App) createAttempt(w http.ResponseWriter, r *http.Request, u User) {
 			fail(w, 400, "pick at least one chapter")
 			return
 		}
-		qs = pickRandom(app.corpus, in.Subject, chapters, in.Count, in.IncludeOOS, h)
-		title = fmt.Sprintf("%s · %d question%s", subjectName[in.Subject], len(qs), map[bool]string{true: "", false: "s"}[len(qs) == 1])
+		qs = pickRandom(exam, in.Subject, chapters, in.Count, in.IncludeOOS, h)
+		title = fmt.Sprintf("%s · %d question%s", section.Name, len(qs), map[bool]string{true: "", false: "s"}[len(qs) == 1])
 		if in.Mode == "chapter" {
 			names := []string{}
 			for _, c := range in.Chapters {
-				names = append(names, app.corpus.chapterLabel(c))
+				names = append(names, exam.ChapterLabel(in.Subject, c))
 			}
 			sort.Strings(names)
 			title = strings.Join(names, ", ")
@@ -394,13 +395,15 @@ func (app *App) createAttempt(w http.ResponseWriter, r *http.Request, u User) {
 			duration = len(qs) * 60
 		}
 	case "year":
-		for _, p := range app.corpus.Papers {
+		for _, p := range exam.Papers {
 			if p.ID == in.Paper {
 				in.Subject = p.Subject
 				for _, id := range p.QuestionIDs {
-					qs = append(qs, app.corpus.Questions[id])
+					qs = append(qs, exam.Questions[id])
 				}
-				title = fmt.Sprintf("%s %s", p.Name, subjectName[p.Subject])
+				if sec, ok := exam.Section(p.Subject); ok {
+					title = fmt.Sprintf("%s %s", p.Name, sec.Name)
+				}
 			}
 		}
 		if qs == nil {
@@ -469,7 +472,7 @@ func (app *App) finish(a *Attempt) error {
 	}
 	score := 0
 	for _, id := range a.QuestionIDs {
-		if q, rr := app.corpus.Questions[id], resp[id]; q != nil && rr != nil && rr.Choice != nil && q.IsCorrect(*rr.Choice) {
+		if q, rr := app.exams.Questions[id], resp[id]; q != nil && rr != nil && rr.Choice != nil && q.IsCorrect(*rr.Choice) {
 			score++
 		}
 	}
@@ -498,11 +501,11 @@ func (app *App) getAttempt(w http.ResponseWriter, r *http.Request, u User) {
 	responses := []Response{}
 	reviews := map[string]reviewItem{}
 	for _, id := range a.QuestionIDs {
-		q := app.corpus.Questions[id]
+		q := app.exams.Questions[id]
 		if q == nil { // question removed from corpus since; skip it
 			continue
 		}
-		qs = append(qs, app.corpus.Public(q))
+		qs = append(qs, app.exams.List[0].Public(q))
 		rr := resp[id]
 		if rr != nil {
 			responses = append(responses, *rr)
@@ -609,7 +612,7 @@ func (app *App) reveal(w http.ResponseWriter, r *http.Request, u User) {
 		fail(w, 500, "server error")
 		return
 	}
-	q := app.corpus.Questions[qid]
+	q := app.exams.Questions[qid]
 	writeJSON(w, 200, reviewItem{qid, q.Answer, q.Accepted, q.IsCorrect(choice)})
 }
 
@@ -661,19 +664,20 @@ func (app *App) statsFor(userID int64) (map[string]any, error) {
 	chapters := map[string]*chStat{}
 	subj := map[string]*subjStat{}
 	uniq := map[string]bool{}
-	for _, s := range subjects {
-		subj[s] = &subjStat{}
+	exam := app.exams.List[0]
+	for _, sec := range exam.Profile.Sections {
+		subj[sec.ID] = &subjStat{}
 	}
 	days := map[string]int{}
 	for _, h := range rows {
-		q := app.corpus.Questions[h.QID]
+		q := app.exams.Questions[h.QID]
 		if q == nil {
 			continue
 		}
 		key := q.Subject + "/" + q.Chapter
 		c := chapters[key]
 		if c == nil {
-			c = &chStat{Subject: q.Subject, Chapter: q.Chapter, Name: app.corpus.chapterLabel(q.Chapter)}
+			c = &chStat{Subject: q.Subject, Chapter: q.Chapter, Name: exam.ChapterLabel(q.Subject, q.Chapter)}
 			chapters[key] = c
 		}
 		s := subj[q.Subject]
@@ -716,7 +720,7 @@ func (app *App) statsFor(userID int64) (map[string]any, error) {
 
 func (app *App) report(w http.ResponseWriter, r *http.Request, u User) {
 	var in struct{ QID, Note string }
-	if err := readJSON(r, &in); err != nil || app.corpus.Questions[in.QID] == nil {
+	if err := readJSON(r, &in); err != nil || app.exams.Questions[in.QID] == nil {
 		fail(w, 400, "bad request")
 		return
 	}

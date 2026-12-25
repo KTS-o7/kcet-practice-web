@@ -27,9 +27,9 @@ func rank(qs []*Question, h pickHistory) []*Question {
 	return out
 }
 
-func eligible(c *Corpus, subject string, chapters map[string]bool, includeOOS bool) []*Question {
+func eligible(e *Exam, section string, chapters map[string]bool, includeOOS bool) []*Question {
 	var out []*Question
-	for _, q := range c.BySubject[subject] {
+	for _, q := range e.BySection[section] {
 		if !includeOOS && !q.InSyllabus {
 			continue
 		}
@@ -42,15 +42,15 @@ func eligible(c *Corpus, subject string, chapters map[string]bool, includeOOS bo
 }
 
 // pickMock draws n questions spread over chapters in proportion to how often
-// each chapter appears in past KCET papers.
-func pickMock(c *Corpus, subject string, n int, includeOOS bool, h pickHistory) []*Question {
-	pool := eligible(c, subject, nil, includeOOS)
+// each chapter appears in past papers.
+func pickMock(e *Exam, section string, n int, includeOOS bool, h pickHistory) []*Question {
+	pool := eligible(e, section, nil, includeOOS)
 	byCh := map[string][]*Question{}
 	weight := map[string]float64{}
 	var totalW float64
 	for _, q := range pool {
 		byCh[q.Chapter] = append(byCh[q.Chapter], q)
-		if q.Source.Type == "pyq" {
+		if q.Source.Type == e.Profile.PastPaperSourceType {
 			weight[q.Chapter]++
 			totalW++
 		}
@@ -105,15 +105,15 @@ func pickMock(c *Corpus, subject string, n int, includeOOS bool, h pickHistory) 
 	}
 	// Group by chapter order in the syllabus, like a real paper roughly does.
 	order := map[string]int{}
-	for i, ch := range c.Chapters[subject] {
+	for i, ch := range e.Chapters[section] {
 		order[ch.ID] = i
 	}
 	sort.SliceStable(out, func(i, j int) bool { return order[out[i].Chapter] < order[out[j].Chapter] })
 	return out
 }
 
-func pickRandom(c *Corpus, subject string, chapters map[string]bool, n int, includeOOS bool, h pickHistory) []*Question {
-	r := rank(eligible(c, subject, chapters, includeOOS), h)
+func pickRandom(e *Exam, section string, chapters map[string]bool, n int, includeOOS bool, h pickHistory) []*Question {
+	r := rank(eligible(e, section, chapters, includeOOS), h)
 	if len(r) > n {
 		r = r[:n]
 	}

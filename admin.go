@@ -350,7 +350,7 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 			rows.Close()
 			return nil, err
 		}
-		q := app.corpus.Questions[qid]
+		q := app.exams.Questions[qid]
 		if q == nil || choice < 0 || choice > 3 {
 			continue
 		}
@@ -363,7 +363,7 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 		k := q.Subject + "/" + q.Chapter
 		c := chapters[k]
 		if c == nil {
-			c = &adminChapter{Subject: q.Subject, Chapter: q.Chapter, Name: app.corpus.chapterLabel(q.Chapter)}
+			c = &adminChapter{Subject: q.Subject, Chapter: q.Chapter, Name: app.exams.ExamOf(qid).ChapterLabel(q.Subject, q.Chapter)}
 			chapters[k] = c
 		}
 		c.Answered += n
@@ -387,7 +387,7 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 
 	suspects := []adminSuspect{}
 	for qid, st := range qs {
-		q := app.corpus.Questions[qid]
+		q := app.exams.Questions[qid]
 		total, correct, top := 0, 0, -1
 		for c, n := range st.picks {
 			total += n
@@ -408,7 +408,7 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 			label += " · Q" + strconv.Itoa(q.Source.Number)
 		}
 		suspects = append(suspects, adminSuspect{
-			ID: q.ID, Subject: q.Subject, Chapter: app.corpus.chapterLabel(q.Chapter), Source: label,
+			ID: q.ID, Subject: q.Subject, Chapter: app.exams.ExamOf(qid).ChapterLabel(q.Subject, q.Chapter), Source: label,
 			Stem: q.Stem, Options: q.Options, Accepted: q.Accepted, Picks: st.picks[:], Students: total, Top: top,
 			Live: q.Status == "verified",
 		})
@@ -427,8 +427,8 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 			rows.Close()
 			return nil, err
 		}
-		if q := app.corpus.Questions[rp.QID]; q != nil {
-			rp.Subject, rp.Chapter = q.Subject, app.corpus.chapterLabel(q.Chapter)
+		if q := app.exams.Questions[rp.QID]; q != nil {
+			rp.Subject, rp.Chapter = q.Subject, app.exams.ExamOf(rp.QID).ChapterLabel(q.Subject, q.Chapter)
 		}
 		reports = append(reports, rp)
 	}
