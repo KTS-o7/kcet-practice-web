@@ -838,10 +838,6 @@ func (app *App) statsFor(userID int64, exam *Exam) (map[string]any, error) {
 		s := subj[q.Subject]
 		c.TimeMS += h.TimeMS
 		s.TimeMS += h.TimeMS
-		if !uniq[h.QID] {
-			uniq[h.QID] = true
-			s.Unique++
-		}
 		correct := h.correct(q)
 		if old := legacyFull[h.AttemptID]; old != nil {
 			part := old.SectionScores[q.Subject]
@@ -859,6 +855,12 @@ func (app *App) statsFor(userID int64, exam *Exam) (map[string]any, error) {
 		}
 		c.Answered++
 		s.Answered++
+		// "Questions practised" counts what the student answered, as it always has; a question
+		// they skipped is not practice.
+		if !uniq[h.QID] {
+			uniq[h.QID] = true
+			s.Unique++
+		}
 		days[time.Unix(h.Submitted, 0).Format("2006-01-02")]++
 		if correct {
 			c.Correct++

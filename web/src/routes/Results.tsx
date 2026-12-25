@@ -196,6 +196,7 @@ const ChapterTable = memo(function ChapterTable({ rows, subject }: { rows: Row[]
   const groups = useMemo(() => {
     const m = new Map<string, { key: string; subject: SubjectId; chapter: string; name: string; n: number; c: number; p: number; w: number; t: number }>()
     for (const r of rows) {
+      if (r.status === 'skipped') continue
       const key = r.q.subject + '/' + r.q.chapter
       let g = m.get(key)
       if (!g) {
@@ -207,6 +208,14 @@ const ChapterTable = memo(function ChapterTable({ rows, subject }: { rows: Row[]
       if (r.status === 'correct') g.c++
       if (r.status === 'partial') g.p++
       if (r.status === 'wrong') g.w++
+    }
+    // Skipped questions join a chapter that has an answer. A chapter where everything was skipped has nothing to show, as before.
+    for (const r of rows) {
+      const g = r.status === 'skipped' ? m.get(r.q.subject + '/' + r.q.chapter) : undefined
+      if (g) {
+        g.n++
+        g.t += r.time
+      }
     }
     return [...m.values()].sort((a, b) => a.c / a.n - b.c / b.n || b.n - a.n)
   }, [rows])
