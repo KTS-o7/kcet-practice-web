@@ -1,0 +1,54 @@
+[
+  {
+    "id": "demo-chem-c1",
+    "subject": "chemistry",
+    "chapter": "atomic-structure",
+    "source": { "type": "pyq", "name": "Demo 2026", "year": 2026, "version": "A", "number": 1 },
+    "stem": "The number of electrons in a neutral atom of atomic number $Z$ is",
+    "options": ["$Z$", "$Z + 1$", "$2Z$", "$Z - 1$"],
+    "answer": 0,
+    "accepted": [0],
+    "images": [],
+    "status": "verified",
+    "in_syllabus": true
+  },
+  {
+    "id": "demo-chem-c2",
+    "subject": "chemistry",
+    "chapter": "solutions",
+    "source": { "type": "pyq", "name": "Demo 2026", "year": 2026, "version": "A", "number": 2 },
+    "stem": "The setup below shows a solution being diluted. Moles of solute stay the same, so its concentration falls.",
+    "options": ["True", "False", "Only when heated", "Only when filtered"],
+    "answer": 0,
+    "accepted": [0],
+    "images": ["setup.png"],
+    "status": "verified",
+    "in_syllabus": true
+  },
+  {
+    "id": "demo-chem-c3",
+    "subject": "chemistry",
+    "chapter": "solutions",
+    "source": { "type": "pyq", "name": "Demo 2026", "year": 2026, "version": "A", "number": 3 },
+    "stem": "A solute that does not dissolve in water is",
+    "options": ["Insoluble", "Soluble", "Saturated", "Dilute"],
+    "answer": 0,
+    "accepted": [0],
+    "images": [],
+    "status": "verified",
+    "in_syllabus": false
+  },
+  {
+    "id": "demo-chem-c4",
+    "subject": "chemistry",
+    "chapter": "solutions",
+    "source": { "type": "pyq", "name": "Demo 2026", "year": 2026, "version": "A", "number": 4 },
+    "stem": "A flagged question: kept in the bank, never drawn.",
+    "options": ["Kept", "Dropped", "Hidden", "Renamed"],
+    "answer": 0,
+    "accepted": [0],
+    "images": [],
+    "status": "flagged",
+    "in_syllabus": true
+  }
+]

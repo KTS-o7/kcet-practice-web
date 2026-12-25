@@ -1,0 +1,28 @@
+[
+  {
+    "id": "broken-1",
+    "subject": "science",
+    "chapter": "physics",
+    "source": { "type": "pyq", "name": "Broken 2026", "year": 2026, "number": 1 },
+    "stem": "Which of these is a chemical change?",
+    "options": ["Melting ice", "Burning paper", "Dissolving sugar", "Breaking glass"],
+    "answer": 1,
+    "accepted": [1],
+    "images": [],
+    "status": "verified",
+    "in_syllabus": true
+  },
+  {
+    "id": "broken-2",
+    "subject": "science",
+    "chapter": "physics",
+    "source": { "type": "pyq", "name": "Broken 2026", "year": 2026, "number": 2 },
+    "stem": "This question is broken: the answer index is 2 but the question has only two options.",
+    "options": ["First", "Second"],
+    "answer": 2,
+    "accepted": [2],
+    "images": [],
+    "status": "verified",
+    "in_syllabus": true
+  }
+]

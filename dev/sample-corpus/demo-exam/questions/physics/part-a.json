@@ -1,0 +1,30 @@
+[
+  {
+    "id": "demo-phys-a1",
+    "subject": "physics",
+    "chapter": "mechanics",
+    "subsection": "part-a",
+    "source": { "type": "pyq", "name": "Demo 2026", "year": 2026, "version": "A", "number": 1 },
+    "stem": "A body of mass $m$ moves with speed $v$. Its kinetic energy is",
+    "options": ["$\\frac{1}{2}mv^2$", "$mv^2$", "$2mv^2$", "$mv$"],
+    "answer": 0,
+    "accepted": [0, 3],
+    "images": [],
+    "status": "verified",
+    "in_syllabus": true
+  },
+  {
+    "id": "demo-phys-a2",
+    "subject": "physics",
+    "chapter": "mechanics",
+    "subsection": "part-a",
+    "source": { "type": "pyq", "name": "Demo 2026", "year": 2026, "version": "A", "number": 2 },
+    "stem": "Which quantity is a vector?",
+    "options": ["Speed", "Mass", "Momentum", "Temperature"],
+    "answer": 2,
+    "accepted": [2],
+    "images": [],
+    "status": "verified",
+    "in_syllabus": true
+  }
+]

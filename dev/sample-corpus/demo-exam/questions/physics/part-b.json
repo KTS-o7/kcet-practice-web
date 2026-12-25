@@ -1,0 +1,32 @@
+[
+  {
+    "id": "demo-phys-b1",
+    "subject": "physics",
+    "chapter": "optics",
+    "subsection": "part-b",
+    "source": { "type": "pyq", "name": "Demo 2026", "year": 2026, "version": "A", "number": 3 },
+    "stem": "Which of these are vectors? Select all that apply.",
+    "options": ["Displacement", "Speed", "Acceleration", "Work done"],
+    "answer": 0,
+    "accepted": [0, 2],
+    "images": [],
+    "status": "verified",
+    "in_syllabus": true
+  },
+  {
+    "id": "demo-phys-b2",
+    "subject": "physics",
+    "chapter": "optics",
+    "subsection": "part-b",
+    "selection": "single",
+    "scoring": { "correct": 2, "wrong": -0.5 },
+    "source": { "type": "pyq", "name": "Demo 2026", "year": 2026, "version": "A", "number": 4 },
+    "stem": "The refractive index of a medium is the ratio of the speed of light in vacuum to its speed in the medium. For glass it is about",
+    "options": ["1.5", "3.0", "0.67", "2.0"],
+    "answer": 0,
+    "accepted": [0],
+    "images": [],
+    "status": "verified",
+    "in_syllabus": true
+  }
+]

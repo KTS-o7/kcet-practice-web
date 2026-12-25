@@ -10,6 +10,9 @@ The test screen is the quietest page: almost no colour except state.
 - UI + question text: `@fontsource-variable/instrument-sans`.
 - Mono: `@fontsource-variable/jetbrains-mono` — timer, palette numbers, ids only. Elsewhere `tabular-nums`.
 - KaTeX CSS/fonts bundled; `.katex { font-size: 1.08em }`.
+- The three weights the interface uses are declared in `web/src/index.css`: `--font-weight-normal: 400`,
+  `--font-weight-medium: 500`, `--font-weight-semibold: 600`. Body copy sits at 450, the in-between weight of the
+  variable font, so long questions stay readable.
 
 | Role | Size/LH | Weight |
 |---|---|---|
@@ -38,6 +41,9 @@ Headings -0.01em letter-spacing, `text-wrap: balance`; body `text-wrap: pretty`.
 | amber | #97600A | #E0A33A |
 | teal | #0E7C7B | #3FC1BE |
 | purple | #9333A0 | #D58BE0 |
+| blue | #3162AE | #8AB8FF |
+| rose | #AF385E | #FF92AF |
+| green | #297548 | #78CF9C |
 | correct / tint | #23763F / #E3F2E5 | #5CC47F / #1E3324 |
 | wrong / tint | #C0392B / #FBE5E1 | #F27C6E / #40201C |
 | marked | #6B5FD6 | #A79CF5 |

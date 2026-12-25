@@ -25,6 +25,16 @@ Only the binary (`$DIR/kcet`) is replaced. The database (`$DIR/data/kcet.db`) is
 
 To check that a commit builds without shipping anything, run `scripts/deploy.sh --build-only`. It builds the current commit the same clean way and works on any branch.
 
+## Check the corpus before you deploy
+
+The corpus is embedded in the binary, so a broken exam folder is a broken build. Check it first:
+
+```sh
+go build -o /tmp/kcet . && /tmp/kcet -check-corpus
+```
+
+It prints one line per exam (`kcet: 3 sections, 7870 questions (13 flagged), 57 papers`) and exits 0. If an exam folder is wrong it exits 1 and the loader's reason is on stderr. To check a folder of exam folders on disk, add `-corpus path/to/folder` — that is how you check an exam before it is merged. No database and no server are involved. See [adding-an-exam.md](adding-an-exam.md).
+
 ## The question bank
 
 Deploys ship `corpus/` as committed. **`scripts/assemble.py` is not part of deploying.**
@@ -42,12 +52,9 @@ git diff --stat corpus/     # review before committing
 
 The practice-bank files (`corpus/kcet/questions/*/bank-kcet.json`) are different. Assemble only re-applies the "a blind solver must agree with the key" rule to them, so hand edits there survive.
 
-## Adding a four-option MCQ exam
+## Adding an exam
 
-Use `dev/sample-corpus/kcet/` as a small working example. Start a local build with
+The data contract and the steps are in [adding-an-exam.md](adding-an-exam.md). `dev/sample-corpus/` holds a small
+working example: a sample KCET and a synthetic `demo-exam` that shows what a second exam needs. Start a local build with
 `-dev -corpus dev/sample-corpus -db /tmp/kaagada-sample.db` to try it.
 
-1. Create `corpus/<id>/exam.json` using the [profile fields](api.md#meta). Match the folder name to the id using lowercase letters, digits and dashes. Reserve `all` for full attempts.
-2. Add a `questions/<section-id>/` folder for each section. Use a JSON file containing `[]` to keep an empty section in Git. Each question needs a globally unique id and a matching `subject`. Only verified questions with four options enter the draw.
-3. Put chapter metadata in `chapters.json` and diagrams in `images/`. Use bare filenames in question JSON. Give replacement diagrams new filenames because browsers cache them for a year.
-4. Check `GET /api/exams` and create a full attempt locally. The UI selects the first exam in id order. Add a picker before making a second exam available to students.

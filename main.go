@@ -6,6 +6,7 @@ import (
 	"embed"
 	"encoding/json"
 	"flag"
+	"fmt"
 	"io/fs"
 	"log"
 	"net/http"
@@ -31,11 +32,23 @@ func main() {
 	addr := flag.String("addr", "127.0.0.1:8080", "listen address")
 	dbPath := flag.String("db", "kcet.db", "SQLite database path")
 	dev := flag.Bool("dev", false, "dev mode: random session secret, cookies not Secure, serve corpus from disk")
-	corpusDir := flag.String("corpus", "corpus", "corpus directory to read in dev mode")
+	corpusDir := flag.String("corpus", "corpus", "corpus directory to read in dev mode, or to validate with -check-corpus")
+	validate := flag.Bool("check-corpus", false, "validate the corpus and exit: no database, no server")
 	flag.Parse()
 
-	var cfs fs.FS
-	cfs, _ = fs.Sub(corpusFS, "corpus")
+	embedded, _ := fs.Sub(corpusFS, "corpus")
+
+	// -check-corpus is for contributors: it loads the corpus and stops. No database, no server,
+	// no account. Without -corpus it checks the corpus embedded in the binary.
+	if *validate {
+		cfs := embedded
+		if corpusFlagSet() {
+			cfs = os.DirFS(*corpusDir)
+		}
+		os.Exit(checkCorpus(cfs))
+	}
+
+	cfs := embedded
 	if *dev {
 		cfs = os.DirFS(*corpusDir) // pick up corpus edits without rebuilding
 	}
@@ -87,6 +100,34 @@ func main() {
 	log.Fatal(srv.ListenAndServe())
 }
 
+// corpusFlagSet reports whether -corpus was given on the command line. The flag has a default
+// (the corpus folder beside the binary), and -check-corpus must tell "the embedded corpus" from
+// "that folder on disk".
+func corpusFlagSet() bool {
+	set := false
+	flag.Visit(func(f *flag.Flag) {
+		if f.Name == "corpus" {
+			set = true
+		}
+	})
+	return set
+}
+
+// checkCorpus loads a corpus and reports what it found, one line per exam. It returns the exit
+// code: 0 when every exam loads, 1 when one does not, with the loader's error on stderr.
+func checkCorpus(cfs fs.FS) int {
+	exams, err := LoadExams(cfs)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "corpus: %v\n", err)
+		return 1
+	}
+	for _, e := range exams.List {
+		fmt.Printf("%s: %d sections, %d questions (%d flagged), %d papers\n",
+			e.Profile.ID, len(e.Profile.Sections), len(e.Questions), e.Flagged, len(e.Papers))
+	}
+	return 0
+}
+
 func (app *App) authedHandler(h http.HandlerFunc) http.HandlerFunc {
 	return func(w http.ResponseWriter, r *http.Request) {
 		if _, ok := app.session(w, r); !ok {
@@ -132,7 +173,7 @@ func spa(dist fs.FS, exams []map[string]string) http.Handler {
 		w.Header().Set("Cache-Control", "private, no-store")
 		w.Header().Add("Vary", "Cookie")
 		if _, err := r.Cookie(cookieName); err == nil {
-			w.Header().Add("Link", `</api/me>; rel=preload; as=fetch; crossorigin=anonymous`)
+			w.Header().Add("Link", `</api/me>; rel=preload; as=fetch`)
 			_, _ = w.Write(returning)
 		} else {
 			_, _ = w.Write(guest)
