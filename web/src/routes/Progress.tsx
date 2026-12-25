@@ -1,30 +1,32 @@
+import { useExam } from '../lib/exam'
 import { ArrowRightIcon } from '@phosphor-icons/react'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import { EmptyState, ErrorState, Meter, Segmented, Skeleton, Switch } from '../components/ui'
-import { dateKey, duration, isSubject, pct, plural, relDay, shortDate, SUBJECTS, subjectName } from '../lib/format'
+import { dateKey, duration, pct, plural, relDay, shortDate } from '../lib/format'
 import { useMeta, useStats } from '../lib/queries'
 import type { Attempt, Meta, Stats, SubjectId } from '../lib/types'
 
 export default function Progress() {
+  const exam = useExam()
   const [params, setParams] = useSearchParams()
   const s = params.get('s')
-  const subject: SubjectId = isSubject(s ?? undefined) ? (s as SubjectId) : 'physics'
-  const stats = useStats()
-  const meta = useMeta()
+  const subject: SubjectId = exam.isSection(s ?? undefined) ? (s as SubjectId) : exam.sectionIds[0]
+  const stats = useStats(exam.id)
+  const meta = useMeta(exam.id)
 
   return (
     <div className="mx-auto max-w-[1040px]">
       <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="text-h1">Progress</h1>
-          <p className="mt-1 text-muted">How each subject is going, from every test you’ve finished.</p>
+          <p className="mt-1 text-muted">How each {exam.labels.section.toLowerCase()} is going, from every test you’ve finished.</p>
         </div>
         <Segmented
-          label="Subject"
+          label={exam.labels.section}
           value={subject}
           onChange={(v) => setParams({ s: v }, { replace: true })}
-          options={SUBJECTS.map((x) => ({ value: x, label: subjectName[x] }))}
+          options={exam.sectionIds.map((x) => ({ value: x, label: exam.sectionName(x) }))}
         />
       </div>
       {stats.isPending || meta.isPending ? (
@@ -64,6 +66,7 @@ function ProgressSkeleton() {
 
 /** One subject's progress. `admin` = read-only view of someone else's progress (no practice links, third person). */
 export function SubjectProgress({ subject, stats, meta, admin = false }: { subject: SubjectId; stats: Stats; meta: Meta; admin?: boolean }) {
+  const exam = useExam()
   const st = stats.subjects[subject]
   const bank = meta.subjects.find((x) => x.id === subject)
   const tests = stats.attempts.filter((a) => a.subject === subject)
@@ -71,8 +74,8 @@ export function SubjectProgress({ subject, stats, meta, admin = false }: { subje
 
   if ((bank?.count ?? 0) === 0 && !st?.answered) {
     return (
-      <EmptyState title={`${subjectName[subject]} questions are coming soon`}>
-        They’re being checked against the official answer keys. Progress shows up here once you start practising.
+      <EmptyState title={`${exam.sectionName(subject)} questions are coming soon`}>
+        They’re being checked against the {exam.labels.answer_key_kind} answer keys. Progress shows up here once you start practising.
       </EmptyState>
     )
   }
@@ -105,7 +108,7 @@ export function SubjectProgress({ subject, stats, meta, admin = false }: { subje
           <h2 id="act-h" className="text-h2">
             Activity
           </h2>
-          <p className="caption text-muted">All subjects · last 8 weeks</p>
+          <p className="caption text-muted">All {exam.labels.section_plural.toLowerCase()} · last 8 weeks</p>
         </div>
         <Activity days={stats.days} admin={admin} />
       </section>
@@ -133,11 +136,6 @@ function Tile({ label, value, sub }: { label: string; value: string; sub?: strin
 
 /* ---------------- Trend chart (hand-rolled SVG) ---------------- */
 
-const strokeVar: Record<SubjectId, string> = {
-  physics: 'var(--color-physics)',
-  chemistry: 'var(--color-chemistry)',
-  mathematics: 'var(--color-mathematics)',
-}
 
 function useWidth<T extends HTMLElement>() {
   const ref = useRef<T>(null)
@@ -154,6 +152,7 @@ function useWidth<T extends HTMLElement>() {
 }
 
 function TrendCard({ subject, tests, admin = false }: { subject: SubjectId; tests: Attempt[]; admin?: boolean }) {
+  const exam = useExam()
   const pts = useMemo(
     () =>
       tests
@@ -172,14 +171,14 @@ function TrendCard({ subject, tests, admin = false }: { subject: SubjectId; test
         action={
           admin ? undefined : (
             <Link to={`/practice/${subject}`} className="btn btn-secondary">
-              Start a {subjectName[subject]} test
+              Start a {exam.sectionName(subject)} test
             </Link>
           )
         }
       >
         {admin
-          ? `A trend appears after two finished ${subjectName[subject]} tests.`
-          : `Finish ${pts.length ? 'one more test' : 'two tests'} in ${subjectName[subject]} and your score trend appears here.`}
+          ? `A trend appears after two finished ${exam.sectionName(subject)} tests.`
+          : `Finish ${pts.length ? 'one more test' : 'two tests'} in ${exam.sectionName(subject)} and your score trend appears here.`}
       </EmptyState>
     )
   }
@@ -209,7 +208,7 @@ function TrendCard({ subject, tests, admin = false }: { subject: SubjectId; test
             viewBox={`0 0 ${W} ${H}`}
             className="block w-full overflow-visible"
             role="img"
-            aria-label={`${subjectName[subject]} scores over the last ${pts.length} tests, latest ${Math.round(last.v)}%, average ${Math.round(avg)}%`}
+            aria-label={`${exam.sectionName(subject)} scores over the last ${pts.length} tests, latest ${Math.round(last.v)}%, average ${Math.round(avg)}%`}
             onMouseLeave={() => setHover(null)}
             onMouseMove={(e) => {
               const rect = e.currentTarget.getBoundingClientRect()
@@ -227,14 +226,14 @@ function TrendCard({ subject, tests, admin = false }: { subject: SubjectId; test
               </g>
             ))}
             <line x1={padL} x2={padL + iw} y1={y(0)} y2={y(0)} stroke="var(--color-line)" strokeWidth={1} />
-            <path d={d} fill="none" stroke={strokeVar[subject]} strokeWidth={2} strokeLinejoin="round" strokeLinecap="round" />
-            <circle cx={x(pts.length - 1)} cy={y(last.v)} r={3.5} fill={strokeVar[subject]} />
+            <path d={d} fill="none" stroke={exam.sectionStroke(subject)} strokeWidth={2} strokeLinejoin="round" strokeLinecap="round" />
+            <circle cx={x(pts.length - 1)} cy={y(last.v)} r={3.5} fill={exam.sectionStroke(subject)} />
             <text
               x={x(pts.length - 1) + 8}
               y={y(last.v) + 4}
               fontSize={11}
               fontWeight={600}
-              fill={strokeVar[subject]}
+              fill={exam.sectionStroke(subject)}
               style={{ fontVariantNumeric: 'tabular-nums' }}
             >
               {Math.round(last.v)}%
@@ -248,7 +247,7 @@ function TrendCard({ subject, tests, admin = false }: { subject: SubjectId; test
             {h && hover != null && (
               <g pointerEvents="none">
                 <line x1={x(hover)} x2={x(hover)} y1={padT} y2={padT + ih} stroke="var(--color-line-strong)" strokeWidth={1} />
-                <circle cx={x(hover)} cy={y(h.v)} r={4.5} fill="var(--color-surface)" stroke={strokeVar[subject]} strokeWidth={2} />
+                <circle cx={x(hover)} cy={y(h.v)} r={4.5} fill="var(--color-surface)" stroke={exam.sectionStroke(subject)} strokeWidth={2} />
               </g>
             )}
           </svg>
@@ -274,6 +273,7 @@ function TrendCard({ subject, tests, admin = false }: { subject: SubjectId; test
 /* ---------------- Chapters: heatmap tiles or weakest-first list ---------------- */
 
 function ChapterSection({ subject, stats, meta, admin = false }: { subject: SubjectId; stats: Stats; meta: Meta; admin?: boolean }) {
+  const exam = useExam()
   const [list, setList] = useState(false)
   const chapters = useMemo(() => {
     const st = new Map(stats.chapters.filter((c) => c.subject === subject).map((c) => [c.chapter, c]))
@@ -295,7 +295,7 @@ function ChapterSection({ subject, stats, meta, admin = false }: { subject: Subj
     <section aria-labelledby="chap-h">
       <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
         <h2 id="chap-h" className="text-h2">
-          Chapters
+          {exam.labels.chapter_plural}
         </h2>
         <div className="w-[200px]">
           <Switch checked={list} onChange={setList} label={<span className="text-label">Sort by weakest</span>} />
@@ -304,8 +304,8 @@ function ChapterSection({ subject, stats, meta, admin = false }: { subject: Subj
       {!touched.length && (
         <p className="mb-3 text-label font-normal text-muted">
           {admin
-            ? 'No chapter has answers yet.'
-            : 'No chapter has answers yet. Tiles fill in with your accuracy as you practise — tap one to practise just that chapter.'}
+            ? `No ${exam.labels.chapter.toLowerCase()} has answers yet.`
+            : `No ${exam.labels.chapter.toLowerCase()} has answers yet. Tiles fill in with your accuracy as you practise — tap one to practise just that ${exam.labels.chapter.toLowerCase()}.`}
         </p>
       )}
       {list ? (
@@ -345,7 +345,7 @@ function ChapterSection({ subject, stats, meta, admin = false }: { subject: Subj
                   admin={admin}
                   to={`/practice/${subject}?mode=chapter&practice=1&chapters=${encodeURIComponent(c.id)}`}
                   title={`${c.name}: ${has ? `${Math.round(t * 100)}% of ${c.answered}` : 'not practised yet'}`}
-                  aria-label={`${c.name}, ${has ? `${Math.round(t * 100)} percent of ${c.answered} answered` : 'not practised yet'}${admin ? '' : '. Practise this chapter'}`}
+                  aria-label={`${c.name}, ${has ? `${Math.round(t * 100)} percent of ${c.answered} answered` : 'not practised yet'}${admin ? '' : `. Practise this ${exam.labels.chapter.toLowerCase()}`}`}
                   className={`flex h-16 flex-col justify-between rounded-[10px] px-2.5 py-2 transition-transform duration-150 ease-k hover:-translate-y-px ${
                     has ? '' : 'border border-dashed border-line-strong text-muted'
                   }`}

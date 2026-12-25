@@ -1,3 +1,4 @@
+import { ExamProvider } from '../lib/exam'
 import { CaretDownIcon, ChartBarIcon, DesktopIcon, KeyIcon, MoonIcon, SignOutIcon, SunIcon } from '@phosphor-icons/react'
 import { useQueryClient } from '@tanstack/react-query'
 import { Suspense, useEffect, useRef, useState } from 'react'
@@ -217,7 +218,7 @@ export function RequireAuth() {
   }
   return (
     <Suspense fallback={<div className="min-h-dvh" />}>
-      <Outlet />
+      <ExamProvider><Outlet /></ExamProvider>
     </Suspense>
   )
 }

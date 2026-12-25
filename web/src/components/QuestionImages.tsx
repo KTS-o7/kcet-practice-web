@@ -16,7 +16,7 @@ export function QuestionImages({ images, compact = false }: { images: string[] |
           aria-label={`Diagram ${i + 1}, open larger`}
         >
           <img
-            src={`/img/${encodeURIComponent(name)}`}
+            src={name}
             alt={`Diagram ${i + 1} for this question`}
             loading="lazy"
             decoding="async"
@@ -35,7 +35,7 @@ export function QuestionImages({ images, compact = false }: { images: string[] |
       <Dialog open={zoom != null} onClose={() => setZoom(null)} title="Diagram" labelledBy="zoom-h" wide>
         {zoom && (
           <img
-            src={`/img/${encodeURIComponent(zoom)}`}
+            src={zoom}
             alt="Diagram, enlarged"
             className="mx-auto block max-h-[calc(100dvh-160px)] w-auto max-w-full rounded-md bg-white object-contain"
           />

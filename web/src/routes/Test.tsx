@@ -1,3 +1,4 @@
+import { ExamProvider, useExam } from '../lib/exam'
 import {
   ArrowLeftIcon,
   ArrowRightIcon,
@@ -23,10 +24,10 @@ import { ReportDialog } from '../components/ReportDialog'
 import { OptionCard, type OptionState } from '../components/test/OptionCard'
 import { counts, Legend, Palette } from '../components/test/Palette'
 import { Timer } from '../components/test/Timer'
-import { ErrorState, Skeleton, Spinner, SubjectChip, subjectBgClass } from '../components/ui'
+import { ErrorState, Skeleton, Spinner, SubjectChip } from '../components/ui'
 import { api, ApiError, isTransient } from '../lib/api'
 import { useAutosave, type SaveStatus } from '../lib/autosave'
-import { clock, LETTERS, plural, subjectName } from '../lib/format'
+import { clock, LETTERS, plural } from '../lib/format'
 import { qk } from '../lib/queries'
 import type { AttemptDetail, ResponseRow, ReviewItem } from '../lib/types'
 
@@ -56,7 +57,7 @@ export default function Test() {
         <ErrorState error={new Error('Its questions were removed from the bank.')} title="This test is empty." />
       </div>
     )
-  return <Runner key={id} detail={q.data} fetchedAt={q.dataUpdatedAt} />
+  return <ExamProvider id={q.data.attempt.exam}><Runner key={id} detail={q.data} fetchedAt={q.dataUpdatedAt} /></ExamProvider>
 }
 
 function TestSkeleton() {
@@ -96,6 +97,7 @@ function TestSkeleton() {
 const posKey = (id: string) => `kaagada:pos:${id}`
 
 function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: number }) {
+  const exam = useExam()
   const { attempt, questions } = detail
   const navigate = useNavigate()
   const qc = useQueryClient()
@@ -315,11 +317,11 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
         /* ignore */
       }
       qc.removeQueries({ queryKey: qk.attempt(attempt.id) }) // results must refetch the submitted version
-      void qc.invalidateQueries({ queryKey: qk.attempts })
-      void qc.invalidateQueries({ queryKey: qk.stats })
+      void qc.invalidateQueries({ queryKey: qk.attempts(exam.id) })
+      void qc.invalidateQueries({ queryKey: qk.stats(exam.id) })
       navigate(`/results/${attempt.id}`, { replace: true })
     },
-    [attempt.id, commitTime, navigate, qc, saver],
+    [attempt.id, exam.id, commitTime, navigate, qc, saver],
   )
   const onExpire = useCallback(() => void finish('auto'), [finish])
 
@@ -393,8 +395,8 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
             <SignOutIcon size={18} className="-scale-x-100" />
           </button>
           <span className="hidden min-w-0 items-center gap-2 truncate font-semibold min-[900px]:flex">
-            <span aria-hidden className={`h-2 w-2 shrink-0 rounded-full ${subjectBgClass(grouped ? q.subject : attempt.subject)}`} />
-            <span className="truncate">{grouped ? `Full KCET · ${subjectName[q.subject]}` : attempt.title}</span>
+            <span aria-hidden className={`h-2 w-2 shrink-0 rounded-full ${exam.sectionBg(grouped ? q.subject : attempt.subject)}`} />
+            <span className="truncate">{grouped ? `${exam.full_label} · ${exam.sectionName(q.subject)}` : attempt.title}</span>
           </span>
           <span className="hidden font-mono text-[13px] text-muted num min-[700px]:inline">
             Q {idx + 1} / {N}

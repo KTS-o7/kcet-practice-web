@@ -1,3 +1,4 @@
+import { useExam } from '../lib/exam'
 import {
   ArrowLeftIcon,
   ArrowClockwiseIcon,
@@ -13,19 +14,14 @@ import {
   Meter,
   Skeleton,
   Spinner,
-  subjectBgClass,
 } from "../components/ui";
 import { api, ApiError } from "../lib/api";
 import {
-  attemptMeta,
   duration,
   isLive,
-  isSubject,
   pct,
   plural,
   relDay,
-  SUBJECTS,
-  subjectName,
 } from "../lib/format";
 import { useAdminStudent, useMe, useMeta } from "../lib/queries";
 import type {
@@ -38,10 +34,11 @@ import { SubjectProgress } from "./Progress";
 
 /** One student's progress, read-only, for the owners. */
 export default function AdminStudent() {
+  const exam = useExam()
   const { id = "" } = useParams();
   const me = useMe();
-  const q = useAdminStudent(id, me.data?.admin === true);
-  const meta = useMeta();
+  const q = useAdminStudent(exam.id, id, me.data?.admin === true);
+  const meta = useMeta(exam.id);
 
   // Not an admin: the same page as any unknown link, so the admin area isn't revealed.
   if (me.data && !me.data.admin) {
@@ -115,6 +112,7 @@ function Detail({
   refetch: () => void;
   fetching: boolean;
 }) {
+  const exam = useExam()
   const [params, setParams] = useSearchParams();
   const s = params.get("s");
   const { student, stats, tests } = d;
@@ -122,7 +120,7 @@ function Detail({
   const live = tests.filter((t) => isLive(t));
   const abandoned = tests.length - finished.length - live.length;
 
-  const all = SUBJECTS.reduce(
+  const all = exam.sectionIds.reduce(
     (acc, x) => {
       const st = stats.subjects[x];
       if (st) {
@@ -136,11 +134,11 @@ function Detail({
     { answered: 0, correct: 0, unique: 0, time: 0 },
   );
   // Default to the subject they've practised most.
-  const busiest = [...SUBJECTS].sort(
+  const busiest = [...exam.sectionIds].sort(
     (a, b) =>
       (stats.subjects[b]?.answered ?? 0) - (stats.subjects[a]?.answered ?? 0),
   )[0];
-  const subject: SubjectId = isSubject(s ?? undefined)
+  const subject: SubjectId = exam.isSection(s ?? undefined)
     ? (s as SubjectId)
     : busiest;
   const acc = pct(all.correct, all.answered);
@@ -222,14 +220,14 @@ function Detail({
 
       <section aria-labelledby="subj-h">
         <h2 id="subj-h" className="mb-3 text-h2">
-          By subject
+          By {exam.labels.section.toLowerCase()}
         </h2>
         <div
           role="group"
-          aria-label="Subject"
+          aria-label={exam.labels.section}
           className="grid gap-3 sm:grid-cols-3"
         >
-          {SUBJECTS.map((x) => {
+          {exam.sectionIds.map((x) => {
             const st = stats.subjects[x];
             const p = st ? pct(st.correct, st.answered) : null;
             const n = finished.filter((t) => t.subject === x).length;
@@ -249,9 +247,9 @@ function Detail({
                 <span className="caption flex items-center gap-2 text-muted">
                   <span
                     aria-hidden
-                    className={`h-2 w-2 rounded-full ${subjectBgClass(x)}`}
+                    className={`h-2 w-2 rounded-full ${exam.sectionBg(x)}`}
                   />
-                  {subjectName[x]}
+                  {exam.sectionName(x)}
                 </span>
                 <span className="mt-0.5 block font-display text-stat font-semibold num">
                   {p == null ? "—" : `${p}%`}
@@ -327,6 +325,7 @@ function Tile({
 }
 
 function TestRow({ t }: { t: Attempt }) {
+  const exam = useExam()
   const done = t.submitted_at != null;
   const p = done && t.score != null ? pct(t.score, t.total) : null;
   const taken = done
@@ -337,12 +336,12 @@ function TestRow({ t }: { t: Attempt }) {
     <li className="flex items-center gap-3 px-4 py-3">
       <span
         aria-hidden
-        className={`h-2 w-2 shrink-0 rounded-full ${subjectBgClass(t.subject)}`}
+        className={`h-2 w-2 shrink-0 rounded-full ${exam.sectionBg(t.subject)}`}
       />
       <div className="min-w-0 flex-1">
         <p className="truncate font-semibold">{t.title}</p>
         <p className="caption text-muted">
-          {attemptMeta(t)} · {relDay(t.started_at, true)}
+          {exam.attemptMeta(t)} · {relDay(t.started_at, true)}
           {done && taken > 0 ? ` · took ${duration(taken * 1000)}` : ""}
         </p>
       </div>

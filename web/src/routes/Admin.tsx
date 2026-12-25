@@ -1,10 +1,11 @@
+import { useExam } from '../lib/exam'
 import { ArrowClockwiseIcon, CheckIcon, CopyIcon, WarningIcon } from '@phosphor-icons/react'
 import { useMemo, useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { MdBlock, MdInline } from '../components/Md'
 import { EmptyState, ErrorState, Meter, Segmented, Skeleton, SubjectChip } from '../components/ui'
 import { ApiError } from '../lib/api'
-import { LETTERS, modeName, pct, plural, relDay, subjectName } from '../lib/format'
+import { LETTERS, pct, plural, relDay } from '../lib/format'
 import { useAdminOverview } from '../lib/queries'
 import type { AdminCount, AdminDay, AdminOverview, AdminStudent, AdminSuspect, AttemptSubject, Mode } from '../lib/types'
 
@@ -325,11 +326,12 @@ function MixList({ title, rows, label }: { title: string; rows: AdminCount[]; la
 }
 
 function UsageMix({ d }: { d: AdminOverview }) {
+  const exam = useExam()
   return (
     <Section id="mix-h" title="What they use">
       <div className="card space-y-5 p-5">
-        <MixList title="Mode" rows={d.modes} label={(k) => modeName[k as Mode] ?? k} />
-        <MixList title="Subject" rows={d.subjects} label={(k) => subjectName[k as AttemptSubject] ?? k} />
+        <MixList title="Mode" rows={d.modes} label={(k) => exam.modeName[k as Mode] ?? k} />
+        <MixList title={exam.labels.section} rows={d.subjects} label={(k) => exam.sectionName(k as AttemptSubject) ?? k} />
         <MixList title="Kind" rows={d.kinds} label={(k) => (k === 'practice' ? 'Practice (instant answers)' : 'Timed test')} />
       </div>
     </Section>
@@ -439,10 +441,11 @@ function SuspectCard({ s }: { s: AdminSuspect }) {
 /* ---------------- Hardest chapters & student reports ---------------- */
 
 function Hardest({ d }: { d: AdminOverview }) {
+  const exam = useExam()
   return (
-    <Section id="hard-h" title="Hardest chapters" aside={`${d.thresholds.hard_min_answers}+ answers`}>
+    <Section id="hard-h" title={`Hardest ${exam.labels.chapter_plural.toLowerCase()}`} aside={`${d.thresholds.hard_min_answers}+ answers`}>
       {d.hardest.length === 0 ? (
-        <EmptyState title="Not enough answers yet">Chapters show up once students have answered enough of them.</EmptyState>
+        <EmptyState title="Not enough answers yet">{exam.labels.chapter_plural} show up once students have answered enough of them.</EmptyState>
       ) : (
         <ul className="card divide-y divide-line p-0">
           {d.hardest.map((c) => {
@@ -451,7 +454,7 @@ function Hardest({ d }: { d: AdminOverview }) {
               <li key={c.subject + c.chapter} className="px-4 py-3">
                 <div className="flex items-baseline justify-between gap-3 text-label">
                   <span className="min-w-0 truncate font-semibold">
-                    {c.name} <span className="font-normal text-muted">· {subjectName[c.subject]}</span>
+                    {c.name} <span className="font-normal text-muted">· {exam.sectionName(c.subject)}</span>
                   </span>
                   <span className="shrink-0 text-muted num">
                     <span className="font-semibold text-ink">{p}%</span> of {c.answered.toLocaleString('en-IN')}

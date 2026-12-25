@@ -1,28 +1,28 @@
+import { useExam } from '../lib/exam'
 import { ArrowRightIcon, ClockIcon, LifebuoyIcon, PlayIcon, TrashIcon } from '@phosphor-icons/react'
 import { useMutation, useQueryClient } from '@tanstack/react-query'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useNavigate } from 'react-router'
 import { Dialog } from '../components/Dialog'
 import { AttemptRow } from '../components/AttemptRow'
-import { EmptyState, ErrorState, Meter, Skeleton, SubjectChip, subjectBgClass } from '../components/ui'
+import { EmptyState, ErrorState, Meter, Skeleton, SubjectChip } from '../components/ui'
 import { api } from '../lib/api'
 import {
-  attemptMeta,
+  minutesLabel,
   greeting,
   isLive,
   longToday,
   pct,
-  SUBJECTS,
-  subjectName,
 } from '../lib/format'
 import { qk, useAttempts, useMe, useMeta, useStats } from '../lib/queries'
 import type { Attempt, Meta, Stats, SubjectId } from '../lib/types'
 
 export default function Home() {
+  const exam = useExam()
   const me = useMe()
-  const meta = useMeta()
-  const stats = useStats()
-  const attempts = useAttempts()
+  const meta = useMeta(exam.id)
+  const stats = useStats(exam.id)
+  const attempts = useAttempts(exam.id)
 
   const first = me.data?.name.split(' ')[0] ?? ''
   const name = first ? first.charAt(0).toUpperCase() + first.slice(1) : ''
@@ -55,7 +55,7 @@ export default function Home() {
 
       {attempts.data && <ContinueStrip attempts={attempts.data} />}
 
-      <section aria-label="Subjects" className="grid gap-4 md:grid-cols-3">
+      <section aria-label={exam.labels.section_plural} className="grid gap-4 md:grid-cols-3">
         {meta.isPending || stats.isPending ? (
           [0, 1, 2].map((i) => <Skeleton key={i} className="h-[148px] rounded-[14px]" />)
         ) : meta.error || stats.error ? (
@@ -68,11 +68,11 @@ export default function Home() {
             }}
           />
         ) : (
-          SUBJECTS.map((s) => <SubjectCard key={s} subject={s} meta={meta.data} stats={stats.data} />)
+          exam.sectionIds.map((s) => <SubjectCard key={s} subject={s} meta={meta.data} stats={stats.data} />)
         )}
       </section>
 
-      {meta.data && <FullKcetRow meta={meta.data} />}
+      {meta.data && <FullExamRow meta={meta.data} />}
 
       <div className="mt-8 grid gap-x-8 gap-y-8 lg:grid-cols-12">
         <section aria-labelledby="recent-h" className="lg:col-span-7">
@@ -89,7 +89,7 @@ export default function Home() {
         <section aria-labelledby="weak-h" className="lg:col-span-5">
           <div className="mb-3 flex items-baseline justify-between">
             <h2 id="weak-h" className="text-h2">
-              Weak chapters
+              Weak {exam.labels.chapter_plural.toLowerCase()}
             </h2>
             <Link to="/progress" className="link text-label">
               Progress
@@ -112,6 +112,7 @@ function useNow(intervalMs: number) {
 }
 
 function ContinueStrip({ attempts }: { attempts: Attempt[] }) {
+  const exam = useExam()
   const now = useNow(15_000)
   const live = attempts.filter((a) => isLive(a, now / 1000))
   const a = live[0]
@@ -122,7 +123,7 @@ function ContinueStrip({ attempts }: { attempts: Attempt[] }) {
     mutationFn: (id: string) => api.discard(id),
     onSuccess: () => {
       setConfirm(false)
-      void qc.invalidateQueries({ queryKey: qk.attempts })
+      void qc.invalidateQueries({ queryKey: qk.attempts(exam.id) })
     },
   })
   if (!a) return null
@@ -132,11 +133,11 @@ function ContinueStrip({ attempts }: { attempts: Attempt[] }) {
 
   return (
     <section aria-label="Unfinished test" className="card mb-4 flex min-h-[72px] flex-wrap items-center gap-x-5 gap-y-3 px-5 py-3.5">
-      <span aria-hidden className={`hidden h-9 w-1 rounded-full sm:block ${subjectBgClass(a.subject)}`} />
+      <span aria-hidden className={`hidden h-9 w-1 rounded-full sm:block ${exam.sectionBg(a.subject)}`} />
       <div className="min-w-0 flex-1">
         <p className="label text-muted">Continue where you left off</p>
         <p className="truncate font-semibold">
-          {a.title} <span className="font-normal text-muted">· {attemptMeta(a)}</span>
+          {a.title} <span className="font-normal text-muted">· {exam.attemptMeta(a)}</span>
         </p>
       </div>
       <p className="flex items-center gap-1.5 font-mono text-[14px] font-semibold num text-ink">
@@ -182,6 +183,7 @@ function ContinueStrip({ attempts }: { attempts: Attempt[] }) {
 }
 
 function SubjectCard({ subject, meta, stats }: { subject: SubjectId; meta: Meta; stats: Stats }) {
+  const exam = useExam()
   const m = meta.subjects.find((s) => s.id === subject)
   const st = stats.subjects[subject]
   const bank = m?.count ?? 0
@@ -190,15 +192,15 @@ function SubjectCard({ subject, meta, stats }: { subject: SubjectId; meta: Meta;
 
   return (
     <article className="card relative flex min-h-[148px] flex-col overflow-hidden p-5">
-      <span aria-hidden className={`absolute inset-x-0 top-0 h-[3px] ${subjectBgClass(subject)}`} />
+      <span aria-hidden className={`absolute inset-x-0 top-0 h-[3px] ${exam.sectionBg(subject)}`} />
       <div className="flex items-baseline justify-between gap-3">
-        <h2 className="text-h2">{subjectName[subject]}</h2>
+        <h2 className="text-h2">{exam.sectionName(subject)}</h2>
         <p className="caption text-muted num">{empty ? '' : `${bank} in the bank`}</p>
       </div>
       {empty ? (
         <div className="mt-auto">
           <p className="font-display text-[22px] leading-7 text-muted">Questions coming soon</p>
-          <p className="caption mt-1 text-muted">Being checked against the official keys first.</p>
+          <p className="caption mt-1 text-muted">Being checked against the {exam.labels.answer_key_kind} keys first.</p>
         </div>
       ) : (
         <div className="mt-auto flex items-end justify-between gap-3">
@@ -210,7 +212,7 @@ function SubjectCard({ subject, meta, stats }: { subject: SubjectId; meta: Meta;
               {acc == null ? 'Not started yet' : `accuracy · ${st.unique} practised`}
             </p>
           </div>
-          <Link to={`/practice/${subject}`} className="btn btn-secondary" aria-label={`Start ${subjectName[subject]}`}>
+          <Link to={`/practice/${subject}`} className="btn btn-secondary" aria-label={`Start ${exam.sectionName(subject)}`}>
             Start <ArrowRightIcon size={16} aria-hidden />
           </Link>
         </div>
@@ -219,24 +221,25 @@ function SubjectCard({ subject, meta, stats }: { subject: SubjectId; meta: Meta;
   )
 }
 
-function FullKcetRow({ meta }: { meta: Meta }) {
-  const per = SUBJECTS.map((s) => ({ s, n: Math.min(60, meta.subjects.find((x) => x.id === s)?.count ?? 0) }))
+function FullExamRow({ meta }: { meta: Meta }) {
+  const exam = useExam()
+  const per = exam.sectionIds.map((s) => ({ s, n: Math.min(exam.paper.questions, meta.subjects.find((x) => x.id === s)?.count ?? 0) }))
   const total = per.reduce((a, b) => a + b.n, 0)
-  const missing = per.filter((p) => p.n < 60).map((p) => subjectName[p.s])
+  const missing = per.filter((p) => p.n < exam.paper.questions).map((p) => exam.sectionName(p.s))
   if (total === 0) return null
   return (
     <section
-      aria-label="Full KCET"
+      aria-label={exam.full_label}
       className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 rounded-[14px] border border-line px-5 py-3.5"
     >
       <div className="hidden items-center gap-1 sm:flex" aria-hidden>
-        {SUBJECTS.map((s) => (
-          <span key={s} className={`h-2 w-2 rounded-full ${subjectBgClass(s)}`} />
+        {exam.sectionIds.map((s) => (
+          <span key={s} className={`h-2 w-2 rounded-full ${exam.sectionBg(s)}`} />
         ))}
       </div>
       <div className="min-w-0 flex-1 basis-[260px]">
         <p className="font-semibold">
-          Full KCET <span className="font-normal text-muted">· 180 questions, 3 h 30 min, all three papers back to back</span>
+          {exam.full_label} <span className="font-normal text-muted">· {exam.paper.questions * per.length} questions, {minutesLabel(exam.paper.duration_s * per.length)}{per.length > 1 && `, all ${exam.paperCount} papers back to back`}</span>
         </p>
         {missing.length > 0 && (
           <p className="caption text-muted">
@@ -253,6 +256,7 @@ function FullKcetRow({ meta }: { meta: Meta }) {
 }
 
 function RecentList({ stats, loading, meta }: { stats?: Stats; loading: boolean; meta?: Meta }) {
+  const exam = useExam()
   if (loading) {
     return (
       <div className="card divide-y divide-line">
@@ -267,13 +271,13 @@ function RecentList({ stats, loading, meta }: { stats?: Stats; loading: boolean;
   }
   const list = stats?.attempts.slice(0, 5) ?? []
   if (!list.length) {
-    const firstSubject = meta?.subjects.find((s) => s.count > 0)?.id ?? 'physics'
+    const firstSubject = meta?.subjects.find((s) => s.count > 0)?.id ?? exam.sectionIds[0]
     return (
       <EmptyState
         title="No finished tests yet"
         action={
-          <Link to={`/practice/${firstSubject}?mode=quick&count=10&practice=1`} className="btn btn-primary">
-            Warm up with 10 questions
+          <Link to={`/practice/${firstSubject}?mode=quick&count=${exam.quick.counts[0]}&practice=1`} className="btn btn-primary">
+            Warm up with {exam.quick.counts[0]} questions
           </Link>
         }
       >
@@ -291,6 +295,7 @@ function RecentList({ stats, loading, meta }: { stats?: Stats; loading: boolean;
 }
 
 function WeakChapters({ stats, loading }: { stats?: Stats; loading: boolean }) {
+  const exam = useExam()
   const weak = useMemo(
     () =>
       (stats?.chapters ?? [])
@@ -312,7 +317,7 @@ function WeakChapters({ stats, loading }: { stats?: Stats; loading: boolean }) {
   if (!weak.length) {
     return (
       <EmptyState title="Nothing to show yet">
-        Once you’ve answered 5 or more questions in a chapter, the ones that need work appear here.
+        Once you’ve answered 5 or more questions in a {exam.labels.chapter.toLowerCase()}, the ones that need work appear here.
       </EmptyState>
     )
   }

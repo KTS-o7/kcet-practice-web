@@ -1,3 +1,4 @@
+import { useExam } from '../lib/exam'
 import { CheckCircleIcon } from '@phosphor-icons/react'
 import { useMutation } from '@tanstack/react-query'
 import { useState } from 'react'
@@ -7,10 +8,11 @@ import { Dialog } from './Dialog'
 const REASONS = ['The answer key looks wrong', 'Text or maths is garbled', 'Diagram missing or unclear', 'Options are wrong']
 
 export function ReportDialog({ qid, label, open, onClose }: { qid: string; label: string; open: boolean; onClose: () => void }) {
+  const exam = useExam()
   const [reason, setReason] = useState<string | null>(null)
   const [note, setNote] = useState('')
   const send = useMutation({
-    mutationFn: () => api.report(qid, [reason, note.trim()].filter(Boolean).join(' — ')),
+    mutationFn: () => api.report(exam.id, qid, [reason, note.trim()].filter(Boolean).join(' — ')),
   })
   const close = () => {
     onClose()

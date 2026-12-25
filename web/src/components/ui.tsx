@@ -1,6 +1,6 @@
+import { useExam } from '../lib/exam'
 import { ArrowClockwiseIcon, InfoIcon } from '@phosphor-icons/react'
 import { useId, type ReactNode } from 'react'
-import { subjectName, subjectShort } from '../lib/format'
 import type { AttemptSubject } from '../lib/types'
 
 export function Skeleton({ className = '', style }: { className?: string; style?: React.CSSProperties }) {
@@ -55,26 +55,12 @@ export function EmptyState({
   )
 }
 
-const subjectText: Record<AttemptSubject, string> = {
-  physics: 'text-physics',
-  chemistry: 'text-chemistry',
-  mathematics: 'text-mathematics',
-  all: 'text-accent',
-}
-const subjectBg: Record<AttemptSubject, string> = {
-  physics: 'bg-physics',
-  chemistry: 'bg-chemistry',
-  mathematics: 'bg-mathematics',
-  all: 'bg-accent',
-}
-export const subjectTextClass = (s: AttemptSubject) => subjectText[s]
-export const subjectBgClass = (s: AttemptSubject) => subjectBg[s]
-
 export function SubjectChip({ subject, short = false }: { subject: AttemptSubject; short?: boolean }) {
+  const exam = useExam()
   return (
     <span className="chip">
-      <span aria-hidden className={`h-2 w-2 rounded-full ${subjectBg[subject]}`} />
-      <span className={short ? '' : ''}>{short ? subjectShort[subject] : subjectName[subject]}</span>
+      <span aria-hidden className={`h-2 w-2 rounded-full ${exam.sectionBg(subject)}`} />
+      <span className={short ? '' : ''}>{short ? exam.sectionShort(subject) : exam.sectionName(subject)}</span>
     </span>
   )
 }

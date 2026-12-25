@@ -1,8 +1,7 @@
+import { useExam } from '../../lib/exam'
 import { CheckIcon, XIcon } from '@phosphor-icons/react'
 import { memo } from 'react'
-import { subjectName } from '../../lib/format'
 import type { Question, ResponseRow, ReviewItem, SubjectId } from '../../lib/types'
-import { subjectBgClass } from '../ui'
 
 export interface Section {
   subject: SubjectId
@@ -59,6 +58,7 @@ export const Palette = memo(function Palette({
   practice: boolean
   touch?: boolean
 }) {
+  const exam = useExam()
   const sections = grouped ? sectionsOf(questions) : [{ subject: questions[0]?.subject, start: 0, end: questions.length } as Section]
   return (
     <nav aria-label="Question palette" className="space-y-4">
@@ -69,8 +69,8 @@ export const Palette = memo(function Palette({
           <div key={s.start}>
             {grouped && (
               <h3 className="sticky top-0 z-[1] -mx-1 mb-2 flex items-center gap-2 bg-surface px-1 py-1 font-sans text-label font-semibold tracking-[0.02em]">
-                <span aria-hidden className={`h-2 w-2 rounded-full ${subjectBgClass(s.subject)}`} />
-                {subjectName[s.subject]}
+                <span aria-hidden className={`h-2 w-2 rounded-full ${exam.sectionBg(s.subject)}`} />
+                {exam.sectionName(s.subject)}
                 <span className="ml-auto font-normal text-muted num">
                   {done}/{slice.length}
                 </span>
