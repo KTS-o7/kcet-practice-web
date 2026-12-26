@@ -1,7 +1,7 @@
 import { useExam } from '../lib/exam'
 import { ArrowRightIcon, ClockIcon, LifebuoyIcon, PlayIcon, TrashIcon } from '@phosphor-icons/react'
 import { useMutation, useQueryClient } from '@tanstack/react-query'
-import { useEffect, useMemo, useState } from 'react'
+import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
 import { Link, useNavigate } from 'react-router'
 import { Dialog } from '../components/Dialog'
 import { AttemptRow } from '../components/AttemptRow'
@@ -19,9 +19,12 @@ import {
 import { qk, useAttempts, useMe, useMeta, useStats } from '../lib/queries'
 import type { Attempt, Meta, Stats, SubjectId } from '../lib/types'
 
+const CatArchive = lazy(() => import('../components/CatArchive'))
+
 export default function Home() {
   const exam = useExam()
   const me = useMe()
+  const [archive, setArchive] = useState(false)
   const meta = useMeta(exam.id)
   const stats = useStats(exam.id)
   const attempts = useAttempts(exam.id)
@@ -78,6 +81,19 @@ export default function Home() {
       </section>
 
       {meta.data && <FullExamRow meta={meta.data} />}
+
+      {exam.id === 'cat' && me.data && (
+        <section className="card mt-4 flex flex-wrap items-center justify-between gap-3 px-5 py-4">
+          <div>
+            <h2 className="text-h2">CAT past papers</h2>
+            <p className="text-label text-muted">2017–2026 · Browse by year, slot and section. Score your MCQs as you practise.</p>
+          </div>
+          <button className="btn btn-primary" onClick={() => setArchive(true)}>Browse papers</button>
+          {archive && <Suspense fallback={<span role="status">Loading papers…</span>}>
+            <CatArchive userId={me.data.id} close={() => setArchive(false)} />
+          </Suspense>}
+        </section>
+      )}
 
       {(exam.practice_note || !!exam.resources?.length) && (
         <aside aria-label="Practice resources" className="mt-4 space-y-2 text-label text-muted">
