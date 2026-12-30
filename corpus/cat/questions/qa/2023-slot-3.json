@@ -4,13 +4,6 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "For some real numbers a and b, the system of equations x + y = 4 and (a + 5)x + (b2 - 15)y = 8b has infinitely many solutions for x and y. Then, the maximum possible value of ab is",
-    "options": [
-      "25",
-      "33",
-      "55",
-      "15"
-    ],
-    "answer": 1,
     "explanation": "x + y = 4 and (a +5)x + (b2 – 15)y = 8b have infinitely many solutions for x and y. So b2 – 15 = 2b ⇒ b2 – 2b – 15 = 0 ⇒ (b – 5)(b+3) = 0 ⇒ b = 5 or -3. Also a + 5 = 2b ⇒ a + 5 = 10 or a + 5 = -6 ⇒ a = -11 or 5. Maximum value of ab will be when we take a = -11 and b = -3. So maximum product = 33.",
     "status": "verified",
     "in_syllabus": true,
@@ -35,20 +28,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "25",
+      "33",
+      "55",
+      "15"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2023-s3-q53",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Rahul, Rakshita and Gurmeet, working together, would have taken more than 7 days to finish a job. On the other hand, Rahul and Gurmeet, working together would have taken less than 15 days to finish the job. However, they all worked together for 6 days, followed by Rakshita, who worked alone for 3 more days to finish the job. If Rakshita had worked alone on the job then the number of days she would have taken to finish the job, cannot be",
-    "options": [
-      "17",
-      "16",
-      "21",
-      "20"
-    ],
-    "answer": 2,
     "explanation": "Suppose Rahul takes a days, Rakshita takes b days and Gurmeet takes c days. Hence b can be 16, 17 and 20. So 21 is not possible.",
     "status": "verified",
     "in_syllabus": true,
@@ -73,20 +66,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "17",
+      "16",
+      "21",
+      "20"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2023-s3-q52",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Anil mixes cocoa with sugar in the ratio 3 : 2 to prepare mixture A, and coffee with sugar in the ratio 7 : 3 to prepare mixture B. He combines mixtures A and B in the ratio 2 : 3 to make a new mixture C. If he mixes C with an equal amount of milk to make a drink, then the percentage of sugar in this drink will be",
-    "options": [
-      "17",
-      "24",
-      "16",
-      "21"
-    ],
-    "answer": 0,
     "explanation": "Ratio of cocoa : sugar is 3 : 2 and ratio of coffee : sugar is 7 : 3. Total 5 litres of A has 3 litres of cocoa and 2 litres of sugar Total 10 litres of B has 7 litres of coffee and 3 litres of sugar Since A and B are mixed in the ratio 2 : 3, so total 15 litres will be divided in this ratio. Hence we take 6 litres of A and 9 litres of B. Total mixture = 15 + 15 = 30 litres. Mixture C will have 3.6 litres cocoa, 6.3 litres coffee and 2.4 + 2.7 = 5.1 litres of sugar.",
     "status": "verified",
     "in_syllabus": true,
@@ -111,20 +104,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "17",
+      "24",
+      "16",
+      "21"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2023-s3-q54",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The population of a town in 2020 was 100000. The population decreased by y% from the year 2020 to 2021, and increased by x% from the year 2021 to 2022, where x and y are two natural numbers. If population in 2022 was greater than the population in 2020 and the difference between x and y is 10, then the lowest possible population of the town in 2021 was",
-    "options": [
-      "72000",
-      "75000",
-      "74000",
-      "73000"
-    ],
-    "answer": 3,
     "explanation": "Actual CAT 2023 Slot III (Answer Keys) Explanation:- Population in 2020 = 100000 It is given that there is y% decrease in population from 2020 to 2021 and x% increase in population from 2021 to 2022. Also it is given that population of 2022 is greater than population of 2020. This means x is greater than y because had it been x = y, even then population of 2022 would have been less the population of 2020. Difference between x and y is 10. Minimum popuation in 2021 is to be calculated by options:: Option (1) which is 72000 ⇒ y = 28 and x = 38 ⇒ Population in 2022 = 72000 × 1.38 = 99360. Hence it is possible. Option (2) which is 75000 ⇒ y = 25 and x = 35 ⇒ Population in 2022 = 75000 × 1.35 = 101250. Hence it is possible. Option (3) which is 74000 ⇒ y = 26 and x = 36 ⇒ Population in 2022 = 74000 × 1.36 = 100640. Hence it is possible. Option (4) which is 73000 ⇒ y = 27 and x = 37 ⇒ Population in 2022 = 73000 × 1.37 = 100010. Since 100010 is minimum of all ⇒ 73000 is the answer.",
     "status": "verified",
     "in_syllabus": true,
@@ -149,20 +142,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "72000",
+      "75000",
+      "74000",
+      "73000"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2023-s3-q55",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A merchant purchases a cloth at a rate of Rs.100 per meter and receives 5 cm length of cloth free for every 100 cm length of cloth purchased by him. He sells the same cloth at a rate of Rs.110 per meter but cheats his customers by giving 95 cm length of cloth for every 100 cm length of cloth purchased by the customers. If the merchant provides a 5% discount, the resulting profit earned by him is",
-    "options": [
-      "15.5%",
-      "4.2%",
-      "9.7%",
-      "16%"
-    ],
-    "answer": 0,
     "explanation": "CP of cloth = 100 per metre. SP of cloth = 110 per metre. But he gets 5 cm free for 100 cm and also gives 95 cm instead of 100 cm. So profit = 15.5%",
     "status": "verified",
     "in_syllabus": true,
@@ -187,20 +180,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "15.5%",
+      "4.2%",
+      "9.7%",
+      "16%"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2023-s3-q56",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "There are three persons A, B and C in a room. If a person D joins the room, the average weight of the persons in the room reduces by x kg. Instead of D, if person E joins the room, the average weight of the persons in the room increases by 2x kg. If the weight of E is 12 kg more than that of D, then the value of x is",
-    "options": [
-      "2",
-      "1",
-      "0.5",
-      "1.5"
-    ],
-    "answer": 1,
     "explanation": "Let the average of A, B and C = a ⇒ A + B + C = 3a………..(1) It is given that E – D = 12 ⇒ 3a + D = 4a – 4x ⇒ D = a – 4x. Also 3a + E = 4a + 8x ⇒ E = a + 8x. As E – D = 12, so a + 8x – a + 4x = 12 ⇒ x = 1.",
     "status": "verified",
     "in_syllabus": true,
@@ -225,20 +218,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "2",
+      "1",
+      "0.5",
+      "1.5"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2023-s3-q61",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "Let ∆ABC be an isosceles triangle such that AB and AC are of equal length. AD is the altitude from A on BC and BE is the altitude from B on AC. If AD and BE intersect at O such that ∠AOB = 105°, then AD/BE equals",
-    "options": [
-      "cos 15°",
-      "2 sin 15°",
-      "2 cos 15°",
-      "sin 15°"
-    ],
-    "answer": 2,
     "explanation": "As ∠AOB = 105°, so ∠EOD = 105° (Vertically opp. angles) Also as triangle ABC is isoceles with AB = AC, so ∠ABC = ∠ACB = x (say) Now in Quadrilateral OECD, 105° + 90° + x + 90° = 360° ⇒ x = 75° Hence ∠BAC = 180° – (75 + 75)° = 30°. Also ∠AOE = Now in triangle OBD, 75° + 90° + ∠OBD = 180° ⇒ ∠OBD = 15°. Hence ∠ABO = 75° - 15° = 60°. Also in triangle BAO, 60° + ∠BAO + 105° = 180° ⇒ ∠BAO = 15°. Now we can see that triangle BAE is a 30° – 60° – 90° triangle. Actual CAT 2023 Slot III (Answer Keys)",
     "status": "verified",
     "in_syllabus": true,
@@ -263,20 +256,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "cos 15°",
+      "2 sin 15°",
+      "2 cos 15°",
+      "sin 15°"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2023-s3-q65",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Let an = 46 + 8n and bn = 98 + 4n be two sequences for natural numbers n ≤ 100. Then, the sum of all terms common to both the sequences is",
-    "options": [
-      "15000",
-      "14900",
-      "14602",
-      "14798"
-    ],
-    "answer": 1,
     "explanation": "an = 46 + 8n, bn = 98 + 4n. Putting the values of n as 1, 2, 3….. in the 1st sequence we get values as 54, 62, 70…… Putting the values of n as 1, 2, 3….. in the 2nd sequence we get values as 102, 106, 110, 114…… So the common terms to both the sequences is 102, 110, 118…………. But last term in the 1st sequence is 846 when we put n = 100 and last term in the 2nd sequence is 498 when we put n = 100. Also the common sequence is 102, 110…….. is of the form 8k + 6. Hence last number of this form in this sequence is 494. So we get the final sequence as 102, 110, 118, …….494. Number of terms in this sequence: 102 + (n -1) 8 = 494 ⇒ n = 50. Sum of these terms = 50/2 (102 + 494) = 14900.",
     "status": "verified",
     "in_syllabus": true,
@@ -301,6 +294,208 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "15000",
+      "14900",
+      "14602",
+      "14798"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "cat-2023-s3-q51",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "The sum of the first two natural numbers, each having 15 factors (including 1 and the number itself), is",
+    "explanation": "Number of factors in number N = ap × bq × cr……. where a, b and c are prime numbers. As numbers have 15 factors ⇒ a2 × b4 form is possible only. ⇒ 32 × 24 = 144 and 22 × 34 = 324 are the two numbers. Hence their sum = 144 + 324 = 468.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 3",
+      "year": 2023,
+      "version": "Slot 3",
+      "number": 51,
+      "file": "sources/cat/2023/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 51,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "468"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2023-s3-q60",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A fruit seller has a stock of mangoes, bananas and apples with at least one fruit of each type. At the beginning of a day, the number of mangoes make up 40% of his stock. That day, he sells half of the mangoes, 96 bananas and 40% of the apples. At the end of the day, he ends up selling 50% of the fruits. The smallest possible total number of fruits in the stock at the beginning of the day is",
+    "explanation": "Let M be the number of mangoes, B be the number of bananas and A be the number of apples. So as per the question, M = 0.4 (M + B + A) ⇒ 5M = 2M + 2B + 2A ⇒ 3M = 2B + 2A…..(1). ⇒ 5B + 10B – 960 + 6A = 5M + 5B + 5A ⇒ A +5B = 960………(2). Now we need to minimise M + B + A, so we should maximise B which should be 189. Hence we get A = 15. Putting these values in equation (1), we get the value of M as 136. Hence min imum total of M, B and A is 136 + 189 + 15 = 340.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 3",
+      "year": 2023,
+      "version": "Slot 3",
+      "number": 60,
+      "file": "sources/cat/2023/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 60,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "340"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2023-s3-q59",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "The number of coins collected per week by two coin-collectors A and B are in the ratio 3 : 4. If the total number of coins collected by A in 5 weeks is a multiple of 7, and the total number of coins collected by B in 3 weeks is a multiple of 24, then the minimum possible number of coins collected by A in one week is",
+    "explanation": "A : B = 3 : 4. Let us take collection/week of A as 3x and B as 4x ⇒ In 5 weeks, A collected 3x × 5 = 15x which is a multiple of 7. In 3 weeks, B collected 4x × 3 = 12x which is a multiple of 24 ⇒ x is an even multiple of 7 ⇒ Lowest possible value of x is 14. So number of coins collections by A in one week is 3x = 3 × 14 = 42.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 3",
+      "year": 2023,
+      "version": "Slot 3",
+      "number": 59,
+      "file": "sources/cat/2023/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 59,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "42"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2023-s3-q58",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Gautam and Suhani, working together, can finish a job in 20 days. If Gautam does only 60% of his usual work on a day, Suhani must do 150% of her usual work on that day to exactly make up for it. Then, the number of days required by the faster worker to complete the job working alone is",
+    "explanation": "Let us assume the efficiency of Gautam as G and efficiency of Suhani as S. Hence we get the equation as (G + S)20 = (0.6G + 1.5S)20 ⇒ 4G = 5S ⇒ G : S = 5 : 4. So ratio of time taken by G and S will be in the ratio 4 : 5. Actual CAT 2023 Slot III (Answer Keys) Lets assume Gautam takes 4x days and Suhani takes 5x days to complete the work Hence faster worker takes 36 days to complete the work.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 3",
+      "year": 2023,
+      "version": "Slot 3",
+      "number": 58,
+      "file": "sources/cat/2023/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 58,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "36"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2023-s3-q63",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "In a regular polygon, any interior angle exceeds the exterior angle by 120 degrees. Then, the number of diagonals of this polygon is",
+    "explanation": "Let number of sides be n. Number of diagonals = nC2 – n. Putting n = 12, we get 12C2 – 12 = 66 – 12 = 54",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 3",
+      "year": 2023,
+      "version": "Slot 3",
+      "number": 63,
+      "file": "sources/cat/2023/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 63,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "54"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
     }
   }
 ]

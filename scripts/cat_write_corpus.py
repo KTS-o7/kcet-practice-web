@@ -88,7 +88,8 @@ def build(year: int, slot: int, dry_run: bool = False) -> dict:
         section = row["section"]
         opts = [clean_option(o) for o in row["options"]]
         opts = [o for o in opts if o.strip()]
-        if len(opts) != 4 or not row["stem"].strip():
+        typed = row.get("typed")
+        if (not typed and len(opts) != 4) or not row["stem"].strip():
             r["skipped"].append({"section": section, "number": row["number"], "reason": "incomplete question"})
             continue
         stem = row["stem"]
@@ -105,8 +106,6 @@ def build(year: int, slot: int, dry_run: bool = False) -> dict:
             "subject": section.lower(),
             "chapter": chapter_for(section, stem, row.get("group", "")),
             "stem": clean_stem(stem),
-            "options": opts,
-            "answer": row["answer"],
             "explanation": "",
             "status": "verified",
             "in_syllabus": True,
@@ -130,13 +129,22 @@ def build(year: int, slot: int, dry_run: bool = False) -> dict:
                     ("sources/cat/%d/key-hitbullseye.pdf" % year),
                 "printed_number": row["number"],
                 "printed_option_order": "hitbullseye booklet, Actual CAT %d" % year,
-                "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+                "answer_source": ("convenor key (hitbullseye) and 2IIM agree on the number" if typed else
+                                  "convenor key (hitbullseye) and 2IIM agree on the option"),
                 "credit": ("question text and options: 2IIM Online CAT Coaching; printed numbering and option order: "
                            "hitbullseye booklet 'Actual CAT %d'; answer key: IIM Kozhikode convenor key" % year),
                 "verify": "two sources agree",
                 "notes": row.get("note", ""),
             },
         })
+        if typed:
+            # a typed question has no options: the student types the number
+            out[section][-1]["selection"] = "typed"
+            out[section][-1]["accepted_text"] = [typed]
+            out[section][-1]["scoring"] = {"correct": 3, "wrong": 0}
+        else:
+            out[section][-1]["options"] = opts
+            out[section][-1]["answer"] = row["answer"]
     if not dry_run:
         for section, questions in out.items():
             if not questions:

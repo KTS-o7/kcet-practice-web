@@ -4,13 +4,6 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Bottle 1 contains a mixture of milk and water in 7 : 2 ratio and Bottle 2 contains a mixture of milk and water in 9 : 4 ratio. In what ratio of volumes should the liquids in Bottle 1 and Bottle 2 be combined to obtain a mixture of milk and water in 3 : 1 ratio?",
-    "options": [
-      "27 : 14",
-      "27 : 13",
-      "27 : 16",
-      "27 : 18"
-    ],
-    "answer": 1,
     "explanation": "Concentration of milk in the first bottle is 7/9 and that in the second bottle is 9/13. They need to be mixed in a certain ratio to get a solution which has 3/4th milk. Applying alligation, (Liquid taken from bottle 1)/(Liquid taken from bottle 2) =",
     "status": "verified",
     "in_syllabus": true,
@@ -35,20 +28,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "27 : 14",
+      "27 : 13",
+      "27 : 16",
+      "27 : 18"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2017-s2-q70",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Arun drove from home to his hostel at 60 miles per hour. While returning home he drove half way along the same route at a speed of 25 miles per hour and then took a bypass road which increased his driving distance by 5 miles, but allowed him to drive at 50 miles per hour along this bypass road. If his return journey took 30 minutes more than his onward journey, then the total distance traveled by him is",
-    "options": [
-      "55 miles",
-      "60 miles",
-      "65 miles",
-      "70 miles"
-    ],
-    "answer": 2,
     "explanation": "Let the distance from his home to his hostel be x miles. Time taken on his onward journey = x/60 hours Time taken on his return journey = (x/2)/25 + (x/2 + 5)/50 Given, his return journey took 0.5 hours more than his onward journey ⇒ x/60 + 0.5 = x/50 + (x/2 + 5)/50 Upon solving, x = 30 Therefore, total distance travelled = 30 + 15 + 20 = 65 miles.",
     "status": "verified",
     "in_syllabus": true,
@@ -73,20 +66,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "55 miles",
+      "60 miles",
+      "65 miles",
+      "70 miles"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2017-s2-q71",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Out of the shirts produced in a factory, 15% are defective, while 20% of the rest are sold in the domestic market. If the remaining 8840 shirts are left for export, then the number of shirts produced in the factory is",
-    "options": [
-      "13600",
-      "13000",
-      "13400",
-      "14000"
-    ],
-    "answer": 1,
     "explanation": "A total of 15% shirts are defective. Of the remaining 85%, 20% are sold in the domestic market. So, 20% of 85%, i.e. 17% are sold in the domestic market and the remaining 68% are exported. But, it is given that 8840 shirts were exported.",
     "status": "verified",
     "in_syllabus": true,
@@ -111,20 +104,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "13600",
+      "13000",
+      "13400",
+      "14000"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2017-s2-q72",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "The average height of 22 toddlers increases by 2 inches when two of them leave this group. If the average height of these two toddlers is one-third the average height of the original 22, then the average height, in inches, of the remaining 20 toddlers is",
-    "options": [
-      "30",
-      "28",
-      "32",
-      "26"
-    ],
-    "answer": 2,
     "explanation": "Let the average height of the 20 toddlers be x inches. When the 2 toddlers are included, the average of the group comes down by 2, i.e. it becomes x – 2. Also, given, that the average height of the 2 toddlers is one-third of the average height of the 22 toddlers, viz. x – 2. Upon solving, x = 32 inches.",
     "status": "verified",
     "in_syllabus": true,
@@ -149,20 +142,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "30",
+      "28",
+      "32",
+      "26"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2017-s2-q73",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The manufacturer of a table sells it to a wholesale dealer at a profit of 10%. The wholesale dealer sells the table to a retailer at a profit of 30%. Finally, the retailer sells it to a customer at a profit of 50%. If the customer pays Rs 4290 for the table, then its manufacturing cost (in Rs) is",
-    "options": [
-      "1500",
-      "2000",
-      "2500",
-      "3000"
-    ],
-    "answer": 1,
     "explanation": "Actual CAT 2017 Slot II (Answer Keys) Explanation:- Let the manufacturing cost of the table be Rs. m. The wholesaler buys it for Rs.1.1m. The retailer buys it for Rs.(1.1)(1.3)m. The customer buys it for Rs.(1.1)(1.3)(1.5)m, viz. Rs. 2.145m. Given, 2.145m = 4,290 ⇒ m = Rs.2,000",
     "status": "verified",
     "in_syllabus": true,
@@ -187,20 +180,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "1500",
+      "2000",
+      "2500",
+      "3000"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2017-s2-q74",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A tank has an inlet pipe and an outlet pipe. If the outlet pipe is closed then the inlet pipe fills the empty tank in 8 hours. If the outlet pipe is open then the inlet pipe fills the empty tank in 10 hours. If only the outlet pipe is open then in how many hours the full tank becomes half-full?",
-    "options": [
-      "20",
-      "30",
-      "40",
-      "45"
-    ],
-    "answer": 0,
     "explanation": "The inlet pipe can normally fill the tank in 8 hours, but it takes 10 hours when the outlet pipe is also open. In the two additional hours, the inlet pipe fills 2/8 or 25% more, and the outlet pipe took 10 hours to drain the additional 25%. So, the outlet pipe can drain 25% in 10 hours, and to drain 50%, it’ll take 20 hours. Alternately, we can assume total capacity of the tank as LCM [8, 10] or 40 litres. We’ll know the filling rates and the emptying rates of both the pipes and we can answer the question based on the same.",
     "status": "verified",
     "in_syllabus": true,
@@ -225,20 +218,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "20",
+      "30",
+      "40",
+      "45"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2017-s2-q75",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Mayank buys some candies for Rs 15 a dozen and an equal number of different candies for Rs 12 a dozen. He sells all for Rs 16.50 a dozen and makes a profit of Rs 150. How many dozens of candies did he buy altogether?",
-    "options": [
-      "50",
-      "30",
-      "25",
-      "45"
-    ],
-    "answer": 0,
     "explanation": "He buys x dozen candies at Rs.15 a dozen and x more dozen at Rs.12 a dozen, so the average cost per dozen is Rs.(15 + 12)/2 = Rs.13.5 a dozen. By selling a dozen at Rs.16.5, he’ll make a profit of Rs.3 per dozen. To make an overall profit of Rs.150, he needs to sell 50 dozen.",
     "status": "verified",
     "in_syllabus": true,
@@ -263,20 +256,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "50",
+      "30",
+      "25",
+      "45"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2017-s2-q76",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "In a village, the production of food grains increased by 40% and the per capita production of food grains increased by 27% during a certain period. The percentage by which the population of the village increased during the same period is nearest to",
-    "options": [
-      "16",
-      "13",
-      "10",
-      "7"
-    ],
-    "answer": 2,
     "explanation": "Let the initial production be p, population be x and the initial per capita consumption be c. As p = (c)(x), we can say Let p = 1, c = 1 and x = 1 so that 1 = 1 × 1 Finally, production became 1.4 times and per capita consumption became 1.27 times. ⇒ 1.4 = 1.27 × x ⇒ x = 1.4/1.27 = 1.10. So the population increased by 10%.",
     "status": "verified",
     "in_syllabus": true,
@@ -301,20 +294,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "16",
+      "13",
+      "10",
+      "7"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2017-s2-q77",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "If a, b, c are three positive integers such that a and b are in the ratio 3 : 4 while b and c are in the ratio 2:1, then which one of the following is a possible value of (a + b + c)?",
-    "options": [
-      "201",
-      "205",
-      "207",
-      "210"
-    ],
-    "answer": 2,
     "explanation": "a : b = 3 : 4 and b : c = 2 : 1 Multiplying the second ratio by 2, we have a:b=3:4 b:c=4:2 Therefore, a : b : c = 3 : 4 : 2. ⇒ a = 3k, b = 4k, c = 2k. Since a, b and c are positive integers, their sum should be 9k, a positive integer. From the options, only choice (3), which is 207, is a multiple of 9.",
     "status": "verified",
     "in_syllabus": true,
@@ -339,20 +332,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "201",
+      "205",
+      "207",
+      "210"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2017-s2-q78",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A motorbike leaves point A at 1 pm and moves towards point B at a uniform speed. A car leaves point B at 2 pm and moves towards point A at a uniform speed which is double that of the motorbike. They meet at 3:40 pm at a point which is 168 km away from A. What is the distance, in km, between A and B?",
-    "options": [
-      "364",
-      "378",
-      "380",
-      "388"
-    ],
-    "answer": 1,
     "explanation": "The motorbike that left A travelled 168 km from 1:00 p.m. to 3:40 p.m., i.e. in 2 2/3 hours or 8/3 hours. The car that left B, started at 2:00 p.m. and travelled till 3:40 p.m., i.e. for 1 2/3 hours or 5/3 hours. The car would've travelled 5/8th of the distance as the bike, but since the car travelled at twice the speed, the car would've travelled 10/8th of the distance, i.e. (10/8) x 168 = 210 km. Therefore, total distance between A and B = 168 + 210 = 378 km. Actual CAT 2017 Slot II (Answer Keys)",
     "status": "verified",
     "in_syllabus": true,
@@ -377,20 +370,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "364",
+      "378",
+      "380",
+      "388"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2017-s2-q79",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Amal can complete a job in 10 days and Bimal can complete it in 8 days. Amal, Bimal and Kamal together complete the job in 4 days and are paid a total amount of Rs 1000 as remuneration. If this amount is shared by them in proportion to their work, then Kamal's share, in rupees, is",
-    "options": [
-      "100",
-      "200",
-      "300",
-      "400"
-    ],
-    "answer": 0,
     "explanation": "The team completes the job in 4 days. Since Amol needs 10 days to complete the job, in 4 days, he does 4/10th or 40% of the work. Since Bimal needs 8 days to complete the job, in 4 days, he does 4/8th or 50% of the work. Therefore, Kamal did 10% of the work and for doing 10% of the work, he gets 10% of the payment, i.e. Rs. 100.",
     "status": "verified",
     "in_syllabus": true,
@@ -415,20 +408,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2017-s2-q80",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Consider three mixtures - the first having water and liquid A in the ratio 1 : 2, the second having water and liquid B in the ratio 1 : 3, and the third having water and liquid C in the ratio 1 : 4. These three mixtures of A, B, and C, respectively, are further mixed in the proportion 4:3:2. Then the resulting mixture has",
-    "options": [
-      "The same amount of water and liquid B",
-      "The same amount of liquids B and C",
-      "More water than liquid B",
-      "More water than liquid A"
-    ],
-    "answer": 2,
     "explanation": "First mixture has 2/3rd A and the rest water. Second mixture has 3/4th B and the rest water. Third mixture has 4/5th C and the rest water. The 3 mixtures are mixed in the ratio 4 : 3 : 2. Let’s say we get a 1 litre mixture containing the three mixtures. C. (the remaining part would be water) 8/27 litres A, 9/36 litres B, 8/45 litres C ∴ There is more water than B in the resultant solution.Option C",
     "status": "verified",
     "in_syllabus": true,
@@ -453,20 +446,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "The same amount of water and liquid B",
+      "The same amount of liquids B and C",
+      "More water than liquid B",
+      "More water than liquid A"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2017-s2-q81",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "Let ABCDEF be a regular hexagon with each side of length 1 cm. The area (in sq cm) of a square with AC as one side is",
-    "options": [
-      "3√2",
-      "3",
-      "4",
-      "√3"
-    ],
-    "answer": 1,
     "explanation": "In ∆ABC, AB = 1 cm, BC = 1 cm As ∠B = 120, AC2 = 12 + 12 – 2(1) (1) cos (120°) (Cosine rule) = 12 + 1 2 + 1 = 3 ⇒ AC = √3 cm The square of side √3 cm will have an area of (√3 )2 = 3 cm2",
     "status": "verified",
     "in_syllabus": true,
@@ -491,20 +484,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "3√2",
+      "3",
+      "4",
+      "√3"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2017-s2-q82",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "The base of a vertical pillar with uniform cross section is a trapezium whose parallel sides are of lengths 10 cm and 20 cm while the other two sides are of equal length. The perpendicular distance between the parallel sides of the trapezium is 12 cm. If the height of the pillar is 20 cm, then the total area, in sq cm, of all six surfaces of the pillar is",
-    "options": [
-      "1300",
-      "1340",
-      "1480",
-      "1520"
-    ],
-    "answer": 2,
     "explanation": "Given, the non-parallel sides are equal. Let the non-parallel sides be x cm each So, we have 6 faces, two are trapezoid faces and 4 are rectangular faces. Area of 2 trapeziums Actual CAT 2017 Slot II (Answer Keys) Area of 4 rectangles = 2[13 × 20] + 20(20) + 10(20) = 1120 cm2 Total area = 1120 + 360 = 1480 cm2 Choice (3)",
     "status": "verified",
     "in_syllabus": true,
@@ -529,20 +522,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "1300",
+      "1340",
+      "1480",
+      "1520"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2017-s2-q83",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "The points (2, 5) and (6, 3) are two end points of a diagonal of a rectangle. If the other diagonal has the equation y = 3x + c, then c is",
-    "options": [
-      "-5",
-      "-6",
-      "-7",
-      "-8"
-    ],
-    "answer": 3,
     "explanation": "In a rectangle, diagonals bisect each other, so one diagonal should pass through the midpoint of the other. Midpoint of the diagonal connecting (2, 5) and (6, 3) The other diagonal, y = 3x + c should also pass through (4, 4). On substitution, 4 = 3 (4) + c ⇒ –8.",
     "status": "verified",
     "in_syllabus": true,
@@ -567,20 +560,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "-5",
+      "-6",
+      "-7",
+      "-8"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2017-s2-q87",
     "subject": "qa",
     "chapter": "numbers",
     "stem": "If the product of three consecutive positive integers is 15600 then the sum of the squares of these integers is",
-    "options": [
-      "1777",
-      "1785",
-      "1875",
-      "1877"
-    ],
-    "answer": 3,
     "explanation": "Given, (n – 1) (n) (n + 1) = 15600 As 15600 has 2 zeroes in it, one of n – 1, n or n + 1 should be a multiple of 25. Actual CAT 2017 Slot II (Answer Keys) Dividing 15600 by 25, we get 624, but 624 = 24*26 so, the numbers are 24, 25 and 26 242 + 252 + 262 = 1877",
     "status": "verified",
     "in_syllabus": true,
@@ -605,20 +598,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "1777",
+      "1785",
+      "1875",
+      "1877"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2017-s2-q88",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "If x is a real number such that log3 5 = log5 (2 + x), then which of the following is true?",
-    "options": [
-      "0 < x < 3",
-      "23 < x < 30",
-      "x > 30",
-      "3 < x < 23"
-    ],
-    "answer": 3,
     "explanation": "log35 = log5 (x + 2) log33 < log3 5 < log39 1 < log35 < 2 So, 1 < log5 (x + 2) < 2 51 < x + 2 < 5 2 3 < x < 23",
     "status": "verified",
     "in_syllabus": true,
@@ -643,20 +636,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "0 < x < 3",
+      "23 < x < 30",
+      "x > 30",
+      "3 < x < 23"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2017-s2-q90",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The minimum possible value of the sum of the squares of the roots of the equation x2 + (a + 3)x - (a + 5) = 0 is",
-    "options": [
-      "1",
-      "2",
-      "3",
-      "4"
-    ],
-    "answer": 2,
     "explanation": "x2 + (a + 3) x – (a+5) = 0 α2 + β2 = (α + β)2 – 2 αβ = (-(a + 3))2 – 2(– (a + 5)) = a2 + 9 + 6a + 2 (a + 5) = a2 + 8a + 19 = (a + 4)2 + 3 The minimum value is 3, at a = –4. Choice (3)",
     "status": "verified",
     "in_syllabus": true,
@@ -681,20 +674,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2017-s2-q91",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "If 9^(x − 1/2) − 2^(2x−2) = 4^x − 3^(2x−3), then x is",
-    "options": [
-      "3/2",
-      "2/5",
-      "3/4",
-      "4/9"
-    ],
-    "answer": 0,
     "explanation": "Alternately, we could’ve substituted the value of x from the options and it would’ve taken much less time.",
     "status": "verified",
     "in_syllabus": true,
@@ -719,20 +712,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "3/2",
+      "2/5",
+      "3/4",
+      "4/9"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2017-s2-q98",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Let f(x) = 2x-5and g(x) = 7-2x. Then |f(x) + g(x)| = |f(x)| + |g(x)| if and only if",
-    "options": [
-      "5/2 < x < 7/2",
-      "x ≤ 5/2 or x ≥ 7/2",
-      "x < 5/2 or x ≥ 7/2",
-      "5/2 ≤ x ≤ 7/2"
-    ],
-    "answer": 3,
     "explanation": "f(x) = 2x – 5, g(x) = 7 – 2x. Given, |f(x) + g(x)| = |f(x)| + |g(x) 2 = |f(x)| + |g(x)|",
     "status": "verified",
     "in_syllabus": true,
@@ -757,20 +750,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "5/2 < x < 7/2",
+      "x ≤ 5/2 or x ≥ 7/2",
+      "x < 5/2 or x ≥ 7/2",
+      "5/2 ≤ x ≤ 7/2"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2017-s2-q100",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "If a₁ = 1/(2×5), a₂ = 1/(5×8), a₃ = 1/(8×11), …, then a₁ + a₂ + a₃ + … a₁₀₀ is",
-    "options": [
-      "25/151",
-      "1/2",
-      "1/4",
-      "111/55"
-    ],
-    "answer": 0,
     "explanation": "All the terms like 1/5, 1/8,……..1/299 will cancel out.",
     "status": "verified",
     "in_syllabus": true,
@@ -795,6 +788,403 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "25/151",
+      "1/2",
+      "1/4",
+      "111/55"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "cat-2017-s2-q67",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "The numbers 1, 2,..., 9 are arranged in a 3 X 3 square grid in such a way that each number occurs once and the entries along each column, each row, and each of the two diagonals add up to the same value. If the top left and the top right entries of the grid are 6 and 2, respectively, then the bottom middle entry is: [TITA]",
+    "explanation": "Actual CAT 2017 Slot II (Answer Keys) Explanation:- The square grid is filled by 9 numbers from 1 to 9. Their sum (1 + 2 + 3 +... 9) equals 45. Since the sum of numbers in each row and each column and each diagonal must be equal, the sum of terms in each row and in each column and in each diagonal, must be 15. For this to happen, the middle element in the 2nd row and the 2nd column must be the middle-most term of the 9 terms, i.e. 5. The corner elements in the first row are 6 and 2 (given), so the middle element in the first row must be 7. In the 2nd column, the top most element is 7 and the middle element is 5, so the bottom row middle element must be 3.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 67,
+      "file": "sources/cat/2017/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 67,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "3"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2017-s2-q68",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "In a 10 km race. A, B, and C, each running at uniform speed, get the gold, silver, and bronze medals, respectively. If A beats B by 1 km and B beats C by 1 km, then by how many metres does A beat C? [TITA]",
+    "explanation": "A beats B by 1 km, means A travels 10 km in the same time that B travels 9 km. The ratio of speeds of A and B is 10 : 9. Similarly, the ratio of speeds of B and C is 10 : 9. A : B = 10 : 9 B : C = 10 : 9 ⇒ The ratio of speeds of A : B : C = 100 : 90 : 81 In the same time that A travels 100 m, C travels 81 metres ⇒ In the same time that A travels 10000 m, C would travel 8100 m or A would beat C by 1900 m. Ans: (1900)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 68,
+      "file": "sources/cat/2017/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 68,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "1900"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2017-s2-q84",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "ABCD is a quadrilateral inscribed in a circle with centre O. If ∠COD = 120 degrees and ∠BAC = 30 degrees, then the value of ∠BCD (in degrees) is [TITA]",
+    "explanation": "Given, ∠COD = 120° and ∠BAC = 30°. As ∠COD = 120°, ∠DAC = 60° (Central angle) ∠DAC + ∠BAC = 60° + 30° = 90° ∠A = 90° ⇒ ∠BCD = 90° (Opposite angles are supplementary in a cyclic quadrilateral)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 84,
+      "file": "sources/cat/2017/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 84,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "90"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2017-s2-q85",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "If three sides of a rectangular park have a total length 400 ft., then the area of the park is maximum when the length (in ft.) of its longer side is [TITA]",
+    "explanation": "Let one side be l and the other be b. (l is not necessarily greater than b) Given, 2l + b = 400 For area to be maximum, lb should be maximum. ∴ l (400 – 2l) should be maximum l (400 – 2l) = l (2) (200–l) = 2 (l) (200 – l) l (200 – l) will be maximum when l = 200 – l or 2l = 200 ⇒ l = 100 If l = 100, b = 200. ∴ The longer side must be 200 feet long.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 85,
+      "file": "sources/cat/2017/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 85,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "200"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2017-s2-q86",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "Let P be an interior point of a right-angled isosceles triangle ABC with hypotenuse AB. If the perpendicular distance of P from each of AB, BC, and CA is 4(√2 - 1) cm, then the area, in sq. cm, of the triangle ABC is [TITA]",
+    "explanation": "As P is equidistant from the sides, P is the in center of the triangle. r is the in radius of the triangle, viz. 4(√2 - 1) cm Let the sides of the triangle be a, a, a √2",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 86,
+      "file": "sources/cat/2017/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 86,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "16"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2017-s2-q93",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Let a1, a2, a3, a4, a5 be a sequence of five consecutive odd numbers. Consider a new sequence of five consecutive even numbers ending with 2a3. If the sum of the numbers in the new sequence is 450, then a5 is [TITA]",
+    "explanation": "The 5 consecutive odd numbers are a1 , a 2 , a 3 , a 4 , a 5 The 5 consecutive even numbers are 2a3 – 8, 2a3 – 6, 2a3 – 4, 2a3 – 2, 2a3 The sum of these 5 numbers = 10a3 – 20 = 450 (given) ∴ a3 = 47 and a5 = 51. Ans: (51)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 93,
+      "file": "sources/cat/2017/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 93,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "51"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2017-s2-q94",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "How many different pairs (a, b) of positive integers are there such that a ≤ b and \\\\frac{1}{a}) + \\\\frac{1}{b}) = \\\\frac{1}{9}) ? [TITA]",
+    "explanation": "⇒ 9(a + b) = ab ⇒ ab – 9a – 9b + 81 = 81 ⇒ (a – 9) (b – 9) = 81 = 34 As a, b > 0 and a ≤ b, there are only 3 ordered pairs, given by a – 9 = 1, 3 or 9 and correspondingly b – 9 = 81, 27, 9.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 94,
+      "file": "sources/cat/2017/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 94,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "3"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2017-s2-q95",
+    "subject": "qa",
+    "chapter": "counting",
+    "stem": "In how many ways can 8 identical pens be distributed among Amal, Bimal, and Kamal so that Amal gets at least 1 pen, Bimal gets at least 2 pens, and Kamal gets at least 3 pens? [TITA]",
+    "explanation": "The data is shown below. A B K 1 2 3 The remaining 2 pens can go to different people (3 ways – 1,1,0; 0,1,1; 1,0,1) or the same person (3 ways – 2,0,0; 0,2,0; 0,0,2). Alternately, we can distribute the last 2 identical pens among the three of them using x1+ x2+ x3 = 2, which has 4C2 non-negative integral solutions, i.e. 6.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 95,
+      "file": "sources/cat/2017/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 95,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "6"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2017-s2-q96",
+    "subject": "qa",
+    "chapter": "numbers",
+    "stem": "How many four digit numbers, which are divisible by 6, can be formed using the digits 0, 2, 3, 4, 6, such that no digit is used more than once and 0 does not occur in the left-most position? [TITA]",
+    "explanation": "The sum of the digits must be a multiple of 3. We can use (A) 2,4,0,3 or (B) 2,4,0,6 or (C) 2,4,3,6 (A) _ _ _ 0 (6 numbers) _ _ _ 2 (4 numbers) _ _ _ 4 (4 numbers) (B) _ _ _ 0 (6 numbers) _ _ _ 2 (4 numbers) _ _ _ 4 (4 numbers) _ _ _ 6 (4 numbers) (C) 2, 4, 3, 6 (18 numbers, with even digit in the units place) There are a total of 50 numbers. Actual CAT 2017 Slot II (Answer Keys)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 96,
+      "file": "sources/cat/2017/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 96,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "50"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2017-s2-q97",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "If f(ab) = f(a)f(b) for all positive integers a and b, then the largest possible value of f(1) is [TITA]",
+    "explanation": "f (1 × 1) = f (1) f (1) Let f (1) = x ∴ x = x2 i.e., x = 0 or 1. The ‘largest’ value is1. Ans: (1)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 97,
+      "file": "sources/cat/2017/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 97,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "1"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
     }
   }
 ]

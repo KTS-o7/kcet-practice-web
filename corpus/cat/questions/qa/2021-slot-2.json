@@ -4,13 +4,6 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Consider the pair of equations: x2 - xy - x = 22 and y2 - xy + y = 34. If x > y, then x - y equals",
-    "options": [
-      "8",
-      "6",
-      "4",
-      "7"
-    ],
-    "answer": 0,
     "explanation": "Adding the two equations gives (x-y)^2 - (x-y) = 56, i.e. d^2 - d - 56 = 0 with d = x - y, so d = 8 or -7; since x > y, d = 8. (Check: x = 22/7, y = -34/7 satisfies both equations.)",
     "status": "verified",
     "in_syllabus": true,
@@ -39,20 +32,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "8",
+      "6",
+      "4",
+      "7"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2021-s2-q46",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Two trains A and B were moving in opposite DIRECTIONSs, their speeds being in the ratio 5 : 3. The front end of A crossed the\nrear end of B 46 seconds after the front ends of the trains had crossed each other. It took another 69 seconds for the rear ends\nof the trains to cross each other. The ratio of length of train A to that of train B is",
-    "options": [
-      "3 : 2",
-      "2 : 1",
-      "5 : 3",
-      "2 : 3"
-    ],
-    "answer": 0,
     "explanation": "Relative speed is 8v. From the front-crossing to A's front reaching B's rear, B's length is covered: L_B = 8v x 46. From then to rear-crossing, A's length is covered: L_A = 8v x 69. So L_A : L_B = 69 : 46 = 3 : 2.",
     "status": "verified",
     "in_syllabus": true,
@@ -81,20 +74,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "3 : 2",
+      "2 : 1",
+      "5 : 3",
+      "2 : 3"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2021-s2-q66",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Anil can paint a house in 60 days while Bimal can paint it in 84 days. Anil starts painting and after 10 days, Bimal and Charu join\nhim. Together, they complete the painting in 14 more days. If they are paid a total of Rs. 21000 for the job, then the share of\nCharu, in INR, proportionate to the work done by him, is",
-    "options": [
-      "9100",
-      "9150",
-      "9000",
-      "9200"
-    ],
-    "answer": 0,
     "explanation": "Work done: Anil 10/60 + 14/60 = 2/5; Bimal 14/84 = 1/6; so Charu did 1 - 2/5 - 1/6 = 13/30. Charu's share = 21000 x 13/30 = 9100.",
     "status": "verified",
     "in_syllabus": true,
@@ -123,20 +116,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "9100",
+      "9150",
+      "9000",
+      "9200"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2021-s2-q47",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Anil, Bobby and Chintu jointly invest in a business and agree to share the overall profit in proportion to their investments. Anil’s\nshare of investment is 70%. His share of profit decreases by Rs. 420 if the overall profit goes down from 18% to 15%. Chintu’s\nshare of profit increases by Rs. 80 if the overall profit goes up from 15% to 17%. The amount, in INR, invested by Bobby is",
-    "options": [
-      "2200",
-      "2400",
-      "2000",
-      "1800"
-    ],
-    "answer": 2,
     "explanation": "Anil's profit falls by 70% x 3% x I = 420, so total investment I = 20000 and Anil invested 14000. Chintu's profit rises by (his fraction) x 2% x 20000 = 80, so his fraction = 0.2, i.e. 4000. Bobby invested 20000 - 14000 - 4000 = 2000.",
     "status": "verified",
     "in_syllabus": true,
@@ -165,20 +158,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "2200",
+      "2400",
+      "2000",
+      "1800"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2021-s2-q50",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "If a rhombus has area 12 sq cm and side length 5 cm, then the length, in cm, of its longer diagonal is",
-    "options": [
-      "$\\frac{\\sqrt{37}-\\sqrt{13}}{2}$",
-      "$\\sqrt{37}+\\sqrt{13}$",
-      "$\\frac{\\sqrt{13}+\\sqrt{12}}{2}$",
-      "$\\sqrt{13}+\\sqrt{12}$"
-    ],
-    "answer": 1,
     "explanation": "Half-diagonals p, q satisfy pq = 6 (area 12 = 2pq) and p^2 + q^2 = 25 (side 5), so (p+q)^2 = 37 and (p-q)^2 = 13; the longer diagonal is 2p = sqrt(37) + sqrt(13).",
     "status": "verified",
     "in_syllabus": true,
@@ -207,20 +200,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "$\\frac{\\sqrt{37}-\\sqrt{13}}{2}$",
+      "$\\sqrt{37}+\\sqrt{13}$",
+      "$\\frac{\\sqrt{13}+\\sqrt{12}}{2}$",
+      "$\\sqrt{13}+\\sqrt{12}$"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2021-s2-q51",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Three positive integers x, y and z are in arithmetic progression. If y − x > 2 and xyz = 5(x + y + z), then z − x equals",
-    "options": [
-      "14",
-      "10",
-      "8",
-      "12"
-    ],
-    "answer": 0,
     "explanation": "With y = x+d, z = x+2d, d>2: xyz = 15y gives xz = 15 (y>0), so (y-d)(y+d) = 15, i.e. (y-d, y+d) = (1,15) giving y = 8, d = 7 (the pair (3,5) gives d = 1, rejected). Hence x = 1, z = 15 and z - x = 14.",
     "status": "verified",
     "in_syllabus": true,
@@ -249,20 +242,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "14",
+      "10",
+      "8",
+      "12"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2021-s2-q63",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "For a real number x the condition |3x - 20| + |3x - 40| = 20 necessarily holds if",
-    "options": [
-      "7 <x< 12",
-      "9 <x< 14",
-      "10 <x< 15",
-      "6 <x< 11"
-    ],
-    "answer": 0,
     "explanation": "The sum |3x-20| + |3x-40| equals 20 exactly when 3x lies between 20 and 40, i.e. 20/3 < x < 40/3 (6.67 < x < 13.33). Of the options only 7 < x < 12 lies entirely inside that interval.",
     "status": "verified",
     "in_syllabus": true,
@@ -291,20 +284,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "7 <x< 12",
+      "9 <x< 14",
+      "10 <x< 15",
+      "6 <x< 11"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2021-s2-q48",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "The sides AB and CD of a trapezium ABCD are parallel, with AB being the smaller side. P is the midpoint of CD and ABPD is a\nparallelogram. If the difference between the areas of the parallelogram ABPD and the triangle BPC is 10 sq cm, then the area, in\nsq cm, of the trapezium ABCD is",
-    "options": [
-      "40",
-      "25",
-      "20",
-      "30"
-    ],
-    "answer": 3,
     "explanation": "ABPD being a parallelogram forces AB = PD = CD/2. Parallelogram area = AB x h = CD x h/2; triangle BPC = CD x h/4; their difference is CD x h/4 = 10, so CD x h = 40 and the trapezium area = (AB + CD)h/2 = 3 CD x h / 4 = 30.",
     "status": "verified",
     "in_syllabus": true,
@@ -333,20 +326,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "40",
+      "25",
+      "20",
+      "30"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2021-s2-q55",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Raj invested Rs. 10000 in a fund. At the end of first year, he incurred a loss but his balance was more than Rs. 5000. This\nbalance, when invested for another year, grew and the percentage of growth in the second year was five times the percentage\nof loss in the first year. If the gain of Raj from the initial investment over the two year period is 35%, then the percentage of loss\nin the first year is",
-    "options": [
-      "10",
-      "15",
-      "70",
-      "5"
-    ],
-    "answer": 0,
     "explanation": "(1 - p)(1 + 5p) = 1.35 gives p = 0.1 or 0.7; p = 0.7 would leave only Rs 3000 after year 1, contradicting the balance being above Rs 5000. So the loss was 10% (balance 9000, then +50% = 13500).",
     "status": "verified",
     "in_syllabus": true,
@@ -375,20 +368,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "10",
+      "15",
+      "70",
+      "5"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2021-s2-q65",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Suppose one of the roots of the equation ax2 - bx + c = 0 is where a, b and c are rational numbers and a ≠ 0. If b = c3\nthen |a| equals",
-    "options": [
-      "4",
-      "2",
-      "1",
-      "3"
-    ],
-    "answer": 1,
     "explanation": "The other root must be 2 - sqrt(3), so b/a = 4 and c/a = 1, i.e. b = 4a and c = a. With b = c^3: 4a = a^3, so a^2 = 4 and |a| = 2.",
     "status": "verified",
     "in_syllabus": true,
@@ -417,20 +410,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "4",
+      "2",
+      "1",
+      "3"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2021-s2-q61",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "For a sequence of real numbers x1, x2, …… xn, if x1 - x2 + x3 - …. + (-1)n + 1 xn, = n2 + 2n for all natural numbers n, then the sum\nx49 + x50 equals",
-    "options": [
-      "200",
-      "-2",
-      "2",
-      "-200"
-    ],
-    "answer": 1,
     "explanation": "With S_n = n^2 + 2n and S_{n-1} = n^2 - 1, x_n = 2n + 1. So x49 = 99 and x50 = 101, giving 200.",
     "status": "verified",
     "in_syllabus": true,
@@ -459,20 +452,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "200",
+      "-2",
+      "2",
+      "-200"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2021-s2-q56",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Two pipes A and B are attached to an empty water tank. Pipe A fills the tank while pipe B drains it. If pipe A is opened at 2 pm\nand pipe B is opened at 3 pm, then the tank becomes full at 10 pm. Instead, if pipe A is opened at 2 pm and pipe B is opened\nat 4 pm, then the tank becomes full at 6 pm. If pipe B is not opened at all, then the time, in minutes, taken to fill the tank is",
-    "options": [
-      "264",
-      "144",
-      "140",
-      "120"
-    ],
-    "answer": 1,
     "explanation": "Let a = filling rate and b = draining rate per hour: 8a - 7b = 1 (A from 2pm, B from 3pm, full at 10pm) and 4a - 2b = 1 (A from 2pm, B from 4pm, full at 6pm). Subtraction gives 4a = 5b, so a = 5/12 per hour and A alone fills the tank in 12/5 hours = 144 minutes.",
     "status": "verified",
     "in_syllabus": true,
@@ -501,20 +494,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "264",
+      "144",
+      "140",
+      "120"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2021-s2-q49",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A person buys tea of three different qualities at Rs. 800, Rs. 500, and Rs. 300 per kg, respectively, and the amounts bought are\nin the proportion 2 : 3 : 5. She mixes all the tea and sells one-sixth of the mixture at Rs. 700 per kg. The price, in INR per kg, at\nwhich she should sell the remaining tea, to make an overall profit of 50%, is",
-    "options": [
-      "688",
-      "675",
-      "653",
-      "692"
-    ],
-    "answer": 0,
     "explanation": "Mixing 2 kg at 800, 3 kg at 500 and 5 kg at 300 costs 4600 for 10 kg, so total revenue needed for 50% profit is 6900. One sixth sold at 700 gives 3500/3, leaving 17200/3 for 25/3 kg, i.e. 688 per kg.",
     "status": "verified",
     "in_syllabus": true,
@@ -543,6 +536,286 @@
       "solver_agrees": [
         "blind-solve"
       ]
+    },
+    "options": [
+      "688",
+      "675",
+      "653",
+      "692"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "cat-2021-s2-q53",
+    "subject": "qa",
+    "chapter": "counting",
+    "stem": "The number of ways of distributing 15 identical balloons, 6 identical pencils and 3 identical erasers among 3 children, such that each child gets at least four balloons and one pencil, is",
+    "explanation": "We have 15 identical ballons, 6 identical pencils and 3 identical erasers. Let the children are A, B and C. Now every child should get four balloons and one pencil. So first dstribute 4 balloons and one pencil to A, B and C. We are left with 3 balloons, 3 pencils and 3 erasers. 3 balloons can be distributed to A, B, C in 3 + 3- 1C3 – 1 Or 5C2 = 10 ways. Similarly, 3 pencils can & 3 erasers can be distributed in 10 ways each. ∴ Total ways = 10 × 10 × 10 = 1000",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 2",
+      "year": 2021,
+      "version": "Slot 2",
+      "number": 53,
+      "file": "sources/cat/2021/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 53,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "1000"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2021-s2-q62",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "From a container filled with milk, 9 litres of milk are drawn and replaced with water. Next, from the same container, 9 litres are drawn and again replaced with water. If the volumes of milk and water in the container are now in the ratio of 16 : 9, then the capacity of the container, in litres, is",
+    "explanation": "Actual CAT 2021 Slot II (Answer Keys)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 2",
+      "year": 2021,
+      "version": "Slot 2",
+      "number": 62,
+      "file": "sources/cat/2021/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 62,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "45"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2021-s2-q57",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A box has 450 balls, each either white or black, there being as many metallic white balls as metallic black balls. If 40% of the white balls and 50% of the black balls are metallic, then the number of non-metallic balls in the box is",
+    "explanation": "Let the metallic white and metallic black balls are x each. Now 40% of white balls = x ⇒ white balls = 2.5x & 50% of black balls = x ⇒ Total black balls = 2x Now 2.5x + 2x = 450 ⇒ 4.5x = 450 ⇒ x = 100 ∴ Number of non-metallic white & non metallic black balls = 1.5x + x = 2.5x = 2.5 × 100 = 250",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 2",
+      "year": 2021,
+      "version": "Slot 2",
+      "number": 57,
+      "file": "sources/cat/2021/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 57,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "250"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2021-s2-q45",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "Let D and E be points on sides AB and AC, respectively, of a triangle ABC, such that AD : BD = 2 : 1 and AE : CE = 2 : 3. If the area of the triangle ADE is 8 sq cm, then the area of the triangle ABC, in sq cm, is",
+    "explanation": "Let AD = 2x, BD = x AE = 2y, EC = 3y Area of ∆AED = 8 ⇒ 1/2 × 2x × 2y × SinA = 8 ⇒2xy Sin A = 8 ⇒ xy Sin A = 4 ----(i) Area of ∆ABC = 1/2 × 3x × 5y Sin A = 1/2 × 15 × xy Sin A = 1/2 × 15 × 4 = 30 Sq unit",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 2",
+      "year": 2021,
+      "version": "Slot 2",
+      "number": 45,
+      "file": "sources/cat/2021/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 45,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "30"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2021-s2-q52",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "For a 4-digit number, the sum of its digits in the thousands, hundreds and tens places is 14, the sum of its digits in the hundreds, tens and units places is 15, and the tens place digit is 4 more than the units place digit. Then the highest possible 4-digit number satisfying the above conditions is",
+    "explanation": "Let the number is abcd Given the a + b + c = 14 -----(1) b + c + d = 15 -----(2) &c=d+4 -----(3) (2) - (1) ⇒ d - a = 1 ⇒ a = d - 1 -----(4) As highest number is asked ⇒ a should be max. So (4) ⇒ d should be maximum, or (3) ⇒ c should be maximum ⇒ c = 9⇒d=5 ∴ (4) ⇒ a = 4 & (1) ⇒ 4 + b + 9 = 14 ⇒ b = 1 ∴ Number is 4195.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 2",
+      "year": 2021,
+      "version": "Slot 2",
+      "number": 52,
+      "file": "sources/cat/2021/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 52,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "4195"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2021-s2-q64",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "In a football tournament, a player has played a certain number of matches and 10 more matches are to be played. If he scores a total of one goal over the next 10 matches, his overall average will be 0.15 goals per match. On the other hand, if he scores a total of two goals over the next 10 matches, his overall average will be 0.2 goals per match. The number of matches he has played is",
+    "explanation": "Let the original matches be ‘n’ and original goals be ‘x’ Now (n + 10) × 0.15 = x + 1 ⇒ 0.15 n + 1.5 = x + 1 ---(1) & (n + 10) × 0.2 = x + 2 ⇒ 0.2n + 2 = x + 2 ---(2)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 2",
+      "year": 2021,
+      "version": "Slot 2",
+      "number": 64,
+      "file": "sources/cat/2021/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 64,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "10"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2021-s2-q54",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "For all possible integers n satisfying 2.25 ≤ 2 + 2n + 2 ≤ 202, the number of integer values of 3 + 3n + 1 is",
+    "explanation": "Given that 2.25 ≤ 2 + 2n+2 ≤ 202 ⇒ 2 + 0.25 ≤ 2 + 2n+2 ≤ 2 + 128 < 202 ⇒ 2 + 2-2 ≤ 2 + 2n+2 ≤ 2 + 27 ∴-2≤n+2≤7⇒-4≤n≤5 ∴ n = - 4, -3, -2, -1, 0, 1, 2, 3, 4, 5 Now for n = -1, 0, 1, 2, 3, 4, 5, 3 + 3n+1 is an integer. Therefore total ‘7’ values of ‘n’ are possible. Actual CAT 2021 Slot II (Answer Keys)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 2",
+      "year": 2021,
+      "version": "Slot 2",
+      "number": 54,
+      "file": "sources/cat/2021/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 54,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "7"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
     }
   }
 ]

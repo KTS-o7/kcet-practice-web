@@ -4,13 +4,6 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Anu, Bijay, Chetan, Deepak, Eshan, and Faruq are six friends. Each of them uses\n\na mobile number from exactly one of the two mobile operators - Xitel and Yocel. During the\n\nlast month, the six friends made several calls to each other. Each call was made by one of\n\nthese six friends to another. The table below summarizes the number of minutes of calls that\n\neach of the six made to (outgoing minutes) and received from (incoming minutes) these\n\nfriends, grouped by the operators. Some of the entries are missing.\n\n\n\nIt is known that the duration of calls from Faruq to Eshan was 200\n\nminutes.\n\nAlso, there were no calls from:\n\ni. Bijay to Eshan,\n\nii. Chetan to Anu\n\nand Chetan to Deepak,\n\niii. Deepak to Bijay and Deepak to Faruq,\n\niv. Eshan to\n\nChetan and Eshan to Deepak.\n\nWhat was the duration of calls (in minutes) from Deepak to Chetan?",
-    "options": [
-      "100",
-      "0",
-      "125",
-      "50"
-    ],
-    "answer": 0,
     "explanation": "The duration of calls from Deepak to Chetan = 100 minutes 29 -   It is given that 1 Crown = 0.5 Zentars  Z = 2C. As per the given information, we can make an initial table: 33. Traveler    Aurevia     Brelosia    Cyrenia    Flight Cost    Money Spent      Travel Cost Jano        Yes          No         Yes          4000Z                          3500A Kira        Yes          Yes         No                         2000B           8000A Lian         No          Yes        Yes                         3000B           36000C",
     "status": "verified",
     "in_syllabus": true,
@@ -37,20 +30,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "100",
+      "0",
+      "125",
+      "50"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2025-s3-q32",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Aurevia, Brelosia, Cyrenia and Zerathania are four countries with their\n\ncurrencies being Aurels, Brins, Crowns, and Zentars, respectively. The currencies have\n\ndifferent exchange values. Crown's currency exchange rate with Zentars = 0.5, i.e., 1 Crown\n\nis worth 0.5 Zentars.\n\nThree travelers, Jano, Kira, and Lian set out from\n\nZerathania visiting exactly two of the countries. Each country is visited by exactly two\n\ntravelers. Each traveler has a unique Flight Cost, which represents the total cost of\n\nairfare in traveling to both the countries and back to Zerathania. The Flight Cost of Jano\n\nwas 4000 Zentars, while that of the other two travelers were 5000 and 6000 Zentars, not\n\nnecessarily in that order.\n\nWhen visiting a country, a traveler spent either 1000, 2000\n\nor 3000 in the country's local currency. Each traveler had different spends (in the\n\ncountry's local currency) in the two countries he/she visited. Across all the visits, there\n\nwere exactly two spends of 1000 and exactly one spend of 3000 (in the country's local\n\ncurrency).\n\nThe\n\ntotal \"Travel Cost\" for a traveler is the sum of his/her Flight Cost and the money spent in\n\nthe countries visited.\n\nThe citizens of the four countries with knowledge of these\n\ntravels made a few observations, with spends measured in their respective local\n\ncurrencies:\n\ni.\n\nAurevia citizen: Jano and Kira visited our country, and their Travel Costs were 3500 and\n\n8000, respectively.\n\nii.\n\nBrelosia citizen: Kira and Lian visited our country, spending 2000 and 3000, respectively.\n\nKira's Travel Cost was 4000.\n\niii.\n\nCyrenia citizen: Lian visited our country and her Travel Cost was 36000.\n\nOne Brin is equivalent to how many Crowns?",
-    "options": [
-      "0.5",
-      "8",
-      "0.125",
-      "4"
-    ],
-    "answer": 1,
     "explanation": "As B = 4Z and Z = 2C, so we can say that B = 8C.",
     "status": "verified",
     "in_syllabus": true,
@@ -75,20 +68,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "0.5",
+      "8",
+      "0.125",
+      "4"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2025-s3-q33",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Aurevia, Brelosia, Cyrenia and Zerathania are four countries with their\n\ncurrencies being Aurels, Brins, Crowns, and Zentars, respectively. The currencies have\n\ndifferent exchange values. Crown's currency exchange rate with Zentars = 0.5, i.e., 1 Crown\n\nis worth 0.5 Zentars.\n\nThree travelers, Jano, Kira, and Lian set out from\n\nZerathania visiting exactly two of the countries. Each country is visited by exactly two\n\ntravelers. Each traveler has a unique Flight Cost, which represents the total cost of\n\nairfare in traveling to both the countries and back to Zerathania. The Flight Cost of Jano\n\nwas 4000 Zentars, while that of the other two travelers were 5000 and 6000 Zentars, not\n\nnecessarily in that order.\n\nWhen visiting a country, a traveler spent either 1000, 2000\n\nor 3000 in the country's local currency. Each traveler had different spends (in the\n\ncountry's local currency) in the two countries he/she visited. Across all the visits, there\n\nwere exactly two spends of 1000 and exactly one spend of 3000 (in the country's local\n\ncurrency).\n\nThe\n\ntotal \"Travel Cost\" for a traveler is the sum of his/her Flight Cost and the money spent in\n\nthe countries visited.\n\nThe citizens of the four countries with knowledge of these\n\ntravels made a few observations, with spends measured in their respective local\n\ncurrencies:\n\ni.\n\nAurevia citizen: Jano and Kira visited our country, and their Travel Costs were 3500 and\n\n8000, respectively.\n\nii.\n\nBrelosia citizen: Kira and Lian visited our country, spending 2000 and 3000, respectively.\n\nKira's Travel Cost was 4000.\n\niii.\n\nCyrenia citizen: Lian visited our country and her Travel Cost was 36000.\n\nWhich of the following statements is NOT true about money spent in the local currency?",
-    "options": [
-      "Jano spent 2000 in Aurevia",
-      "Lian spent 2000 in Cyrenia",
-      "Jano spent 2000 in Cyrenia",
-      "Kira spent 1000 in Aurevia"
-    ],
-    "answer": 0,
     "explanation": "As A = 4C, so Jano spent 1000A + 2000C = 1000A + 500A = 1500A. It means he did not spend 2000A in local currency. 34 -   As per the given information, we can see that all the 4 people solved 4 visual puzzles and 6 number based",
     "status": "verified",
     "in_syllabus": true,
@@ -113,20 +106,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "Jano spent 2000 in Aurevia",
+      "Lian spent 2000 in Cyrenia",
+      "Jano spent 2000 in Cyrenia",
+      "Kira spent 1000 in Aurevia"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2025-s3-q34",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Anirbid, Chandranath, Koushik, and Suranjan participated in a puzzle solving\n\ncompetition. The competition comprised 10 puzzles that had to be solved in the same\n\nsequence, i.e., a competitor got access to a puzzle as soon as they solved the previous\n\npuzzle. Some of the puzzles were visual puzzles and the others were number-based puzzles.\n\nThe winner of the competition was the one who solved all puzzles in the least time.\n\nThe following charts describe their progress in the competition. The chart on the left\n\nshows the number of puzzles solved by each competitor at a given time (in minutes) after the\n\nstart of the competition. The chart on the right shows the number of visual puzzles solved\n\nby each competitor at a given time (in minutes) after the start of the\n\ncompetition.\n\n\n\nWho had solved the largest number of puzzles by the 20-th minute from the start of the competition?",
-    "options": [
-      "Suranjan",
-      "Chandranath",
-      "Koushik",
-      "Anirbid"
-    ],
-    "answer": 2,
     "explanation": "Number of puzzles solved by the 20th minute from the start of the competition is: A – 5, C – 5, K – 7 and S – 4. Hence the highest number of puzzles were solved by K.",
     "status": "verified",
     "in_syllabus": true,
@@ -153,20 +146,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "Suranjan",
+      "Chandranath",
+      "Koushik",
+      "Anirbid"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2025-s3-q37",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Anirbid, Chandranath, Koushik, and Suranjan participated in a puzzle solving\n\ncompetition. The competition comprised 10 puzzles that had to be solved in the same\n\nsequence, i.e., a competitor got access to a puzzle as soon as they solved the previous\n\npuzzle. Some of the puzzles were visual puzzles and the others were number-based puzzles.\n\nThe winner of the competition was the one who solved all puzzles in the least time.\n\nThe following charts describe their progress in the competition. The chart on the left\n\nshows the number of puzzles solved by each competitor at a given time (in minutes) after the\n\nstart of the competition. The chart on the right shows the number of visual puzzles solved\n\nby each competitor at a given time (in minutes) after the start of the\n\ncompetition.\n\n\n\nWhich of the following is the closest to the average time taken by Anirbid to solve the number-based puzzles in the competition?",
-    "options": [
-      "3.3 minutes",
-      "2.5 minutes",
-      "4.0 minutes",
-      "3.8 minutes"
-    ],
-    "answer": 2,
     "explanation": "From the table, we can find the time taken by A to solve the number-based puzzles as : 1st number-based puzzle = 9 – 4 = 5 min 1st number-based puzzle = 11 – 9 = 2 min 1st number-based puzzle = 19 – 14 = 5 min 1st number-based puzzle = 22 – 19 = 3 min 1st number-based puzzle = 27 – 22 = 5 min 1st number-based puzzle = 37 – 33 = 4 min. Actual CAT 2025 26 Slot - III",
     "status": "verified",
     "in_syllabus": true,
@@ -193,20 +186,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "3.3 minutes",
+      "2.5 minutes",
+      "4.0 minutes",
+      "3.8 minutes"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2025-s3-q43",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Seven children, Aarav, Bina, Chirag, Diya, Eshan, Farhan, and Gaurav, are\n\nsitting in a circle facing inside (not necessarily in the same order) and playing a game of\n\n'Passing the Buck'.\n\nThe game is played over 10 rounds. In each round, the child\n\nholding the Buck must pass it directly to a child sitting in one of the following\n\npositions:\n\n• Immediately to the left;\n\n• Immediate to the right;\n\n•\n\nSecond to the left; or\n\n• Second to the right.\n\nThe game starts with Bina\n\npassing the Buck and ends with Chirag receiving the Buck. The table below provides some\n\ninformation about the pass types and the child receiving the Buck. Some information is\n\nmissing and labelled as '?'.\n\nRound\n\nPosition\n\nName\n\n1\n\nImmediately to the left\n\nAarav\n\n2\n\nSecond to the right\n\n?\n\n3\n\nImmediately to the right\n\nDiya\n\n4\n\n?\n\n?\n\n5\n\n?\n\nAarav\n\n6\n\nSecond to the left\n\n?\n\n7\n\nImmediately to the left\n\nGaurav\n\n8\n\nImmediately to the left\n\n?\n\n9\n\n?\n\nFarhan\n\n10\n\n?\n\nChirag\n\nWho is sitting immediately to the right of Bina?",
-    "options": [
-      "Eshan",
-      "Farhan",
-      "Aarav",
-      "Chirag"
-    ],
-    "answer": 0,
     "explanation": "From the diagram, we can see that Eshan is sitting immediately to the right of Bina",
     "status": "verified",
     "in_syllabus": true,
@@ -231,20 +224,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "Eshan",
+      "Farhan",
+      "Aarav",
+      "Chirag"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2025-s3-q44",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Seven children, Aarav, Bina, Chirag, Diya, Eshan, Farhan, and Gaurav, are\n\nsitting in a circle facing inside (not necessarily in the same order) and playing a game of\n\n'Passing the Buck'.\n\nThe game is played over 10 rounds. In each round, the child\n\nholding the Buck must pass it directly to a child sitting in one of the following\n\npositions:\n\n• Immediately to the left;\n\n• Immediate to the right;\n\n•\n\nSecond to the left; or\n\n• Second to the right.\n\nThe game starts with Bina\n\npassing the Buck and ends with Chirag receiving the Buck. The table below provides some\n\ninformation about the pass types and the child receiving the Buck. Some information is\n\nmissing and labelled as '?'.\n\nRound\n\nPosition\n\nName\n\n1\n\nImmediately to the left\n\nAarav\n\n2\n\nSecond to the right\n\n?\n\n3\n\nImmediately to the right\n\nDiya\n\n4\n\n?\n\n?\n\n5\n\n?\n\nAarav\n\n6\n\nSecond to the left\n\n?\n\n7\n\nImmediately to the left\n\nGaurav\n\n8\n\nImmediately to the left\n\n?\n\n9\n\n?\n\nFarhan\n\n10\n\n?\n\nChirag\n\nWho is sitting third to the left of Eshan?",
-    "options": [
-      "Gaurav",
-      "Chirag",
-      "Divya",
-      "Aarav"
-    ],
-    "answer": 1,
     "explanation": "From the diagram, we can see that Chirag is sitting third to the left of Eshan",
     "status": "verified",
     "in_syllabus": true,
@@ -269,20 +262,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "Gaurav",
+      "Chirag",
+      "Divya",
+      "Aarav"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2025-s3-q45",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Seven children, Aarav, Bina, Chirag, Diya, Eshan, Farhan, and Gaurav, are\n\nsitting in a circle facing inside (not necessarily in the same order) and playing a game of\n\n'Passing the Buck'.\n\nThe game is played over 10 rounds. In each round, the child\n\nholding the Buck must pass it directly to a child sitting in one of the following\n\npositions:\n\n• Immediately to the left;\n\n• Immediate to the right;\n\n•\n\nSecond to the left; or\n\n• Second to the right.\n\nThe game starts with Bina\n\npassing the Buck and ends with Chirag receiving the Buck. The table below provides some\n\ninformation about the pass types and the child receiving the Buck. Some information is\n\nmissing and labelled as '?'.\n\nRound\n\nPosition\n\nName\n\n1\n\nImmediately to the left\n\nAarav\n\n2\n\nSecond to the right\n\n?\n\n3\n\nImmediately to the right\n\nDiya\n\n4\n\n?\n\n?\n\n5\n\n?\n\nAarav\n\n6\n\nSecond to the left\n\n?\n\n7\n\nImmediately to the left\n\nGaurav\n\n8\n\nImmediately to the left\n\n?\n\n9\n\n?\n\nFarhan\n\n10\n\n?\n\nChirag\n\nFor which of the following pass types can the total number of occurrences be uniquely determined?",
-    "options": [
-      "Immediately to the right",
-      "Second to the right",
-      "Second to the left",
-      "Immediately to the left"
-    ],
-    "answer": 0,
     "explanation": "The total number of occurrences can be uniquely determined for :: Immediately to the right. They are 2 in number.",
     "status": "verified",
     "in_syllabus": true,
@@ -307,20 +300,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "Immediately to the right",
+      "Second to the right",
+      "Second to the left",
+      "Immediately to the left"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2025-s3-q41",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Three countries - Pumpland (P), Xiland (X) and Cheeseland (C) - trade among\n\nthemselves and with the (other countries in) Rest of World (ROW). All trade volumes are\n\ngiven in IC (international currency). The following terminology is used:\n\n• Trade\n\nbalance = Exports - Imports\n\n• Total trade = Exports + Imports\n\n• Normalized trade\n\nbalance = Trade balance / Total trade, expressed in percentage terms\n\nThe\n\nfollowing information is known.\n\n1. The normalized trade balances of P, X and C are 0%,\n\n10%, and -20%, respectively.\n\n2. 40% of exports of X are to P. 22% of imports of P are\n\nfrom X.\n\n3. 90% of exports of C are to P; 4% are to ROW.\n\n4. 12% of exports of ROW\n\nare to X, 40% are to P.\n\n5. The export volumes of P, in IC, to X and C are 600 and 1200,\n\nrespectively. P is the only country that exports to C.\n\nWhat is the trade balance of ROW?",
-    "options": [
-      "200",
-      "0",
-      "-200",
-      "100"
-    ],
-    "answer": 0,
     "explanation": "Trade balance of ROW = Exports – Imports = 2100 – 1900 = 200 IC",
     "status": "verified",
     "in_syllabus": true,
@@ -345,20 +338,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "200",
+      "0",
+      "-200",
+      "100"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2025-s3-q42",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Three countries - Pumpland (P), Xiland (X) and Cheeseland (C) - trade among\n\nthemselves and with the (other countries in) Rest of World (ROW). All trade volumes are\n\ngiven in IC (international currency). The following terminology is used:\n\n• Trade\n\nbalance = Exports - Imports\n\n• Total trade = Exports + Imports\n\n• Normalized trade\n\nbalance = Trade balance / Total trade, expressed in percentage terms\n\nThe\n\nfollowing information is known.\n\n1. The normalized trade balances of P, X and C are 0%,\n\n10%, and -20%, respectively.\n\n2. 40% of exports of X are to P. 22% of imports of P are\n\nfrom X.\n\n3. 90% of exports of C are to P; 4% are to ROW.\n\n4. 12% of exports of ROW\n\nare to X, 40% are to P.\n\n5. The export volumes of P, in IC, to X and C are 600 and 1200,\n\nrespectively. P is the only country that exports to C.\n\nWhich among the countries P, X, and C has/have the least total trade?",
-    "options": [
-      "Only P",
-      "Both X and C",
-      "Only C",
-      "Only X"
-    ],
-    "answer": 1,
     "explanation": "Total Trade of P = 2000 + 2000 = 4000 IC Total Trade of X = 1100 + 900 = 2000 IC Total Trade of C = 800 + 1200 = 2000 IC Hence, the least total trade is of both X and C Actual CAT 2025              27 Slot - III",
     "status": "verified",
     "in_syllabus": true,
@@ -383,6 +376,411 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "Only P",
+      "Both X and C",
+      "Only C",
+      "Only X"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "cat-2025-s3-q25",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "What was the duration of calls (in minutes) from Bijay to Anu?",
+    "explanation": "The duration of calls from Bijay to Anu = 50 minutes",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2025-s3-32842_332818_0_27970723_dilr_phone_op.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 3",
+      "year": 2025,
+      "version": "Slot 3",
+      "number": 25,
+      "file": "sources/cat/2025/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 25,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "50"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2025-s3-q26",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "What was the total duration of calls (in minutes) made by Anu to friends having mobile numbers from Operator Yocel?",
+    "explanation": "The total duration of calls made by Anu to friends having mobile numbers from Operator Yocel = 525 minutes",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2025-s3-32842_332818_0_27970723_dilr_phone_op.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 3",
+      "year": 2025,
+      "version": "Slot 3",
+      "number": 26,
+      "file": "sources/cat/2025/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 26,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "525"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2025-s3-q29",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "What is the sum of Travel Costs for all travelers in Zentars?",
+    "explanation": "The sum of Travel Costs for all travelers in Zentars = 7000 + 16000 + 18000 = 41000",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 3",
+      "year": 2025,
+      "version": "Slot 3",
+      "number": 29,
+      "file": "sources/cat/2025/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 29,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "41000"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2025-s3-q30",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "How many Zentars did Lian spend in the two countries he visited?",
+    "explanation": "Lian spend 3000B + 2000C = 12000Z + 1000Z = 13000Z in the two countries he visited.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 3",
+      "year": 2025,
+      "version": "Slot 3",
+      "number": 30,
+      "file": "sources/cat/2025/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 30,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "13000"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2025-s3-q31",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "What was Jano's total spend in the two countries he visited, in Aurels?",
+    "explanation": "Jano spent 3000Z = 1500A in the two countries he visited.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 3",
+      "year": 2025,
+      "version": "Slot 3",
+      "number": 31,
+      "file": "sources/cat/2025/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 31,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "1500"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2025-s3-q35",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "How many minutes did Suranjan take to solve the third visual puzzle in the competition?",
+    "explanation": "For S, the total time consumed when he solved 3rd visual puzzle = 28 min. This was his 8th puzzle overall. Time taken to complete 7th puzzle = 26 min. So time taken to complete his 3rd visual puzzle = 28 – 26 = 2 min",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2025-s3-32842_332818_0_27970684_image_puzz.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 3",
+      "year": 2025,
+      "version": "Slot 3",
+      "number": 35,
+      "file": "sources/cat/2025/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 35,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "2"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2025-s3-q36",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "At what number in the sequence was the fourth number-based puzzle?",
+    "explanation": "The fourth number-based puzzle was actually their 6th puzzle overall.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2025-s3-32842_332818_0_27970684_image_puzz.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 3",
+      "year": 2025,
+      "version": "Slot 3",
+      "number": 36,
+      "file": "sources/cat/2025/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 36,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "6"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2025-s3-q38",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "How much is exported from C to X, in IC?",
+    "explanation": "Exports from C to X = 48 IC",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 3",
+      "year": 2025,
+      "version": "Slot 3",
+      "number": 38,
+      "file": "sources/cat/2025/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 38,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "48"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2025-s3-q39",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "How much is exported from P to ROW, in IC?",
+    "explanation": "Exports from P to ROW = 200 IC",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 3",
+      "year": 2025,
+      "version": "Slot 3",
+      "number": 39,
+      "file": "sources/cat/2025/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 39,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "200"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2025-s3-q40",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "How much is exported from ROW to ROW, in IC?",
+    "explanation": "Exports from ROW to ROW = 1008 IC",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 3",
+      "year": 2025,
+      "version": "Slot 3",
+      "number": 40,
+      "file": "sources/cat/2025/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 40,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "1008"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
     }
   }
 ]

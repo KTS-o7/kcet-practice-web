@@ -4,13 +4,6 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "If (5.55)^x = (0.555)^y = 1000, then the value of 1/x - 1/y is",
-    "options": [
-      "2/3",
-      "3",
-      "1",
-      "1/3"
-    ],
-    "answer": 3,
     "explanation": "1/x - 1/y = [log(5.55) - log(0.555)]/log(1000) = log(10)/log(1000) = 1/3.",
     "status": "verified",
     "in_syllabus": true,
@@ -39,20 +32,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "2/3",
+      "3",
+      "1",
+      "1/3"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2019-s1-q80",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A club has 256 members of whom 144 can play football, 123 can play tennis, and 132 can play cricket. Moreover, 58 members can play both football and tennis, 25 can play both cricket and tennis, while 63 can play both football and cricket. If every member can play at least one game, then the number of members who can play only tennis is",
-    "options": [
-      "45",
-      "43",
-      "32",
-      "38"
-    ],
-    "answer": 1,
     "explanation": "Inclusion-exclusion gives the triple overlap = 256 - (144+123+132-58-25-63) = 3; only-tennis = 123-58-25+3 = 43.",
     "status": "verified",
     "in_syllabus": true,
@@ -81,20 +74,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "45",
+      "43",
+      "32",
+      "38"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2019-s1-q82",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "In a circle of radius 11 cm, CD is a diameter and AB is a chord of length 20.5 cm. If AB and CD intersect at a point E inside the circle and CE has length 7 cm, then the difference of the lengths of BE and AE, in cm, is",
-    "options": [
-      "2.5",
-      "3.5",
-      "1.5",
-      "0.5"
-    ],
-    "answer": 3,
     "explanation": "AE.BE = CE.DE = 7 x 15 = 105 and AE+BE = 20.5, so the two lengths are 10.5 and 10 - a difference of 0.5.",
     "status": "verified",
     "in_syllabus": true,
@@ -123,20 +116,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "2.5",
+      "3.5",
+      "1.5",
+      "0.5"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2019-s1-q95",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Meena scores 40% in an examination and after review, even though her score is increased by 50%, she fails by 35 marks. If her post-review score is increased by 20%, she will have 7 marks more than the passing score. The percentage score needed for passing the examination is",
-    "options": [
-      "75",
-      "60",
-      "80",
-      "70"
-    ],
-    "answer": 3,
     "explanation": "0.72M - 0.60M = 7 + 35 gives M = 350, so the passing mark is 0.6x350 + 35 = 245, i.e. 70%.",
     "status": "verified",
     "in_syllabus": true,
@@ -165,20 +158,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "75",
+      "60",
+      "80",
+      "70"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2019-s1-q89",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "Corners are cut off from an equilateral triangle T to produce a regular hexagon H. Then, the ratio of the area of H to the area of T is",
-    "options": [
-      "3 : 4",
-      "2 : 3",
-      "5 : 6",
-      "4 : 5"
-    ],
-    "answer": 1,
     "explanation": "A regular hexagon is obtained by cutting off three equilateral triangles of side a/3, so its area is sqrt3.a2/6 against the triangle's sqrt3.a2/4, i.e. 2:3.",
     "status": "verified",
     "in_syllabus": true,
@@ -207,20 +200,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "3 : 4",
+      "2 : 3",
+      "5 : 6",
+      "4 : 5"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2019-s1-q100",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "If the population of a town is p in the beginning of any year then it becomes 3+2p in the beginning of the next year. If the population in the beginning of 2019 is 1000, then the population in the beginning of 2034 will be",
-    "options": [
-      "(1003)2^15 - 3",
-      "(997)2^14 + 3",
-      "(1003)15 + 6",
-      "(997)15 - 3"
-    ],
-    "answer": 0,
     "explanation": "p+3 doubles each year, so p(2034) + 3 = 2^15 x 1003, i.e. (1003)2^15 - 3.",
     "status": "verified",
     "in_syllabus": true,
@@ -249,20 +242,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "(1003)2^15 - 3",
+      "(997)2^14 + 3",
+      "(1003)15 + 6",
+      "(997)15 - 3"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2019-s1-q81",
     "subject": "qa",
     "chapter": "numbers",
     "stem": "The product of two positive numbers is 616. If the ratio of the difference of their cubes to the cube of their difference is 157:3, then the sum of the two numbers is",
-    "options": [
-      "50",
-      "85",
-      "58",
-      "95"
-    ],
-    "answer": 0,
     "explanation": "(a2+ab+b2)/(a-b)2 = 157/3 with ab = 616 gives (a+b)/(a-b) = 25/3, then (a+b)2-(a-b)2 = 4ab = 2464 gives a+b = 50.",
     "status": "verified",
     "in_syllabus": true,
@@ -291,20 +284,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "50",
+      "85",
+      "58",
+      "95"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2019-s1-q96",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "On selling a pen at 5% loss and a book at 15% gain, Karim gains Rs. 7. If he sells the pen at 5% gain and the book at 10% gain, he gains Rs. 13. What is the cost price of the book in Rupees?",
-    "options": [
-      "100",
-      "80",
-      "85",
-      "95"
-    ],
-    "answer": 1,
     "explanation": "-0.05P + 0.15B = 7 and 0.05P + 0.10B = 13 add to 0.25B = 20, so the book cost Rs 80.",
     "status": "verified",
     "in_syllabus": true,
@@ -333,20 +326,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "100",
+      "80",
+      "85",
+      "95"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2019-s1-q75",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Two cars travel the same distance starting at 10:00 am and 11:00 am, respectively, on the same day. They reach their common destination at the same point of time. If the first car travelled for at least 6 hours, then the highest possible value of the percentage by which the speed of the second car could exceed that of the first car is",
-    "options": [
-      "20",
-      "25",
-      "30",
-      "10"
-    ],
-    "answer": 0,
     "explanation": "If the first car takes t hours (t >= 6) the second takes t-1, so speed advantage = 1/(t-1) = 20% at the minimum t = 6.",
     "status": "verified",
     "in_syllabus": true,
@@ -375,20 +368,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "20",
+      "25",
+      "30",
+      "10"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2019-s1-q93",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "At their usual efficiency levels, A and B together finish a task in 12 days. If A had worked half as efficiently as she usually does, and B had worked thrice as efficiently as he usually does, the task would have been completed in 9 days. How many days would A take to finish the task if she works alone at her usual efficiency?",
-    "options": [
-      "24",
-      "12",
-      "18",
-      "36"
-    ],
-    "answer": 2,
     "explanation": "a + b = 1/12 and a/2 + 3b = 1/9 give a = 1/18, so A alone takes 18 days.",
     "status": "verified",
     "in_syllabus": true,
@@ -417,20 +410,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "24",
+      "12",
+      "18",
+      "36"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2019-s1-q86",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The number of the real roots of the equation 2cos (x(x + 1)) = 2^x + 2^-x is",
-    "options": [
-      "infinite",
-      "2",
-      "0",
-      "1"
-    ],
-    "answer": 3,
     "explanation": "2^x + 2^-x >= 2 with equality only at x = 0, and 2cos(x(x+1)) <= 2, so x = 0 is the only solution.",
     "status": "verified",
     "in_syllabus": true,
@@ -459,20 +452,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "infinite",
+      "2",
+      "0",
+      "1"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2019-s1-q70",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The income of Amala is 20% more than that of Bimala and 20% less than that of Kamala. If Kamala's income goes down by 4% and Bimala's goes up by 10%, then the percentage by which Kamala's income would exceed Bimala's is nearest to",
-    "options": [
-      "29",
-      "28",
-      "31",
-      "32"
-    ],
-    "answer": 2,
     "explanation": "Take Bimala 100, Amala 120, Kamala 150; after the changes they are 110 and 144, so 144 exceeds 110 by 30.9%, nearest 31.",
     "status": "verified",
     "in_syllabus": true,
@@ -501,20 +494,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "29",
+      "28",
+      "31",
+      "32"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2019-s1-q88",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "AB is a diameter of a circle of radius 5 cm. Let P and Q be two points on the circle so that the length of PB is 6 cm, and the length of AP is twice that of AQ. Then the length, in cm, of QB is nearest to",
-    "options": [
-      "8.5",
-      "9.3",
-      "9.1",
-      "7.8"
-    ],
-    "answer": 2,
     "explanation": "AB = 10 is a diameter, so AP = sqrt(100-36) = 8 and AQ = 4, giving QB = sqrt(100-16) = 9.17, nearest 9.1.",
     "status": "verified",
     "in_syllabus": true,
@@ -543,20 +536,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "8.5",
+      "9.3",
+      "9.1",
+      "7.8"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2019-s1-q94",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "One can use three different transports which move at 10, 20, and 30 kmph, respectively. To reach from A to B, Amal took each mode of transport 1/3 of his total journey time, while Bimal took each mode of transport 1/3 of the total distance. The percentage by which Bimal's travel time exceeds Amal's travel time is nearest to",
-    "options": [
-      "22",
-      "21",
-      "19",
-      "20"
-    ],
-    "answer": 0,
     "explanation": "Amal's total time T gives distance (10+20+30)T/3 = 20T; Bimal's time is D(1/30+1/60+1/90) = 11D/180 = 11T/9, i.e. 22.2% more, nearest 22.",
     "status": "verified",
     "in_syllabus": true,
@@ -585,20 +578,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "22",
+      "21",
+      "19",
+      "20"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2019-s1-q84",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Amala, Bina, and Gouri invest money in the ratio 3 : 4 : 5 in fixed deposits having respective annual interest rates in the ratio 6 : 5 : 4. What is their total interest income (in Rs) after a year, if Bina's interest income exceeds Amala's by Rs 250?",
-    "options": [
-      "7250",
-      "7000",
-      "6350",
-      "6000"
-    ],
-    "answer": 0,
     "explanation": "Interests are proportional to 3x6 : 4x5 : 5x4 = 18:20:20; Bina - Amala = 2 units = 250, so the total of 58 units is 7250.",
     "status": "verified",
     "in_syllabus": true,
@@ -627,20 +620,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "7250",
+      "7000",
+      "6350",
+      "6000"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2019-s1-q99",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "If m and n are integers such that (√2)^19 × 3^4 × 4^2 × 9^m × 8^n = 3^n × 16^m × (4th root of 64) then m is",
-    "options": [
-      "-16",
-      "-24",
-      "-20",
-      "-12"
-    ],
-    "answer": 3,
     "explanation": "Matching powers of 2 and 3 gives n = 4 + 2m and 12 + 3n = 4m, so m = -12.",
     "status": "verified",
     "in_syllabus": true,
@@ -669,20 +662,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "-16",
+      "-24",
+      "-20",
+      "-12"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2019-s1-q87",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "A chemist mixes two liquids 1 and 2. One litre of liquid 1 weighs 1 kg and one litre of liquid 2 weighs 800 gm. If half litre of the mixture weighs 480 gm, then the percentage of liquid 1 in the mixture, in terms of volume, is",
-    "options": [
-      "80",
-      "75",
-      "85",
-      "70"
-    ],
-    "answer": 0,
     "explanation": "In half a litre: 1000x + 800(0.5-x) = 480 gives x = 0.4 litre of liquid 1, i.e. 80%.",
     "status": "verified",
     "in_syllabus": true,
@@ -711,20 +704,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "80",
+      "75",
+      "85",
+      "70"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2019-s1-q79",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Let x and y be positive real numbers such that log5 (x + y) + log5 (x − y) = 3, and log2 y − log2 x = 1 − log2 3. Then xy equals",
-    "options": [
-      "25",
-      "150",
-      "100",
-      "250"
-    ],
-    "answer": 1,
     "explanation": "(x+y)(x-y)=125 and y/x=2/3 give x=15, y=10, hence xy=150.",
     "status": "verified",
     "in_syllabus": true,
@@ -753,20 +746,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "25",
+      "150",
+      "100",
+      "250"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2019-s1-q78",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "If the rectangular faces of a brick have their diagonals in the ratio 3 : 2√3 : √15, then the ratio of the length of the shortest edge of the brick to that of its longest edge is",
-    "options": [
-      "1 : √3",
-      "√3 : 2",
-      "√2 : √3",
-      "2 : √5"
-    ],
-    "answer": 0,
     "explanation": "Squaring the ratio 3 : 2sqrt3 : sqrt15 gives 9 : 12 : 15 for the face diagonals, i.e. a2+b2=9, b2+c2=12, a2+c2=15; so b2=3, a2=6, c2=9 and shortest:longest = sqrt3:3 = 1:sqrt3.",
     "status": "verified",
     "in_syllabus": true,
@@ -795,20 +788,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "1 : √3",
+      "√3 : 2",
+      "√2 : √3",
+      "2 : √5"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2019-s1-q85",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The product of the distinct roots of |x^2 - x - 6| = x + 2 is",
-    "options": [
-      "-24",
-      "-4",
-      "-8",
-      "-16"
-    ],
-    "answer": 3,
     "explanation": "|x2-x-6| = x+2 gives x = 4 and x = -2 (the negative branch yields nothing extra), so the product of the distinct roots is -8.",
     "status": "verified",
     "in_syllabus": true,
@@ -831,24 +824,24 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve chose '-8', the key says '-16'; the key stands",
+      "notes": "a blind solve chose '-8', the key says '-16'; the key stands a blind solve chose '-8', the key says '-16'; the key stands a blind solve chose '-8', the key says '-16'; the key stands a blind solve chose '-8', the key says '-16'; the key stands a blind solve chose '-8', the key says '-16'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "-8",
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "-24",
+      "-4",
+      "-8",
+      "-16"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2019-s1-q97",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The wheels of bicycles A and B have radii 30 cm and 40 cm, respectively. While traveling a certain distance, each wheel of A required 5000 more revolutions than each wheel of B. If bicycle B traveled this distance in 45 minutes, then its speed, in km per hour, was",
-    "options": [
-      "16π",
-      "14π",
-      "18π",
-      "12π"
-    ],
-    "answer": 0,
     "explanation": "D/(2pi)(1/30 - 1/40) = 5000 gives D = 1,200,000pi cm = 12,000pi m; in 45 minutes that is 16pi km/h.",
     "status": "verified",
     "in_syllabus": true,
@@ -877,20 +870,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "16π",
+      "14π",
+      "18π",
+      "12π"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2019-s1-q91",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Ramesh and Gautam are among 22 students who write an examination. Ramesh scores 82.5. The average score of the 21 students other than Gautam is 62. The average score of all the 22 students is one more than the average score of the 21 students other than Ramesh. The score of Gautam is",
-    "options": [
-      "48",
-      "49",
-      "53",
-      "51"
-    ],
-    "answer": 3,
     "explanation": "Writing T for the total of all 22, T/22 = (T-82.5)/21 + 1 gives T = 1353, so Gautam scored 1353 - 21x62 = 51.",
     "status": "verified",
     "in_syllabus": true,
@@ -919,6 +912,364 @@
       "solver_agrees": [
         "blind-solve"
       ]
+    },
+    "options": [
+      "48",
+      "49",
+      "53",
+      "51"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "cat-2019-s1-q73",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "In a class, 60% of the students are girls and the rest are boys. There are 30 more girls than boys. If 68% of the students, including 30 boys,pass an examination, the percentage of the girls who do not pass is [TITA]",
+    "explanation": "Let the boys are x. So girls are x + 30 Total students = 2x + 30 Given that (2x + 30) × 0.6 = x + 30 ⇒ 1.2x + 18 = x + 30 ⇒ 0.2x = 12 ⇒ x = 60 ∴ Boys = 60 and girls = 90 ∴ Total students = 150 Students who passed the exam = 68% of 150 = 102 ∴ Girls passed the exam = 102 - 30 = 72 ∴ Girls who failed = 90 - 72 = 18",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 1",
+      "year": 2019,
+      "version": "Slot 1",
+      "number": 73,
+      "file": "sources/cat/2019/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 73,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "20"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s1-q98",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "With rectangular axes of coordinates, the number of paths from (1,1) to (8,10) via (4,6), where each step from any point (x,y) is either to (x,y+1) or to (x+1,y) is [TITA]",
+    "explanation": "We want to go to (1, 1) to (8, 10) through (4, 6) So, first we will go to (1, 1) to (4, 6) and then (4, 6) to (8, 10) And from (4, 6) to (8, 10) we have 4 + 4 = 8 ways So, total 56 × 70 = 3920 ways",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 1",
+      "year": 2019,
+      "version": "Slot 1",
+      "number": 98,
+      "file": "sources/cat/2019/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 98,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "3920"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s1-q77",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "Let T be the triangle formed by the straight line 3x + 5y - 45 = 0 and the coordinate axes. Let the circumcircle of T have radius of length L, measured in the same unit as the coordinate axes. Then, the integer closest to L is [TITA]",
+    "explanation": "Plotting the equation of given line, 3x + 5y - 45 = 0 At x = 0, y = 9 and at y = 0, x = 15 => A (0, 9) and B (15, 0) are points lying on coordinate axes where the line cuts the coordinate axes Length of the hypotenuse AB = √(152 + 92) ≈ 17.5 Hence, Circumradius = 1/2 × hypotenuse (AB) = 1/2 × 17.5 = 8.75 ≈ 9",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 1",
+      "year": 2019,
+      "version": "Slot 1",
+      "number": 77,
+      "file": "sources/cat/2019/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 77,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "9"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s1-q72",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "For any positive integer n, let f(n) = n(n + 1) if n is even, and f(n) = n + 3 if n is odd. If m is a positive integer such that 8f(m + 1) - f(m) = 2, then m equals [TITA]",
+    "explanation": "Case I: If 'm' is odd :- m + 1 is even ∴ 8 f(m+1) - f(m) = 2 ⇒ 8 (m+1) (m+2) - (m + 3) = 2 ⇒ 8(m2 + 3m + 2) - m - 5 = 0 ⇒ 8m2 + 24m +16 - m - 5 = 0 ⇒ 8m2 + 23m + 11 = 0 Its discriminant = (23)2 - 4 × 8 × 11 = 529 - 352 = 177 As the discriminant is not a perfect square, so we will not get integral values of 'm'. Case II: If 'm' is even :- m +1 is odd ∴ 8 f(m+1) - f(m) = 2 ⇒ 8(m+4) - m(m+1) = 2 ⇒ 8m + 32 - m2 - m = 2 ⇒ m2 - 7m - 30 = 0 ⇒ (m -10) (m+3) = 0 ⇒ m = 10, -3 A 'm' is +ve integer ⇒ m = 10 Actual CAT 2019 Slot I (Answer Keys)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 1",
+      "year": 2019,
+      "version": "Slot 1",
+      "number": 72,
+      "file": "sources/cat/2019/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 72,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "10"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s1-q67",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A person invested a total amount of Rs 15 lakh. A part of it was invested in a fixed deposit earning 6% annual interest, and the remaining amount was invested in two other deposits in the ratio 2 : 1, earning annual interest at the rates of 4% and 3%, respectively. If the total annual interest income is Rs 76000 then the amount (in Rs lakh) invested in the fixed deposit was [TITA]",
+    "explanation": "Total = 15 lakh Let the amount invested in fixed deposit be = x at 6% SI Remaining amount = 15-x… which was invested in 2:1 at rates 4% and 3% per annum. So amount invested at 4% pa = 2/3 (15-x) Amount invested at 3% pa = 1/3 (15-x) Total interest after 1 year = 76000 = 0.76 lakh So, (x×6×1)/100 + [2/3(15-x)×4×1]/100 + [1/3(15-x)×3×1]/100 = 0.76 x = 9 lakh So 9 lakh will be the answer.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 1",
+      "year": 2019,
+      "version": "Slot 1",
+      "number": 67,
+      "file": "sources/cat/2019/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 67,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "9"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s1-q74",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "If a1 + a2 + a3 + ... + an = 3(2n+1 - 2), then a11 equals [TITA]",
+    "explanation": "a1 = 6 a1 + a2 = 18 a2 = 12 a1 + a2 + a3 = 42 a3 = 24 a1 + a2 + a3 + a4 = 90 a4 = 48 So a1, a2, a3, a4…an are in GP with ratio 2. So a11 = 6 (210) = 6(1024) = 6144",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 1",
+      "year": 2019,
+      "version": "Slot 1",
+      "number": 74,
+      "file": "sources/cat/2019/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 74,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "6144"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s1-q68",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "In a race of three horses, the first beat the second by 11 metres and the third by 90 metres. If the second beat the third by 80 metres, what was the length, in metres, of the racecourse? [TITA]",
+    "explanation": "Actual CAT 2019 Slot I (Answer Keys) Explanation:- A beat B by 11 and A beat C by 90m. That means B is already 79 m ahead of C. Now B will beat C by 80m and B is already 79m ahead so B will gain 1m lead in next 11m. So lead of 80m will be in the span of 80 × 11 = 880m",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 1",
+      "year": 2019,
+      "version": "Slot 1",
+      "number": 68,
+      "file": "sources/cat/2019/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 68,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "880"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s1-q90",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "Let S be the set of all points (x,y) in the x-y plane such that |x| + |y| ≤ 2 and |x| ≥ 1. Then, the area, in square units, of the region represented by S equals [TITA]",
+    "explanation": "Actual CAT 2019 Slot I (Answer Keys) Explanation:- Here we have required area shaded in blue where we have 4 triangle having height = 1 and base = 1 So total area = 4 × (1/2 × 1 × 1) = 2 units",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 1",
+      "year": 2019,
+      "version": "Slot 1",
+      "number": 90,
+      "file": "sources/cat/2019/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 90,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "2"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s1-q83",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Three men and eight machines can finish a job in half the time taken by three machines and eight men to finish the same job. If two machines can finish the job in 13 days, then how many men can finish the job in 13 days? [TITA]",
+    "explanation": "It is given that (3M + 8MC) × x = (8M + 3MC) × 2x ⇒ 3M + 8MC = 16M + 6MC ⇒ 13M = 2MC 2 Machines can do the work in 13 days ⇒ 1 Machine can do it in 26 days So 13/2 Men can do the work in 26 days ⇒ 13 Men can do it in 13 days",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 1",
+      "year": 2019,
+      "version": "Slot 1",
+      "number": 83,
+      "file": "sources/cat/2019/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 83,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "13"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
     }
   }
 ]

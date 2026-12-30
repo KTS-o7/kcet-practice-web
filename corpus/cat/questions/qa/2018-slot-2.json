@@ -4,13 +4,6 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Points A, P, Q and B lie on the same line such that P, Q and B are, respectively, 100 km, 200 km and 300 km away from A. Cars 1 and 2 leave A at the same time and move towards B. Simultaneously, car 3 leaves B and moves towards A. Car 3 meets car 1 at Q, and car 2 at P. If each car is moving in uniform speed then the ratio of the speed of car 2 to that of car 1 is",
-    "options": [
-      "1:2",
-      "2:9",
-      "1:4",
-      "2:7"
-    ],
-    "answer": 2,
     "explanation": "Since speed is directly proportional to distance at constant time. So, when Car1 moves for 200km then Car3 moves 100km Therefore, ratio of their speed Car1:Car3 is 2:1 Similarly, when car 3 moves 200km then car 2 moves 100km Ratio of their speeds Car2:Car3 is 1:2 Therefore, by combining these 2 ratios we get ratio of Car2 to that of Car1 is 1:4.",
     "status": "verified",
     "in_syllabus": true,
@@ -35,20 +28,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "1:2",
+      "2:9",
+      "1:4",
+      "2:7"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2018-s2-q95",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Let a1, a2, ... , a52 be positive integers such that a1 < a2 < ... < a52. Suppose, their arithmetic mean is one less than the arithmetic mean of a2, a3, ..., a52. If a52 = 100, then the largest possible value of a1 is",
-    "options": [
-      "20",
-      "23",
-      "45",
-      "48"
-    ],
-    "answer": 1,
     "explanation": "We want to maximize the value of a1, subject to the condition that a1 is the least of the 52 numbers and that the average of 51 numbers (excluding a1) is 1 less than the average of all the 52 numbers. Since a52 is 100 and all the numbers are positive integers, maximizing a1 entails maximizing a2, a3, ….a51. The only way to do this is to assume that a2, a3…. a52 are in an AP with a common difference of 1. Let the average of a2, a3, …, a52 i.e. a27 be A. (Note: The average of an odd number of terms in an Arithmetic Progression is equal to the value of the middle-most term) Since a52 = a27 + 25 and a52 = 100 ⇒ A = 100 – 25 = 75 a2 + a3 + … + a52 = 75×51 = 3825 Given a1 + a2 +… + a52 = 52(A – 1) = 3848 Hence a1 = 3848 – 3825 = 23",
     "status": "verified",
     "in_syllabus": true,
@@ -73,20 +66,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "20",
+      "23",
+      "45",
+      "48"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2018-s2-q84",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "There are two drums, each containing a mixture of paints A and B. In drum 1, A and B are in the ratio 18 : 7. The mixtures from drums 1 and 2 are mixed in the ratio 3 : 4 and in this final mixture, A and B are in the ratio 13 : 7. In drum 2, then A and B were in the ratio",
-    "options": [
-      "239 : 161",
-      "229 : 141",
-      "251 : 163",
-      "220 : 149"
-    ],
-    "answer": 0,
     "explanation": "Actual CAT 2018 Slot II (Answer Keys) Explanation:-",
     "status": "verified",
     "in_syllabus": true,
@@ -111,20 +104,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "239 : 161",
+      "229 : 141",
+      "251 : 163",
+      "220 : 149"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2018-s2-q78",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "From a rectangle ABCD of area 768 sq cm, a semicircular part with diameter AB and area 72π sq cm is removed. The perimeter of the leftover portion, in cm, is",
-    "options": [
-      "86 + 8π",
-      "88 + 12π",
-      "80 + 16π",
-      "82 + 24π"
-    ],
-    "answer": 1,
     "explanation": "Area of Semicircle is πr2/2 which is given as 72π ⇒ r = 12 Now, Since radius is 12, therefore diameter is 24 which is equal to length of the rectangle i.e. AB = 24 And Area of rectangle is 768 sq. cm and length i.e. AB is 24 therefore, BC = 32 Perimeter of the leftover portion = half of circumference of the circle + perimeter of the leftover 3 sides Perimeter = 32+32+ 24 +12π = 88 + 12π",
     "status": "verified",
     "in_syllabus": true,
@@ -149,20 +142,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "86 + 8π",
+      "88 + 12π",
+      "80 + 16π",
+      "82 + 24π"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2018-s2-q77",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "A chord of length 5 cm subtends an angle of 60° at the centre of a circle. The length, in cm, of a chord that subtends an angle of 120° at the centre of the same circle is",
-    "options": [
-      "5√3",
-      "8",
-      "2π",
-      "6√2"
-    ],
-    "answer": 0,
     "explanation": "Since the chord extends an angle of 60 at the center, it'll form an equilateral triangle with the other two sides being the radius and all angles = 60 Then radius = 5 The chord that extends 120 will be, a2 = 52 + 52 – 2 × 5 × 5 × cos120 (by cosine rule)",
     "status": "verified",
     "in_syllabus": true,
@@ -187,20 +180,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "5√3",
+      "8",
+      "2π",
+      "6√2"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2018-s2-q83",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "If p^3 = q^4 = r^5 = s^6, then the value of log_s(pqr) is equal to",
-    "options": [
-      "1",
-      "24/5",
-      "16/5",
-      "47/10"
-    ],
-    "answer": 3,
     "explanation": "p3 = q4 = r5 = s6 = k; p = k1/3; q = k1/4; r = k1/5; s = k1/6 Logs(pqr) =log k1/6 (k1/3+1/4+1/5) = (47/60) × (6) logkk (As we know that loga2 a1=1/2) Answer = 47/10",
     "status": "verified",
     "in_syllabus": true,
@@ -225,20 +218,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "1",
+      "24/5",
+      "16/5",
+      "47/10"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2018-s2-q92",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "A 20% ethanol solution is mixed with another ethanol solution, say, S of unknown concentration in the proportion 1:3 by volume. This mixture is then mixed with an equal volume of 20% ethanol solution. If the resultant mixture is a 31.25% ethanol solution, then the unknown concentration of S is",
-    "options": [
-      "48%",
-      "55%",
-      "52%",
-      "50%"
-    ],
-    "answer": 3,
     "explanation": "Actual CAT 2018 Slot II (Answer Keys)",
     "status": "verified",
     "in_syllabus": true,
@@ -263,20 +256,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "48%",
+      "55%",
+      "52%",
+      "50%"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2018-s2-q71",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "The area of a rectangle and the square of its perimeter are in the ratio 1 ∶ 25. Then the lengths of the shorter and longer sides of the rectangle are in the ratio",
-    "options": [
-      "1:4",
-      "3:8",
-      "2:9",
-      "1:3"
-    ],
-    "answer": 0,
     "explanation": "Going with the options, Option 1: Let the sides be 1 and 4 Actual CAT 2018 Slot II (Answer Keys) Area = 1 × 4 = 4 Perimeter = 2 × (1+4) = 10 Therefore, Area/(Perimeter)2 = 4:(10)2 = 1:25",
     "status": "verified",
     "in_syllabus": true,
@@ -301,20 +294,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "1:4",
+      "3:8",
+      "2:9",
+      "1:3"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2018-s2-q80",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The smallest integer n for which 4^n > 17^19 holds, is closest to",
-    "options": [
-      "39",
-      "35",
-      "37",
-      "33"
-    ],
-    "answer": 0,
     "explanation": "4n > 1719 (42)n > (17)38 (16)n > (17)38 Now, on substituting we get n = 39",
     "status": "verified",
     "in_syllabus": true,
@@ -339,20 +332,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "39",
+      "35",
+      "37",
+      "33"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2018-s2-q96",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "A parallelogram ABCD has area 48 sqcm. If the length of CD is 8 cm and that of AD is s cm, then which one of the following is necessarily true?",
-    "options": [
-      "5 ≤ s ≤ 7",
-      "s≠6",
-      "s ≤ 6",
-      "s ≥ 6"
-    ],
-    "answer": 3,
     "explanation": "Solution: Area of parallelogram = Base * Height Considering CD as base, If we drop a perpendicular AX to CD 48 = 8 * AX AX=6 Now in the triangle AXD, AD will be the hypotenuse, so it has to be more than 6. So option D is the answer.",
     "status": "verified",
     "in_syllabus": true,
@@ -377,20 +370,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "5 ≤ s ≤ 7",
+      "s≠6",
+      "s ≤ 6",
+      "s ≥ 6"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2018-s2-q74",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The value of the sum 7 x 11 + 11 x 15 + 15 x 19 + ...+ 95 x 99 is",
-    "options": [
-      "80730",
-      "80751",
-      "80707",
-      "80773"
-    ],
-    "answer": 2,
     "explanation": "The series is of the form (4n + 3) (4n + 7) = 16n2 + 40n +21",
     "status": "verified",
     "in_syllabus": true,
@@ -415,20 +408,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "80730",
+      "80751",
+      "80707",
+      "80773"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2018-s2-q72",
     "subject": "qa",
     "chapter": "numbers",
     "stem": "If the sum of squares of two numbers is 97, then which one of the following cannot be their product?",
-    "options": [
-      "64",
-      "48",
-      "-32",
-      "16"
-    ],
-    "answer": 0,
     "explanation": "Let a and b be the two numbers. We know that for any two numbers AM ≥ GM ⇒ 𝑎2 + 𝑏2 /2 ≥ 𝑎𝑏 ab ≤ 97/ 2 ab ≤ 48.5 Among the options, only 64 is greater than 48.5",
     "status": "verified",
     "in_syllabus": true,
@@ -453,20 +446,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "64",
+      "48",
+      "-32",
+      "16"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2018-s2-q100",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A jar contains a mixture of 175 ml water and 700 ml alcohol. Gopal takes out 10% of the mixture and substitutes it by water of the same amount. The process is repeated once again. The percentage of water in the mixture is now",
-    "options": [
-      "30.3",
-      "20.2",
-      "25.4",
-      "35.2"
-    ],
-    "answer": 3,
     "explanation": "Amount of Alcohol in the mixture = 700 / 875 = 4/5 After dilution, the amount of alcohol becomes = 4/5 * 9/10 * 9/10 = 0.648 or 64.8 % hence the percentage of water = 35.2 %",
     "status": "verified",
     "in_syllabus": true,
@@ -491,20 +484,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "30.3",
+      "20.2",
+      "25.4",
+      "35.2"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2018-s2-q70",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A tank is emptied everyday at a fixed time point. Immediately thereafter, either pump A or pump B or both start working until the tank is full. On Monday, A alone completed filling the tank at 8 pm. On Tuesday, B alone completed filling the tank at 6 pm. On Wednesday, A alone worked till 5 pm, and then B worked alone from 5 pm to 7 pm, to fill the tank. At what time was the tank filled on Thursday if both pumps were used simultaneously all along?",
-    "options": [
-      "4:36 pm",
-      "4:24 pm",
-      "4:12 pm",
-      "4:48 pm"
-    ],
-    "answer": 1,
     "explanation": "Since A alone can fill the tank at 8 pm and B alone can fill the tank at 6 pm. So B takes two hours less than A. Now on Wednesday, A worked till 5 pm and B worked from 5 pm to 7 pm. So the work which was to be done by A in 3 hours is done by B in 2 hours. The ratio of the time taken by A and B to fill the tank is 3: 2 and since the difference in the time taken by A and B is 2 hours, so A takes 6 hours and B takes 4 hours to fill the tank and the tank gets empty at 2 pm. Water filled by A and B in one hour = Hence A and B will together fill the tank in 12/5 = 2.4 hours or 2 hours 24 minutes. So the tank will be full by 4: 24pm",
     "status": "verified",
     "in_syllabus": true,
@@ -529,20 +522,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "4:36 pm",
+      "4:24 pm",
+      "4:12 pm",
+      "4:48 pm"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2018-s2-q98",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Ramesh and Ganesh can together complete a work in 16 days. After seven days of working together, Ramesh got sick and his efficiency fell by 30%. As a result, they completed the work in 17 days instead of 16 days. If Ganesh had worked alone after Ramesh got sick, in how many days would he have completed the remaining work?",
-    "options": [
-      "13.5",
-      "14.5",
-      "11",
-      "12"
-    ],
-    "answer": 0,
     "explanation": "Let the total efﬁciencies be R and G Total Work = 16(R + G) =7(R+G) + (0.7R+G)*10 9(R+G) =7R+10G 2R = G R/G = 1/2 Let R can do 1 unit/day and G can do 2 units/day. Remaining 9 day’s work when Ramesh got sick = 9 × 3 = 27units If these 27 units are done by Ganesh with efficiency of 2units/day then he will take 27/2 = 13.5 days.",
     "status": "verified",
     "in_syllabus": true,
@@ -567,20 +560,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "13.5",
+      "14.5",
+      "11",
+      "12"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2018-s2-q85",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The scores of Amal and Bimal in an examination are in the ratio 11 : 14. After an appeal, their scores increase by the same amount and their new scores are in the ratio 47 : 56. The ratio of Bimal's new score to that of his original score is",
-    "options": [
-      "5:4",
-      "3:2",
-      "8:5",
-      "4:3"
-    ],
-    "answer": 3,
     "explanation": "Let the new marks be 47 and 56 respectively. Now, we need to calculate the old marks. We know that the old marks are in the ratio of 11:14, and their difference is 9. So, the old marks will be 33 and 42. Bimal’s ratio ⇒ 56:42 = 4:3",
     "status": "verified",
     "in_syllabus": true,
@@ -605,20 +598,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "5:4",
+      "3:2",
+      "8:5",
+      "4:3"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2018-s2-q81",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "A triangle ABC has area 32 sq units and its side BC, of length 8 units, lies on the line x = 4. Then the shortest possible distance between A and the point (0,0) is",
-    "options": [
-      "8 units",
-      "2√2 units",
-      "4 units",
-      "4√2 units"
-    ],
-    "answer": 2,
     "explanation": "As, Area = 32 sq units 1/2 × 8 × H = 32 ⇒ H = 8 A will be at the shortest distance from the origin when it lies at a perpendicular distance of 8 from BC along the X-axis. So, A will be at 4 units from origin, Actual CAT 2018 Slot II (Answer Keys)",
     "status": "verified",
     "in_syllabus": true,
@@ -643,20 +636,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "8 units",
+      "2√2 units",
+      "4 units",
+      "4√2 units"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2018-s2-q69",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "How many two-digit numbers, with a non-zero digit in the units place, are there which are more than thrice the number formed by interchanging the positions of its digits?",
-    "options": [
-      "8",
-      "7",
-      "6",
-      "5"
-    ],
-    "answer": 2,
     "explanation": "10a + b > 3(10b + a) 7a > 29b b = 1 ⇒ a = 5, 6, 7, 8, 9 b=2⇒a=9 Total possibilities = 6",
     "status": "verified",
     "in_syllabus": true,
@@ -681,20 +674,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "8",
+      "7",
+      "6",
+      "5"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2018-s2-q82",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "For two sets A and B, let AΔB denote the set of elements which belong to A or B but not both. If P = {1,2,3,4}, Q = {2,3,5,6,}, R = {1,3,7,8,9}, S = {2,4,9,10}, then the number of elements in (PΔQ)Δ(RΔS) is",
-    "options": [
-      "7",
-      "6",
-      "8",
-      "9"
-    ],
-    "answer": 0,
     "explanation": "PΔQ = {1, 4, 5, 6} and RΔS = {1, 2, 3, 4, 7, 8, 10} (PΔQ) Δ (RΔS) = {2, 3, 5, 6, 7, 8, 10} Number of elements = 7",
     "status": "verified",
     "in_syllabus": true,
@@ -719,20 +712,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "7",
+      "6",
+      "8",
+      "9"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2018-s2-q75",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "If A = {6*2^n - 35n - 1 : n = 1,2,3,...} and B = {35(n-1) : n = 1,2,3,...} then which of the following is true?",
-    "options": [
-      "Every member of B is in A",
-      "Every member of A is in B and at least one member of B is not in A",
-      "Neither every member of A is in B nor every member of B is in A",
-      "At least one member of A is not in B"
-    ],
-    "answer": 1,
     "explanation": "B = 35(n-1) ⇒ B will contain all the multiples of 35 including 0. A = 62n - 35n - 1; 35n will always be a multiple of 35, ⇒ 62n - 1 = (6n + 1) (6n - 1) On putting value 1, 2, 3, 4... Each term of A comes out to be a multiple of 35. Hence every member of A is in B and at least one member of B is not in A.",
     "status": "verified",
     "in_syllabus": true,
@@ -757,20 +750,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "Every member of B is in A",
+      "Every member of A is in B and at least one member of B is not in A",
+      "Neither every member of A is in B nor every member of B is in A",
+      "At least one member of A is not in B"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2018-s2-q87",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The strength of a salt solution is p% if 100 ml of the solution contains p grams of salt. If three salt solutions A, B, C are mixed in the proportion 1 : 2 : 3, then the resulting solution has strength 20%. If instead the proportion is 3 : 2 : 1, then the resulting solution has strength 30%. A fourth solution, D, is produced by mixing B and C in the ratio 2 : 7. The ratio of the strength of D to that of A is",
-    "options": [
-      "1:4",
-      "3:10",
-      "1:3",
-      "2:5"
-    ],
-    "answer": 2,
     "explanation": "Let the strength of A, B and C be a, b, c =a + 2b + 3c / 6 = 20% ⇒ a + 2b + 3c = 120 -- (1) Similarly, 3a + 2b + c = 180 -- (2) (1) - (2) ⇒ c = a -30 --(3) 3 × (2) - (1) ⇒ b = 105 - 2a --(4) Now D = 2b + 7c / 9 Actual CAT 2018 Slot II (Answer Keys) ⇒ (210 - 4a + 7a - 210) / 9 D = a/3 ⇒ D/A = 1 : 3",
     "status": "verified",
     "in_syllabus": true,
@@ -795,20 +788,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "1:4",
+      "3:10",
+      "1:3",
+      "2:5"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2018-s2-q90",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "1/log_2 100 - 1/log_4 100 + 1/log_5 100 - 1/log_10 100 + 1/log_20 100 - 1/log_25 100 + 1/log_50 100 = ?",
-    "options": [
-      "0",
-      "10",
-      "-4",
-      "1/2"
-    ],
-    "answer": 3,
     "explanation": "Applying the same we can easily take out log 100 as a common in denominator",
     "status": "verified",
     "in_syllabus": true,
@@ -833,6 +826,247 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "0",
+      "10",
+      "-4",
+      "1/2"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "cat-2018-s2-q97",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "If N and x are positive integers such that NN = 2160 and N2 + 2N is an integral multiple of 2x, then the largest possible x is",
+    "explanation": "NN = 2160 = 25 × 32 = (25)32 NN = 3232; Actual CAT 2018 Slot II (Answer Keys) N = 32; N2 + 2N = 322 + 232 ; (25)2 + 232 210 + 232 = 210(1 + 222); x is 10",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 97,
+      "file": "sources/cat/2018/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 97,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "10"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q76",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "In a tournament, there are 43 junior level and 51 senior level participants. Each pair of juniors play one match. Each pair of seniors play one match. There is no junior versus senior match. The number of girl versus girl matches in junior level is 153, while the number of boy versus boy matches in senior level is 276. The number of matches a boy plays against a girl is",
+    "explanation": "Let the number of girls in junior section be a, then aC2 = 153 a(a-1)/2 = 153 ⇒ a(a-1) = 306 ; a=18 Junior section has 25 boys and 18 girls. Similarly, let number of boys in the senior section be b, b (b-1) = 276 × 2 ; b = 24 Actual CAT 2018 Slot II (Answer Keys) Senior section has 24 boys and 27 girls. Number of matches boys play against girls = 25 × 18 + 27 × 24 = 1098",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 76,
+      "file": "sources/cat/2018/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 76,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "1098"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q94",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "The smallest integer n such that n3 - 11n2 + 32n - 28 ＞ 0 is",
+    "explanation": "Here n = 2 is a factor of n3 - 11n2 + 32n – 28 > 0 So (n – 2)2 (n – 7) > 0 The solution of the above inequality is (7, ∞). So the least value of n is 8.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 94,
+      "file": "sources/cat/2018/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 94,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "8"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q99",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "On a long stretch of east-west road, A and B are two points such that B is 350 km west of A. One car starts from A and another from B at the same time. If they move towards each other, then they meet after 1 hour. If they both move towards east, then they meet in 7 hrs. The difference between their speeds, in km per hour, is",
+    "explanation": "Let the speeds of A and B be s1 and s2 respectively. The initial distance between them is 350 km. When they travel in the same direction, the time taken to meet = 350/s2-s1 = 7 ⇒ s2-s1 = 350/7 = 50 km/hr",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 99,
+      "file": "sources/cat/2018/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 99,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "50"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q73",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "If a and b are integers such that 2x2 - ax + 2 ＞ 0 and x2 - bx + 8 ≥ 0 for all real numbers x, then the largest possible value of 2a - 6b is",
+    "explanation": "2x2 – ax + 2 > 0 Since the value of the expression is positive so its discriminant is negative. b2- 4ac< 0 a2 – 4 × 2 × 2 < 0 a2 < 16 –4 < a < 4 ––– (1) x2 – bx + 8 ≥ 0 b2 – 4(8) ≤ 0 –4√2 ≤ b ≤ 4√2 ∵ b is integer –5 ≤ b ≤ 5 maximum possible value of 2a – 6b is 2(3) – 6(–5) = 36",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 73,
+      "file": "sources/cat/2018/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 73,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "36"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q86",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "The arithmetic mean of x, y and z is 80, and that of x, y, z, u and v is 75, where u = \\\\frac{(x+y)}{2}\\\\) and v = \\\\frac{(y+z)}{2}\\\\). If x ≥ z, then the minimum possible value of x is",
+    "explanation": "If arithmetic mean of x, y and z is 80 Then, x+y+z = 240, Similarly, x+y+z+u+v = 375, Therefore, u+v = 135, ⇒ (x+y)/2 + (y+z)/2 = 135 On Expanding, we get x+2y+z = 270. Since x+y+z = 240, y = 30 Therefore, x+z = 210. Since x≥z, minimum value of x is 105.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 86,
+      "file": "sources/cat/2018/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 86,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "105"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
     }
   }
 ]

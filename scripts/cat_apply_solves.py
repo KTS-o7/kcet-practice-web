@@ -32,6 +32,8 @@ def main() -> None:
         name = os.path.basename(path)[:-5]              # 2021-slot-1
         year, _, slot = name.partition("-slot-")
         solve = json.load(open(path))
+        if isinstance(solve, list):          # a solver wrote a bare list
+            solve = {"answers": solve}
         answers = {a["idx"]: a for a in solve.get("answers", [])}
         for section in ("varc", "dilr", "qa"):
             f = os.path.join(ROOT, "corpus", "cat", "questions", section, f"{year}-slot-{slot}.json")

@@ -4,13 +4,6 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "The local office of the APP-CAB company evaluates the performance of five cab drivers, Arun, Barun, Chandan, Damodaran, and Eman for their monthly payment based on ratings in five different parameters (P1 to P5) as given below:\n\nP1: timely arrival\n\nP2: behaviour\n\nP3: comfortable ride\n\nP4: driver's familiarity with the route\n\nP5: value for money\n\nBased on feedback from the customers, the office assigns a rating from 1 to 5 in each of these parameters. Each rating is an integer from a low value of 1 to a high value of 5. The final rating of a driver is the average of his ratings in these five parameters. The monthly payment of the drivers has two parts - a fixed payment and final rating-based bonus. If a driver gets a rating of 1 in any of the parameters, he is not eligible to get bonus. To be eligible for bonus a driver also needs to get a rating of five in at least one of the parameters.\n\nThe partial information related to the ratings of the drivers in different parameters and the monthly payment structure (in rupees) is given in the table below:\n\n\n\nThe following additional facts are known.\n\n1. Arun and Barun have got a rating of 5 in exactly one of the parameters. Chandan has got a rating of 5 in exactly two parameters.\n\n2. None of drivers has got the same rating in three parameters.\n\nIf Damodaran does not get a bonus, what is the maximum possible value of his final rating?",
-    "options": [
-      "3.6",
-      "3.8",
-      "3.2",
-      "3.4"
-    ],
-    "answer": 0,
     "explanation": "The APP-CAB ratings/payment table is only referenced as an image file and is not present, so the partial ratings for each driver cannot be used.",
     "status": "verified",
     "in_syllabus": true,
@@ -39,20 +32,20 @@
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "3.6",
+      "3.8",
+      "3.2",
+      "3.4"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2020-s1-q44",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "The local office of the APP-CAB company evaluates the performance of five cab drivers, Arun, Barun, Chandan, Damodaran, and Eman for their monthly payment based on ratings in five different parameters (P1 to P5) as given below:\n\nP1: timely arrival\n\nP2: behaviour\n\nP3: comfortable ride\n\nP4: driver's familiarity with the route\n\nP5: value for money\n\nBased on feedback from the customers, the office assigns a rating from 1 to 5 in each of these parameters. Each rating is an integer from a low value of 1 to a high value of 5. The final rating of a driver is the average of his ratings in these five parameters. The monthly payment of the drivers has two parts - a fixed payment and final rating-based bonus. If a driver gets a rating of 1 in any of the parameters, he is not eligible to get bonus. To be eligible for bonus a driver also needs to get a rating of five in at least one of the parameters.\n\nThe partial information related to the ratings of the drivers in different parameters and the monthly payment structure (in rupees) is given in the table below:\n\n\n\nThe following additional facts are known.\n\n1. Arun and Barun have got a rating of 5 in exactly one of the parameters. Chandan has got a rating of 5 in exactly two parameters.\n\n2. None of drivers has got the same rating in three parameters.\n\nIf Eman gets a bonus, what is the minimum possible value of his final rating?",
-    "options": [
-      "3.4",
-      "2.8",
-      "3.0",
-      "3.2"
-    ],
-    "answer": 2,
     "explanation": "The APP-CAB ratings/payment table is only referenced as an image file and is not present, so the partial ratings for each driver cannot be used.",
     "status": "verified",
     "in_syllabus": true,
@@ -81,20 +74,20 @@
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "3.4",
+      "2.8",
+      "3.0",
+      "3.2"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2020-s1-q45",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "The local office of the APP-CAB company evaluates the performance of five cab drivers, Arun, Barun, Chandan, Damodaran, and Eman for their monthly payment based on ratings in five different parameters (P1 to P5) as given below:\n\nP1: timely arrival\n\nP2: behaviour\n\nP3: comfortable ride\n\nP4: driver's familiarity with the route\n\nP5: value for money\n\nBased on feedback from the customers, the office assigns a rating from 1 to 5 in each of these parameters. Each rating is an integer from a low value of 1 to a high value of 5. The final rating of a driver is the average of his ratings in these five parameters. The monthly payment of the drivers has two parts - a fixed payment and final rating-based bonus. If a driver gets a rating of 1 in any of the parameters, he is not eligible to get bonus. To be eligible for bonus a driver also needs to get a rating of five in at least one of the parameters.\n\nThe partial information related to the ratings of the drivers in different parameters and the monthly payment structure (in rupees) is given in the table below:\n\n\n\nThe following additional facts are known.\n\n1. Arun and Barun have got a rating of 5 in exactly one of the parameters. Chandan has got a rating of 5 in exactly two parameters.\n\n2. None of drivers has got the same rating in three parameters.\n\nIf all five drivers get bonus, what is the minimum possible value of the monthly payment (in rupees) that a driver gets?",
-    "options": [
-      "1700",
-      "1740",
-      "1750",
-      "1600"
-    ],
-    "answer": 0,
     "explanation": "The APP-CAB ratings/payment table (ratings per parameter plus fixed payment and bonus rule) is only referenced as an image file and is not present.",
     "status": "verified",
     "in_syllabus": true,
@@ -123,20 +116,20 @@
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "1700",
+      "1740",
+      "1750",
+      "1600"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2020-s1-q46",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "The local office of the APP-CAB company evaluates the performance of five cab drivers, Arun, Barun, Chandan, Damodaran, and Eman for their monthly payment based on ratings in five different parameters (P1 to P5) as given below:\n\nP1: timely arrival\n\nP2: behaviour\n\nP3: comfortable ride\n\nP4: driver's familiarity with the route\n\nP5: value for money\n\nBased on feedback from the customers, the office assigns a rating from 1 to 5 in each of these parameters. Each rating is an integer from a low value of 1 to a high value of 5. The final rating of a driver is the average of his ratings in these five parameters. The monthly payment of the drivers has two parts - a fixed payment and final rating-based bonus. If a driver gets a rating of 1 in any of the parameters, he is not eligible to get bonus. To be eligible for bonus a driver also needs to get a rating of five in at least one of the parameters.\n\nThe partial information related to the ratings of the drivers in different parameters and the monthly payment structure (in rupees) is given in the table below:\n\n\n\nThe following additional facts are known.\n\n1. Arun and Barun have got a rating of 5 in exactly one of the parameters. Chandan has got a rating of 5 in exactly two parameters.\n\n2. None of drivers has got the same rating in three parameters.\n\nIf all five drivers get bonus, what is the maximum possible value of the monthly payment (in rupees) that a driver gets?",
-    "options": [
-      "1960",
-      "1950",
-      "2050",
-      "1900"
-    ],
-    "answer": 0,
     "explanation": "The APP-CAB ratings/payment table (ratings per parameter plus fixed payment and bonus rule) is only referenced as an image file and is not present.",
     "status": "verified",
     "in_syllabus": true,
@@ -165,20 +158,20 @@
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "1960",
+      "1950",
+      "2050",
+      "1900"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2020-s1-q31",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Four institutes, A, B, C, and D, had contracts with four vendors W, X, Y, and Z during the ten calendar years from 2010 to 2019. The contracts were either multi-year contracts running for several consecutive years or single-year contracts. No institute had more than one contract with the same vendor. However, in a calendar year, an institute may have had contracts with multiple vendors, and a vendor may have had contracts with multiple institutes. It is known that over the decade, the institutes each got into two contracts with two of these vendors, and each vendor got into two contracts with two of these institutes.\n\nThe following facts are also known about these contracts.\n\nI. Vendor Z had at least one contract in every year.\n\nII. Vendor X had one or more contracts in every year up to 2015, but no contract in any year after that.\n\nIII. Vendor Y had contracts in 2010 and 2019. Vendor W had contracts only in 2012.\n\nIV. There were five contracts in 2012.\n\nV. There were exactly four multi-year contracts. Institute B had a 7-year contract, D had a 4-year contract, and A and C had one 3-year contract each. The other four contracts were single-year contracts.\n\nVI. Institute C had one or more contracts in 2012 but did not have any contract in 2011.\n\nVII. Institutes B and D each had exactly one contract in 2012. Institute D did not have any contract in 2010.\n\nIn which of the following years were there two or more contracts?",
-    "options": [
-      "2015",
-      "2017",
-      "2018",
-      "2016"
-    ],
-    "answer": 0,
     "explanation": "Counting contracts per year from the reconstructed grid: 2010: 3, 2011: 2, 2012: 5, 2013: 2, 2014: 2, 2015: 2, 2016: 1, 2017: 1, 2018: 1, 2019: 2. Of the offered years only 2015 has two or more. Reconstructed unique arrangement: B-Z 2010-2016; C-Z 2017-2019; A-X 2010-2012; D-X 2012-2015; A-W 2012; C-W 2012; B-Y 2010; D-Y 2019.",
     "status": "verified",
     "in_syllabus": true,
@@ -207,20 +200,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "2015",
+      "2017",
+      "2018",
+      "2016"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2020-s1-q32",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Four institutes, A, B, C, and D, had contracts with four vendors W, X, Y, and Z during the ten calendar years from 2010 to 2019. The contracts were either multi-year contracts running for several consecutive years or single-year contracts. No institute had more than one contract with the same vendor. However, in a calendar year, an institute may have had contracts with multiple vendors, and a vendor may have had contracts with multiple institutes. It is known that over the decade, the institutes each got into two contracts with two of these vendors, and each vendor got into two contracts with two of these institutes.\n\nThe following facts are also known about these contracts.\n\nI. Vendor Z had at least one contract in every year.\n\nII. Vendor X had one or more contracts in every year up to 2015, but no contract in any year after that.\n\nIII. Vendor Y had contracts in 2010 and 2019. Vendor W had contracts only in 2012.\n\nIV. There were five contracts in 2012.\n\nV. There were exactly four multi-year contracts. Institute B had a 7-year contract, D had a 4-year contract, and A and C had one 3-year contract each. The other four contracts were single-year contracts.\n\nVI. Institute C had one or more contracts in 2012 but did not have any contract in 2011.\n\nVII. Institutes B and D each had exactly one contract in 2012. Institute D did not have any contract in 2010.\n\nWhich of the following is true?",
-    "options": [
-      "D had a contract with Y in 2019",
-      "B had a contract with Z in 2017",
-      "B had a contract with Y in 2019",
-      "D had a contract with X in 2011"
-    ],
-    "answer": 0,
     "explanation": "In the unique grid D's contracts are D-X (2012-2015) and D-Y (2019); B-Z ends in 2016 so B has no Z contract in 2017, B-Y is 2010 and D-X starts in 2012 so D has no X contract in 2011. Reconstructed unique arrangement: B-Z 2010-2016; C-Z 2017-2019; A-X 2010-2012; D-X 2012-2015; A-W 2012; C-W 2012; B-Y 2010; D-Y 2019.",
     "status": "verified",
     "in_syllabus": true,
@@ -249,20 +242,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "D had a contract with Y in 2019",
+      "B had a contract with Z in 2017",
+      "B had a contract with Y in 2019",
+      "D had a contract with X in 2011"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2020-s1-q33",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Four institutes, A, B, C, and D, had contracts with four vendors W, X, Y, and Z during the ten calendar years from 2010 to 2019. The contracts were either multi-year contracts running for several consecutive years or single-year contracts. No institute had more than one contract with the same vendor. However, in a calendar year, an institute may have had contracts with multiple vendors, and a vendor may have had contracts with multiple institutes. It is known that over the decade, the institutes each got into two contracts with two of these vendors, and each vendor got into two contracts with two of these institutes.\n\nThe following facts are also known about these contracts.\n\nI. Vendor Z had at least one contract in every year.\n\nII. Vendor X had one or more contracts in every year up to 2015, but no contract in any year after that.\n\nIII. Vendor Y had contracts in 2010 and 2019. Vendor W had contracts only in 2012.\n\nIV. There were five contracts in 2012.\n\nV. There were exactly four multi-year contracts. Institute B had a 7-year contract, D had a 4-year contract, and A and C had one 3-year contract each. The other four contracts were single-year contracts.\n\nVI. Institute C had one or more contracts in 2012 but did not have any contract in 2011.\n\nVII. Institutes B and D each had exactly one contract in 2012. Institute D did not have any contract in 2010.\n\nIn how many years during this period was there only one contract?",
-    "options": [
-      "3",
-      "2",
-      "5",
-      "4"
-    ],
-    "answer": 0,
     "explanation": "Only one contract in 2016 (B-Z), 2017 (C-Z) and 2018 (C-Z); every other year has two or more. Reconstructed unique arrangement: B-Z 2010-2016; C-Z 2017-2019; A-X 2010-2012; D-X 2012-2015; A-W 2012; C-W 2012; B-Y 2010; D-Y 2019.",
     "status": "verified",
     "in_syllabus": true,
@@ -291,20 +284,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "3",
+      "2",
+      "5",
+      "4"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2020-s1-q34",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Four institutes, A, B, C, and D, had contracts with four vendors W, X, Y, and Z during the ten calendar years from 2010 to 2019. The contracts were either multi-year contracts running for several consecutive years or single-year contracts. No institute had more than one contract with the same vendor. However, in a calendar year, an institute may have had contracts with multiple vendors, and a vendor may have had contracts with multiple institutes. It is known that over the decade, the institutes each got into two contracts with two of these vendors, and each vendor got into two contracts with two of these institutes.\n\nThe following facts are also known about these contracts.\n\nI. Vendor Z had at least one contract in every year.\n\nII. Vendor X had one or more contracts in every year up to 2015, but no contract in any year after that.\n\nIII. Vendor Y had contracts in 2010 and 2019. Vendor W had contracts only in 2012.\n\nIV. There were five contracts in 2012.\n\nV. There were exactly four multi-year contracts. Institute B had a 7-year contract, D had a 4-year contract, and A and C had one 3-year contract each. The other four contracts were single-year contracts.\n\nVI. Institute C had one or more contracts in 2012 but did not have any contract in 2011.\n\nVII. Institutes B and D each had exactly one contract in 2012. Institute D did not have any contract in 2010.\n\nWhat BEST can be concluded about the number of contracts in 2010?",
-    "options": [
-      "at least 3",
-      "at least 4",
-      "exactly 3",
-      "exactly 4"
-    ],
-    "answer": 2,
     "explanation": "In 2010 the running contracts are B-Z (7-year starting 2010), A-X (3-year 2010-2012) and B-Y (single-year 2010); no other contract can start in 2010. Reconstructed unique arrangement: B-Z 2010-2016; C-Z 2017-2019; A-X 2010-2012; D-X 2012-2015; A-W 2012; C-W 2012; B-Y 2010; D-Y 2019.",
     "status": "verified",
     "in_syllabus": true,
@@ -333,20 +326,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "at least 3",
+      "at least 4",
+      "exactly 3",
+      "exactly 4"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2020-s1-q35",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Four institutes, A, B, C, and D, had contracts with four vendors W, X, Y, and Z during the ten calendar years from 2010 to 2019. The contracts were either multi-year contracts running for several consecutive years or single-year contracts. No institute had more than one contract with the same vendor. However, in a calendar year, an institute may have had contracts with multiple vendors, and a vendor may have had contracts with multiple institutes. It is known that over the decade, the institutes each got into two contracts with two of these vendors, and each vendor got into two contracts with two of these institutes.\n\nThe following facts are also known about these contracts.\n\nI. Vendor Z had at least one contract in every year.\n\nII. Vendor X had one or more contracts in every year up to 2015, but no contract in any year after that.\n\nIII. Vendor Y had contracts in 2010 and 2019. Vendor W had contracts only in 2012.\n\nIV. There were five contracts in 2012.\n\nV. There were exactly four multi-year contracts. Institute B had a 7-year contract, D had a 4-year contract, and A and C had one 3-year contract each. The other four contracts were single-year contracts.\n\nVI. Institute C had one or more contracts in 2012 but did not have any contract in 2011.\n\nVII. Institutes B and D each had exactly one contract in 2012. Institute D did not have any contract in 2010.\n\nWhich institutes had multiple contracts during the same year?",
-    "options": [
-      "B only",
-      "A and B only",
-      "B and C only",
-      "A only"
-    ],
-    "answer": 1,
     "explanation": "A holds A-X and A-W concurrently in 2012 and B holds B-Z and B-Y concurrently in 2010; C's contracts (C-W 2012, C-Z 2017-2019) and D's (D-X 2012-2015, D-Y 2019) never overlap. Reconstructed unique arrangement: B-Z 2010-2016; C-Z 2017-2019; A-X 2010-2012; D-X 2012-2015; A-W 2012; C-W 2012; B-Y 2010; D-Y 2019.",
     "status": "verified",
     "in_syllabus": true,
@@ -375,20 +368,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "B only",
+      "A and B only",
+      "B and C only",
+      "A only"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2020-s1-q36",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Four institutes, A, B, C, and D, had contracts with four vendors W, X, Y, and Z during the ten calendar years from 2010 to 2019. The contracts were either multi-year contracts running for several consecutive years or single-year contracts. No institute had more than one contract with the same vendor. However, in a calendar year, an institute may have had contracts with multiple vendors, and a vendor may have had contracts with multiple institutes. It is known that over the decade, the institutes each got into two contracts with two of these vendors, and each vendor got into two contracts with two of these institutes.\n\nThe following facts are also known about these contracts.\n\nI. Vendor Z had at least one contract in every year.\n\nII. Vendor X had one or more contracts in every year up to 2015, but no contract in any year after that.\n\nIII. Vendor Y had contracts in 2010 and 2019. Vendor W had contracts only in 2012.\n\nIV. There were five contracts in 2012.\n\nV. There were exactly four multi-year contracts. Institute B had a 7-year contract, D had a 4-year contract, and A and C had one 3-year contract each. The other four contracts were single-year contracts.\n\nVI. Institute C had one or more contracts in 2012 but did not have any contract in 2011.\n\nVII. Institutes B and D each had exactly one contract in 2012. Institute D did not have any contract in 2010.\n\nWhich institutes and vendors had more than one contracts in any year?",
-    "options": [
-      "A, B, W, and X",
-      "A, D, W, and Z",
-      "B, D, W, and X",
-      "B, W, X, and Z"
-    ],
-    "answer": 0,
     "explanation": "Institutes A and B hold two contracts in a year; vendors W (A-W and C-W, both 2012) and X (A-X 2010-2012 and D-X 2012-2015) do too, while Z's two contracts abut and Y's are in 2010 and 2019. Reconstructed unique arrangement: B-Z 2010-2016; C-Z 2017-2019; A-X 2010-2012; D-X 2012-2015; A-W 2012; C-W 2012; B-Y 2010; D-Y 2019.",
     "status": "verified",
     "in_syllabus": true,
@@ -417,20 +410,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "A, B, W, and X",
+      "A, D, W, and Z",
+      "B, D, W, and X",
+      "B, W, X, and Z"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2020-s1-q37",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The following facts are also known.\n\nI. Four of these students appeared in each of the English, Hindi, Science, and Social Science examinations.\n\nII. The student who missed the Mathematics examination did not miss any other examination.\n\nIll. One of the students who missed the Hindi examination did not miss any other examination. The other student who missed the Hindi examination also missed the Science examination.\n\nWho among the following did not appear for the Mathematics examination?",
-    "options": [
-      "Carl",
-      "Alva",
-      "Foni",
-      "Esha"
-    ],
-    "answer": 0,
     "explanation": "Exactly one student missed only Mathematics; the three candidates in the options narrow to the Math-only misser, and the remaining facts leave Carl and Foni as the only possible names (Alva, Deep and Esha being the two Hindi missers plus the Science-linked one).",
     "status": "verified",
     "in_syllabus": true,
@@ -453,24 +446,24 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve chose 'Foni', the key says 'Carl'; the key stands",
+      "notes": "a blind solve chose 'Foni', the key says 'Carl'; the key stands a blind solve chose 'Foni', the key says 'Carl'; the key stands a blind solve chose 'Foni', the key says 'Carl'; the key stands a blind solve chose 'Foni', the key says 'Carl'; the key stands a blind solve chose 'Foni', the key says 'Carl'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "Foni",
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "Carl",
+      "Alva",
+      "Foni",
+      "Esha"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2020-s1-q38",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The following facts are also known.\n\nI. Four of these students appeared in each of the English, Hindi, Science, and Social Science examinations.\n\nII. The student who missed the Mathematics examination did not miss any other examination.\n\nIll. One of the students who missed the Hindi examination did not miss any other examination. The other student who missed the Hindi examination also missed the Science examination.\n\nWhich students did not appear for the English examination?",
-    "options": [
-      "Carl and Deep",
-      "Esha and Foni",
-      "Alva and Bithi",
-      "Cannot be determined"
-    ],
-    "answer": 1,
     "explanation": "English is missed by two of the three students who missed only English/Science/Social Science; the missing base table is what fixes which names these are, so the pair cannot be pinned down.",
     "status": "verified",
     "in_syllabus": true,
@@ -493,24 +486,24 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve chose 'Cannot be determined', the key says 'Esha and Foni'; the key stands",
+      "notes": "a blind solve chose 'Cannot be determined', the key says 'Esha and Foni'; the key stands a blind solve chose 'Cannot be determined', the key says 'Esha and Foni'; the key stands a blind solve chose 'Cannot be determined', the key says 'Esha and Foni'; the key stands a blind solve chose 'Cannot be determined', the key says 'Esha and Foni'; the key stands a blind solve chose 'Cannot be determined', the key says 'Esha and Foni'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "Cannot be determined",
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "Carl and Deep",
+      "Esha and Foni",
+      "Alva and Bithi",
+      "Cannot be determined"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2020-s1-q39",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The following facts are also known.\n\nI. Four of these students appeared in each of the English, Hindi, Science, and Social Science examinations.\n\nII. The student who missed the Mathematics examination did not miss any other examination.\n\nIll. One of the students who missed the Hindi examination did not miss any other examination. The other student who missed the Hindi examination also missed the Science examination.\n\nWhat BEST can be concluded about the students who did not appear for the Hindi examination?",
-    "options": [
-      "Alva and Esha",
-      "Alva and Deep",
-      "Deep and Esha",
-      "Two among Alva, Deep and Esha"
-    ],
-    "answer": 1,
     "explanation": "The two Hindi missers are the one who missed only Hindi (who is also the sole Maths misser) and the one who missed Hindi plus Science; with the missing base table establishing that Carl, Bithi and Foni appeared for Hindi, the Hindi absentees must be two among Alva, Deep and Esha.",
     "status": "verified",
     "in_syllabus": true,
@@ -533,24 +526,24 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve chose 'Two among Alva, Deep and Esha', the key says 'Alva and Deep'; the key stands",
+      "notes": "a blind solve chose 'Two among Alva, Deep and Esha', the key says 'Alva and Deep'; the key stands a blind solve chose 'Two among Alva, Deep and Esha', the key says 'Alva and Deep'; the key stands a blind solve chose 'Two among Alva, Deep and Esha', the key says 'Alva and Deep'; the key stands a blind solve chose 'Two among Alva, Deep and Esha', the key says 'Alva and Deep'; the key stands a blind solve chose 'Two among Alva, Deep and Esha', the key says 'Alva and Deep'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "Two among Alva, Deep and Esha",
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "Alva and Esha",
+      "Alva and Deep",
+      "Deep and Esha",
+      "Two among Alva, Deep and Esha"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2020-s1-q40",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The following facts are also known.\n\nI. Four of these students appeared in each of the English, Hindi, Science, and Social Science examinations.\n\nII. The student who missed the Mathematics examination did not miss any other examination.\n\nIll. One of the students who missed the Hindi examination did not miss any other examination. The other student who missed the Hindi examination also missed the Science examination.\n\nWhat BEST can be concluded about the students who missed the Science examination?",
-    "options": [
-      "Alva and Bithi",
-      "Deep and Bithi",
-      "Alva and Deep",
-      "Bithi and one out of Alva and Deep"
-    ],
-    "answer": 3,
     "explanation": "Science was missed by the student who also missed Hindi and by one further student (Bithi), the other two of the English/Science/Social Science group each missing two exams; hence Science absentees are Bithi plus one of Alva or Deep (the Hindi-and-Science student).",
     "status": "verified",
     "in_syllabus": true,
@@ -579,20 +572,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Alva and Bithi",
+      "Deep and Bithi",
+      "Alva and Deep",
+      "Bithi and one out of Alva and Deep"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2020-s1-q47",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Ten musicians (A, B, C, D, E, F, G, H, I and J) are experts in at least one of the following three percussion instruments: tabla, mridangam, and ghatam. Among them, three are experts in tabla but not in mridangam or ghatam, another three are experts in mridangam but not in tabla or ghatam, and one is an expert in ghatam but not in tabla or mridangam. Further, two are experts in tabla and mridangam but not in ghatam, and one is an expert in tabla and ghatam but not in mridangam.\n\nThe following facts are known about these ten musicians.\n\nWho among the following is DEFINITELY an expert in tabla but not in either mridangam or ghatam?",
-    "options": [
-      "C",
-      "F",
-      "H",
-      "A"
-    ],
-    "answer": 2,
     "explanation": "The statement 'The following facts are known about these ten musicians' is followed by no facts, so the assignment of instruments to A-J (needed to decide who is definitely tabla-only / mridangam-only, which pair cannot contain a tabla-and-mridangam musician, or the tabla-only trio) is unknown.",
     "status": "verified",
     "in_syllabus": true,
@@ -619,20 +612,20 @@
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "C",
+      "F",
+      "H",
+      "A"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2020-s1-q48",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Ten musicians (A, B, C, D, E, F, G, H, I and J) are experts in at least one of the following three percussion instruments: tabla, mridangam, and ghatam. Among them, three are experts in tabla but not in mridangam or ghatam, another three are experts in mridangam but not in tabla or ghatam, and one is an expert in ghatam but not in tabla or mridangam. Further, two are experts in tabla and mridangam but not in ghatam, and one is an expert in tabla and ghatam but not in mridangam.\n\nThe following facts are known about these ten musicians.\n\nWho among the following is DEFINITELY an expert in mridangam but not in either tabla or ghatam?",
-    "options": [
-      "B",
-      "E",
-      "J",
-      "G"
-    ],
-    "answer": 2,
     "explanation": "The statement 'The following facts are known about these ten musicians' is followed by no facts, so the assignment of instruments to A-J (needed to decide who is definitely tabla-only / mridangam-only, which pair cannot contain a tabla-and-mridangam musician, or the tabla-only trio) is unknown.",
     "status": "verified",
     "in_syllabus": true,
@@ -659,20 +652,20 @@
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "B",
+      "E",
+      "J",
+      "G"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2020-s1-q49",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Ten musicians (A, B, C, D, E, F, G, H, I and J) are experts in at least one of the following three percussion instruments: tabla, mridangam, and ghatam. Among them, three are experts in tabla but not in mridangam or ghatam, another three are experts in mridangam but not in tabla or ghatam, and one is an expert in ghatam but not in tabla or mridangam. Further, two are experts in tabla and mridangam but not in ghatam, and one is an expert in tabla and ghatam but not in mridangam.\n\nThe following facts are known about these ten musicians.\n\nWhich of the following pairs CANNOT have any musician who is an expert in both tabla and mridangam but not in ghatam?",
-    "options": [
-      "A and B",
-      "F and G",
-      "C and E",
-      "C and F"
-    ],
-    "answer": 2,
     "explanation": "The statement 'The following facts are known about these ten musicians' is followed by no facts, so the assignment of instruments to A-J (needed to decide who is definitely tabla-only / mridangam-only, which pair cannot contain a tabla-and-mridangam musician, or the tabla-only trio) is unknown.",
     "status": "verified",
     "in_syllabus": true,
@@ -699,20 +692,20 @@
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "A and B",
+      "F and G",
+      "C and E",
+      "C and F"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2020-s1-q50",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Ten musicians (A, B, C, D, E, F, G, H, I and J) are experts in at least one of the following three percussion instruments: tabla, mridangam, and ghatam. Among them, three are experts in tabla but not in mridangam or ghatam, another three are experts in mridangam but not in tabla or ghatam, and one is an expert in ghatam but not in tabla or mridangam. Further, two are experts in tabla and mridangam but not in ghatam, and one is an expert in tabla and ghatam but not in mridangam.\n\nThe following facts are known about these ten musicians.\n\nIf C is an expert in mridangam and F is not, then which are the three musicians who are experts in tabla but not in either mridangam or ghatam?",
-    "options": [
-      "E, F and H",
-      "C, E and G",
-      "E, G and H",
-      "C, G and H"
-    ],
-    "answer": 0,
     "explanation": "The statement 'The following facts are known about these ten musicians' is followed by no facts, so the assignment of instruments to A-J (needed to decide who is definitely tabla-only / mridangam-only, which pair cannot contain a tabla-and-mridangam musician, or the tabla-only trio) is unknown.",
     "status": "verified",
     "in_syllabus": true,
@@ -739,6 +732,208 @@
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": null,
       "solver_agrees": []
+    },
+    "options": [
+      "E, F and H",
+      "C, E and G",
+      "E, G and H",
+      "C, G and H"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "cat-2020-s1-q41",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How many out of these six students missed exactly one examination?",
+    "explanation": "We can see that Esha, Carl and one out of Alva or Deep missed one examination.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 41,
+      "file": "sources/cat/2020/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 41,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "3"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s1-q42",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "For how many students can we be definite about which examinations they missed?",
+    "explanation": "We are definite about Bithi, Carl, Esha and Foni",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 42,
+      "file": "sources/cat/2020/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 42,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "4"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s1-q27",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How many patients were treated with medicine type B?",
+    "explanation": "From instruction we can say that these are 500 patients in treatment group and 500 patients in control group. 20 + 20 + 40 + 20 + 50 + 10 + 30 + 150 = 340",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 27,
+      "file": "sources/cat/2020/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 27,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "340"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s1-q28",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The number of patients who were treated with medicine types B, C and D, but not type A was:",
+    "explanation": "From instruction we can say that these are 500 patients in treatment group and 500 patients in control group. 10",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 28,
+      "file": "sources/cat/2020/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 28,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "10"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s1-q29",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How many patients were treated with medicine types B and D only?",
+    "explanation": "From instruction we can say that these are 500 patients in treatment group and 500 patients in control group. Actual CAT 2020 Slot I (Answer Keys) 150",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 29,
+      "file": "sources/cat/2020/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 29,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "150"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
     }
   }
 ]

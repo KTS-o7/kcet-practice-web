@@ -4,13 +4,6 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is the weight of the faculty quality parameter?",
-    "options": [
-      "0.3",
-      "0.1",
-      "0.2",
-      "0.4"
-    ],
-    "answer": 1,
     "explanation": "Testing all 24 weight permutations against 'High Q > Best Ed > Cosmopolitan' and 'Education Aid > A-one' leaves exactly one: F 0.1, R 0.4, P 0.2, I 0.3.",
     "status": "verified",
     "in_syllabus": true,
@@ -39,20 +32,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "0.3",
+      "0.1",
+      "0.2",
+      "0.4"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2018-s2-q54",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many colleges have overall scores between 31 and 40, both inclusive?",
-    "options": [
-      "1",
-      "2",
-      "3",
-      "0"
-    ],
-    "answer": 3,
     "explanation": "The unique weights give scores 47, 26, 25, 27, 48, 45, 13, 27 - none falls in 31-40, so the count is 0.",
     "status": "verified",
     "in_syllabus": true,
@@ -81,20 +74,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2018-s2-q43",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The brand that had the highest revenue in 2016 is:",
-    "options": [
-      "Azra",
-      "Bysi",
-      "Dipq",
-      "Cxqi"
-    ],
-    "answer": 0,
     "explanation": "Revenue per unit of market: Azra 0.40 x 15,000 = 6,000; Bysi 5,000; Cxqi 4,500; Dipq 5,000 - so Azra has the highest 2016 revenue.",
     "status": "verified",
     "in_syllabus": true,
@@ -123,20 +116,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Azra",
+      "Bysi",
+      "Dipq",
+      "Cxqi"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2018-s2-q44",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The brand that had the highest profit in 2016 is:",
-    "options": [
-      "Bysi",
-      "Azra",
-      "Dipq",
-      "Cxqi"
-    ],
-    "answer": 3,
     "explanation": "2016 profit per unit of market: Azra 600, Bysi 1,500, Cxqi 1,800, Dipq 1,500 - Cxqi is highest.",
     "status": "verified",
     "in_syllabus": true,
@@ -165,20 +158,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Bysi",
+      "Azra",
+      "Dipq",
+      "Cxqi"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2018-s2-q46",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The complete list of brands whose profits went up in 2017 from 2016 is:",
-    "options": [
-      "Bysi, Cxqi, Dipq",
-      "Azra, Bysi, Dipq",
-      "Azra, Bysi, Cxqi",
-      "Cxqi, Azra, Dipq"
-    ],
-    "answer": 1,
     "explanation": "With 40% volume growth and Cxqi at 30% share with a 40% price cut and halved margin, profits rise for Azra (600->735), Bysi (1500->1680) and Dipq (1500->1575) but fall for Cxqi (1800->1512).",
     "status": "verified",
     "in_syllabus": true,
@@ -207,20 +200,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Bysi, Cxqi, Dipq",
+      "Azra, Bysi, Dipq",
+      "Azra, Bysi, Cxqi",
+      "Cxqi, Azra, Dipq"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2018-s2-q64",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "If the numbers of students enrolled in K and L are in the ratio 19:22, then what is the number of students enrolled in L?",
-    "options": [
-      "18",
-      "19",
-      "17",
-      "22"
-    ],
-    "answer": 3,
     "explanation": "The six facts fix the structure (only-G 7, only-K 9, only-L 8, G&K 1, G&L 5, K&L 5, all three 4), giving K = 19 and L = 22 - the stated 19:22 ratio - so L = 22.",
     "status": "verified",
     "in_syllabus": true,
@@ -249,20 +242,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "18",
+      "19",
+      "17",
+      "22"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2018-s2-q66",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Due to academic pressure, students who were enrolled in all three sports were asked to withdraw from one of the three sports. After the withdrawal, the number of students enrolled in G was six less than the number of students enrolled in L, while the number of students enrolled in K went down by one. After the withdrawal, how many students were enrolled in both G and L?",
-    "options": [
-      "7",
-      "6",
-      "5",
-      "8"
-    ],
-    "answer": 1,
     "explanation": "Of the 4 students in all three sports, one withdrew from K (K fell by one) and two from G and one from L (G' = 17-2 = 15, L' = 22-1 = 21, and 15 = 21-6); hence G&L after withdrawal = 5 (G&L only) + 1 (who left K) = 6.",
     "status": "verified",
     "in_syllabus": true,
@@ -291,20 +284,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "7",
+      "6",
+      "5",
+      "8"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2018-s2-q55",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Considering all companies' products, which product category had the highest revenue?",
-    "options": [
-      "Blockbuster",
-      "Doubtful",
-      "No-hope",
-      "Promising"
-    ],
-    "answer": 0,
     "explanation": "Requires the 23-box revenue/popularity grid, which is not present in the supplied text; the verbal facts alone do not pin down box areas or the per-company product counts.",
     "status": "verified",
     "in_syllabus": true,
@@ -331,20 +324,20 @@
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "Blockbuster",
+      "Doubtful",
+      "No-hope",
+      "Promising"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2018-s2-q56",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Which of the following is the correct sequence of numbers of products Bravo had in No-hope, Doubtful, Promising and Blockbuster categories respectively?",
-    "options": [
-      "1,3,1,3",
-      "3,3,1,2",
-      "2,3,1,2",
-      "1,3,1,2"
-    ],
-    "answer": 3,
     "explanation": "Requires the 23-box revenue/popularity grid, which is not present in the supplied text; the verbal facts alone do not pin down box areas or the per-company product counts.",
     "status": "verified",
     "in_syllabus": true,
@@ -371,20 +364,20 @@
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "1,3,1,3",
+      "3,3,1,2",
+      "2,3,1,2",
+      "1,3,1,2"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2018-s2-q57",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Which of the following statements is NOT correct?",
-    "options": [
-      "Alfa's revenue from Blockbuster products was the same as Bravo's revenue from Promising products",
-      "The total revenue from No-hope products was less than the total revenue from Doubtful products",
-      "Bravo's revenue from Blockbuster products was greater than Alfa's revenue from Doubtful products",
-      "Bravo and Charlie had the same revenues from No-hope products"
-    ],
-    "answer": 2,
     "explanation": "Requires the 23-box revenue/popularity grid, which is not present in the supplied text; the verbal facts alone do not pin down box areas or the per-company product counts.",
     "status": "verified",
     "in_syllabus": true,
@@ -411,20 +404,20 @@
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "Alfa's revenue from Blockbuster products was the same as Bravo's revenue from Promising products",
+      "The total revenue from No-hope products was less than the total revenue from Doubtful products",
+      "Bravo's revenue from Blockbuster products was greater than Alfa's revenue from Doubtful products",
+      "Bravo and Charlie had the same revenues from No-hope products"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2018-s2-q58",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "If the smallest box on the grid is equivalent to revenue of Rs.1 crore, then what approximately was the total revenue of Bravo in Rs. crore?",
-    "options": [
-      "30",
-      "24",
-      "40",
-      "34"
-    ],
-    "answer": 3,
     "explanation": "Requires the 23-box revenue/popularity grid, which is not present in the supplied text; the verbal facts alone do not pin down box areas or the per-company product counts.",
     "status": "verified",
     "in_syllabus": true,
@@ -451,20 +444,20 @@
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "30",
+      "24",
+      "40",
+      "34"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2018-s2-q59",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "If the number of Old visitors buying Platinum tickets was equal to the number of Middle-aged visitors buying Platinum tickets, then which among the following could be the total number of Platinum tickets sold?",
-    "options": [
-      "34",
-      "38",
-      "36",
-      "32"
-    ],
-    "answer": 3,
     "explanation": "With Old=20, Mid=40, Young=80 (7x=140), Old Platinum = Mid Platinum = x forces total Platinum = 4x; integrality (Old Gold = Old Economy and 20 = x + 2g) requires x even, so of 34/38/36/32 only 32 (x=8) works.",
     "status": "verified",
     "in_syllabus": true,
@@ -493,20 +486,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "34",
+      "38",
+      "36",
+      "32"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2018-s2-q62",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Which of the following statements MUST be FALSE?",
-    "options": [
-      "The numbers of Gold and Platinum tickets bought by Young visitors were equal",
-      "The numbers of Old and Middle-aged visitors buying Platinum tickets were equal",
-      "The numbers of Old and Middle-aged visitors buying Economy tickets were equal",
-      "The numbers of Middle-aged and Young visitors buying Gold tickets were equal"
-    ],
-    "answer": 2,
     "explanation": "Writing the ticket counts out, Old Economy = Mid Economy would force 2 x (Old Economy) = 17, i.e. 8.5 tickets - impossible; every other option can be satisfied.",
     "status": "verified",
     "in_syllabus": true,
@@ -535,20 +528,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "The numbers of Gold and Platinum tickets bought by Young visitors were equal",
+      "The numbers of Old and Middle-aged visitors buying Platinum tickets were equal",
+      "The numbers of Old and Middle-aged visitors buying Economy tickets were equal",
+      "The numbers of Middle-aged and Young visitors buying Gold tickets were equal"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2018-s2-q47",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What best can be said about the room to which Divya was allotted?",
-    "options": [
-      "Definitely Room 101",
-      "Either Room 101 or Room 102",
-      "Definitely Room 103",
-      "Definitely Room 102"
-    ],
-    "answer": 0,
     "explanation": "Erina is alone (room of one), room 102 holds exactly Ganeshan plus one, and Balaram is third into 101, forcing room 101 = {Akil, Divya, Balaram, Fatima}; hence Divya is in 101.",
     "status": "verified",
     "in_syllabus": true,
@@ -577,20 +570,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Definitely Room 101",
+      "Either Room 101 or Room 102",
+      "Definitely Room 103",
+      "Definitely Room 102"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2018-s2-q48",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Who else was in Room 102 when Ganeshan entered?",
-    "options": [
-      "Divya",
-      "No one",
-      "Chitra",
-      "Akil"
-    ],
-    "answer": 1,
     "explanation": "Ganeshan was the first to enter room 102 (Chitra is the other occupant and arrived later), so nobody else was there when he entered.",
     "status": "verified",
     "in_syllabus": true,
@@ -619,20 +612,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Divya",
+      "No one",
+      "Chitra",
+      "Akil"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2018-s2-q49",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "When did Erina reach the venue?",
-    "options": [
-      "7:45 am",
-      "7:15 am",
-      "7:25 am",
-      "7:10 am"
-    ],
-    "answer": 0,
     "explanation": "The log/reconstruction forces the arrival order Akil (7:10), Ganeshan (7:10), Divya (7:15), Balaram (7:25), Chitra (7:30), Fatima (7:40), Erina (7:45), so Erina arrived at 7:45.",
     "status": "verified",
     "in_syllabus": true,
@@ -661,20 +654,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "7:45 am",
+      "7:15 am",
+      "7:25 am",
+      "7:10 am"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2018-s2-q50",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "If Ganeshan entered the venue before Divya, when did Balaram enter the venue?",
-    "options": [
-      "7:45 am",
-      "7:25 am",
-      "7:10 am",
-      "7:15 am"
-    ],
-    "answer": 1,
     "explanation": "Given Ganeshan (7:10) before Divya (7:15), the order above fixes Balaram at 7:25.",
     "status": "verified",
     "in_syllabus": true,
@@ -703,20 +696,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "7:45 am",
+      "7:25 am",
+      "7:10 am",
+      "7:15 am"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2018-s2-q39",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What best can be concluded about the code for the letter L?",
-    "options": [
-      "1 or 8",
-      "1",
-      "8",
-      "6"
-    ],
-    "answer": 1,
     "explanation": "Working through the word codes, 'India' forces l = 1 (the remaining digits for n and l after a=6 and o=9 are 1 and 6, with n taking 6).",
     "status": "verified",
     "in_syllabus": true,
@@ -745,20 +738,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "1 or 8",
+      "1",
+      "8",
+      "6"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2018-s2-q40",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What best can be concluded about the code for the letter B?",
-    "options": [
-      "1 or 3 or 4",
-      "3",
-      "3 or 4",
-      "1"
-    ],
-    "answer": 2,
     "explanation": "From 'bird' = 1334 and 'India' = 13366, b and r must take digits 3 and 4 in some order, so B is 3 or 4.",
     "status": "verified",
     "in_syllabus": true,
@@ -787,20 +780,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "1 or 3 or 4",
+      "3",
+      "3 or 4",
+      "1"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2018-s2-q41",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "For how many digits can the complete list of letters associated with that digit be identified?",
-    "options": [
-      "2",
-      "3",
-      "0",
-      "1"
-    ],
-    "answer": 0,
     "explanation": "Only digit 8 (t, p, k) and digit 9 (c, o) have all their constituent letters identified from the coded sentence.",
     "status": "verified",
     "in_syllabus": true,
@@ -829,20 +822,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "2",
+      "3",
+      "0",
+      "1"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2018-s2-q42",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Which set of letters CANNOT be coded with the same digit?",
-    "options": [
-      "X,Y,Z",
-      "S,U,V",
-      "I,B,M",
-      "S,E,Z"
-    ],
-    "answer": 1,
     "explanation": "s = 5 and e = 5 already share digit 5, whose third member is a single letter, so U and V cannot both also take digit 5 - unlike X,Y,Z or I,B,M which remain possible.",
     "status": "verified",
     "in_syllabus": true,
@@ -871,20 +864,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "X,Y,Z",
+      "S,U,V",
+      "I,B,M",
+      "S,E,Z"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2018-s2-q36",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many units of currency C did the outlet sell on that day?",
-    "options": [
-      "22000",
-      "3000",
-      "6000",
-      "19000"
-    ],
-    "answer": 3,
     "explanation": "C rose from 48,000 to 51,000 (net +3,000) and buying/selling L amounts for C are equal, so units bought x 0.95B = units sold x 1.10B with bought - sold = 3,000, giving bought 22,000 and sold 19,000.",
     "status": "verified",
     "in_syllabus": true,
@@ -913,20 +906,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "22000",
+      "3000",
+      "6000",
+      "19000"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2018-s2-q38",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was the buying exchange rate of currency C with respect to currency L on that day?",
-    "options": [
-      "1.90",
-      "1.10",
-      "2.20",
-      "0.95"
-    ],
-    "answer": 0,
     "explanation": "Base rate of C with respect to L is 2 (A:B:C = 100:120:1 and A's base works out to 200), so the buying rate is 5% below base = 0.95 x 2 = 1.90.",
     "status": "verified",
     "in_syllabus": true,
@@ -955,6 +948,286 @@
       "solver_agrees": [
         "blind-solve"
       ]
+    },
+    "options": [
+      "1.90",
+      "1.10",
+      "2.20",
+      "0.95"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "cat-2018-s2-q52",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How many colleges receive the accreditation of AAA? [TITA]",
+    "explanation": "Let a, b, c and d be the weights of parameters F, R, P and I respectively. Given, (i) 30a + 20b + 20c + 40d > 40a + 30b + 20c + 20d (ii) 40a + 30b + 20c + 20d > 40a + 20b + 20c + 30d (iii) 50a + 50b + 40c + 50d > 50a + 50b + 50c + 40d From (i), 2d > a + b From (ii), b > d From (iii), d > c ⇒b>d>c a, b, c and d are 0.1, 0.2, 0.3 and 0.4 in any order. d cannot be 0.1 or 0.2. (∵ 2d cannot be greater than a + b) d can be 0.3 or 0.4, but given b > d. ⇒ b = 0.4, d = 0.3 2(0.3) > 0.4 + a a < 0.2 a = 0.1, c = 0.2 F(0.1) R(0.4) P(0.2) I(0.3) Total A - One 5 20 10 12 47 Best Ed 4 12 4 6 26 Cosmopolitan 4 8 4 9 25 Dominance 2 8 8 9 27 Education Aid 5 20 8 15 48 Fancy 5 20 8 12 45 Global 3 0 4 6 13 High Q 3 8 4 12 27 Three colleges received AAA rating.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 52,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 52,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "3"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q53",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What is the highest overall score among the eight colleges? [TITA]",
+    "explanation": "Actual CAT 2018 Slot II (Answer Keys) Explanation:- Let a, b, c and d be the weights of parameters F, R, P and I respectively. Given, (i) 30a + 20b + 20c + 40d > 40a + 30b + 20c + 20d (ii) 40a + 30b + 20c + 20d > 40a + 20b + 20c + 30d (iii) 50a + 50b + 40c + 50d > 50a + 50b + 50c + 40d From (i), 2d > a + b From (ii), b > d From (iii), d > c ⇒b>d>c a, b, c and d are 0.1, 0.2, 0.3 and 0.4 in any order. d cannot be 0.1 or 0.2. (∵ 2d cannot be greater than a + b) d can be 0.3 or 0.4, but given b > d. ⇒ b = 0.4, d = 0.3 2(0.3) > 0.4 + a a < 0.2 a = 0.1, c = 0.2 F(0.1) R(0.4) P(0.2) I(0.3) Total A - One 5 20 10 12 47 Best Ed 4 12 4 6 26 Cosmopolitan 4 8 4 9 25 Dominance 2 8 8 9 27 Education Aid 5 20 8 15 48 Fancy 5 20 8 12 45 Global 3 0 4 6 13 High Q 3 8 4 12 27 Heighest overall score among the eight colleges is 48. Actual CAT 2018 Slot II (Answer Keys)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 53,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 53,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "48"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q63",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What is the minimum number of students enrolled in both G and L but not in K? [TITA]",
+    "explanation": "Number of enrolled students=39 The given data can be represented as follows: As given 10 students enrolled in G are also enrolled in at least one more sport. Therefore, d + x + c = 10, as G = 17, so we have p = 2x-1 =7 ⇒ x = 4. As x=4, r = 8 Since d + x + c =10 ⇒ d + c = 6 Now total of all areas, 2x-1+ c + a + x + x + d + a + 2x = 39 From above, we have 2a + c + d = 39-23 ⇒ 2a + 6 = 16; a = 5 Now from above we have values, x= 4, q = 9, p=7, r =8 Since L is maximum, we have the following three cases: Case(i) : If c = 2, d = 4 then G =17, K =20, L =21 Case(ii): If c= 1, d= 5 then G= 17, K = 19, L = 22 Case (iii): c = 0, d= 6 then G =17, K= 18, L = 23 From above, The minimum number of students enrolled in both G and L but not in K = d = 4. So answer is 4.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 63,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 63,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "4"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q65",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Due to academic pressure, students who were enrolled in all three sports were asked to withdraw from one of the three sports. After the withdrawal, the number of students enrolled in G was six less than the number of students enrolled in L, while the number of students enrolled in K went down by one.After the withdrawal, how many students were enrolled in both G and K? [TITA]",
+    "explanation": "Number of enrolled students=39 The given data can be represented as follows: As given 10 students enrolled in G are also enrolled in at least one more sport. Therefore, d + x + c = 10, as G = 17, so we have p = 2x-1 =7 ⇒ x= 4. As x=4, r = 8 Since d + x + c =10 ⇒ d + c = 6 Now total of all areas, 2x-1+ c + a + x + x + d + a + 2x = 39 From above, we have 2a + c + d = 39-23 ⇒ 2a + 6 = 16; a = 5 Now from above we have values, x= 4, q = 9, p=7, r =8 Since L is maximum, we have the following three cases: Case(i) : If c = 2, d = 4 then G =17, K =20, L =21 Case(ii): If c= 1, d= 5 then G= 17, K = 19, L = 22 Case (iii): c = 0, d= 6 then G =17, K= 18, L = 23 Since x= 4. One person moves to ‘d’, one person moves to ‘c’ and 2 persons move to ‘a’, then the number of students enrolled in both G and K = c + x = 2. Hence answer is 2.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 65,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 65,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "2"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q61",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If the number of Old visitors buying Gold tickets was strictly greater than the number of Young visitors buying Gold tickets, then the number Middle-aged visitors buying Gold tickets was [TITA]",
+    "explanation": "Number of young visitors = 2 × number of middle age visitors Number of middle age visitors = 2 × number of old visitors Total number of tickets sold = total number of visitors = 140 Hence, the number of young visitors = 80, the number of middle age visitors = 40 and the number of old visitors = 20 Let the number of old visitors buying gold tickets is x, then the number of young visitors buying gold tickets can be at most x – 1. Let the number of middle aged visitors buying Platinum, Gold and economy tickets are b, c and d respectively and the number of old visitors buying platinum tickets is ‘a’. Old Middle Age Young Total = 20 = 40 = 80 = 140 Platinum a b 43 – x Gold x c x-1 Economy x d 38 55 Total The total number of platinum tickets with young visitors = 80 – (38 + x – 1) = 43 – x. Since the young visitors have half the platinum tickets so a + b = 43 – x ……(i) Also x + d + 38 = 55 ⇒ x + d = 17 …..(ii) The total number of old age and middle age visitors is 60 ⇒ (a + b) + (x + c) + (x + d) = 60 ⇒ 43 – x + x + c + 17 = 60 ⇒ c = 0 Therefore the number of Middle-aged visitors buying Gold tickets was 0.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 61,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 61,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "0"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q35",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How many units of currency A did the outlet buy on that day? [TITA]",
+    "explanation": "The base exchange rates of currencies A, B and C with respect to L is in the ratio 100 : 120 : 1. The given information can be tabulated as follows: A B C Base exchange rate 100x 120x 1x (ratio) Buying rate 95x 114x 0.95x Selling rate 110x 132x 1.10x Net addition 800 0 3000 The outlet received 88,000 units of L by selling A and the ratio of amounts of L used to buy A and B are in the ratio 5 : 3 and amount received from the sales of A and B are in the ratio 5 : 9. As the net addition is 800, the units of A bought = (800/x + 800) Amount of L used in buying A = (800/x + 800)× 95x As the amount used to buy A and B are in the ratio 5 : 3, The amount used to buy B = (800/x + 800) ×95x ×3/5 Number of units of B = ((800/x + 800) ×95x ×3/5)/114x = (400/x + 400) As the net addition of B is zero, number of units of B sold = (400/x + 400) The amount received from selling B = (400/x + 400) ×132x The amount received from selling A = 88,000 The amount received from selling B = 9/5 × 88000 = 158400 So (400/x + 400) ×132x = 158400 x = 2, So we can write the table as A B C Base exchange rate (ratio) 200 240 2 Buying rate 190 228 1.9 Selling rate 220 264 2.2 Net addition 800 0 3000",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 35,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 35,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "1200"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q37",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What was the base exchange rate of currency B with respect to currency L on that day? [TITA]",
+    "explanation": "The base exchange rates of currencies A, B and C with respect to L is in the ratio 100 : 120 : 1. The given information can be tabulated as follows: A B C Base exchange rate 100x 120x 1x (ratio) Buying rate 95x 114x 0.95x Selling rate 110x 132x 1.10x Net addition 800 0 3000 The outlet received 88,000 units of L by selling A and the ratio of amounts of L used to buy A and B are in the ratio 5 : 3 and amount received from the sales of A and B are in the ratio 5 : 9. As the net addition is 800, the units of A bought = (800/x + 800) Amount of L used in buying A = (800/x + 800)× 95x As the amount used to buy A and B are in the ratio 5 : 3, The amount used to buy B = (800/x + 800) ×95x ×3/5 Number of units of B = ((800/x + 800) ×95x ×3/5)/114x = (400/x + 400) As the net addition of B is zero, number of units of B sold = (400/x + 400) The amount received from selling B = (400/x + 400) ×132x The amount received from selling A = 88,000 The amount received from selling B = 9/5 × 88000 = 158400 So (400/x + 400) ×132x = 158400 x = 2, So we can write the table as Actual CAT 2018 Slot II (Answer Keys) A B C Base exchange rate (ratio) 200 240 2 Buying rate 190 228 1.9 Selling rate 220 264 2.2 Net addition 800 0 3000 The base exchange rate of currency B with respect to L is 240.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 37,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 37,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "240"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
     }
   }
 ]
