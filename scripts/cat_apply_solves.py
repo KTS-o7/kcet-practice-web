@@ -73,7 +73,49 @@ def main() -> None:
                 with open(f, "w", encoding="utf-8") as fh:
                     json.dump(questions, fh, indent=2, ensure_ascii=False)
                     fh.write("\n")
+    # the typed answers come in their own files, one for a group of years
+    typed_total = typed_agreed = typed_flagged = 0
+    for path in sorted(glob.glob(os.path.join(SOLVES, "typed-*.json"))):
+        data = json.load(open(path))
+        for a in data.get("answers", []):
+            year, slot, section, idx = a.get("year"), a.get("slot"), a.get("section"), a.get("idx")
+            if year is None:                      # the year is in the file name
+                year = int(re.search(r"typed-(\d{4})", os.path.basename(path)).group(1))
+            qid = f"cat-{year}-s{slot}-q{idx:02d}"
+            path_q = os.path.join(ROOT, "corpus", "cat", "questions", section, f"{year}-slot-{slot}.json")
+            if not os.path.exists(path_q):
+                continue
+            questions = json.load(open(path_q))
+            for q in questions:
+                if q["id"] != qid:
+                    continue
+                typed_total += 1
+                checks = q.setdefault("checks", {})
+                checks["blind_solve"] = a.get("value")
+                if a.get("value") is None:
+                    checks["verify"] = "not independently solved"
+                    checks["solver_agrees"] = []
+                    break
+                same = key_of(str(a["value"])) == key_of(q["accepted_text"][0])
+                if same:
+                    typed_agreed += 1
+                    checks["solver_agrees"] = ["blind-solve"]
+                    checks["verify"] = "agreed"
+                else:
+                    typed_flagged += 1
+                    checks["solver_agrees"] = []
+                    checks["verify"] = "flagged"
+                    checks["notes"] = (checks.get("notes", "") + " " +
+                                        f"a blind solve typed {a['value']!r}, the key says "
+                                        f"{q['accepted_text'][0]!r}; the key stands").strip()
+                if a.get("why"):
+                    q["explanation"] = a["why"]
+                break
+            with open(path_q, "w", encoding="utf-8") as fh:
+                json.dump(questions, fh, indent=2, ensure_ascii=False)
+                fh.write("\n")
     print(f"blind solves applied: {total} questions, {agreed} agreed, {flagged} flagged")
+    print(f"typed answers checked: {typed_total}, {typed_agreed} agreed, {typed_flagged} flagged")
 
 
 if __name__ == "__main__":
