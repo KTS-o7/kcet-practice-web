@@ -5,7 +5,9 @@ import (
 	"errors"
 	"fmt"
 	"math"
+	"regexp"
 	"slices"
+	"strings"
 )
 
 // Marks are integer hundredths in memory and SQLite, decimal marks on the wire.
@@ -82,7 +84,43 @@ func (r *QuestionRule) override(selection string, scoring *Scoring) {
 	}
 }
 
-func validSelection(s string) bool { return s == "" || s == "single" || s == "multiple" }
+func validSelection(s string) bool {
+	return s == "" || s == "single" || s == "multiple" || s == "typed"
+}
+
+// Answer is what a student gave: options for a choice question, a number for a typed one.
+type Answer struct {
+	Choices []int  `json:"choices"`
+	Text    string `json:"text,omitempty"`
+}
+
+func (a Answer) blank() bool { return len(a.Choices) == 0 && a.Text == "" }
+
+const maxTyped = 20
+
+var typedRE = regexp.MustCompile(`^(-?)0*([0-9]*)(?:\.([0-9]*?)0*)?$`)
+
+// typedNumber gives every spelling of a number one form, so typed answers are compared
+// exactly: " 042.50" and "42.5" are the same answer. It works on the digits, never on a
+// float, so nothing is rounded. False means the text is not a plain decimal number.
+func typedNumber(s string) (string, bool) {
+	s = strings.ReplaceAll(strings.TrimSpace(s), "\u2212", "-")
+	m := typedRE.FindStringSubmatch(s)
+	if m == nil || len(s) > maxTyped || !strings.ContainsAny(s, "0123456789") {
+		return "", false
+	}
+	sign, whole, fraction := m[1], m[2], m[3]
+	if whole == "" {
+		whole = "0"
+	}
+	if fraction != "" {
+		return sign + whole + "." + fraction, true
+	}
+	if whole == "0" {
+		sign = ""
+	}
+	return sign + whole, true
+}
 
 func (e *Exam) resolveRule(q *Question) error {
 	sec, _ := e.Section(q.Subject)
@@ -105,6 +143,9 @@ func (e *Exam) resolveRule(q *Question) error {
 	if !validSelection(r.Selection) {
 		return fmt.Errorf("unknown selection %q", r.Selection)
 	}
+	if r.Selection == "typed" && r.Scoring.Wrong < 0 && q.Selection == "typed" && q.Scoring == nil {
+		return errors.New("a typed question must state its own scoring when the paper has negative marking")
+	}
 	if r.Selection == "multiple" {
 		if len(q.Accepted) == 0 {
 			return errors.New("multiple selection requires accepted options")
@@ -118,10 +159,17 @@ func (e *Exam) resolveRule(q *Question) error {
 }
 
 // A blank is always worth zero. Partial credit never counts as a correct answer.
-func (r QuestionRule) grade(q *Question, choices []int) (bool, Marks) {
-	if len(choices) == 0 || q == nil {
+func (r QuestionRule) grade(q *Question, given Answer) (bool, Marks) {
+	if given.blank() || q == nil {
 		return false, 0
 	}
+	if r.Selection == "typed" {
+		if slices.Contains(q.AcceptedText, given.Text) {
+			return true, r.Scoring.Correct
+		}
+		return false, r.Scoring.Wrong
+	}
+	choices := given.Choices
 	for _, choice := range choices {
 		if !slices.Contains(q.Accepted, choice) {
 			return false, r.Scoring.Wrong

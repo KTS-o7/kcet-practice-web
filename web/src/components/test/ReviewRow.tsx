@@ -6,6 +6,7 @@ import type { Question, ResponseRow, ReviewItem } from '../../lib/types'
 import { MdBlock, MdInline } from '../Md'
 import { QuestionImages } from '../QuestionImages'
 import { OptionCard, type OptionState } from './OptionCard'
+import { TypedAnswer } from './TypedAnswer'
 
 export interface Row {
   i: number
@@ -127,13 +128,15 @@ export const ReviewRow = memo(function ReviewRow({
           <MdBlock text={q.stem} className="max-w-[72ch] text-question font-[450]" />
           <QuestionImages images={q.images} compact />
           <div className="mt-4 max-w-[72ch] space-y-2">
-            {q.options.map((o, i) => (
-              <OptionCard key={i} index={i} text={o} state={stateOf(i)} compact />
-            ))}
+            {q.selection === 'typed' ? (
+              <TypedAnswer text={r?.text ?? ''} rv={rv} />
+            ) : (
+              q.options.map((o, i) => <OptionCard key={i} index={i} text={o} state={stateOf(i)} compact />)
+            )}
           </div>
           {rv?.explanation && <p className="mt-4 max-w-[72ch]"><strong>Explanation</strong> · {rv.explanation}</p>}
           <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
-            <p className="caption text-muted">{outcomeLine(q, choices, rv)}</p>
+            <p className="caption text-muted">{outcomeLine(q, r, rv)}</p>
             <button type="button" className="caption text-muted underline-offset-[3px] hover:text-ink hover:underline" onClick={() => onReport(row)}>
               Report a problem
             </button>

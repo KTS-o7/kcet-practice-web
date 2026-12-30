@@ -26,14 +26,15 @@ import { OptionCard, type OptionState } from '../components/test/OptionCard'
 import { counts, Legend, Palette } from '../components/test/Palette'
 import { SectionNotice } from '../components/test/SectionNotice'
 import { Timer } from '../components/test/Timer'
+import { TypedAnswer } from '../components/test/TypedAnswer'
 import { ErrorState, Spinner, SubjectChip } from '../components/ui'
 import { api, ApiError, isTransient } from '../lib/api'
 import { useAutosave, type SaveStatus } from '../lib/autosave'
-import { acceptedOf, answeredInPart, isAnswered, normalizeChoices, optionIndexForKey, optionLabel, outcomeLine, sameChoices, toggleChoice } from '../lib/choices'
+import { acceptedOf, answeredInPart, isAnswered, normalizeChoices, optionIndexForKey, optionLabel, outcomeLine, sameChoices, toggleChoice, typedValue, type Answer } from '../lib/choices'
 import { clock, plural, timeAt } from '../lib/format'
 import { marksLabel } from '../lib/paper'
 import { qk } from '../lib/queries'
-import type { AttemptDetail, Question, ResponseRow, ReviewItem, Scoring } from '../lib/types'
+import type { AttemptDetail, Question, ResponseRow, ReviewItem } from '../lib/types'
 import { firstIndexOf, lockedLine, windowState } from '../lib/windows'
 
 export default function Test({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: number }) {
@@ -77,7 +78,7 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
   }, [])
   /** What the server last accepted, so a refused save can be undone. */
   const ackedInit = useMemo(
-    () => Object.fromEntries(Object.entries(initial).map(([qid, r]) => [qid, { choices: r.choices, marked: r.marked }])),
+    () => Object.fromEntries(Object.entries(initial).map(([qid, r]) => [qid, { choices: r.choices, text: r.text, marked: r.marked }])),
     [initial],
   )
   const acked = useRef(ackedInit)
@@ -156,16 +157,16 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
     attempt.id,
     (qid) => {
       const x = respRef.current[qid]
-      return { choices: x.choices ?? [], marked: x.marked, time_ms: elapsedOf(qid) }
+      return { choices: x.choices ?? [], text: typedValue(x.text), marked: x.marked, time_ms: elapsedOf(qid) }
     },
     {
       onClosed: () => setClosed(true),
       onSaved: (qid, payload) => {
-        acked.current[qid] = { choices: payload.choices, marked: payload.marked }
+        acked.current[qid] = { choices: payload.choices, text: payload.text, marked: payload.marked }
       },
       onRejected: (qid, message) => {
         const last = acked.current[qid]
-        if (last) update(qid, { choices: last.choices, marked: last.marked })
+        if (last) update(qid, { choices: last.choices, text: last.text, marked: last.marked })
         setSaveErr(message)
       },
     },
@@ -235,30 +236,37 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
   const sectionLocked = !!windows?.length && win.open?.subject !== q.subject
   const locked = closed || timeUp || sectionLocked
 
-  const select = useCallback(
-    (index: number) => {
+  const answer = useCallback(
+    (given: Answer) => {
       const cur = respRef.current[q.id]
       if (cur.revealed || locked) return
-      const choices = toggleChoice(cur.choices, index, q.selection, q.options.length)
-      if (sameChoices(choices, cur.choices)) return
       // A limited part takes any K of its questions. Stop at the limit instead of letting the server refuse.
-      if (q.answer_limit && !isAnswered(cur) && choices.length && answeredInPart(questions, respRef.current, q) >= q.answer_limit) {
+      if (q.answer_limit && !isAnswered(cur) && isAnswered(given) && answeredInPart(questions, respRef.current, q) >= q.answer_limit) {
         const message = `This part takes any ${q.answer_limit} of its questions. Clear another answer here first.`
         setSay(message)
         setSaveErr(message)
         return
       }
-      update(q.id, { choices })
+      update(q.id, given)
       setCheckErr(null)
       setSaveErr(null)
       saver.queue(q.id)
     },
     [q, questions, locked, update, saver],
   )
+  const select = useCallback(
+    (index: number) => {
+      const cur = respRef.current[q.id]
+      const choices = toggleChoice(cur.choices, index, q.selection, q.options.length)
+      if (!sameChoices(choices, cur.choices)) answer({ choices })
+    },
+    [q, answer],
+  )
+  const type = useCallback((text: string) => answer({ choices: [], text }), [answer])
   const clear = useCallback(() => {
     const cur = respRef.current[q.id]
     if (cur.revealed || locked || !isAnswered(cur)) return
-    update(q.id, { choices: [] })
+    update(q.id, { choices: [], text: '' })
     setSaveErr(null)
     saver.queue(q.id)
   }, [q.id, locked, update, saver])
@@ -274,19 +282,20 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
     const cur = respRef.current[q.id]
     if (!practice || cur.revealed || checking || locked) return
     if (!isAnswered(cur)) {
-      setSay('Pick an option first.')
-      setCheckErr('Pick an option first.')
+      const message = q.selection === 'typed' ? 'Type a number first.' : 'Pick an option first.'
+      setSay(message)
+      setCheckErr(message)
       return
     }
     setChecking(true)
     setCheckErr(null)
     commitTime()
     try {
-      const res = await api.reveal(attempt.id, q.id, { choices: cur.choices ?? [], time_ms: respRef.current[q.id].time_ms })
-      const stored = res.choices?.length ? res.choices : (cur.choices ?? [])
+      const res = await api.reveal(attempt.id, q.id, { choices: cur.choices ?? [], text: typedValue(cur.text), time_ms: respRef.current[q.id].time_ms })
+      const stored: Answer = isAnswered(res) ? { choices: res.choices, text: res.text } : { choices: cur.choices, text: cur.text }
       setReview((m) => ({ ...m, [q.id]: res }))
-      update(q.id, { choices: stored, revealed: true })
-      acked.current[q.id] = { choices: stored, marked: respRef.current[q.id].marked }
+      update(q.id, { ...stored, revealed: true })
+      acked.current[q.id] = { choices: stored.choices, text: stored.text, marked: respRef.current[q.id].marked }
       setSay(outcomeLine(q, stored, res))
     } catch (e) {
       if (e instanceof ApiError && e.status === 409) setClosed(true)
@@ -295,6 +304,12 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
       setChecking(false)
     }
   }, [practice, q, attempt.id, checking, locked, commitTime, update])
+
+  /** Enter checks the answer, then moves on. */
+  const enter = () => {
+    if (!respRef.current[q.id].revealed) void check()
+    else if (idx < N - 1) go(idx + 1)
+  }
 
   // ---- submit ----
   const [confirmOpen, setConfirmOpen] = useState(false)
@@ -409,9 +424,7 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
       if (option != null) select(option)
       else if (k === 'Enter' && practice) {
         if (t.tagName === 'BUTTON' && !t.hasAttribute('data-option')) return
-        if (respRef.current[q.id].revealed) {
-          if (idx < N - 1) go(idx + 1)
-        } else void check()
+        enter()
       } else return
     }
     e.preventDefault()
@@ -518,7 +531,7 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
             </div>
             {/* The rule, before answering */}
             <p className="caption mb-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-muted">
-              <span className="font-semibold text-ink">{q.selection === 'multiple' ? 'Choose all that apply' : 'Choose one'}</span>
+              <span className="font-semibold text-ink">{q.selection === 'typed' ? 'Type the answer' : q.selection === 'multiple' ? 'Choose all that apply' : 'Choose one'}</span>
               <span>· {marksLabel(q.scoring)}</span>
               {q.subsection_name && <span>· {q.subsection_name}</span>}
               {q.answer_limit ? (
@@ -535,11 +548,17 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
             <MdBlock text={q.stem} className="max-w-[72ch] text-question font-[450]" />
             <QuestionImages images={q.images} />
 
-            <div role="group" aria-label="Options" className="mt-5 max-w-[72ch] space-y-2.5">
-              {q.options.map((o, i) => (
-                <OptionCard key={i} index={i} text={o} state={optState(i)} onSelect={select} locked={!!rv || locked} />
-              ))}
-            </div>
+            {q.selection === 'typed' ? (
+              <div className="mt-5 max-w-[72ch]">
+                <TypedAnswer text={r.text ?? ''} rv={rv} locked={locked} onType={type} onEnter={practice ? enter : undefined} />
+              </div>
+            ) : (
+              <div role="group" aria-label="Options" className="mt-5 max-w-[72ch] space-y-2.5">
+                {q.options.map((o, i) => (
+                  <OptionCard key={i} index={i} text={o} state={optState(i)} onSelect={select} locked={!!rv || locked} />
+                ))}
+              </div>
+            )}
 
             {saveErr && (
               <p role="alert" className="mt-3 flex max-w-[72ch] items-start gap-2 text-label font-medium text-wrong">
@@ -550,7 +569,7 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
             {practice && (
               <div className="mt-4 max-w-[72ch]">
                 {rv ? (
-                  <RevealPanel q={q} rv={rv} choices={r.choices ?? []} onNext={isLast ? undefined : () => go(idx + 1)} />
+                  <RevealPanel q={q} rv={rv} given={r} onNext={isLast ? undefined : () => go(idx + 1)} />
                 ) : (
                   <div className="flex flex-wrap items-center gap-3">
                     <button type="button" className="btn btn-primary" onClick={() => void check()} disabled={checking || !isAnswered(r) || locked}>
@@ -625,9 +644,11 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
           <span className="hidden min-[560px]:inline">Clear</span>
         </button>
         <p className="caption hidden flex-1 items-center justify-center gap-3 text-muted lg:flex" aria-hidden>
-          <span>
-            <Kbd>1</Kbd>–<Kbd>{Math.min(9, optionCountNow)}</Kbd> or <Kbd>A</Kbd>–<Kbd>{optionLabel(optionCountNow - 1)}</Kbd> choose
-          </span>
+          {optionCountNow > 0 && (
+            <span>
+              <Kbd>1</Kbd>–<Kbd>{Math.min(9, optionCountNow)}</Kbd> or <Kbd>A</Kbd>–<Kbd>{optionLabel(optionCountNow - 1)}</Kbd> choose
+            </span>
+          )}
           <span>
             <Kbd>←</Kbd> <Kbd>→</Kbd> move
           </span>
@@ -688,7 +709,7 @@ function Runner({ detail, fetchedAt }: { detail: AttemptDetail; fetchedAt: numbe
         }}
         c={c}
         practice={practice}
-        scoring={attempt.scoring}
+        penalty={penaltyOf(questions.filter((qq) => !isAnswered(resp[qq.id])))}
         questionsLeft={questions.map((qq, i) => ({ i, r: resp[qq.id] })).filter((x) => !isAnswered(x.r)).map((x) => x.i)}
         marked={questions.map((qq, i) => ({ i, r: resp[qq.id] })).filter((x) => x.r.marked).map((x) => x.i)}
         onJump={(i) => {
@@ -752,7 +773,7 @@ function SaveBadge({ status }: { status: SaveStatus }) {
   )
 }
 
-function RevealPanel({ q, rv, choices, onNext }: { q: Question; rv: ReviewItem; choices: number[]; onNext?: () => void }) {
+function RevealPanel({ q, rv, given, onNext }: { q: Question; rv: ReviewItem; given: Answer; onNext?: () => void }) {
   const full = rv.correct
   const partial = !full && rv.marks > 0
   const Icon = full ? CheckCircleIcon : partial ? CircleHalfIcon : XCircleIcon
@@ -764,7 +785,7 @@ function RevealPanel({ q, rv, choices, onNext }: { q: Question; rv: ReviewItem; 
     >
       <Icon size={22} weight="fill" className={`shrink-0 ${full ? 'text-correct' : partial ? 'text-accent' : 'text-wrong'}`} aria-hidden />
       <div className="min-w-0 flex-1">
-        <p>{outcomeLine(q, choices, rv)}</p>
+        <p>{outcomeLine(q, given, rv)}</p>
         {rv.explanation && <p className="mt-2 text-ink">{rv.explanation}</p>}
       </div>
       {onNext && (
@@ -776,12 +797,20 @@ function RevealPanel({ q, rv, choices, onNext }: { q: Question; rv: ReviewItem; 
   )
 }
 
+type Penalty = 'all' | 'some' | 'none'
+
+/** Whether a wrong guess costs marks on the questions still blank. */
+function penaltyOf(blank: Question[]): Penalty {
+  const n = blank.filter((q) => q.scoring.wrong < 0).length
+  return n === 0 ? 'none' : n === blank.length ? 'all' : 'some'
+}
+
 function SubmitDialog({
   open,
   onClose,
   c,
   practice,
-  scoring,
+  penalty,
   questionsLeft,
   marked,
   onJump,
@@ -796,7 +825,7 @@ function SubmitDialog({
   onClose: () => void
   c: ReturnType<typeof counts>
   practice: boolean
-  scoring: Scoring
+  penalty: Penalty
   questionsLeft: number[]
   marked: number[]
   onJump: (i: number) => void
@@ -840,7 +869,11 @@ function SubmitDialog({
       <p className="mt-3 text-label font-normal text-muted">
         {c.unanswered
           ? `${plural(c.unanswered, 'question')} of ${total} still blank — ${
-              scoring.wrong < 0 ? 'a wrong guess costs marks, so leave it if you are unsure.' : 'there’s no negative marking, so a guess can only help.'
+              penalty === 'all'
+                ? 'a wrong guess costs marks, so leave it if you are unsure.'
+                : penalty === 'some'
+                  ? 'a wrong guess costs marks on some of them, so check the rule shown with each one.'
+                  : 'a wrong guess costs nothing on them, so a guess can only help.'
             }`
           : `All ${total} answered.`}
         {left != null && ` ${clock(left)} left on the clock.`}

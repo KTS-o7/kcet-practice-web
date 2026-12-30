@@ -1,5 +1,5 @@
 export type SectionColor = 'amber' | 'teal' | 'purple' | 'blue' | 'rose' | 'green'
-export type Selection = 'single' | 'multiple'
+export type Selection = 'single' | 'multiple' | 'typed'
 export interface Scoring {
   correct: number
   wrong: number
@@ -146,6 +146,8 @@ export interface Question {
 export interface ResponseRow {
   qid: string
   choices: number[] | null
+  /** The number typed for a typed question. */
+  text?: string
   marked: boolean
   time_ms: number
   revealed: boolean
@@ -156,8 +158,11 @@ export interface ReviewItem {
   qid: string
   answer: number
   accepted: number[] | null
+  /** Every accepted number of a typed question. */
+  accepted_text?: string[]
   correct: boolean
   choices: number[] | null
+  text?: string
   marks: number
 }
 

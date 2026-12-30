@@ -249,7 +249,7 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 	rows.Close()
 
 	rows, err = db.Query(`SELECT a.user_id, COALESCE(r.updated_at, a.started_at) FROM responses r
-		JOIN attempts a ON a.id = r.attempt_id WHERE r.choice IS NOT NULL`)
+		JOIN attempts a ON a.id = r.attempt_id WHERE r.choice IS NOT NULL OR r.typed IS NOT NULL`)
 	if err != nil {
 		return nil, err
 	}
@@ -356,18 +356,18 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 	}
 	qs := map[string]*qstat{}
 	chapters := map[string]*adminChapter{}
-	rows, err = db.Query(`SELECT a.exam, r.qid, r.choice, r.choices, a.user_id FROM responses r
+	rows, err = db.Query(`SELECT a.exam, r.qid, r.choice, r.choices, COALESCE(r.typed,''), a.user_id FROM responses r
 		JOIN attempts a ON a.id = r.attempt_id
-		WHERE a.submitted_at IS NOT NULL AND r.choice IS NOT NULL ORDER BY a.user_id`)
+		WHERE a.submitted_at IS NOT NULL AND (r.choice IS NOT NULL OR r.typed IS NOT NULL) ORDER BY a.user_id`)
 	if err != nil {
 		return nil, err
 	}
 	for rows.Next() {
-		var examID, qid string
-		var choice int
+		var examID, qid, text string
+		var choice *int
 		var raw *string
 		var uid int64
-		if err := rows.Scan(&examID, &qid, &choice, &raw, &uid); err != nil {
+		if err := rows.Scan(&examID, &qid, &choice, &raw, &text, &uid); err != nil {
 			rows.Close()
 			return nil, err
 		}
@@ -376,10 +376,10 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 			continue
 		}
 		q := exam.Questions[qid]
-		if q == nil || choice < 0 || choice >=len(q.Options) {
+		if q == nil || choice != nil && (*choice < 0 || *choice >= len(q.Options)) {
 			continue
 		}
-		choices,err:=savedChoices(&choice,raw)
+		choices,err:=savedChoices(choice,raw)
 		if err!=nil {rows.Close();return nil,err}
 		// Responses are ordered by account. Count each student once per
 		// question and once per selected option, including multiple selections.
@@ -402,7 +402,7 @@ func (app *App) buildOverview(now time.Time) (map[string]any, error) {
 			chapters[k] = c
 		}
 		c.Answered++
-		answer:=HistRow{Choices:choices,Multiple:raw!=nil}
+		answer:=HistRow{Answer:Answer{Choices:choices,Text:text},Multiple:raw!=nil}
 		if answer.correct(q) {
 			c.Correct++
 			if st.lastCorrect!=uid {st.correct++;st.lastCorrect=uid}

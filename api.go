@@ -556,25 +556,27 @@ func (app *App) createAttempt(w http.ResponseWriter, r *http.Request, u User) {
 }
 
 type reviewItem struct {
-	Explanation string `json:"explanation,omitempty"`
-	QID         string `json:"qid"`
-	Answer      int    `json:"answer"`
-	Accepted    []int  `json:"accepted"`
-	Correct     bool   `json:"correct"`
-	Choice      *int   `json:"choice"`
-	Choices     []int  `json:"choices"`
-	Marks       Marks  `json:"marks"`
+	Explanation  string   `json:"explanation,omitempty"`
+	QID          string   `json:"qid"`
+	Answer       int      `json:"answer"`
+	Accepted     []int    `json:"accepted"`
+	AcceptedText []string `json:"accepted_text,omitempty"`
+	Correct      bool     `json:"correct"`
+	Choice       *int     `json:"choice"`
+	Text         string   `json:"text,omitempty"`
+	Choices      []int    `json:"choices"`
+	Marks        Marks    `json:"marks"`
 }
 
 func review(q *Question, rule QuestionRule, r *Response) reviewItem {
-	item := reviewItem{Explanation: q.Explanation, QID: q.ID, Accepted: q.Accepted, Choices: []int{}}
+	item := reviewItem{Explanation: q.Explanation, QID: q.ID, Accepted: q.Accepted, AcceptedText: q.AcceptedText, Choices: []int{}}
 	if q.Answer != nil {
 		item.Answer = *q.Answer
 	}
 	if r != nil {
 		item.Choice = r.Choice
-		item.Choices = r.Choices
-		item.Correct, item.Marks = rule.grade(q, r.Choices)
+		item.Choices, item.Text = r.Choices, r.Text
+		item.Correct, item.Marks = rule.grade(q, r.Answer)
 	}
 	return item
 }
@@ -701,6 +703,7 @@ func (app *App) save(w http.ResponseWriter, r *http.Request, u User, reveal bool
 	var in struct {
 		Choice  *int   `json:"choice"`
 		Choices []*int `json:"choices"`
+		Text    string `json:"text"`
 		Marked  bool   `json:"marked"`
 		TimeMS  int64  `json:"time_ms"`
 	}
@@ -711,11 +714,19 @@ func (app *App) save(w http.ResponseWriter, r *http.Request, u User, reveal bool
 	if in.Choices == nil && in.Choice != nil {
 		in.Choices = []*int{in.Choice}
 	}
-	if (reveal && len(in.Choices) == 0) || (rule.Selection == "single" && len(in.Choices) > 1) {
+	text := ""
+	if in.Text != "" {
+		var number bool
+		if text, number = typedNumber(in.Text); !number || rule.Selection != "typed" {
+			fail(w, 400, "invalid typed answer")
+			return
+		}
+	}
+	if (reveal && len(in.Choices) == 0 && text == "") || (rule.Selection == "single" && len(in.Choices) > 1) {
 		fail(w, 400, "invalid number of choices")
 		return
 	}
-	row := &Response{QID: qid, Choices: []int{}, Marked: in.Marked, TimeMS: in.TimeMS, Revealed: reveal}
+	row := &Response{QID: qid, Answer: Answer{Choices: []int{}, Text: text}, Marked: in.Marked, TimeMS: in.TimeMS, Revealed: reveal}
 	for _, c := range in.Choices {
 		if c == nil || *c < 0 || *c >= len(q.Options) || slices.Contains(row.Choices, *c) {
 			fail(w, 400, "invalid choice")
@@ -849,7 +860,7 @@ func (app *App) statsFor(userID int64, exam *Exam) (map[string]any, error) {
 			}
 			old.SectionScores[q.Subject] = part
 		}
-		if len(h.Choices) == 0 {
+		if h.blank() {
 			c.Skipped++
 			s.Skipped++
 			continue

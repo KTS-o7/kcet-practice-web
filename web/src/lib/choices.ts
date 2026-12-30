@@ -49,15 +49,35 @@ export function choiceList(choices: readonly number[] | null | undefined): strin
   return (choices ?? []).map(optionLabel).join(', ')
 }
 
-/** A question counts as answered once it has at least one choice. */
-export function isAnswered(row: Pick<ResponseRow, 'choices'> | null | undefined): boolean {
-  return !!row?.choices?.length
+/** What a learner gave: options for a choice question, a number for a typed one. */
+export type Answer = Pick<ResponseRow, 'choices' | 'text'>
+
+/** The longest number the server takes. */
+export const TYPED_MAX = 20
+
+/**
+ * The typed answer after a keystroke, or null when the text cannot become a number.
+ * A lone "-" or "." is allowed while typing; `typedValue` keeps it from being saved.
+ */
+export function typing(raw: string): string | null {
+  const text = raw.trim().replace('\u2212', '-')
+  return text.length <= TYPED_MAX && /^-?\d*\.?\d*$/.test(text) ? text : null
+}
+
+/** The typed answer to save: empty until it holds a digit. */
+export function typedValue(text: string | undefined): string {
+  return text && /\d/.test(text) ? text : ''
+}
+
+/** A question counts as answered once it has at least one choice or a typed number. */
+export function isAnswered(row: Answer | null | undefined): boolean {
+  return !!row?.choices?.length || !!typedValue(row?.text)
 }
 
 /** How many other questions of the same part are answered, for "answer any K of N". */
 export function answeredInPart(
   questions: readonly Question[],
-  resp: Readonly<Record<string, Pick<ResponseRow, 'choices'> | undefined>>,
+  resp: Readonly<Record<string, Answer | undefined>>,
   q: Question,
 ): number {
   const part = q.subsection ?? ''
@@ -87,14 +107,23 @@ export type Outcome = 'correct' | 'partial' | 'wrong' | 'skipped'
  * How a finished question is classified. Only an answer that earned full marks
  * is correct; part marks are their own outcome, and a blank is always a skip.
  */
-export function outcomeOf(choices: readonly number[] | null | undefined, rv: ReviewItem | undefined): Outcome {
-  if (!choices?.length) return 'skipped'
+export function outcomeOf(given: Answer | null | undefined, rv: ReviewItem | undefined): Outcome {
+  if (!isAnswered(given)) return 'skipped'
   if (rv?.correct) return 'correct'
   return (rv?.marks ?? 0) > 0 ? 'partial' : 'wrong'
 }
 
 /** One line under a finished question: what was picked, what is accepted, what it earned. */
-export function outcomeLine(q: Question, choices: readonly number[] | null | undefined, rv: ReviewItem | undefined): string {
+export function outcomeLine(q: Question, given: Answer | null | undefined, rv: ReviewItem | undefined): string {
+  if (q.selection === 'typed') {
+    const key = (rv?.accepted_text ?? []).join(' or ')
+    // Marks never follow a number directly: "the answer is 6. 0" reads as 6.0.
+    if (!isAnswered(given)) return `Not answered (0 marks). The answer is ${key}.`
+    const earned = `${marks(rv?.marks ?? 0)} marks`
+    if (rv?.correct) return `You typed ${given?.text} — correct (${earned}).`
+    return `You typed ${given?.text} — wrong (${earned}). The answer is ${key}.`
+  }
+  const choices = given?.choices
   const accepted = acceptedOf(rv)
   const key = accepted.map(optionLabel).join(', ')
   const answers = accepted.length > 1 ? `answers are ${key}` : `answer is ${key}`

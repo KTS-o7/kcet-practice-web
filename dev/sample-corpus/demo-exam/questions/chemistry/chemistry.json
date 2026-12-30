@@ -50,5 +50,19 @@
     "images": [],
     "status": "flagged",
     "in_syllabus": true
+  },
+  {
+    "id": "demo-chem-c5",
+    "subject": "chemistry",
+    "chapter": "atomic-structure",
+    "source": { "type": "pyq", "name": "Demo 2026", "year": 2026, "version": "A", "number": 5 },
+    "stem": "How many electrons does a neutral carbon atom have? Type the number.",
+    "selection": "typed",
+    "scoring": { "correct": 3, "wrong": 0 },
+    "accepted_text": ["6"],
+    "explanation": "Carbon has atomic number 6, so a neutral atom has 6 electrons.",
+    "images": [],
+    "status": "verified",
+    "in_syllabus": true
   }
 ]

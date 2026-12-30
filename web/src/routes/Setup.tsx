@@ -16,7 +16,7 @@ import { Link, Navigate, useNavigate, useParams, useSearchParams } from 'react-r
 import { EmptyState, ErrorState, Segmented, Skeleton, Switch } from '../components/ui'
 import { api } from '../lib/api'
 import { minutesLabel, plural } from '../lib/format'
-import { examPlan, marksLabel, secondsForYear } from '../lib/paper'
+import { examPlan, marksLabel, selectionLabel, secondsForYear } from '../lib/paper'
 import { warmPage, whenIdle } from '../lib/pages'
 import { qk, useMeta } from '../lib/queries'
 import type { ChapterMeta, CreateAttemptInput, Meta, Mode, SubjectId } from '../lib/types'
@@ -432,14 +432,14 @@ function PaperRules({ sections, meta, windows, structured, year }: {
                       {year && p.answer_limit && ` · answer up to ${p.answer_limit}`}
                     </p>
                     <p className="text-label text-muted">
-                      {(p.selection ?? selection) === 'multiple' ? 'Select all that apply' : 'Single choice'} · {marksLabel(p.scoring ?? scoring)}
+                      {selectionLabel(p.selection ?? selection)} · {marksLabel(p.scoring ?? scoring)}
                     </p>
                   </li>
                 ))}
               </ul>
             ) : (
               <p className="text-label text-muted">
-                {selection === 'multiple' ? 'Select all that apply' : 'Single choice'} · {marksLabel(scoring)}
+                {selectionLabel(selection)} · {marksLabel(scoring)}
               </p>
             )}
           </div>
