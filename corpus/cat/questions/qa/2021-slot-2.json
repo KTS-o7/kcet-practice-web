@@ -589,7 +589,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "From a container filled with milk, 9 litres of milk are drawn and replaced with water. Next, from the same container, 9 litres are drawn and again replaced with water. If the volumes of milk and water in the container are now in the ratio of 16 : 9, then the capacity of the container, in litres, is",
-    "explanation": "Actual CAT 2021 Slot II (Answer Keys)",
+    "explanation": "After drawing 9 litres and refilling with milk, and then repeating, the fraction of milk left is (1 - 9/V)^2, where V is the container's capacity. Milk:water = 16:9 means the milk fraction is 16/25, so (1 - 9/V)^2 = 16/25, 1 - 9/V = 4/5, 9/V = 1/5 and V = 45 litres.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -610,9 +610,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "45",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -628,7 +632,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A box has 450 balls, each either white or black, there being as many metallic white balls as metallic black balls. If 40% of the white balls and 50% of the black balls are metallic, then the number of non-metallic balls in the box is",
-    "explanation": "Let the metallic white and metallic black balls are x each. Now 40% of white balls = x ⇒ white balls = 2.5x & 50% of black balls = x ⇒ Total black balls = 2x Now 2.5x + 2x = 450 ⇒ 4.5x = 450 ⇒ x = 100 ∴ Number of non-metallic white & non metallic black balls = 1.5x + x = 2.5x = 2.5 × 100 = 250",
+    "explanation": "Let W white and B black balls with W + B = 450. White balls are 40% metallic and black ones 50% metallic, and the number of metallic balls is the same in both groups, so 0.4W = 0.5B, giving W = 1.25B and B = 200, W = 250. Metallic balls = 0.4(250) + 0.5(200) = 100 + 100 = 200, so non-metallic balls = 450 - 200 = 250.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -649,9 +653,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "250",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -667,7 +675,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "Let D and E be points on sides AB and AC, respectively, of a triangle ABC, such that AD : BD = 2 : 1 and AE : CE = 2 : 3. If the area of the triangle ADE is 8 sq cm, then the area of the triangle ABC, in sq cm, is",
-    "explanation": "Let AD = 2x, BD = x AE = 2y, EC = 3y Area of ∆AED = 8 ⇒ 1/2 × 2x × 2y × SinA = 8 ⇒2xy Sin A = 8 ⇒ xy Sin A = 4 ----(i) Area of ∆ABC = 1/2 × 3x × 5y Sin A = 1/2 × 15 × xy Sin A = 1/2 × 15 × 4 = 30 Sq unit",
+    "explanation": "AD : BD = 2 : 1 gives AD/AB = 2/3 and AE : CE = 2 : 3 gives AE/AC = 2/5. Triangles ADE and ABC share the angle at A, so their areas are in the ratio of the products of the two sides: area ADE / area ABC = (2/3)(2/5) = 4/15. With area ADE = 8, area ABC = 8 x 15/4 = 30 sq cm.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -688,9 +696,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "30",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -706,7 +718,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "For a 4-digit number, the sum of its digits in the thousands, hundreds and tens places is 14, the sum of its digits in the hundreds, tens and units places is 15, and the tens place digit is 4 more than the units place digit. Then the highest possible 4-digit number satisfying the above conditions is",
-    "explanation": "Let the number is abcd Given the a + b + c = 14 -----(1) b + c + d = 15 -----(2) &c=d+4 -----(3) (2) - (1) ⇒ d - a = 1 ⇒ a = d - 1 -----(4) As highest number is asked ⇒ a should be max. So (4) ⇒ d should be maximum, or (3) ⇒ c should be maximum ⇒ c = 9⇒d=5 ∴ (4) ⇒ a = 4 & (1) ⇒ 4 + b + 9 = 14 ⇒ b = 1 ∴ Number is 4195.",
+    "explanation": "Digits a b c d with a + b + c = 14, b + c + d = 15 and c = d + 4. Subtracting the first two gives a = d - 1, and b = 15 - c - d = 11 - 2d. d can be 2, 3, 4 or 5 (d = 1 would give a = 0 and d >= 6 gives c > 9), giving the numbers 1762, 2573, 3384 and 4195; the highest is 4195 (4 + 1 + 9 = 14, 1 + 9 + 5 = 15, 9 = 5 + 4).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -727,9 +739,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4195",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -784,7 +800,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "For all possible integers n satisfying 2.25 ≤ 2 + 2n + 2 ≤ 202, the number of integer values of 3 + 3n + 1 is",
-    "explanation": "Given that 2.25 ≤ 2 + 2n+2 ≤ 202 ⇒ 2 + 0.25 ≤ 2 + 2n+2 ≤ 2 + 128 < 202 ⇒ 2 + 2-2 ≤ 2 + 2n+2 ≤ 2 + 27 ∴-2≤n+2≤7⇒-4≤n≤5 ∴ n = - 4, -3, -2, -1, 0, 1, 2, 3, 4, 5 Now for n = -1, 0, 1, 2, 3, 4, 5, 3 + 3n+1 is an integer. Therefore total ‘7’ values of ‘n’ are possible. Actual CAT 2021 Slot II (Answer Keys)",
+    "explanation": "The printed text loses the exponents: the question is 2.25 <= 2 + 2^(n+2) <= 202 and asks for the number of integer values of 3 + 3^(n+1). From 2.25 <= 2 + 2^(n+2) we get 2^(n+2) >= 0.25, i.e. n + 2 >= -2, n >= -4; and 2^(n+2) <= 200, i.e. n + 2 <= 7 (2^7 = 128 <= 200 < 256 = 2^8), n <= 5. So n is one of -4, -3, ..., 5. Then 3 + 3^(n+1) is an integer exactly when 3^(n+1) is an integer, i.e. n + 1 >= 0, n >= -1. That gives n = -1, 0, 1, 2, 3, 4, 5 - seven integer values.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -805,9 +821,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "7",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

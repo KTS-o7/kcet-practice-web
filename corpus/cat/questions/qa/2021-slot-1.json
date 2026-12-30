@@ -446,7 +446,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands",
+      "notes": "a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "8",
       "solver_agrees": []
@@ -545,7 +545,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "The strength of an indigo solution in percentage is equal to the amount of indigo in grams per 100 cc of water. Two 800 cc bottles are filled with indigo solutions of strengths 33% and 17%, respectively. A part of the solution from the first bottle is thrown away and replaced by an equal volume of the solution from the second bottle. If the strength of the indigo solution in the first bottle has now changed to 21% then the volume, in cc, of the solution left in the second bottle is",
-    "explanation": "Indigo in 1st bottle = 33% of 800 = 264gm Indigo in 2nd bottle = 17% of 800 = 136gm New Indigo in 1st bottle = 21% of 800 = 168gm Reduction in Indigo = 264 - 168 = 96gm Now per 100cc reduction (if 100 cc are thrown form 1st bottle and replaced from 2nd bottle = 33 - 17 = 16gm ∴ solution left in 2nd bottle = 800 - 600 = 200cc",
+    "explanation": "Bottle 1 holds 800 cc at 33% (264 g indigo), bottle 2 holds 800 cc at 17% (136 g). Removing x cc from bottle 1 and adding x cc of bottle 2 leaves 0.33(800 - x) + 0.17x = 0.21 x 800 = 168, so 264 - 0.16x = 168 and x = 600. So 600 cc were taken from bottle 2, leaving 800 - 600 = 200 cc in the second bottle.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -566,9 +566,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "200",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -662,7 +666,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "A circle of diameter 8 inches is inscribed in a triangle ABC where ∠ABC = 90°. If BC = 10 inches then the area of the triangle in square inches is",
-    "explanation": "4x + 40 = 5x + 20 ⇒ x = 20 = 120 sq. inch",
+    "explanation": "Right angle at B, so AB and BC are the legs; the circle of diameter 8 is the incircle, so r = 4 = (AB + BC - AC)/2. With BC = 10 and AC = x: (x + 10 - AC)/2 = 4 -> AC = x + 2, and AC^2 = x^2 + 100 -> x^2 + 4x + 4 = x^2 + 100 -> x = 24. Area = (1/2)(24)(10) = 120 sq inches.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -683,9 +687,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "120",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -740,7 +748,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "How many three-digit numbers are greater than 100 and increase by 198 when the three digits are arranged in the reverse order?",
-    "explanation": "Let digit at unit place = a Ten's place = b Hundred's place = c ∴ Number = 100c + 10 b + a On reversing number = 100a + 10b + c ∴ (100a + 10b+c) - (100c + 10 b + a) = 198 99a - 99c = 198 ⇒ a-c = 2 Now (a,c) can have seven combination i.e. (3,1) (4, 2) (5,3) (6,4) (7,5) (8,6) (9,7) and b can take 10 values (0 to 9) ∴ 7 × 10 = 70 are possible three digits numbers",
+    "explanation": "For the number 100a + 10b + c the reversed number is 100c + 10b + a; the increase is 99(c - a) = 198, so c = a + 2. The hundreds digit a can be 1..7 (so c <= 9) and b is any of 0..9, giving 7 x 10 = 70 three-digit numbers.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -761,9 +769,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "70",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

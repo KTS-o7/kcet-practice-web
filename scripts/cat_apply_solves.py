@@ -77,17 +77,30 @@ def main() -> None:
     typed_total = typed_agreed = typed_flagged = 0
     for path in sorted(glob.glob(os.path.join(SOLVES, "typed-*.json"))):
         data = json.load(open(path))
+        if isinstance(data, list):          # a solver wrote a bare list
+            data = {"answers": data}
         for a in data.get("answers", []):
-            year, slot, section, idx = a.get("year"), a.get("slot"), a.get("section"), a.get("idx")
-            if year is None:                      # the year is in the file name
-                year = int(re.search(r"typed-(\d{4})", os.path.basename(path)).group(1))
-            qid = f"cat-{year}-s{slot}-q{idx:02d}"
-            path_q = os.path.join(ROOT, "corpus", "cat", "questions", section, f"{year}-slot-{slot}.json")
-            if not os.path.exists(path_q):
+            slot, section, idx = a.get("slot"), a.get("section"), a.get("idx")
+            # the year may be in the entry, or the file name may name a range of years
+            if a.get("year"):
+                years = [a["year"]]
+            else:
+                found = sorted({int(y) for y in re.findall(r"\d{4}", os.path.basename(path))})
+                years = list(range(found[0], found[-1] + 1)) if len(found) > 1 else found
+            qid = None
+            questions = None
+            for year in years:
+                path_q = os.path.join(ROOT, "corpus", "cat", "questions", section, f"{year}-slot-{slot}.json")
+                if not os.path.exists(path_q):
+                    continue
+                found = [q for q in json.load(open(path_q)) if q["id"] == f"cat-{year}-s{slot}-q{idx:02d}"]
+                if found:
+                    qid, questions = found[0]["id"], json.load(open(path_q))
+                    break
+            if qid is None:
                 continue
-            questions = json.load(open(path_q))
             for q in questions:
-                if q["id"] != qid:
+                if q["id"] != qid or q.get("selection") != "typed":
                     continue
                 typed_total += 1
                 checks = q.setdefault("checks", {})

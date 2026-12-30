@@ -550,7 +550,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A four-digit number is formed by using only the digits 1, 2 and 3 such that both 2 and 3 appear at least once. The number of all such four-digit numbers is",
-    "explanation": "Following cases are possible (2, 3, 1, 1) can be arranged in 4!/2! = 12 cases (2, 3, 1, 2) can be arranged in 4!/2! = 12 cases (2, 3, 1, 3) can be arranged in 4!/2! = 12 cases (2, 3, 2, 2) can be arranged in 4!/3! = 4 cases (2, 3, 2, 3) can be arranged in 4!/2!2! = 6 cases (2, 3, 3, 3) can be arranged in 4!/3! = 4 cases Total = 50 cases",
+    "explanation": "Four-digit strings over {1,2,3} in which both 2 and 3 appear at least once: 3^4 = 81 in total, minus the 2^4 = 16 strings with no 2, minus the 16 with no 3, plus the single string '1111' counted twice = 81 - 16 - 16 + 1 = 50.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -571,9 +571,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "50",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -589,7 +593,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The arithmetic mean of scores of 25 students in an examination is 50. Five of these students top the examination with the same score. If the scores of the other students are distinct integers with the lowest being 30, then the maximum possible score of the toppers is",
-    "explanation": "Sum (25 students) = 25 × 50 = 1250 Let the score of each topper = x, sum (5 toppers) = 5x Remaining students = 20 To maximize the score of the topper, we have to minimize the remaining score with 30 being least and all distinct integer Sum (20 students minimum) = 30 + 31 + 32 + … 20 values = 20/2 (2 × 30 + 19 × 1) = 790 So, Sum (5 toppers) = 5x = 1250 – 790 = 460 Hence, the score of each topper (maximum) = 460/5 = 92",
+    "explanation": "Total score = 25 x 50 = 1250. The 20 non-toppers have distinct integer scores with the lowest being 30; to maximise the toppers' common score we minimise the other scores: 30 + 31 + ... + 49 = 790. Then 5x = 1250 - 790 = 460, so x = 92 (and 92 > 49, so the toppers really are the top scorers).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -610,9 +614,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "92",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
