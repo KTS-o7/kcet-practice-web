@@ -356,7 +356,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was Rini's score in the project?",
-    "explanation": "It is given that there are only three female students - Amala, Koli, and Rini - and only three male students - Biman, Mathew, and Shyamal - in a course. It is also known that the aggregate score in the course is a weighted average of the two components, with the weights being positive and adding to 1. Let the project score component be x, which implies the test score component will be (1-x). The projects are done in groups of two, with each group consisting of a female and a male student, which implies there are three groups for the project. It is also known that both the group members obtain the same score in the project. The score obtained in the project is 40, 60, and 80, respectively. Therefore, we can say that each female student will consist of a different group, and no two male students or female students will be in the same group. For the test scores, there are six scores given for six students among which four are distinct and the remaining two are average scores, which is 60. It is also known that the maximum score possible is 80, and the minimum score is 40. Actual CAT 2023 Slot III (Answer Keys) Hence, the distinct scores are 80, 70, 50, and 40 (since all the test scores are multiple of 10), and the remaining two scores are 60, and 60, respectively. From point 3, we know that Amala’s score in the project was double that of Koli in the same, but Koli scored 20 more than Amala in the test. Hence, we can say the score obtained by Amala in the project is 80, and the score obtained by Koli is 40, which implies the score obtained by Rini in the project is 60. Now, Koli scored 20 more than Amala in the test, which implies the score obtained by Koli can be either 80, 70, or 60. The score obtained by them is given below: Students Test Scores Project Scores Amala 40/50/60 80 Koli 60/70/80 40 Rini 60 Biman Mathew Shyamal It is known that Amala had the highest aggregate score, and Shyamal scored the second highest on the test. He scored two more than Koli, but two less than Amala in the aggregate. Hence, the score obtained by Shyamal in the test is 70, which implies Koli can't score 70 in the test ⟹ Amala can't score 50 in the test. Students Test Scores Project Scores Amala 40/60 80 Koli 60/80 40 Rini 60 Biman Mathew Shyamal 70 It is given that Shyamal scored two more than Koli, but two less than Amala in the aggregate. Hence, the aggregate score of Amala is 4 more than Koli. It is also known that Amala had the highest aggregate score. Case 1: The test score of Amala is 40 Students Test Scores Project Scores Aggregate Score Amala 40 80 40 (1 – x) + 80x Koli 60 40 60 (1 – x) + 40x Rini 60 Biman Mathew Shyamal 70 Therefore, 40(1 - x) + 80x = 60(1 - x) + 40x + 4 ⟹ 60x = 24 ⟹ x = 0.4 Hence, the aggregate score obtained by Amala is 40(1 – 0.4) + 80 * 4 = 56 The minimum aggregate score of Shyamal is 70(1 – 0.4) + 40 * 0.4 = 58, which is greater than Amala. Hence, Case 1 is not possible. Hence, the table is given below: Students Test Scores Project Scores Aggregate Score Amala 60 80 60 (1 – x) + 80x Koli 80 40 80 (1 – x) + 40x Rini 60 Biman Mathew Actual CAT 2023 Slot III (Answer Keys) Shyamal 70 Therefore, 60(1 - x) + 80x = 80(1 - x) + 40x + 4 ⟹ 60 + 20x = 84 – 40x ⟹ 60x = 24 ⟹ x = 0.4 Hence, the aggregate score of Amala is 60 (1 – 0.4) + 80 * 0.4 = 68, which implies the aggregate score of Shyamal is (68 – 2) = 66 Hence, the score obtained by Shyamal in Project is {66 – 70*(0.6)}/0.4 = 60. It is also known that Biman scored second lowest in the test, which implies the score of Biman in the test is 50, and he scored the lowest in the aggregate. It is also known that Mathew scored more than Rini in the project, but less than her in the test. Hence, Mathew scored 80 in the project (since Rini scored 60 in the project), and Biman scored 40 in the project. Similarly, Rini Scored more than Mathew on the test, which implies the score obtained by Rini is 60, and the score obtained by Mathew is 40 in the test. Hence, the final table will look like this: Students Test Scores (T) Project Scores (P) Aggregate Score (T * 0.6 + P* 0.4) Project Pair Amala 60 80 68 Amala, Mathew Koli 80 40 64 Koli, Biman Rini 60 60 60 Rini, Shyamal Biman 50 40 46 Biman, Koli Mathew 40 80 56 Mathew, Amala Shyamal 70 60 66 Shyamal, Rini Hence, the score obtained by Rini in the project is 60",
+    "explanation": "Project groups score 40, 60, 80; Amala's project is double Koli's so Amala = 80, Koli = 40, and Rini (in the third group) = 60.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -377,9 +377,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "60",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -395,7 +399,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was Mathew's score in the test?",
-    "explanation": "It is given that there are only three female students - Amala, Koli, and Rini - and only three male students - Biman, Mathew, and Shyamal - in a course. It is also known that the aggregate score in the course is a weighted average of the two components, with the weights being positive and adding to 1. Let the project score component be x, which implies the test score component will be (1-x). The projects are done in groups of two, with each group consisting of a female and a male student, which implies there are three groups for the project. It is also known that both the group members obtain the same score in the project. The score obtained in the project is 40, 60, and 80, respectively. Therefore, we can say that each female student will consist of a different group, and no two male students or female students will be in the same group. For the test scores, there are six scores given for six students among which four are distinct and the remaining two are average scores, which is 60. It is also known that the maximum score possible is 80, and the minimum score is 40. Hence, the distinct scores are 80, 70, 50, and 40 (since all the test scores are multiple of 10), and the remaining two scores are 60, and 60, respectively. From point 3, we know that Amala’s score in the project was double that of Koli in the same, but Koli scored 20 more than Amala in the test. Hence, we can say the score obtained by Amala in the project is 80, and the score obtained by Koli is 40, which implies the score obtained by Rini in the project is 60. Now, Koli scored 20 more than Amala in the test, which implies the score obtained by Koli can be either 80, 70, or 60. The score obtained by them is given below: Students Test Scores Project Scores Amala 40/50/60 80 Koli 60/70/80 40 Rini 60 Biman Mathew Shyamal It is known that Amala had the highest aggregate score, and Shyamal scored the second highest on the test. He scored two more than Koli, but two less than Amala in the aggregate. Hence, the score obtained by Shyamal in the test is 70, which implies Koli can't score 70 in the test ⟹ Amala can't score 50 in the test. Students Test Scores Project Scores Amala 40/60 80 Koli 60/80 40 Rini 60 Biman Mathew Shyamal 70 It is given that Shyamal scored two more than Koli, but two less than Amala in the aggregate. Hence, the aggregate score of Amala is 4 more than Koli. It is also known that Amala had the highest aggregate score. Case 1: The test score of Amala is 40 Students Test Scores Project Scores Aggregate Score Amala 40 80 40 (1 – x) + 80x Koli 60 40 60 (1 – x) + 40x Rini 60 Biman Mathew Actual CAT 2023 Slot III (Answer Keys) Shyamal 70 Therefore, 40(1 - x) + 80x = 60(1 - x) + 40x + 4 ⟹ 60x = 24 ⟹ x = 0.4 Hence, the aggregate score obtained by Amala is 40(1 – 0.4) + 80 * 4 = 56 The minimum aggregate score of Shyamal is 70(1 – 0.4) + 40 * 0.4 = 58, which is greater than Amala. Hence, Case 1 is not possible. Hence, the table is given below: Students Test Scores Project Scores Aggregate Score Amala 60 80 60 (1 – x) + 80x Koli 80 40 80 (1 – x) + 40x Rini 60 Biman Mathew Shyamal 70 Therefore, 60(1 – x) + 80x = 80(1 – x) + 40x + 4 ⟹ 60 + 20x = 84 – 40x ⟹ 60x = 24 ⟹ x = 0.4 Hence, the aggregate score of Amala is 60 (1 – 0.4) + 80 * 0.4 = 68, which implies the aggregate score of Shyamal is (68 – 2) = 66 Hence, the score obtained by Shyamal in Project is {66 – 70*(0.6)}/0.4 = 60. It is also known that Biman scored second lowest in the test, which implies the score of Biman in the test is 50, and he scored the lowest in the aggregate. It is also known that Mathew scored more than Rini in the project, but less than her in the test. Hence, Mathew scored 80 in the project (since Rini scored 60 in the project), and Biman scored 40 in the project. Similarly, Rini Scored more than Mathew on the test, which implies the score obtained by Rini is 60, and the score obtained by Mathew is 40 in the test. Hence, the final table will look like this: Students Test Scores (T) Project Scores (P) Aggregate Score (T * 0.6 + P* 0.4) Project Pair Amala 60 80 68 Amala, Mathew Koli 80 40 64 Koli, Biman Rini 60 60 60 Rini, Shyamal Biman 50 40 46 Biman, Koli Mathew 40 80 56 Mathew, Amala Shyamal 70 60 66 Shyamal, Rini Hence, the score obtained by Mathew in the test is 40",
+    "explanation": "Unique solution: project Amala 80, Koli 40, Rini 60, Biman 40, Mathew 80, Shyamal 60; test Amala 60, Koli 80, Rini 60, Biman 50, Mathew 40, Shyamal 70 (test weight 0.6). Mathew's test score = 40.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -416,9 +420,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "40",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -434,7 +442,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "What was the total number of registrations in April?",
-    "explanation": "Given that in every month, both online and offline registration numbers were multiples of 10. From (2), in Jan, the number of offline registrations was twice that of online registrations. ⟹ If x is number of online registrations ⟹ 2x is the number of offline registrations ⟹ 3x is the total number of registrations. According to the data given in the table ⟹ 3x should lie between the minimum and maximum total number of registrations. ⟹ x = 40 (as x should also be a multiple of 10) ⟹ In Jan ⟹ (40, 80) are the online and offline registrations respectively. Similarly from (3) ⟹ In Apr (80, 40) are the online and offline registrations respectively. From – 5, the number of online registrations is highest in May ⟹ In may there are 100 online registrations. The lowest possible number of offline registrations is 30 and maximum possible total registrations is 130 ⟹ In May (100, 30) are the online and offline registrations respectively. Let us assume, 'x' to be the number of offline registrations in May = number of online registrations in March. Let us capture all this data in a table: Month Online Offline Total Jan 40 80 120 Feb y x Mar x z Apr 80 40 120 May 100 30 130 From the table given in the question, 50 is the median for Offline data ⟹ x should lie between 50 and 80 (included) For 80 to be the median for the online data ⟹ y lie between 80 and 100 (included). Now, consider Feb ⟹ Minimum value of y + x = 80 + 50 = 130 (which is the maximum value possible of the total possible registrations) ⟹ x = 50 and y = 80 Since, 110 is the minimum number of total registrations, the only possibility is in March ⟹ 50 + z = 110 ⟹ z = 60. Now, filling the complete table we get, Month Online Offline Total Jan 40 80 120 Feb 80 50 130 Mar 50 60 110 Apr 80 40 120 May 100 30 130 The total number of registrations in April is 120.",
+    "explanation": "In April online = 2 x offline and the total lies between 110 and 130, so April is 80 online + 40 offline = 120.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -457,9 +465,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "120",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -475,7 +487,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "What was the number of online registrations in January?",
-    "explanation": "Given that in every month, both online and offline registration numbers were multiples of 10. From (2), in Jan, the number of offline registrations was twice that of online registrations. ⟹ If x is number of online registrations ⟹ 2x is the number of offline registrations ⟹ 3x is the total number of registrations. According to the data given in the table ⟹ 3x should lie between the minimum and maximum total number of registrations. ⟹ x = 40 (as x should also be a multiple of 10) Actual CAT 2023 Slot III (Answer Keys) ⟹ In Jan ⟹ (40, 80) are the online and offline registrations respectively. Similarly from (3) ⟹ In Apr (80, 40) are the online and offline registrations respectively. From – 5, the number of online registrations is highest in May ⟹ In may there are 100 online registrations. The lowest possible number of offline registrations is 30 and maximum possible total registrations is 130 ⟹ In May (100, 30) are the online and offline registrations respectively. Let us assume, 'x' to be the number of offline registrations in May = number of online registrations in March. Let us capture all this data in a table: Month Online Offline Total Jan 40 80 120 Feb y x Mar x z Apr 80 40 120 May 100 30 130 From the table given in the question, 50 is the median for Offline data ⟹ x should lie between 50 and 80 (included) For 80 to be the median for the online data ⟹ y lie between 80 and 100 (included). Now, consider Feb ⟹ Minimum value of y + x = 80 + 50 = 130 (which is the maximum value possible of the total possible registrations) ⟹ x = 50 and y = 80 Since, 110 is the minimum number of total registrations, the only possibility is in March ⟹ 50 + z = 110 ⟹ z = 60. Now, filling the complete table we get, Month Online Offline Total Jan 40 80 120 Feb 80 50 130 Mar 50 60 110 Apr 80 40 120 May 100 30 130 The number of online registrations in Jan is 40.",
+    "explanation": "In January offline = 2 x online and the total lies between 110 and 130, so January is 40 online + 80 offline; the number of online registrations in January is 40.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -498,9 +510,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "40",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -516,7 +532,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "How many Split Inverter ACs did D2 sell?",
-    "explanation": "Let us assume, A is the total number of AC's sold ⟹ From the information that the total number of ACs sold in the city, 25% were of Window variant ⟹ Window AC's = A/4 and Split AC's = 3A/4 Now, let us assume B is the total number of inverter ACs ⟹ From the information that among the Inverter ACs sold, 20% were of Window variant. ⟹ Window Inverter AC's = B/5 and Window Non-Inverter AC's = 4B/5 Table (A) Split (3A/4) Window (A/4) Inv (4B/5) Non - Inv Inv (B/5) Non – Inv From - Condition-3 ⟹ A/4 – B/5 = 6 and 4B/5 = 36 ⟹ B = 46 and A = 60. Total = 60 Split = 45 Window = 15 Inv = 36 Non – Inv = 9 Inv = 9 Non – Inv = 6 Now, from condition-6 a) D1 & D4 sold \"0\" window Non-inverter ACs ⟹ D2 & D3 sold 6 window non-inverter ACs, it is given that D2 sold twice as many as D3 ⟹ D2 sold 4 and D3 sold 2 ACs of this type. From condition-2 b) Let us assume, D1 sold \"x\" window inverter ACs ⟹ Number of split inverter ACs sold is 13-x From condition-4 c) Number of split ACs sold by D1 will be \"2x\" From condition-5 d) Let us assume 'y' is the number of window ACs sold by D3 & D4 ⟹ D2 sold 3y ACs of this type. From condition-7 e) Let us assume 'z' is the number of split inverter ACs sold by D3 and D4 ⟹ D2 sold 2z ACs of this type. Let us use a, b, c, d, and e make a table: D1 Total = Split = Window = x Actual CAT 2023 Slot III (Answer Keys) Inv = 13 – x Non – Inv = Inv = x Non – Inv = 0 D2 Total = Split = Window = 3y Inv = 2z Non – Inv = Inv = Non – Inv = 4 D3 Total = Split = Window = y Inv = z Non – Inv = 3 Inv = Non – Inv = 2 D4 Total Split = Window = y Inv = z Non – Inv = Inv = Non – Inv = 0 We know that the total number of window ACs is 15 ⟹ x + 3y + y + y = 15 ⟹ x + 5y = 15, also x and y should be greater than or equal to 2 from condition – 1 ⟹ x = 5 and y = 2 is the only solution. Filling this in the table: D1 Total = Split = Window = 5 Inv = 8 Non – Inv = Inv = 5 Non – Inv = 0 D2 Total = Split = Window = 6 Inv = 2z Non – Inv = Inv = 2 Non – Inv = 4 D3 Total = Split = Window = 2 Inv = z Non – Inv = 3 Inv = 0 Non – Inv = 2 D4 Total Split = Window = 2 Inv = z Non – Inv = Inv = 2 Non – Inv = 0 Now, Number of split inverter ACs is 36 ⟹ 8 + 2z + z + z = 36 ⟹ 4z = 28 ⟹ z = 7. Filling this and using (5), the number of split AC's sold by D1 is 2*5 = 10. D1 Total = 15 Split = 10 Window = 5 Inv = 8 Non – Inv = 2 Inv = 5 Non – Inv = 0 D2 Total = Split = Window = 6 Inv = 14 Non – Inv = Inv = 2 Non – Inv = 4 D3 Total = Split = 10 Window = 2 Inv = 7 Non – Inv = 3 Inv = 0 Non – Inv = 2 D4 Total Split = Window = 2 Inv = 7 Non – Inv = Inv = 2 Non – Inv = 0 Actual CAT 2023 Slot III (Answer Keys) From the table, we see that 14 split inverter ACs are sold.",
+    "explanation": "Window = 25% of the city's sales and 20% of Inverter ACs are Window, with 6 Window Non-inverter and 36 Split Inverter: Inverters = 45, Window = 15, Split = 45, total 60. Dealer by dealer this forces D1: Window 5 (Split 10, Split Inverter 8), D2: Window 6 (Split Inverter 14), D3 = D4: Window 2 (Split Inverter 7). So D2 sold 14 Split Inverter ACs.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -537,9 +553,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "14",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -555,7 +575,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "What was the total number of ACs sold by D2 and D4?",
-    "explanation": "Let us assume, A is the total number of AC's sold ⟹ From the information that the total number of ACs sold in the city, 25% were of Window variant ⟹ Window AC's = A/4 and Split AC's = 3A/4 Now, let us assume B is the total number of inverter ACs ⟹ From the information that among the Inverter ACs sold, 20% were of Window variant. ⟹ Window Inverter AC's = B/5 and Window Non-Inverter AC's = 4B/5 Table (A) Split (3A/4) Window (A/4) Inv (4B/5) Non - Inv Inv (B/5) Non – Inv From - Condition-3 Actual CAT 2023 Slot III (Answer Keys) ⟹ A/4 – B/5 = 6 and 4B/5 = 36 ⟹ B = 46 and A = 60. Total = 60 Split = 45 Window = 15 Inv = 36 Non – Inv = 9 Inv = 9 Non – Inv = 6 Now, from condition-6 a) D1 & D4 sold \"0\" window Non-inverter ACs ⟹ D2 & D3 sold 6 window non-inverter ACs, it is given that D2 sold twice as many as D3 ⟹ D2 sold 4 and D3 sold 2 ACs of this type. From condition-2 b) Let us assume, D1 sold \"x\" window inverter ACs ⟹ Number of split inverter ACs sold is 13-x From condition-4 c) Number of split ACs sold by D1 will be \"2x\" From condition-5 d) Let us assume 'y' is the number of window ACs sold by D3 & D4 ⟹ D2 sold 3y ACs of this type. From condition-7 e) Let us assume 'z' is the number of split inverter ACs sold by D3 and D4 ⟹ D2 sold 2z ACs of this type. Let us use a, b, c, d, and e make a table: D1 Total = Split = Window = x Inv = 13 – x Non – Inv = Inv = x Non – Inv = 0 D2 Total = Split = Window = 3y Inv = 2z Non – Inv = Inv = Non – Inv = 4 D3 Total = Split = Window = y Inv = z Non – Inv = 3 Inv = Non – Inv = 2 D4 Total Split = Window = y Inv = z Non – Inv = Inv = Non – Inv = 0 We know that the total number of window ACs is 15 ⟹ x + 3y + y + y = 15 ⟹ x + 5y = 15, also x and y should be greater than or equal to 2 from condition – 1 ⟹ x = 5 and y = 2 is the only solution. Filling this in the table: D1 Total = Split = Window = 5 Inv = 8 Non – Inv = Inv = 5 Non – Inv = 0 D2 Total = Split = Window = 6 Inv = 2z Non – Inv = Inv = 2 Non – Inv = 4 D3 Total = Split = Window = 2 Inv = z Non – Inv = 3 Inv = 0 Non – Inv = 2 D4 Total Split = Window = 2 Inv = z Non – Inv = Inv = 2 Non – Inv = 0 Now, Number of split inverter ACs is 36 Actual CAT 2023 Slot III (Answer Keys) ⟹ 8 + 2z + z + z = 36 ⟹ 4z = 28 ⟹ z = 7. Filling this and using (5), the number of split AC's sold by D1 is 2*5 = 10. D1 Total = 15 Split = 10 Window = 5 Inv = 8 Non – Inv = 2 Inv = 5 Non – Inv = 0 D2 Total = Split = Window = 6 Inv = 14 Non – Inv = Inv = 2 Non – Inv = 4 D3 Total = Split = 10 Window = 2 Inv = 7 Non – Inv = 3 Inv = 0 Non – Inv = 2 D4 Total Split = Window = 2 Inv = 7 Non – Inv = Inv = 2 Non – Inv = 0 Total number of ACs sold by D2 and D4 = 60 - D1 - D3 = 60 - 15 - 12 = 33.",
+    "explanation": "D2 sells 6 Window + 15 Split = 21 ACs; D4 sells 2 Window + 10 Split = 12 (D3 and D4 sell equal numbers). Total = 33.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -576,9 +596,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "33",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -594,7 +618,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many times do the teams pass through Station B in a day?",
-    "explanation": "It is given that none of the streets has more than one team traveling along it in any direction at any point in time (point 1), which implies at 9.00 hrs, all 4 teams have chosen different roots from the starting point. It is also known that Teams 2 and 3 are the only ones in stations E and D respectively at 10:00 hrs, and Team 1 and Team 4 are the only teams that patrol the street connecting stations A and E. It is only possible when Team 2 traveled (A – E) via F, and Team 3 reached station D via station C. It is also known that Teams 1 and 3 are the only ones in Station E at 10:30 hrs, and Team 4 never passes through Stations B, D, or F. Hence, Team 1 must have chosen the (A – B) root at the starting point, and Team 4 has chosen the (A – E) root at 9.00 hrs. Hence, Team 1 will reach B at 9.30, and come to A at 10.00 hrs. After that, they will go to E at 10.30 hrs. Since Team 4 never passes through stations B, D, or F. Team 4 only can pass through stations A, E, and C. Hence, the roots of team 4 to reach station E at 11.30 will be (A – E – A – C – A – E) or (A – E – A – E – A– E). Actual CAT 2023 Slot III (Answer Keys) Since team 1 is already traveling to E from A at 10.00 hrs, at that time team 4 can't choose the same route. Hence, the final route for team 4 to reach E at 11.30 is (A – E – A – C – A – E), and at 12.00 hrs, team 4 will come back to station A. Hence, the complete route diagram for team 4 is (A – E – A – C – A – E – A) Team 9.00 9.30 10.00 10.30 11.00 11.30 12.00 1 A B A E 2 A F E 3 A C D 4 A E A C A E A We can see that team 1 is at station E at 10.30 hrs, and they will reach station B at 11.30 hrs, which is only possible when they travel to B via A. Hence, the complete route diagram for team 1 is (A – B – A – E – A – B – A). It is also known that Teams 1 and 3 are the only ones in station E at 10:30 hrs. Team 9.00 9.30 10.00 10.30 11.00 11.30 12.00 1 A B A E A B A 2 A F E 3 A C D E 4 A E A C A E A The only possible root for Team 2 at 10.00 hrs is from E to F since they can't choose E to D because Team 3 is already on this route. Since team 3 has to reach A at 12.00. The only possible combination for team 3 is E – D – C – A Team 9.00 9.30 10.00 10.30 11.00 11.30 12.00 1 A B A E A B A 2 A F E F 3 A C D E D C A 4 A E A C A E A Now the roots for team 2 going back to A is from F at 10.30 hrs (F – A – F – A) or (F – E – F – A). Hence, the final table is given below: Team 9.00 9.30 10.00 10.30 11.00 11.30 12.00 1 A B A E A B A 2 A F E F A/E F A 3 A C D E D C A 4 A E A C A E A From the table, we can see that the teams have passed through B 2 times in this given period.",
+    "explanation": "Team 1's route is forced to be A-B-A-E-A-B-A (it is in B at 11:30 and in E at 10:30), so it passes through Station B twice; no other team visits B (B is a dead end reached only over the A-B street, which fact 1 leaves free only to Team 1's schedule).",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -617,9 +641,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -635,7 +663,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many times does Team 4 pass through Station E in a day?",
-    "explanation": "Actual CAT 2023 Slot III (Answer Keys) It is given that none of the streets has more than one team traveling along it in any direction at any point in time (point 1), which implies at 9.00 hrs, all 4 teams have chosen different roots from the starting point. It is also known that Teams 2 and 3 are the only ones in stations E and D respectively at 10:00 hrs, and Team 1 and Team 4 are the only teams that patrol the street connecting stations A and E. It is only possible when Team 2 traveled (A – E) via F, and Team 3 reached station D via station C. It is also known that Teams 1 and 3 are the only ones in Station E at 10:30 hrs, and Team 4 never passes through Stations B, D, or F. Hence, Team 1 must have chosen the (A – B) root at the starting point, and Team 4 has chosen the (A – E) root at 9.00 hrs. Hence, Team 1 will reach B at 9.30, and come to A at 10.00 hrs. After that, they will go to E at 10.30 hrs. Since Team 4 never passes through stations B, D, or F. Team 4 only can pass through stations A, E, and C. Hence, the roots of team 4 to reach station E at 11.30 will be (A – E – A – C – A – E) or (A – E – A – E – A– E). Since team 1 is already traveling to E from A at 10.00 hrs, at that time team 4 can't choose the same route. Hence, the final route for team 4 to reach E at 11.30 is (A – E – A – C – A – E), and at 12.00 hrs, team 4 will come back to station A. Hence, the complete route diagram for team 4 is (A – E – A – C – A – E – A) Team 9.00 9.30 10.00 10.30 11.00 11.30 12.00 1 A B A E 2 A F E 3 A C D 4 A E A C A E A We can see that team 1 is at station E at 10.30 hrs, and they will reach station B at 11.30 hrs, which is only possible when they travel to B via A. Hence, the complete route diagram for team 1 is (A – B – A – E – A – B – A). It is also known that Teams 1 and 3 are the only ones in station E at 10:30 hrs. Team 9.00 9.30 10.00 10.30 11.00 11.30 12.00 1 A B A E A B A 2 A F E 3 A C D E 4 A E A C A E A The only possible root for Team 2 at 10.00 hrs is from E to F since they can't choose E to D because Team 3 is already on this route. Since team 3 has to reach A at 12.00. The only possible combination for team 3 is E – D – C – A Team 9.00 9.30 10.00 10.30 11.00 11.30 12.00 1 A B A E A B A 2 A F E F 3 A C D E D C A 4 A E A C A E A Now the roots for team 2 going back to A is from F at 10.30 hrs (F – A – F – A) or (F – E – F – A). Hence, the final table is given below: Team 9.00 9.30 10.00 10.30 11.00 11.30 12.00 1 A B A E A B A 2 A F E F A/E F A 3 A C D E D C A 4 A E A C A E A Actual CAT 2023 Slot III (Answer Keys) From the table, we can see that team 4 passed station E 2 times in a day",
+    "explanation": "Team 4 never visits B, D or F, so it can only use the streets A-E and A-C; its route is A-E-A-C-A-E-A (or A-C-A-C-A-E-A). With facts 2-5 and the no-two-teams-on-one-street rule, Team 4 passes through E twice.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -658,9 +686,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

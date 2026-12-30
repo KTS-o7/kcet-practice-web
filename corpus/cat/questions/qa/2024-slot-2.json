@@ -422,7 +422,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Amal and Vimal together can complete a task in 150 days, while Vimal and Sunil together can complete the same task in 100 days. Amal starts working on the task and works for 75 days, then Vimal takes over and works for 135 days. Finally, Sunil takes over and completes the remaining task in 45 days. If Amal had started the task alone and worked on all days, Vimal had worked on every second day, and Sunil had worked on every third day, then the number of days required to complete the task would have been",
-    "explanation": "Given, A + V = W/150 and V + S = W/100 Let work, W = 300 units Actual CAT 2024 30 Slot - II",
+    "explanation": "a + v = 1/150, v + s = 1/100 and 75a + 135v + 45s = 1 -> v = 1/300, a = 1/300, s = 1/150. Alternating schedule: in 6 days Amal works 6 days, Vimal 3, Sunil 2 -> 13/300 of the job per 6 days; 138 days give 299/300 and day 139 adds Amal's 1/300 -> 139 days.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -443,9 +443,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "139",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -461,7 +465,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Bina incurs 19% loss when she sells a product at Rs. 4860 to Shyam, who in turn sells this product to Hari. If Bina would have sold this product to Shyam at the purchase price of Hari, she would have obtained 17% profit. Then, the profit, in rupees, made by Shyam is",
-    "explanation": "Let the cost price of Bina = 100x Given, 100x – 19% of 100x = Rs 4860 => x = 60 So, the cost price of Bina = 100x = Rs 6000 Certain Price = 6000 + 17% of 6000 = Rs 7020 Profit of Shyam = 7020 – 4860 = Rs 2160",
+    "explanation": "Bina's cost = 4860/0.81 = 6000; at Hari's purchase price (1.17 x 6000 = 7020) Shyam bought at 4860 and sold at 7020, so his profit = 2160.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -482,9 +486,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2160",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -500,7 +508,7 @@
     "subject": "qa",
     "chapter": "counting",
     "stem": "P, Q, R and S are four towns. One can travel between P and Q along 3 direct paths, between Q and S along 4 direct paths, and between P and R along 4 direct paths. There is no direct path between P and S, while there are few direct paths between Q and R, and between R and S. One can travel from P to S either via Q, or via R, or via Q followed by R, respectively, in exactly 62 possible ways. One can also travel from Q to R either directly, or via P, or via S, in exactly 27 possible ways. Then, the number of direct paths between Q and R is",
-    "explanation": "Given, paths between P and Q = 3, Q and S = 4 and P and R = 4 Let the number of paths between Q and R = p and R and S = q q R                     S",
+    "explanation": "P to S: 12 + 4r + 3qr = 62; Q to R: q + 12 + 4r = 27 -> q(3r-1) = 35 and 4r = 15 - q; the only non-negative solution is q = 7 (r = 2).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -521,9 +529,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "7",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -539,7 +551,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A fruit seller has a stock of mangoes, bananas and apples with at least one fruit of each type. At the beginning of a day, the number of mangoes make up 40% of his stock. That day, he sells half of the mangoes, 96 bananas and 40% of the apples. At the end of the day, he ends up selling 50% of the fruits. The smallest possible total number of fruits in the stock at the beginning of the day is",
-    "explanation": "At the beginning, let the total number of fruits = 5x => Mangoes at the beginning = 40% of 5x = 2x Let the Apples at the beginning = 5a => Bananas at the beginning = 3x – 5a At the end of the day, 2x Mangoes sold =        = x, Bananas sold = 96 and Apples sold = 40% of 5a = 2a 2 Given, x + 96 + 2a = 50% of 5x => 1.5x = 2a + 96 => 3x = 4a + 192 The smallest possible value of a = 3 (at least 1 fruit of each type) Actual CAT 2024            31 Slot - II",
+    "explanation": "Same as the CAT 2023 fruit-seller question: smallest total stock 340 (mangoes 136, apples 15, bananas 189).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -560,9 +572,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "340",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -578,7 +594,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "The coordinates of the three vertices of a triangle are: (1, 2), (7, 2), and (1, 10). Then the radius of the incircle of the triangle is",
-    "explanation": "The given vertices are (1, 2), (7, 2) and (1, 10) The distance between (1, 2) and (7, 2) = 6 units The distance between (1, 2) and (1, 10) = 8 units The distance between (7, 2) and (1, 10) = 10 units So, the sides of the given triangle satisfies the Pythagoras Theorem, therefore forms a right angled triangle 1 Area of the right angled triangle =      × 6 × 8 = 24 units 2 Also, the area of the triangle = r × s (6  8  10) where r is the in-radius and s is the semi-perimeter, s =                 12 2 Hence, r × 12 = 24 => r = 2 units",
+    "explanation": "Right triangle with legs 6 and 8, hypotenuse 10; inradius = (6+8-10)/2 = 2.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -599,9 +615,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

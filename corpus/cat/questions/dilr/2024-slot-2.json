@@ -480,7 +480,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "One resident takes a walk within the gated area starting from A and returning to A without going through any point (other than A) more than once. What is the maximum distance (in m) she can walk in this way?",
-    "explanation": "The possible path would be A – B – G – F – C – D – E – L – M – N – K – J – O – P – I – H – A The maximum distance walked = 150 + 400 + 300 + 400 + 300 + 400 + 200 + 400 + 300 + 400 + 300 + 400 + 150 + 400 + 200 + 400 = 5100",
+    "explanation": "The longest simple cycle through A uses all 16 points: A-B-G-F-C-D-E-L-M-N-K-J-O-P-I-H-A with lengths 150+400+300+400+300+400+200+400+300+400+300+400+150+400+200+400 = 5100.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -503,9 +503,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "5100",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -521,7 +525,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Visitors coming for morning walks are allowed to enter as long as they do not pass by any of the residences and do not cross any point (except C) more than once. What is the maximum distance (in m) that such a visitor can walk within the gated area?",
-    "explanation": "The possible path would be C – D – E – F – K – N – O – P – I – J – G – B – C The maximum distance walked = 300 + 400 + 300 + 200 + 400 + 300 + 150 + 400 + 150 + 200 + 400 + 300 = 3500 m",
+    "explanation": "A visitor enters and leaves at C, avoids the residences A, H, M, L and repeats no other point: the longest such walk is C-B-G-J-I-P-O-N-K-F-E-D-C = 300+400+200+150+400+150+300+400+200+300+400+300 = 3500.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -544,9 +548,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3500",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -562,7 +570,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was the rating of Player-7?",
-    "explanation": "The rating of player 7 = 4",
+    "explanation": "Unique solution: Player-5 and Player-7 both rated 4 (Zara's players), Player-6 rated 5, so Player-7's rating is 4.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -583,9 +591,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -601,7 +613,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was the rating of Player-6?",
-    "explanation": "The rating of player 6 = 5",
+    "explanation": "Player-6 (a Yuki player) is rated 5 in the unique solution.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -622,9 +634,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "5",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -640,7 +656,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "For how many players the ratings can be determined with certainty?",
-    "explanation": "For 6 players the ratings can be determined with certainty",
+    "explanation": "The ratings of Players 2, 4, 5, 6, 7 and 8 are fixed (7, 2, 4, 5, 4, 1); only Players 1 and 3 (Xena's) can vary -> 6 players determined.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -661,9 +677,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "6",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -679,7 +699,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is the row number which has the least sum of numbers placed in that row?",
-    "explanation": "The row number which has the least sum of numbers is placed in row 4",
+    "explanation": "Row sums of the staircase grid: row 1 = 29, row 2 = 15 or 16, row 3 = 9 or 10, row 4 = 1. The least row is row 4.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -702,9 +722,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -720,7 +744,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "For how many slots in the grid, placement of numbers CANNOT be determined with certainty?",
-    "explanation": "For 2 slots (Row 2, Column 2 and Row 3, Column 3) in the grid where the placement of numbers cannot be determined with certainty",
+    "explanation": "Only two arrangements satisfy all conditions (2 and 3 can swap between slots (2,2) and (3,3)); every other slot is fixed, so 2 slots are undetermined.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -743,9 +767,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -761,7 +789,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is the sum of the numbers placed in Column 4?",
-    "explanation": "The sum of the numbers placed in Column 4 = 10 + 8 + 7 + 1 = 26 30- 33.",
+    "explanation": "Column 4 holds 10 + 8 + 7 + 1 = 26 in both arrangements.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -784,9 +812,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "26",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -802,7 +834,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many buyers gave ratings on Day 1?",
-    "explanation": "From the Bar Chart, the total sum of ratings given on Day 2 by all the buyers = 5 × 1 + 10 × 2 + 5 × 3 + 20 × 4 + 10 × 5 = 170 Total number of ratings given by buyers on Day 2 = 5 + 10 + 5 + 20 + 10 = 50 170 So, the average rating on Day 2 =         = 3.4 50 Let the number of ratings given by buyers on Day 1 = x Sum of ratings on Day 1 = 3x Also given, 3x  170   3.1 x  50 Solving, 3x + 170 = 3.1x + 155 => x = 150 The number of buyers gave ratings on Day 1 = 150",
+    "explanation": "Day 2 had 50 buyers (10+20+5+10+5) with a total of 170 rating-points. Cumulative averages 3 (Day 1) and 3.1 (Day 2): (3n + 170)/(n + 50) = 3.1 -> n = 150 buyers on Day 1.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -825,9 +857,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "150",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -843,7 +879,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is the median of all ratings given on Day 3?",
-    "explanation": "On Day 3, The total number of buyers gave ratings = 100 Let the number of buyers gave product ratings of 1 = 10y = ratings of 2 So, the number of buyers gave product ratings of 3 = 20y Also, the modes of the product ratings were 4 and 5 Let the number of buyers gave product ratings of 4 = 10z = ratings of 5 Solving, 10y + 10y + 20y + 10z + 10z = 100 => 4y + 2z = 10 => 2y + z = 5 Now, 10z to be mode, z = 3 and y = 1 (only possibility) Rating      1     2     3     4    5 Buyers 10 10 20 30 30 The median of all the ratings given on Day 3 will be the average of 50 th and 51st value which is same = 4",
+    "explanation": "Day 3: 100 buyers, counts of 1,2,3,4,5 are 10, 10, 20, 30, 30 (n1 = n2 = half of n3, and 4 and 5 are the modes). Cumulative counts: 10, 20, 40, 70, 100 -> the 50th rating is 4, so the median is 4.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -866,9 +902,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

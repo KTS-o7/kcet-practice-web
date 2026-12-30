@@ -35,7 +35,8 @@ def main() -> None:
             v = q.get("checks", {}).get("verify", "?")
             verify[v] += 1
             if v == "flagged":
-                flagged.append((q["id"], q["options"][q["answer"]], q["checks"].get("blind_solve")))
+                key = q["accepted_text"][0] if q.get("selection") == "typed" else q["options"][q["answer"]]
+                flagged.append((q["id"], key, q["checks"].get("blind_solve")))
             if not q.get("explanation"):
                 without_explanation.append(q["id"])
     if args.json:

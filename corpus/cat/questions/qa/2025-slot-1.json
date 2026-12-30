@@ -498,7 +498,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "In a 3-digit number N, the digits are non-zero and distinct such that none of the digits is a perfect square, and only one of the digits is a prime number. Then, the number of factors of the minimum possible value of N is",
-    "explanation": "The digits of must be non-zero, so they come from 1 to 9. The digits cannot be perfect squares i.e., 1, 4, 9. The set of allowed digits (digits that are not perfect squares) is {2, 3, 5, 6, 7, 8}. The digits must be distinct and Actual CAT 2025               33 Slot - I",
+    "explanation": "Digits are from {2,3,5,6,7,8} (1,4,9 are squares); exactly one prime digit means two digits from {6,8} and one from {2,3,5,7}; the smallest number is 268 = 2^2 x 67 -> 3 x 2 = 6 factors.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -519,9 +519,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "6",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -537,7 +541,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The number of non-negative integer values of $k$ for which the quadratic equation $x^2-5 x+k=0$ has only integer roots, is",
-    "explanation": "The eq is x2 - 5x + k = 0. let  and  be the roots of this eq. Sum of roots = 5 and Product of roots = k The possible pairs of integers  and  that satisfy  +  = 5 are:                    +           = k 5          0           5             0 4          1           5             4 3          2           5             6 Since  = k, the order of the roots doesn't matter, e.g. (4, 1) and (1, 4) both give k = 4. The possible values for k =  that are non-negative integers are (0, 4, 6). So, 3 values.",
+    "explanation": "x^2 - 5x + k with integer roots: pairs summing to 5 give k = 0, 4, 6 (k >= 0) -> 3 values of k.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -558,9 +562,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -576,7 +584,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "In a class, there were more than 10 boys and a certain number of girls. After 40% of the girls and 60% of the boys left the class, the remaining number of girls was 8 more than the remaining number of boys. Then, the minimum possible number of students initially in the class was",
-    "explanation": "Let the initial number of boys be B and girls be G. After some students leave, Remaining girls = (1−0.40)G = 0.6G Remaining boys=(1−0.60)B = 0.4B Given that the remaining number of girls is 8 more than the remaining number of boys. Actual CAT 2025 34 Slot - I",
+    "explanation": "Remaining girls 0.6g = remaining boys 0.4B + 8 with 40% of girls and 60% of boys leaving as whole people: B multiple of 5, g multiple of 5, B > 10 -> B = 25, g = 30 -> 55 students.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -597,9 +605,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "55",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -615,7 +627,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "If the length of a side of a rhombus is 36 cm and the area of the rhombus is 396 sq. cm, then the absolute value of the difference between the lengths, in cm, of the diagonals of the rhombus is",
-    "explanation": "s = 36cm, Area = 396 sq cm Area = 1/2d1d2  396 = 1/2d1d2  d1d2 = 792 d12 + d22 = 4s2 = 4 × (36)2 = 4 × 1296 = 5184 (d1 − d2)2 = (d12 + d22) −2(d1d2)  (d1 − d2)2 = 5184 − 2(792) = 3600  d1−d2 = 60 The absolute value of the difference between the lengths of the diagonals is 60 cm. Answer is 60",
+    "explanation": "d1 x d2 = 2 x 396 = 792 and d1^2 + d2^2 = 4 x 36^2 = 5184 -> (d1 - d2)^2 = 5184 - 1584 = 3600 -> |d1 - d2| = 60.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -636,9 +648,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "60",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -654,7 +670,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A shopkeeper offers a discount of 22% on the marked price of each chair, and gives 13 chairs to a customer for the discounted price of 12 chairs to earn a profit of 26% on the transaction. If the cost price of each chair is Rs 100, then the marked price, in rupees, of each chair is",
-    "explanation": "Let the marked price of one chair be M. Total CP = 13 × 100 = 1300 Since profit is 26%. Total SP = 1300 × 1.26 = 1638 Discounted price per chair = M(1−0.22) = 0.78M Total amount =12 × 0.78M = 9.36M. This must equal the total SP  9.36M = 1638 M = 1638/9.36 = 175 Answer is 175",
+    "explanation": "13 chairs for the price of 12: 13 x 100 x 1.26 = 12 x 0.78 x m -> m = 175.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -675,9 +691,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "175",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -693,7 +713,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Stocks A, B and C are priced at rupees 120, 90 and 150 per share, respectively. A trader holds a portfolio consisting of 10 shares of stock A, and 20 shares of stocks B and C put together. If the total value of her portfolio is rupees 3300, then the number of shares of stock B that she holds, is",
-    "explanation": "Price of stocks A, B and C is Rs 120, Rs 90 and Rs 150 respectively. Shares of stock A =10. Total portfolio value = Rs 3300. Total shares of B and C = 20. Now, the value of the shares of Stock A = 10×120 =Rs 1200 The total value of the shares of Stocks B and C = 3300 -1200 = Rs 2100 Let the shares of stock B be Sb and price of B is Pb. Pc is the price of stock C and Sc is the shares of stock C. So, Sc = 20 - Sb Now, total value of the shares of Stocks B and C = Sb × Pb + Sc × Pc  2100 = Sb × 90 + (20 - Sb) × 150  2100 = 90 Sb +3000 - 150 Sb  Sb = 900/60 =15 Answer is 15",
+    "explanation": "1200 + 90b + 150c = 3300 with b + c = 20 -> 3b + 5c = 70 -> c = 5, b = 15.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -714,9 +734,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "15",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -732,7 +756,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Kamala divided her investment of Rs 100000 between stocks, bonds, and gold. Her investment in bonds was 25% of her investment in gold. With annual returns of 10%, 6%, 8% on stocks, bonds, and gold, respectively, she gained a total amount of Rs 8200 in one year. The amount, in rupees, that she gained from the bonds, was",
-    "explanation": "The total investment = S + B + G = 100000 ….(1) Also B = 0.25G, The annual returns are 10% on stocks, 6% on bonds, and 8% on gold, and the total gain was Rs 8200  0.10S + 0.06B + 0.08G = 8200 …(2) From (1): S + 0.25G + G = 100000  S + 1.25G = 100000 ….(3) From (2): 0.10S + 0.06(0.25G) + 0.08G = 8200  0.10S + 0.095G = 8200 ….(4) From (3): S = 100000 - 1.25G Substituting value of S in (4), 0.10(100000 - 1.25G) + 0.095G = 8200 10000 - 0.125G + 0.095G = 8200  10000 - 0.03G = 8200  G = 60000  B = 0.25G = 0.25 × 60000 = 15000 Since, the annual return on bonds is 6% of the investment. Gain from Bonds = 0.06 B Gain from Bonds = 0.06×15000 = 900 The amount that she gained from the bonds was Rs 900. Ans. 900",
+    "explanation": "Bonds = 0.25 x gold; 0.10S + 0.06(0.25G) + 0.08G = 8200 with S + 1.25G = 100000 -> G = 60000, bonds 15000 -> gain from bonds = 900.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -753,9 +777,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "900",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
