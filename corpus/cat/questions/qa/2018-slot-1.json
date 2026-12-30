@@ -1,0 +1,800 @@
+[
+  {
+    "id": "cat-2018-s1-q73",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A trader sells 10 litres of a mixture of paints A and B, where the amount of B in the mixture does not exceed that of A. The cost of paint A per litre is Rs. 8 more than that of paint B. If the trader sells the entire mixture for Rs. 264 and makes a profit of 10%, then the highest possible cost of paint B, in Rs. per litre, is",
+    "options": [
+      "20",
+      "22",
+      "16",
+      "26"
+    ],
+    "answer": 0,
+    "explanation": "Let the quantities of the paints A and B in the mixture sold be a litres and b litres respectively. Value at which the entire mixture is sold=264 Profit percent made=10% Value at which the entire mixture is bought =264*(100/110) = 240 The price at which the entire mixture is bought=24 per litre Let the cost of B be x per litre. Cost of A=(x+8)per litre The maximum cost of B will occur when A is the minimum. b<=a. So, the minimum a is 5. The corresponding b is 5. Then (x+8)(5)+x(5)=240 x=20",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 73,
+      "file": "sources/cat/2018/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 73,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2018-s1-q78",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "In a circle with center O and radius 1 cm, an arc AB makes an angle 60 degrees at O. Let R be the region bounded by the radii OA, OB and the arc AB. If C and D are two points on OA and OB, respectively, such that OC = OD and the area of triangle OCD is half that of R, then the length of OC, in cm, is",
+    "options": [
+      "(pi/4)^(1/2)",
+      "(pi/(3*sqrt(3)))^(1/2)",
+      "(pi/6)^(1/2)",
+      "(pi/(4*sqrt(3)))^(1/2)"
+    ],
+    "answer": 1,
+    "explanation": "Area of OCD is half that of region R. Actual CAT 2018 Slot I (Answer Keys) This is also equal to 1/2 (OC) (OD) sin 60",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 78,
+      "file": "sources/cat/2018/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 78,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2018-s1-q94",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "The distance from A to B is 60 km. Partha and Narayan start from A at the same time and move towards B. Partha takes four hours more than Narayan to reach B. Moreover, Partha reaches the mid-point of A and B two hours before Narayan reaches B. The speed of Partha, in km per hour, is",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "Let the speeds of Partha and Narayan be Sp and Sn respectively. Sp = 5 kmph",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 94,
+      "file": "sources/cat/2018/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 94,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2018-s1-q76",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Two types of tea, A and B, are mixed and then sold at Rs. 40 per kg. The profit is 10% if A and B are mixed in the ratio 3 : 2, and 5% if this ratio is 2 : 3. The cost prices, per kg, of A and B are in the ratio",
+    "options": [
+      "17 : 25",
+      "21 : 25",
+      "18 : 25",
+      "19 : 24"
+    ],
+    "answer": 3,
+    "explanation": "Let the cost prices of A and B be Ca and Cb respectively. Selling price of the mixture =40 per kg. The profit made is 10% if A and B are mixed in the ratio 3:2. The profit made is 5% if A and B are mixed in the ratio 2:3.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 76,
+      "file": "sources/cat/2018/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 76,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2018-s1-q91",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A wholesaler bought walnuts and peanuts, the price of walnut per kg being thrice that of peanut per kg. He then sold 8 kg of peanuts at a profit of 10% and 16 kg of walnuts at a profit of 20% to a shopkeeper. However, the shopkeeper lost 5 kg of walnuts and 3 kg of peanuts in transit. He then mixed the remaining nuts and sold the mixture at Rs. 166 per kg, thus making an overall profit of 25%. At what price, in Rs. per kg, did the wholesaler buy the walnuts?",
+    "options": [
+      "86",
+      "96",
+      "84",
+      "98"
+    ],
+    "answer": 1,
+    "explanation": "Let the cost price of peanuts for the wholesaler be x per kg. Cost price of walnuts for the wholesaler is 3x per kg. The wholesaler sold 8 kg of peanuts at 10% profit and 16 kg of walnuts at 20% profit to a shopkeeper. Total cost price to the shopkeeper = (8)(x)(1.1) + 16(3x)(1.2) = 66.4x The shopkeeper lost 5 kg walnuts and 3 kg peanuts. The shopkeeper sold the mixture of 11 kg walnuts and 5 kg peanuts. His total selling price=166(16) = 2656 66.4x = 2124.8 x = 32 Price at which the wholesaler bought walnuts = 3x = 96/- per kg",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 91,
+      "file": "sources/cat/2018/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 91,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2018-s1-q75",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "When they work alone, B needs 25% more time to finish a job than A does. They two finish the job in 13 days in the following manner: A works alone till half the job is done, then A and B work together for four days, and finally B works alone to complete the remaining 5% of the job. In how many days can B alone finish the entire job?",
+    "options": [
+      "16",
+      "20",
+      "18",
+      "22"
+    ],
+    "answer": 1,
+    "explanation": "Let the time taken by A to finish the job be “a” days. Time taken by B to finish the job = 5/4 a days. Part of the job completed when A and B worked Part of the job completed when A and B worked together for 4 days = Time taken by B alone to complete the entire job = 5a/4 = 20 days.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 75,
+      "file": "sources/cat/2018/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 75,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2018-s1-q71",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "Given an equilateral triangle T1 with side 24 cm, a second triangle T2 is formed by joining the midpoints of the sides of T1. Then a third triangle T3 is formed by joining the midpoints of the sides of T2. If this process of forming triangles is continued, the sum of the areas, in sq cm, of infinitely many such triangles T1, T2, T3,... will be",
+    "options": [
+      "248*sqrt(3)",
+      "192*sqrt(3)",
+      "188*sqrt(3)",
+      "164*sqrt(3)"
+    ],
+    "answer": 1,
+    "explanation": "Any equilateral triangle formed by joining the midpoints of the sides of another equilateral triangle will have its side equal to half the side of the second equilateral triangle. Side of T1 = 24 cm Side of T2 = 12 cm Side of T3 = 6 cm and so on. Sum of the areas of all the triangles = √3/4 (242 + 122 + 62 + -------)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 71,
+      "file": "sources/cat/2018/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 71,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2018-s1-q72",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "If x is a positive quantity such that 2^x = 3^(log_5 2), then x is equal to",
+    "options": [
+      "1 + log_3(5/3)",
+      "log_5 9",
+      "log_5 8",
+      "1 + log_5(3/5)"
+    ],
+    "answer": 3,
+    "explanation": "2𝑥=3log52 Taking logarithms to base 5 on both sides, we have x (log52)=log52× log53 x = log53 = 1 + log53/5",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 72,
+      "file": "sources/cat/2018/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 72,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2018-s1-q98",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "If u^2 + (u-2v-1)^2 = -4v(u + v), then what is the value of u + 3v?",
+    "options": [
+      "0",
+      "-1/4",
+      "1/4",
+      "1/2"
+    ],
+    "answer": 1,
+    "explanation": "u2 + (u – 2v – 1)2 = –4v (u + v) ⇒ u2 + u2 + 4v2 + 1 – 4uv + 4v – 2u + 4vu + 4v2 = 0 ⇒ 2u2 – 2u + 8v2 + 4v + 1 = 0",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 98,
+      "file": "sources/cat/2018/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 98,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2018-s1-q80",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "Let ABCD be a rectangle inscribed in a circle of radius 13 cm. Which one of the following pairs can represent, in cm, the possible length and breadth of ABCD?",
+    "options": [
+      "25, 9",
+      "24, 12",
+      "24, 10",
+      "25, 10"
+    ],
+    "answer": 2,
+    "explanation": "Let the length and the breadth of the rectangle be l and b respectively. Diameter of the circle=Diagonal of the rectangle l2+b2=676 Possible values of l and b are 24 and 10 respectively.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 80,
+      "file": "sources/cat/2018/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 80,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2018-s1-q83",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "In an examination, the maximum possible score is N while the pass mark is 45% of N. A candidate obtains 36 marks, but falls short of the pass mark by 68%. Which one of the following is then correct?",
+    "options": [
+      "243 ≤ N ≤ 252",
+      "N ≥ 253",
+      "201 ≤ N ≤ 242",
+      "N ≤ 200"
+    ],
+    "answer": 0,
+    "explanation": "A got 36 marks but falls short of pass marks by 68%. Maximum possible score is N. Pass mark is 45% of N. 32% of 45% of N = 36 ⇒ N = 250 Actual CAT 2018 Slot I (Answer Keys)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 83,
+      "file": "sources/cat/2018/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 83,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2018-s1-q67",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Let x, y, z be three positive real numbers in a geometric progression such that x < y < z. If 5x, 16y, and 12z are in an arithmetic progression then the common ratio of the geometric progression is",
+    "options": [
+      "1/6",
+      "3/2",
+      "5/2",
+      "3/6"
+    ],
+    "answer": 2,
+    "explanation": "5x, 16y, 12z are in AP 32y = 5x + 12z-----(1) x, y, z are in GP y2=xz---------(2) Squaring both sides of (1), 1024y2 = 25x2 + 144z2 + 120xz 1024xz = 25x2+ 144z2 + 120xz 25x2+144z2-904xz = 0 25𝑥 2 - 900xz-4xz+144𝑧2 = 0 25x(x-36z)-4z(x-36z)=0 (25x-4z)(x-36z)=0 x,y and z are positive real numbers such that x Let the common ratio of the GP be r.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 67,
+      "file": "sources/cat/2018/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 67,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2018-s1-q70",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "Points E, F, G, H lie on the sides AB, BC, CD, and DA, respectively, of a square ABCD. If EFGH is also a square whose area is 62.5% of that of ABCD and CG is longer than EB, then the ratio of length of EB to that of CG is",
+    "options": [
+      "3 : 8",
+      "2 : 5",
+      "1 : 3",
+      "4 : 9"
+    ],
+    "answer": 2,
+    "explanation": "Let the area of ABCD be 100. Side of ABCD = 10 Area of EFGH is 62.5 => Side of EFGH = √62.5 Triangles AEH, BFE, CGF and DHG are congruent by ASA. Let AE = BF = CG = DH = x; EB = FC = DG = AH = 10 – x AE2+AH2=EH2 x2 +(10−x)2=(√62.5)2 Solving, x = 2.5 or 7.5 Since it’s given that CG is longer than EB, CG = 7.5 and EB = 2.5. EB : CG = 1 : 3",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 70,
+      "file": "sources/cat/2018/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 70,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2018-s1-q82",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Given that x^2018 y^2017 = 1/2 and x^2016 y^2019 = 8, the value of x^2 + y^3 is",
+    "options": [
+      "33/4",
+      "37/4",
+      "35/4",
+      "31/4"
+    ],
+    "answer": 0,
+    "explanation": "x2018 y2017 = 1/2 and x2016 y2019 = 8",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 82,
+      "file": "sources/cat/2018/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 82,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2018-s1-q74",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Raju and Lalitha originally had marbles in the ratio 4:9. Then Lalitha gave some of her marbles to Raju. As a result, the ratio of the number of marbles with Raju to that with Lalitha became 5:6. What fraction of her original number of marbles was given by Lalitha to Raju?",
+    "options": [
+      "6/19",
+      "7/33",
+      "1/4",
+      "1/5"
+    ],
+    "answer": 1,
+    "explanation": "Actual CAT 2018 Slot I (Answer Keys) Explanation:- Let the numbers of marbles with Raju and Lalitha be 4x and 9x respectively. Let us say Lalitha gave y marbles to Raju.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 74,
+      "file": "sources/cat/2018/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 74,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2018-s1-q99",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "If log_2(5 + log_3 a) = 3 and log_5(4a + 12 + log_2 b) = 3, then a + b is equal to",
+    "options": [
+      "40",
+      "67",
+      "59",
+      "32"
+    ],
+    "answer": 2,
+    "explanation": "5 + log3𝑎 = 23 = 8 ⇒ a = 27 Similarly, 4a + 12 + log2𝑏= 53 = 125 Since a = 27, 4(27) + 12 + log2𝑏 = 125 => b = 32. a + b = 59.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 99,
+      "file": "sources/cat/2018/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 99,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2018-s1-q68",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Humans and robots can both perform a job but at different efficiencies. Fifteen humans and five robots working together take thirty days to finish the job, whereas five humans and fifteen robots working together take sixty days to finish it. How many days will fifteen humans working together (without any robot) take to finish it?",
+    "options": [
+      "45",
+      "36",
+      "40",
+      "32"
+    ],
+    "answer": 3,
+    "explanation": "Let the rates of work of each human and each robot be H and R respectively (both in units/day). In a day, 15 humans can complete 15H i.e. 1/32𝑡ℎ of the job.15 humans can complete the job in 32 days.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 68,
+      "file": "sources/cat/2018/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 68,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2018-s1-q81",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "In a parallelogram ABCD of area 72 sq cm, the sides CD and AD have lengths 9 cm and 16 cm, respectively. Let P be a point on CD such that AP is perpendicular to CD. Then the area, in sq cm, of triangle APD is",
+    "options": [
+      "32√3",
+      "18√3",
+      "24√3",
+      "12√3"
+    ],
+    "answer": 0,
+    "explanation": "Area of the parallelogram ABCD = (base)(height) = (CD)(AP) = 72 sq.cm. (CD)(AP) = 72 9(AP) = 72 => AP = 8 Area of triangle",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 81,
+      "file": "sources/cat/2018/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 81,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2018-s1-q95",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "In a circle, two parallel chords on the same side of a diameter have lengths 4 cm and 6 cm. If the distance between these chords is 1 cm, then the radius of the circle, in cm, is",
+    "options": [
+      "√13",
+      "√14",
+      "√11",
+      "√12"
+    ],
+    "answer": 0,
+    "explanation": "Let the 6 cm long chord be x cm away from the centre of the circle. Let the radius of the circle be r cm. The Actual CAT 2018 Slot I (Answer Keys) perpendiculars from the centre of the circle to the chords bisect the chords. r2=x2+32 = (x+1)2 + 22 Solving, x = 2 and r = √13",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 95,
+      "file": "sources/cat/2018/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 95,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2018-s1-q96",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "If among 200 students, 105 like pizza and 134 like burger, then the number of students who like only burger can possibly be",
+    "options": [
+      "93",
+      "26",
+      "96",
+      "23"
+    ],
+    "answer": 0,
+    "explanation": "Let the number of students who like both pizza and burger be ‘m’ The number of students who like neither of them be n From venn diagram 105 – m + m + 134 – m + n = 200 m – n = 39 ∴ The possible values of (m, n) are (39, 0) (40, 1)…….(105, 66) ∴ The number of students who like only burger is lies in the range [134 – 105, 134 – 39] = [29, 95] ∴ From options, 93 is a possible answer.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 96,
+      "file": "sources/cat/2018/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 96,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2018-s1-q77",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "In an apartment complex, the number of people aged 51 years and above is 30 and there are at most 39 people whose ages are below 51 years. The average age of all the people in the apartment complex is 38 years. What is the largest possible average age, in years, of the people whose ages are below 51 years?",
+    "options": [
+      "26",
+      "27",
+      "28",
+      "25"
+    ],
+    "answer": 2,
+    "explanation": "Let the average age of people aged 51 years and above be A1 years. Let the average age of people aged below 51 years be A2 years. Let the number of people aged below 51 years be N2. The average age of all the people in the apartment complex is 38 years. We seek the maximum value of A2. This will occur when A1 is minimum i.e. 51. from (1), 390 = N2(38-A2) When A2 is maximum, N2 is maximum i.e. 39. Then, A2 = 28 Maximum A2 = 28.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 77,
+      "file": "sources/cat/2018/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 77,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  }
+]

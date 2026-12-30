@@ -1,0 +1,478 @@
+[
+  {
+    "id": "cat-2024-s2-q30",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The above is a schematic diagram of walkways (indicated by all the\n\nstraight-lines) and lakes (3 of them, each in the shape of rectangles - shaded in the\n\ndiagram) of a gated area. Different points on the walkway are indicated by letters (A\n\nthrough P) with distances being OP = 150 m, ON = MN = 300 m, ML = 400 m, EL = 200 m, DE =\n\n400 m.\n\nThe following additional information about the facilities in the area is\n\nknown.\n\n1. The only entry/exit point is at C.\n\n2. There are many residences within\n\nthe gated area; all of them are located on the path AH and ML with four of them being at A,\n\nH, M, and L.\n\n3. The post office is located at P and the bank is located at B.\n\nOne resident whose house is located at L, needs to visit the post office as well as the bank. What is the minimum distance (in m) he has to walk starting from his residence and returning to his residence after visiting both the post office and the bank?",
+    "options": [
+      "3200",
+      "3000",
+      "3000",
+      "2700"
+    ],
+    "answer": 0,
+    "explanation": "The shortest path required would be L – K – O – P – I – G – B – C – F – E – L The minimum distance walked = LK + KO + OP + PI + IG + GB + BC + CF + FE + EL = 300 + 500 + 150 + 400 + 250 + 400 + 300 + 400 + 300 + 200 = 3200 m",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2024-s2-32842_332818_0_25976760_dilr_p1.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 2",
+      "year": 2024,
+      "version": "Slot 2",
+      "number": 30,
+      "file": "sources/cat/2024/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 30,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s2-q31",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The above is a schematic diagram of walkways (indicated by all the\n\nstraight-lines) and lakes (3 of them, each in the shape of rectangles - shaded in the\n\ndiagram) of a gated area. Different points on the walkway are indicated by letters (A\n\nthrough P) with distances being OP = 150 m, ON = MN = 300 m, ML = 400 m, EL = 200 m, DE =\n\n400 m.\n\nThe following additional information about the facilities in the area is\n\nknown.\n\n1. The only entry/exit point is at C.\n\n2. There are many residences within\n\nthe gated area; all of them are located on the path AH and ML with four of them being at A,\n\nH, M, and L.\n\n3. The post office is located at P and the bank is located at B.\n\nOne person enters the gated area and decides to walk as much as possible before leaving the area without walking along any path more than once and always walking next to one of the lakes. Note that he may cross a point multiple times. How much distance (in m) will he walk within the gated area?",
+    "options": [
+      "3200",
+      "2800",
+      "3000",
+      "3800"
+    ],
+    "answer": 3,
+    "explanation": "The possible path would be C – D – E – F – K – L – M – N – K – J – G – F – C The distance walked = 300 + 400 + 300 + 200 + 300 + 400 + 300 + 400 + 300 + 200 + 300 + 400 = 3800 m",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2024-s2-32842_332818_0_25976760_dilr_p1.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 2",
+      "year": 2024,
+      "version": "Slot 2",
+      "number": 31,
+      "file": "sources/cat/2024/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 31,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s2-q42",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Eight gymnastics players numbered 1 through 8 underwent a training camp where\n\nthey were coached by three coaches - Xena, Yuki, and Zara. Each coach trained at least two\n\nplayers. Yuki trained only even numbered players, while Zara trained only odd numbered\n\nplayers. After the camp, the coaches evaluated the players and gave integer ratings to the\n\nrespective players trained by them on a scale of 1 to 7, with 1 being the lowest rating and\n\n7 the highest.\n\nThe following additional information is known.\n\n1. Xena\n\ntrained more players than Yuki.\n\n2. Player-1 and Player-4 were trained by the same\n\ncoach, while the coaches who trained Player-2, Player-3 and Player-5 were all\n\ndifferent.\n\n3. Player-5 and Player-7 were trained by the same coach and got the same\n\nrating. All other players got a unique rating.\n\n4. The average of the ratings of all the\n\nplayers was 4.\n\n5. Player-2 got the highest rating.\n\n6. The average of the ratings\n\nof the players trained by Yuki was twice that of the players trained by Xena and two more\n\nthan that of the players trained by Zara.\n\n7. Player-4's rating was double of\n\nPlayer-8's and less than Player-5's.\n\nWhat best can be concluded about the number of players coached by Zara?",
+    "options": [
+      "Exactly 2",
+      "Either 2 or 3",
+      "Exactly 3",
+      "Either 2 or 3 or 4"
+    ],
+    "answer": 0,
+    "explanation": "Zara coached exactly 2 players (Player 5 and Player 7)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 2",
+      "year": 2024,
+      "version": "Slot 2",
+      "number": 42,
+      "file": "sources/cat/2024/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 42,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s2-q46",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Eight gymnastics players numbered 1 through 8 underwent a training camp where\n\nthey were coached by three coaches - Xena, Yuki, and Zara. Each coach trained at least two\n\nplayers. Yuki trained only even numbered players, while Zara trained only odd numbered\n\nplayers. After the camp, the coaches evaluated the players and gave integer ratings to the\n\nrespective players trained by them on a scale of 1 to 7, with 1 being the lowest rating and\n\n7 the highest.\n\nThe following additional information is known.\n\n1. Xena\n\ntrained more players than Yuki.\n\n2. Player-1 and Player-4 were trained by the same\n\ncoach, while the coaches who trained Player-2, Player-3 and Player-5 were all\n\ndifferent.\n\n3. Player-5 and Player-7 were trained by the same coach and got the same\n\nrating. All other players got a unique rating.\n\n4. The average of the ratings of all the\n\nplayers was 4.\n\n5. Player-2 got the highest rating.\n\n6. The average of the ratings\n\nof the players trained by Yuki was twice that of the players trained by Xena and two more\n\nthan that of the players trained by Zara.\n\n7. Player-4's rating was double of\n\nPlayer-8's and less than Player-5's.\n\nWho all were the players trained by Xena?",
+    "options": [
+      "Player-1, Player-4, Player-6, Player-8",
+      "Player-1, Player-3, Player-4, Player-6",
+      "Player-1, Player-3, Player-4, Player-8",
+      "Player-1, Player-3, Player-4"
+    ],
+    "answer": 2,
+    "explanation": "The players trained by Xena are Player 1, Player 3, Player 4 and Player 8",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 2",
+      "year": 2024,
+      "version": "Slot 2",
+      "number": 46,
+      "file": "sources/cat/2024/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 46,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s2-q26",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The numbers 1, 2, 3, 4, 5, 6, 7, 8, 9, and 10 are placed in ten slots of the\n\nfollowing grid based on the conditions below.\n\n\n\n1. Numbers in any row appear in an increasing order from left\n\nto right.\n\n2. Numbers in any column appear in a decreasing order from top to\n\nbottom.\n\n3. 1 is placed either in the same row or in the same column as 10.\n\n4.\n\nNeither 2 nor 3 is placed in the same row or in the same column as 10.\n\n5. Neither 7\n\nnor 8 is placed in the same row or in the same column as 9.\n\n6. 4 and 6 are placed in\n\nthe same row.\n\nWhich of the following statements MUST be true? I. 10 is placed in a slot in Row 1. II. 1 is placed in a slot in Row 4.",
+    "options": [
+      "Only II",
+      "Both I and II",
+      "Only I",
+      "Neither I nor II"
+    ],
+    "answer": 1,
+    "explanation": "Statement I. 10 is placed in a slot in Row 1, true Statement II. 1 is placed in a slot in Row 4, true Hence, both statement I and II are true",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2024-s2-32842_332818_0_25976760_q8186_p_m.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 2",
+      "year": 2024,
+      "version": "Slot 2",
+      "number": 26,
+      "file": "sources/cat/2024/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 26,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s2-q27",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The numbers 1, 2, 3, 4, 5, 6, 7, 8, 9, and 10 are placed in ten slots of the\n\nfollowing grid based on the conditions below.\n\n\n\n1. Numbers in any row appear in an increasing order from left\n\nto right.\n\n2. Numbers in any column appear in a decreasing order from top to\n\nbottom.\n\n3. 1 is placed either in the same row or in the same column as 10.\n\n4.\n\nNeither 2 nor 3 is placed in the same row or in the same column as 10.\n\n5. Neither 7\n\nnor 8 is placed in the same row or in the same column as 9.\n\n6. 4 and 6 are placed in\n\nthe same row.\n\nWhich of the following statements MUST be true? I. 2 is placed in a slot in Column 2. II. 3 is placed in a slot in Column 3.",
+    "options": [
+      "Neither I nor II",
+      "Only I",
+      "Both I and II",
+      "Only II"
+    ],
+    "answer": 0,
+    "explanation": "Statement I. 2 is placed in a slot in Column 2, may be or may not be true Statement II. 3 is placed in a slot in Column 3, may be or may not be true Hence, neither statement I nor II is true",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2024-s2-32842_332818_0_25976760_q8186_p_m.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 2",
+      "year": 2024,
+      "version": "Slot 2",
+      "number": 27,
+      "file": "sources/cat/2024/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 27,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s2-q35",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "An online e-commerce firm receives daily integer product ratings from 1 through\n\n5 given by buyers. The daily average is the average of the ratings given on that day. The\n\ncumulative average is the average of all ratings given on or before that day.\n\nThe\n\nrating system began on Day 1, and the cumulative averages were 3 and 3.1 at the end of Day 1\n\nand Day 2, respectively. The distribution of ratings on Day 2 is given in the figure\n\nbelow.\n\n\n\nThe following information is known about ratings on Day\n\n3.\n\n1. 100 buyers gave product ratings on Day 3.\n\n2. The modes of the product\n\nratings were 4 and 5.\n\n3. The numbers of buyers giving each product rating are non-zero\n\nmultiples of 10.\n\n4. The same number of buyers gave product ratings of 1 and 2, and that\n\nnumber is half the number of buyers who gave a rating of 3.\n\nWhat is the daily average rating of Day 3?",
+    "options": [
+      "3.6",
+      "3.5",
+      "3.0",
+      "3.2"
+    ],
+    "answer": 0,
+    "explanation": "On Day 3, The total number of buyers gave ratings = 100 Let the number of buyers gave product ratings of 1 = 10y = ratings of 2 So, the number of buyers gave product ratings of 3 = 20y Also, the modes of the product ratings were 4 and 5 Let the number of buyers gave product ratings of 4 = 10z = ratings of 5 Solving, 10y + 10y + 20y + 10z + 10z = 100 => 4y + 2z = 10 => 2y + z = 5 Now, 10z to be mode, z = 3 and y = 1 (only possibility) Rating      1     2     3     4    5 Buyers 10 10 20 30 30 Total sum ratings on Day 3 = 10 × 1 + 10 × 2 + 20 × 3 + 30 × 4 + 30 × 5 = 360 360 The daily average rating on Day 3 =         = 3.6 100",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2024-s2-32842_332818_0_25976760_q8309_p.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 2",
+      "year": 2024,
+      "version": "Slot 2",
+      "number": 35,
+      "file": "sources/cat/2024/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 35,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s2-q37",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "An online e-commerce firm receives daily integer product ratings from 1 through\n\n5 given by buyers. The daily average is the average of the ratings given on that day. The\n\ncumulative average is the average of all ratings given on or before that day.\n\nThe\n\nrating system began on Day 1, and the cumulative averages were 3 and 3.1 at the end of Day 1\n\nand Day 2, respectively. The distribution of ratings on Day 2 is given in the figure\n\nbelow.\n\n\n\nThe following information is known about ratings on Day\n\n3.\n\n1. 100 buyers gave product ratings on Day 3.\n\n2. The modes of the product\n\nratings were 4 and 5.\n\n3. The numbers of buyers giving each product rating are non-zero\n\nmultiples of 10.\n\n4. The same number of buyers gave product ratings of 1 and 2, and that\n\nnumber is half the number of buyers who gave a rating of 3.\n\nWhich of the following is true about the cumulative average ratings of Day 2 and Day 3?",
+    "options": [
+      "The cumulative average of Day 3 decreased from Day 2.",
+      "The cumulative average of Day 3 increased by more than 8% from Day 2.",
+      "The cumulative average of Day 3 increased by less than 5% from Day 2.",
+      "The cumulative average of Day 3 increased by a percentage between 5% and 8% from Day 2."
+    ],
+    "answer": 3,
+    "explanation": "From the Bar Chart, the total sum of ratings given on Day 2 by all the buyers = 5 × 1 + 10 × 2 + 5 × 3 + 20 × 4 + 10 × 5 = 170 Actual CAT 2024 26 Slot - II",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2024-s2-32842_332818_0_25976760_q8309_p.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 2",
+      "year": 2024,
+      "version": "Slot 2",
+      "number": 37,
+      "file": "sources/cat/2024/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 37,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s2-q38",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The two plots below give the following information about six firms A, B, C, D,\n\nE, and F for 2019 and 2023.\n\nPAT: The firm's profits after taxes in Rs.\n\ncrores,\n\nES: The firm's employee strength, that is the number of employees in the\n\nfirm, and\n\nPRD: The percentage of the firm's PAT that they spend on Research and\n\nDevelopment (R&D).\n\nIn the plots, the horizontal and vertical coordinates of point\n\nrepresenting each firm gives their ES and PAT values respectively. The PRD values of each\n\nfirm are proportional to the areas around the points representing each firm. The areas are\n\ncomparable between the two plots, i.e., equal areas in the two plots represent the same PRD\n\nvalues for the two years.\n\n\n\nAssume that the annual rate of growth in PAT over the previous year (ARG) remained constant over the years for each of the six firms. Which among the firms A, B, C, and E had the highest ARG?",
+    "options": [
+      "Firm E",
+      "Firm B",
+      "Firm A",
+      "Firm C"
+    ],
+    "answer": 0,
+    "explanation": "Let A, B, C and E be the ARG of the respective firms from 2019 to 2023 4 1 A  For A, 3900  3000       100  4 1  A     3900 So,                  1.3  100      3000 Considering, rest of the factors same and we need to compare and not required the actual value, we need not to solve further 4 1  B    3800 For B,               1.36  100     2800 4 1  C    3000 For C,               1.25  100     2400 Actual CAT 2024               27 Slot - II",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2024-s2-32842_332818_0_25976760_q8517_m.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 2",
+      "year": 2024,
+      "version": "Slot 2",
+      "number": 38,
+      "file": "sources/cat/2024/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 38,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s2-q39",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The two plots below give the following information about six firms A, B, C, D,\n\nE, and F for 2019 and 2023.\n\nPAT: The firm's profits after taxes in Rs.\n\ncrores,\n\nES: The firm's employee strength, that is the number of employees in the\n\nfirm, and\n\nPRD: The percentage of the firm's PAT that they spend on Research and\n\nDevelopment (R&D).\n\nIn the plots, the horizontal and vertical coordinates of point\n\nrepresenting each firm gives their ES and PAT values respectively. The PRD values of each\n\nfirm are proportional to the areas around the points representing each firm. The areas are\n\ncomparable between the two plots, i.e., equal areas in the two plots represent the same PRD\n\nvalues for the two years.\n\n\n\nThe ratio of the amount of money spent by Firm C on R&D in 2018 to that in 2023 is closest to",
+    "options": [
+      "5 : 6",
+      "9 : 5",
+      "5 : 9",
+      "9 : 4"
+    ],
+    "answer": 1,
+    "explanation": "9P The amount of money spent by firm C on R&D in 2019 =           2400 100 4P The amount of money spent by firm C on R&D in 2023 =           3000 100 9P            4P Required ratio =        2400 :      3000 100           100 =9:5",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2024-s2-32842_332818_0_25976760_q8517_m.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 2",
+      "year": 2024,
+      "version": "Slot 2",
+      "number": 39,
+      "file": "sources/cat/2024/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 39,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s2-q40",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The two plots below give the following information about six firms A, B, C, D,\n\nE, and F for 2019 and 2023.\n\nPAT: The firm's profits after taxes in Rs.\n\ncrores,\n\nES: The firm's employee strength, that is the number of employees in the\n\nfirm, and\n\nPRD: The percentage of the firm's PAT that they spend on Research and\n\nDevelopment (R&D).\n\nIn the plots, the horizontal and vertical coordinates of point\n\nrepresenting each firm gives their ES and PAT values respectively. The PRD values of each\n\nfirm are proportional to the areas around the points representing each firm. The areas are\n\ncomparable between the two plots, i.e., equal areas in the two plots represent the same PRD\n\nvalues for the two years.\n\n\n\nWhich among the firms A, C, E, and F had the maximum PAT per employee in 2023?",
+    "options": [
+      "Firm C",
+      "Firm A",
+      "Firm F",
+      "Firm E"
+    ],
+    "answer": 0,
+    "explanation": "PAT per employee in 2023 among A, C, E and F, 3900 Firm A =         =3 1300 3000 Firm C =         = 3.75 800 3500 Firm E =         = 2.5 1400 3200 Firm F =        = 3.2 1000 Hence, firm C had the maximum PAT per employee in 2023 among the firms A, C, E and F",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2024-s2-32842_332818_0_25976760_q8517_m.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 2",
+      "year": 2024,
+      "version": "Slot 2",
+      "number": 40,
+      "file": "sources/cat/2024/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 40,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s2-q41",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The two plots below give the following information about six firms A, B, C, D,\n\nE, and F for 2019 and 2023.\n\nPAT: The firm's profits after taxes in Rs.\n\ncrores,\n\nES: The firm's employee strength, that is the number of employees in the\n\nfirm, and\n\nPRD: The percentage of the firm's PAT that they spend on Research and\n\nDevelopment (R&D).\n\nIn the plots, the horizontal and vertical coordinates of point\n\nrepresenting each firm gives their ES and PAT values respectively. The PRD values of each\n\nfirm are proportional to the areas around the points representing each firm. The areas are\n\ncomparable between the two plots, i.e., equal areas in the two plots represent the same PRD\n\nvalues for the two years.\n\n\n\nWhich among the firms C, D, E, and F had the least amount of R & D spending per employee in 2023?",
+    "options": [
+      "Firm E",
+      "Firm D",
+      "Firm F",
+      "Firm C"
+    ],
+    "answer": 1,
+    "explanation": "PRD per employee in 2023 among the firms C, D, E and F Firm C = (4P/100 × 3000)/800 = 0.15P Firm D = (4P/100 × 2400)/800 = 0.12P Firm E = (9P/100 × 3500)/1400 = 0.225P Firm F = (4P/100 × 3200)/1000 = 0.128P Hence, firm D had the least PRD per employee in 2023 among the firms C, D, E and F 42-   Considering Yuki trained only even numbered players, so Yuki would not be training odd numbered player.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2024-s2-32842_332818_0_25976760_q8517_m.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 2",
+      "year": 2024,
+      "version": "Slot 2",
+      "number": 41,
+      "file": "sources/cat/2024/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 41,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  }
+]

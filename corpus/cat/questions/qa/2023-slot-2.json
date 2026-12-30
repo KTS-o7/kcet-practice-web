@@ -1,0 +1,344 @@
+[
+  {
+    "id": "cat-2023-s2-q48",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Let a, b, m and n be natural numbers such that a > 1 and b > 1. If am bn = 144145, then the largest possible value of n - m is",
+    "options": [
+      "289",
+      "580",
+      "579",
+      "290"
+    ],
+    "answer": 2,
+    "explanation": "am × bn = 144145 = (24 × 32)145 = 2580 × 3290 => am × bn = (3290)1 × 2580 To maximise (n – m), n has to be maximum and m has to be minimum The maximum possible value of n = 580 when b = 2 and the minimum possible value of m = 1 when a = 3290 Hence, maximum value of (n – m) = 580 – 1 = 579",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 2",
+      "year": 2023,
+      "version": "Slot 2",
+      "number": 48,
+      "file": "sources/cat/2023/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 48,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2023-s2-q46",
+    "subject": "qa",
+    "chapter": "numbers",
+    "stem": "For any natural numbers m, n, and k, such that k divides both m + 2n and 3m + 4n, k must be a common divisor of",
+    "options": [
+      "2m and 3n",
+      "2m and n",
+      "m and n",
+      "m and 2n"
+    ],
+    "answer": 3,
+    "explanation": "Since k divides (m + 2n), k must also divides (2m + 4n) Also, k divides (3m + 4n) => k divides (m + 2m + 4n) So, k must divide m as well Again k divides (m + 2n), k must also divides (3m + 6n) Also, k divides (3m + 4n) => k divides (3m + 6n – 2n) So, k must divide 2n as well Hence, k must be a common divisor of m and 2n",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 2",
+      "year": 2023,
+      "version": "Slot 2",
+      "number": 46,
+      "file": "sources/cat/2023/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 46,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2023-s2-q54",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "In a company, 20% of the employees work in the manufacturing department. If the total salary obtained by all the manufacturing employees is one-sixth of the total salary obtained by all the employees in the company, then the ratio of the average salary obtained by the manufacturing employees to the average salary obtained by the non-manufacturing employees is",
+    "options": [
+      "5 : 4",
+      "4 : 5",
+      "5 : 6",
+      "6 : 5"
+    ],
+    "answer": 1,
+    "explanation": "Let the total number of employee = 5x and total salary = 6y So, number of employees in manufacturing deaprtment = 20% of 5x = x => number of non-manufacturing employees = 5x - x = 4x Total salary withdrawn by manufacturing employees = 1/6 × 6y = y Total salary withdrawn by non-manufacturing employees = 6y - y = 5y Average salary of manufacturing employees = y/x Average salary of non-manufacturing employees = 5y/4x Hence, required ratio = y/x : 5y/4x = 4:5",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 2",
+      "year": 2023,
+      "version": "Slot 2",
+      "number": 54,
+      "file": "sources/cat/2023/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 54,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2023-s2-q55",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Ravi is driving at a speed of 40 km/h on a road. Vijay is 54 meters behind Ravi and driving in the same direction as Ravi. Ashok is driving along the same road from the opposite direction at a speed of 50 km/h and is 225 meters away from Ravi. The speed, in km/h, at which Vijay should drive so that all the three cross each other at the same time, is",
+    "options": [
+      "61.6",
+      "64.4",
+      "67.2",
+      "58.8"
+    ],
+    "answer": 0,
+    "explanation": "That means V should meet R after 9 secs So, V = 40 + 21.6 = 61.6 kmph",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 2",
+      "year": 2023,
+      "version": "Slot 2",
+      "number": 55,
+      "file": "sources/cat/2023/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 55,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2023-s2-q57",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Anil borrows Rs 2 lakhs at an interest rate of 8% per annum, compounded half-yearly. He repays Rs 10320 at the end of the ﬁrst year and closes the loan by paying the outstanding amount at the end of the third year. Then, the total interest, in rupees, paid over the three years is nearest to",
+    "options": [
+      "33130",
+      "45311",
+      "51311",
+      "40991"
+    ],
+    "answer": 2,
+    "explanation": "Given, P = Rs 200000 and R% = 8% p.a. => 4% per half year Amount after first year Interest paid after 1st year = Rs 10320 Outstanding amount to be paid = 216320 - 10320 = Rs 206000 Compound interest of last 2 years = 240991 - 200000 = Rs 40991 Compound interest paid in all 3 years = 10320 + 40991 = Rs 51311",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 2",
+      "year": 2023,
+      "version": "Slot 2",
+      "number": 57,
+      "file": "sources/cat/2023/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 57,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2023-s2-q56",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "The price of a precious stone is directly proportional to the square of its weight. Sita has a precious stone weighing 18 units. If she breaks it into four pieces with each piece having distinct integer weight, then the difference between the highest and lowest possible values of the total price of the four pieces will be 288000. Then, the price of the original precious stone is",
+    "options": [
+      "972000",
+      "1296000",
+      "1620000",
+      "1944000"
+    ],
+    "answer": 1,
+    "explanation": "Let price and weight of stone be P and w So, P is directly proportional to w2 => P = kw2 where k is a constant Also weight of stone = 18 units and the stone is broken into four parts of distinct weights Now, maximum possible total price of all 4 pieces would be when one of the piece has maximum possible weight So, the weights would be 1, 2, 3 and 12 And similarly, minimum possible total price of all 4 pieces would be when the weights are as closest as possible So, the weights would be 3, 4, 5 and 6 So, maximum price = k (12 + 22 + 32 + 122) = k (1 + 4 + 9 + 144) = 158k and minimum price = k (32 + 42 + 52 + 62) = k (9 + 16 + 25 + 36) = 86k Actual CAT 2023 Slot II (Answer Keys) Given 158k - 86 k = 72k = 288000 => k = 4000 Price of original piece = kw2 = 4000 (18)2 = Rs 1296000",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 2",
+      "year": 2023,
+      "version": "Slot 2",
+      "number": 56,
+      "file": "sources/cat/2023/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 56,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2023-s2-q62",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "In a rectangle ABCD, AB = 9 cm and BC = 6 cm. P and Q are two points on BC such that the areas of the ﬁgures ABP, APQ, and AQCD are in geometric progression. If the area of the ﬁgure AQCD is four times the area of triangle ABP, then BP : PQ : QC is",
+    "options": [
+      "1 : 1 : 2",
+      "2 : 4 : 1",
+      "1 : 2 : 1",
+      "1 : 2 : 4"
+    ],
+    "answer": 1,
+    "explanation": "Let the area of triangle ABP = k => area of AQCD = 4 (Area of ABP) = 4k Now area (ABP), area (APQ) and area (AQCD) are in GP => k, ?, 4k are in GP => area (APQ) = 2k Let area (AQC) = m Also, area (ADC) = 4k - m = half of the rectangle = area (ACB) = 3k + m => 4k - m = 3k + m => k = 2m Now the rectangle looks like Now Area (APB) : Area (AQP) : Area (ACQ)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 2",
+      "year": 2023,
+      "version": "Slot 2",
+      "number": 62,
+      "file": "sources/cat/2023/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 62,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2023-s2-q64",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Let both the series a1, a2, a3, ….. and b1, b2, b3… be in arithmetic progression such that the common differences of both the series are prime numbers. If a5 = b9, a19 = b19 and b2 = 0, then a11 equals",
+    "options": [
+      "79",
+      "84",
+      "83",
+      "86"
+    ],
+    "answer": 0,
+    "explanation": "Let both the series are a, a + q, a + 2q………………… = a1, a2, a3…………… and b, b + p, b + 2p …………… = b1, b2, b3…………… Where p & q are prime nos. Given b2 = 0 ⇒ b + p = 0 ⇒ b = - p So, the series becomes, - p, 0, p, 2p, ……………… = bn series. Now, b19 = - p + (19 - 1)p = 17p. And similarly b9 = 7p a5 = b9 = 7p & a19 = b19 = 17p ⇒ a + 4q = 7p and a + 18q = 17p Since p & q are primes; So, p = 7, q = 5 & a = 29. So, a11 = a + 10q = 29 + 10 (5) = 79",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 2",
+      "year": 2023,
+      "version": "Slot 2",
+      "number": 64,
+      "file": "sources/cat/2023/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 64,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2023-s2-q65",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "If p2 + q2 - 29 = 2pq - 20 = 52 - 2pq, then the difference between the maximum and minimum possible value of (p3 - q3) is",
+    "options": [
+      "486",
+      "378",
+      "189",
+      "243"
+    ],
+    "answer": 1,
+    "explanation": "Since 2 pq - 20 = 52 - 2 pq ⇒ 4pq = 72 ⇒ pq = 18 Also, p2 + q2 - 29 = 2pq - 20 ⇒ p2 + q2 = 36 - 20 + 29 = 45. Now p3 - q3 = (p - q) (p2 + q2 + pq) = (p - q) (45 + 18) = 63 (p - q) ……… (1) Also, p2 + q2 - 29 = 2pq - 20 ⇒ p2 + q2 - 2pq = 9 Actual CAT 2023 Slot II (Answer Keys) ⇒ (p - q)2 = 9 ⇒ p - q = ± 3…………….. (2) Combining (1) & (2), (p3 - q3) max = 63 × 3 = 189 (p3 - q3) min = 63 × (- 3) = - 189 So, required difference = 189 - (- 189) = 378",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 2",
+      "year": 2023,
+      "version": "Slot 2",
+      "number": 65,
+      "file": "sources/cat/2023/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 65,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  }
+]

@@ -71,6 +71,8 @@ type Resource struct {
 // Profile is an exam's exam.json: everything about the exam that is not a question.
 type Profile struct {
 	PracticeNote        string         `json:"practice_note,omitempty"`
+	PaperLabel          string         `json:"paper_label,omitempty"`
+	PaperByVersion      bool           `json:"paper_by_version,omitempty"`
 	Resources           []Resource     `json:"resources,omitempty"`
 	ID                  string         `json:"id"`
 	Name                string         `json:"name"`
@@ -451,7 +453,46 @@ func (l *examLoader) checkQuestion(e *Exam, q *Question) error {
 	return nil
 }
 
-// buildPapers groups the live past-paper questions into one paper per year and section.
+// slug turns a version ("Slot 1") into something that can sit in a paper id.
+func slug(s string) string {
+	s = strings.ToLower(strings.TrimSpace(s))
+	var b strings.Builder
+	for _, r := range s {
+		switch {
+		case r >= 'a' && r <= 'z', r >= '0' && r <= '9':
+			b.WriteRune(r)
+		case r == ' ' || r == '-' || r == '_':
+			b.WriteByte('-')
+		}
+	}
+	return strings.Trim(b.String(), "-")
+}
+
+// paperName is the title of a year paper: the exam name, the year, the version (a slot, when
+// the exam keeps one paper per version) and the exam's own label for it, e.g. "KCET 2024" or
+// "CAT 2025 Slot 1 (MCQs only)".
+func (e *Exam) paperName(year int, version string) string {
+	name := fmt.Sprintf("%s %d", e.Profile.Name, year)
+	if e.Profile.PaperByVersion && version != "" {
+		name += " " + version
+	}
+	if label := strings.TrimSpace(e.Profile.PaperLabel); label != "" {
+		name += " " + label
+	}
+	return name
+}
+
+// paperVersion is the version a paper's questions belong to. Exams that keep one paper per
+// slot (paper_by_version) split on it; every other exam keeps one paper per year and section.
+func (e *Exam) paperVersion(q *Question) string {
+	if !e.Profile.PaperByVersion {
+		return ""
+	}
+	return q.Source.Version
+}
+
+// buildPapers groups the live past-paper questions into one paper per year and section, or
+// per year, version and section when the exam keeps one paper per version.
 func (e *Exam) buildPapers() {
 	papers := map[string]*Paper{}
 	for _, s := range e.Profile.Sections {
@@ -459,10 +500,14 @@ func (e *Exam) buildPapers() {
 			if q.Source.Type != e.Profile.PastPaperSourceType || q.Source.Year <= 0 {
 				continue
 			}
+			version := e.paperVersion(q)
 			id := fmt.Sprintf("%s-%d-%s", e.Profile.ID, q.Source.Year, s.ID)
+			if version != "" {
+				id = fmt.Sprintf("%s-%d-%s-%s", e.Profile.ID, q.Source.Year, slug(version), s.ID)
+			}
 			pp := papers[id]
 			if pp == nil {
-				pp = &Paper{ID: id, Subject: s.ID, Year: q.Source.Year, Name: fmt.Sprintf("%s %d", e.Profile.Name, q.Source.Year)}
+				pp = &Paper{ID: id, Subject: s.ID, Year: q.Source.Year, Name: e.paperName(q.Source.Year, version)}
 				papers[id] = pp
 			}
 			pp.QuestionIDs = append(pp.QuestionIDs, q.ID)

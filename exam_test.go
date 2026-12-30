@@ -2,6 +2,7 @@ package main
 
 import (
 	"encoding/json"
+	"fmt"
 	"strings"
 	"testing"
 	"testing/fstest"
@@ -152,6 +153,106 @@ func TestRejectInvalidResource(t *testing.T) {
 		f.Data = b
 		if _, err := LoadExams(m); err == nil || !strings.Contains(err.Error(), "resources need") {
 			t.Fatalf("bad resource %+v: %v", r, err)
+		}
+	}
+}
+
+// A year paper is titled after the exam and the year; paper_label adds the exam's own wording
+// for it, such as "Slot 1 (MCQs only)".
+func TestPaperNameUsesPaperLabel(t *testing.T) {
+	m := testCorpus(t)
+	f := m["alpha/exam.json"]
+	var p map[string]any
+	if err := json.Unmarshal(f.Data, &p); err != nil {
+		t.Fatal(err)
+	}
+	p["paper_label"] = "Slot 1 (MCQs only)"
+	b, err := json.Marshal(p)
+	if err != nil {
+		t.Fatal(err)
+	}
+	f.Data = b
+	q := map[string]any{
+		"id": "a-pq-1", "subject": "one", "chapter": "a-chapter", "stem": "?",
+		"options": []string{"a", "b", "c", "d"}, "answer": 0, "status": "verified", "in_syllabus": true,
+		"source": map[string]any{"type": "pyq", "name": "A paper", "year": 2025, "number": 1},
+	}
+	qb, err := json.Marshal([]map[string]any{q})
+	if err != nil {
+		t.Fatal(err)
+	}
+	m["alpha/questions/one/questions.json"] = &fstest.MapFile{Data: qb}
+
+	x, err := LoadExams(m)
+	if err != nil {
+		t.Fatalf("LoadExams: %v", err)
+	}
+	e := x.ByID["alpha"]
+	var found *Paper
+	for i := range e.Papers {
+		if e.Papers[i].Year == 2025 {
+			found = &e.Papers[i]
+		}
+	}
+	if found == nil {
+		t.Fatalf("Papers = %v, want a 2025 paper", e.Papers)
+	}
+	if got, want := found.Name, "ALPHA 2025 Slot 1 (MCQs only)"; got != want {
+		t.Errorf("paper name = %q, want %q", got, want)
+	}
+}
+
+// An exam that keeps one paper per version (a slot) gets one paper per version, each with its
+// own id and its own title.
+func TestPaperByVersionSplitsPapers(t *testing.T) {
+	m := testCorpus(t)
+	f := m["alpha/exam.json"]
+	var p map[string]any
+	if err := json.Unmarshal(f.Data, &p); err != nil {
+		t.Fatal(err)
+	}
+	p["paper_by_version"] = true
+	p["paper_label"] = "(MCQs only)"
+	b, err := json.Marshal(p)
+	if err != nil {
+		t.Fatal(err)
+	}
+	f.Data = b
+	var qs []map[string]any
+	for i, v := range []string{"Slot 1", "Slot 2"} {
+		qs = append(qs, map[string]any{
+			"id": fmt.Sprintf("a-slot-%d", i), "subject": "one", "chapter": "a-chapter", "stem": "?",
+			"options": []string{"a", "b", "c", "d"}, "answer": 0, "status": "verified", "in_syllabus": true,
+			"source": map[string]any{"type": "pyq", "name": "A paper", "year": 2025, "version": v, "number": 1},
+		})
+	}
+	qb, err := json.Marshal(qs)
+	if err != nil {
+		t.Fatal(err)
+	}
+	m["alpha/questions/one/questions.json"] = &fstest.MapFile{Data: qb}
+
+	x, err := LoadExams(m)
+	if err != nil {
+		t.Fatalf("LoadExams: %v", err)
+	}
+	e := x.ByID["alpha"]
+	got := map[string]string{}
+	for _, p := range e.Papers {
+		if p.Year == 2025 {
+			got[p.ID] = p.Name
+		}
+	}
+	want := map[string]string{
+		"alpha-2025-slot-1-one": "ALPHA 2025 Slot 1 (MCQs only)",
+		"alpha-2025-slot-2-one": "ALPHA 2025 Slot 2 (MCQs only)",
+	}
+	if len(got) != len(want) {
+		t.Fatalf("2025 papers = %v, want %v", got, want)
+	}
+	for id, name := range want {
+		if got[id] != name {
+			t.Errorf("paper %q = %q, want %q", id, got[id], name)
 		}
 	}
 }

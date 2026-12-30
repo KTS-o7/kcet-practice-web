@@ -1,0 +1,838 @@
+[
+  {
+    "id": "cat-2017-s2-q43",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How much did Seeta receive in bank deposits (in lakhs of rupees)?",
+    "options": [
+      "30",
+      "40",
+      "20",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Total amount distributed by the old woman = Rs.70 lakh (bank deposits) + Rs.50 lakh (House) + Rs.90 lakhs (3 flats) i.e Rs.210 lakhs + Gold coins worth Rs.1 lakh each Given that Neeta received the least amount and Geeta received the highest amount in bank deposits. Given, all assets are equally distributed. Hence each one should get Rs.70 lakh. Neeta should get 2 flats (Rs.60 lakh), Seetha should get the house Actual CAT 2017 Slot II (Answer Keys) and Geeta should get 1 flat (Rs.30 lakh). Hence the bank deposits received by the three are Rs.10 lakh, Rs.20 lakh and Rs.40 lakh respectively. Choice (3)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 43,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 43,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s2-q45",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How many gold coins did the old woman have?",
+    "options": [
+      "72",
+      "90",
+      "180",
+      "216"
+    ],
+    "answer": 1,
+    "explanation": "Total amount distributed by the old woman = Rs.70 lakh (bank deposits) + Rs.50 lakh (House) + Rs.90 lakhs (3 flats) i.e Rs.210 lakhs + Gold coins worth Rs.1 lakh each. From the given data, the gold coins were distributed in the ratio 2 : 3 : 4, and the total assets were distributed in the ratio 1 : 2 : 3. From both the ratios, we can see that Seeta received 1/3 of the total property and 1/3 of the gold coins. This means her share is 1/3 (Bank deposits + house + flats) = Rs.70 lakhs. Also, one child got all the three flats but not the house. One child other than Geeta got Rs.30 lakhs in bank deposits. From this we can conclude that Seeta cannot get all the three flats. As her share is Rs.70 lakhs + 1/3 (gold coins). ∴Seeta should receive one house and bank deposits of Rs.20 lakhs. This implies Neeta should get Rs.30 lakhs in bank deposits. Hence Geeta should get Rs.20 lakhs in bank deposits. From this all the three flats should be received by Geeta. Let the number of gold coins received by Neeta, Seeta and Geeta be 2x, 3x and 4x respectively. ∴Number of gold coins must be 90. Choice (2)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 45,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 45,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s2-q55",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If the queen is at c5, and the other pieces at positions c2, gl, g3, g5 and a3, how many are under attack by the queen? There are no other pieces on the board.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "Following is a chess board for 8 X 8. Queen is at C5 (as shown below). Pieces which are under attack are A3, C2, G1, G5. So, a total of 4 pieces are under attack. QUEEN (G5) Piece (A3) Piece (G3) Piece (C2) Piece A B C D E F (G1) Piece H",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 55,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 55,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s2-q56",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If the other pieces are only at positions al, a3, b4, d7, h7 and h8, then which of the following positions of the queen results in the maximum number of pieces being under attack?",
+    "options": [
+      "f8",
+      "a7",
+      "c1",
+      "d3"
+    ],
+    "answer": 3,
+    "explanation": "Pieces are at A1, A3, B4, D7, H7 and H8 (These are as indicated below) Option (1): If Queen is at F8, it will attack H8 and B4. A total of 2 pieces. Option (2): If Queen is at A7, it will attack A3 and D7. A total of 2 pieces. Option (3): If Queen is at C1, it will attack A1 and A3. A total of 2 pieces. Option (4): If Queen is at D3, it will attack A3, D7 and H7, a total of 3 pieces. So, Queen at D3 implies 3 pieces will be under attack (which is the maximum). Piece (H8) Piece (D7) Piece (H7) Piece (B4) Piece (A3) Piece (A1) B C D E F G H",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 56,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 56,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s2-q57",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If the other pieces are only at positions al, a3, b4, d7, h7 and h8, then from how many positions the queen cannot attack any of the pieces?",
+    "options": [
+      "0",
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "Queen cannot be placed in Columns -A, B, D, and H. From the remaining columns, it has to be assessed. For e.g. COLUMN C:-> If Queen is placed in C2, it will attack H7. Further, other positions in the column C can be ruled out. Similarly, analyzing other squares, the result is as follows:-> Queen can be placed in E2, F2, G2, G5 (such that the pieces on board are NOT under attack). Actual CAT 2017 Slot II (Answer Keys) So, there are a total of 4 such squares for the Queen. Piece (H8) Piece (D7) Piece (H7) Piece (B4) Piece (A3) Piece (A1) B C D E F G H",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 57,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 57,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s2-q58",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Suppose the queen is the only piece on the board and it is at position d5. In how many positions can another piece be placed on the board such that it is safe from attack from the queen?",
+    "options": [
+      "32",
+      "35",
+      "36",
+      "37"
+    ],
+    "answer": 2,
+    "explanation": "Given that Queen is at d5. The squares which will be under attack are as indicated below (by the term under Attack). These squares are either lying in the diagonal, or in the row or in the column. The remaining squares are marked safe. A total of 36 such squares are safe (by counting). Under Attack Under Attack Under Attack Under Attack Under Attack Under Attack Under Attack Under Attack Under Attack Under Attack Under Attack Under Attack QUEEN Under Attack Under Attack Under Attack Under Attack Under Attack Under Attack Under Attack Under Attack Under Attack Under Attack Under Attack Under Attack Under Attack Under Attack Under Attack",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 58,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 58,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s2-q47",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Which of the following is NOT necessarily true?",
+    "options": [
+      "Dorm 1 needs a moderate repair",
+      "Dorm 5 repair will cost no more than Rs. 4 Crores",
+      "Dorm 7 needs an extensive repair",
+      "Dorm 10 repair will cost no more than Rs. 4 Crores"
+    ],
+    "answer": 3,
+    "explanation": "From the data, there are 2 dorms which require Rs.1 crore, 1 dorm which requires Rs.2 crore, 3 dorms which require Rs.3 crore, 1 dorm which requires Rs.4 crore, 1 dorm which requires Rs.5 crore and two dorms which require Rs.6 crore. Hence the total amount needed is Rs.34 crore. Dorms 4 to 9 have different repair costs. Dorm 7 needs the maximum and Dorm 8 needs the minimum. From the other conditions given, we have the following table with partial data. Dorm Number 1 2 3 4 5 6 7 8 9 10 Repair Type H/M L /H M L/H M/H L M/H L/H M L /H Conclusion 3 1/6 3 5 3/4 2 6 1 4/3 6/1 (Rs. in Cr) Actual CAT 2017 Slot II (Answer Keys) L = Light M = Moderate H = Extensive Going by the options, Dorm 1 needs a moderate repair is possibly true. Dorm 5 not needing more than Rs.4 crore is true. Hence Dorm 10’s repair not costing more than Rs.4 crore is not necessarily true as it may require Rs.6 crore or Rs.1 crore. Choice (4)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 47,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 47,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s2-q50",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Which of the following is a women's dorm?",
+    "options": [
+      "Dorm 2",
+      "Dorm 5",
+      "Dorm 8",
+      "Dorm 10"
+    ],
+    "answer": 3,
+    "explanation": "From the data, there are 2 dorms which require Rs.1 crore, 1 dorm which requires Rs.2 crore, 3 dorms which require Rs.3 crore, 1 dorm which requires Rs.4 crore, 1 dorm which requires Rs.5 crore and two dorms which require Rs.6 crore. Hence the total amount needed is Rs.34 crore. Dorms 4 to 9 have different repair costs. Dorm 7 needs the maximum and Dorm 8 needs the minimum. From the other conditions given, we have the following table with partial data. Dorm Number 1 2 3 4 5 6 7 8 9 10 Repair Type H/M L /H M L/H M/H L M/H L/H M L /H Actual CAT 2017 Slot II (Answer Keys) Conclusion 3 1/6 3 5 3/4 2 6 1 4/3 6/1 (Rs. in Cr) L= Light M= Moderate H = Extensive Additional data for Solutions 4 of the 10 dorms are women's dorms which need Rs.20 crore for repairs. Also from 1 to 5 there is only one women's dorm. This is possible with repairing costs Rs.6, Rs.6, Rs.5 and Rs.3 crore. Among the first 5, dorm 4 should be women's dorm. Rs.6 cr dorms can only be dorm 7 and dorm 10. Rs.3 crore can be from dorm 1, 3, 5 or 9. But 1, 3 or 5 are not women's dorm. So it has to be dorm 9. From the above, dorm 10 should be women's dorm. Choice (4)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 50,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 50,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s2-q59",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "In which row was Manik sitting?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "answer": 0,
+    "explanation": "For discussion we take the initial letter of each friend. From the given data, one can observe that Row number 1 to 20 have extra charges except for middle seat. J, A, B must be in Aisle seats to get the sum as 4600; and we know that J, A, B paid different amount. Therefore, Row/No A B C D E F Remarks 10 J M 500 × 2 = 1000 11 A 400 × 1 = 400 12 B 1000 × 1 = 1000 1000 × 2 = 2000 (6 13 G K persons = 4400) 200 × 1 = 200 (7 persons 20 P = 4600) 21 T No extra charge Note: G, K and K, G can be interchanged. Moreover they can be placed in row 1 to 0. So also the right window positions and aisle seats can be interchanged. Row number (10) Choice (1)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 59,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 59,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s2-q60",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How much extra did Jayanta pay for his choice of seat?",
+    "options": [
+      "Rs. 300",
+      "Rs. 400",
+      "Rs. 500",
+      "Rs. 1000"
+    ],
+    "answer": 2,
+    "explanation": "For discussion we take the initial letter of each friend. From the given data, one can observe that Row number 1 to 20 have extra charges except for middle seat. J, A, B must be in Aisle seats to get the sum as 4600; and we know that J, A, B paid different amount. Therefore, Row/No A B C D E F Remarks 10 J M 500 × 2 = 1000 11 A 400 × 1 = 400 12 B 1000 × 1 = 1000 Actual CAT 2017 Slot II (Answer Keys) 1000 × 2 = 2000 (6 13 G K persons = 4400) 200 × 1 = 200 (7 person 20 P = 4600) 21 T No extra charge Note: G, K and K G can be interchanged. Moreover they can be placed in row 1 to 0. So also the right window positions and aisle seats can be interchanged. He paid (500) Choice (3)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 60,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 60,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s2-q61",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How much extra did Gargi pay for her choice of seat?",
+    "options": [
+      "0",
+      "Rs. 300",
+      "Rs. 500",
+      "Rs. 1000"
+    ],
+    "answer": 3,
+    "explanation": "For discussion we take the initial letter of each friend. From the given data, one can observe that Row number 1 to 20 have extra charges except for middle seat. J, A, B must be in Aisle seats to get the sum as 4600; and we know that J, A, B paid different amount. Therefore, Row/No A B C D E F Remarks 10 J M 500 × 2 = 1000 11 A 400 × 1 = 400 12 B 1000 × 1 = 1000 1000 × 2 = 2000 (6 13 G K persons = 4400) 200 × 1 = 200 (7 person 20 P = 4600) 21 T No extra charge Note: G, K and K G can be interchanged. Moreover they can be placed in row 1 to 0. So also the right window positions and aisle seats can be interchanged. He paid Rs. (1000) Choice (4)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 61,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 61,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s2-q62",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Who among the following did not pay any extra amount for his/her choice of seat?",
+    "options": [
+      "Kikira",
+      "Manik",
+      "Gargi",
+      "Tapesh"
+    ],
+    "answer": 3,
+    "explanation": "For discussion we take the initial letter of each friend. From the given data, one can observe that Row number 1 to 20 have extra charges except for middle seat. J, A, B must be in Aisle seats to get the sum as 4600; and we know that J, A, B paid different amount. Therefore, Row/No A B C D E F Remarks 10 J M 500 × 2 = 1000 11 A 400 × 1 = 400 12 B 1000 × 1 = 1000 1000 × 2 = 2000 (6 13 G K persons = 4400) 200 × 1 = 200 (7 person 20 P = 4600) 21 T No extra charge Note: G, K and K G can be interchanged. Moreover they can be placed in row 1 to 0. So also the right window positions and aisle seats can be interchanged. Tapesh (option 4)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 62,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 62,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s2-q39",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How many elective courses among E1 to E6 had a decrease in their enrollments after the change process?",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "STEP I: Given that after change, E2 is 30 more than before. E2 before was at least 46. E2 (after was 76). So, E2 before must have been 76-30 = 46. That indicates that the two empty cells can be filled as 0 each across the row E2. Hence, the table will be as follows (after this condition). STEP II: Given that before change E1 = E4 + 6. Now, E1 (before) = 31. Further, E4 (before) must be more than 23 (3 + 2 + 14 + 4 + data in two empty cells). That indicates, the two empty cells across E4 must be 1 and 1. So, after this step, the cells can be filled up as follows. Actual CAT 2017 Slot II (Answer Keys) STEP III: Given that after change, E1 = E4 -3. It is to be noted that E1 (afterwards) can be at least 16 and at most 18. E4 (column) cannot be 20, as in that case, the total number of zeroes will cross 4. E4 must be 21. So, that E1 (afterwards) will be 18. This indicates, there must be 3 zeroes in E4 and one entry as “1” in the column E4. All other entries will be “1”. The electives which had a decrease in the enrollments after the change process are E1, E4. So, a total of 2 electives.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 39,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 39,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s2-q40",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "After the change process, which of the following is the correct sequence of number of students in the six electives El to E6?",
+    "options": [
+      "19, 76, 79, 21, 45, 60",
+      "19, 76, 78, 22, 45, 60",
+      "18, 76, 79, 23, 43, 61",
+      "18, 76, 79, 21, 45, 61"
+    ],
+    "answer": 3,
+    "explanation": "STEP I: Given that after change, E2 is 30 more than before. E2 before was at least 46. E2 (after was 76). So, E2 before must have been 76-30 = 46. That indicates that the two empty cells can be filled as 0 each across the row E2. Hence, the table will be as follows (after this condition). STEP II: Given that before change E1 = E4 + 6. Now, E1 (before) = 31. Further, E4 (before) must be more than 23 (3 + 2 + 14 + 4 + data in two empty cells). That indicates, the two empty cells across E4 must be 1 and 1. So, after this step, the cells can be filled up as follows. STEP III: Given that after change, E1 = E4 -3. It is to be noted that E1 (afterwards) can be at least 16 and at most 18. E4 (column) cannot be 20, as in that case, the total number of zeroes will cross 4. E4 must be 21. So, that E1 (afterwards) will be 18. This indicates, there must be 3 zeroes in E4 and one entry as “1” in the column E4. All other entries will be “1”. Actual CAT 2017 Slot II (Answer Keys) After the change process, correct sequence of number of persons in electives E1 to E6 is as shown below: ⇒ 18, 76, 79, 21, 45 and 61.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 40,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 40,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s2-q41",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "After the change process, which course among El to E6 had the largest change in its enrollment as a percentage of its original enrollment?",
+    "options": [
+      "El",
+      "E2",
+      "E3",
+      "E6"
+    ],
+    "answer": 3,
+    "explanation": "STEP I: Given that after change, E2 is 30 more than before. E2 before was at least 46. E2 (after was 76). So, E2 before must have been 76-30 = 46. That indicates that the two empty cells can be filled as 0 each across the row E2. Hence, the table will be as follows (after this condition). STEP II: Given that before change E1 = E4 + 6. Now, E1 (before) = 31. Further, E4 (before) must be more than 23 (3 + 2 + 14 + 4 + data in two empty cells). That indicates, the two empty cells across E4 must be 1 and 1. So, after this step, the cells can be filled up as follows. STEP III: Given that after change, E1 = E4 -3. It is to be noted that E1 (afterwards) can be at least 16 and at most 18. E4 (column) cannot be 20, as in that case, the total number of zeroes will cross 4. E4 must be 21. So, that E1 (afterwards) will be 18. This indicates, there must be 3 zeroes in E4 and one entry as “1” in the column E4. All other entries will be “1”. The maximum change occurs in E6. From 23 to 61. A change of 38 and a % change of approx 165%",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 41,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 41,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s2-q35",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How many Thin Crust pizzas were to be delivered to Party 3?",
+    "options": [
+      "398",
+      "162",
+      "196",
+      "364"
+    ],
+    "answer": 1,
+    "explanation": "Thin Crust Deep Dish Normal Cheese Extra Cheese Normal Cheese Extra Cheese Party 1 x 72 - x w 48 - w 120 Party 2 y 66 - y 36 - y 18 + y 120 Party 3 z 162 - z 364 - z 34 + z 560 Total 800 300 500 Thin Crust pizzas delivered to party 3 = z + 162 – z = 162.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 35,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 35,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s2-q36",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How many Normal Cheese pizzas were required to be delivered to Party 1?",
+    "options": [
+      "104",
+      "84",
+      "16",
+      "196"
+    ],
+    "answer": 2,
+    "explanation": "Thin Crust Deep Dish Normal Cheese Extra Cheese Normal Cheese Extra Cheese Party 1 x 72 - x w 48 - w 120 Party 2 y 66 - y 36 - y 18 + y 120 Party 3 z 162 - z 364 - z 34 + z 560 Total 800 300 500 Total Normal Cheese pizzas delivered to the three parties = 0.52 (800) = 416 From the table, 416 = (x + y +z) + (w +36 –y + 364 – z) 416 = 400 + w + x ⇒ w + x = 16 So, party 1 ordered 16 Normal Cheese pizzas",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 36,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 36,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s2-q37",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "For Party 2, if 50% of the Normal Cheese pizzas were of Thin Crust variety, what was the difference between the numbers of T- EC and D-EC pizzas to be delivered to Party 2?",
+    "options": [
+      "18",
+      "12",
+      "30",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": "Actual CAT 2017 Slot II (Answer Keys) Explanation:- Thin Crust Deep Dish Normal Cheese Extra Cheese Normal Cheese Extra Cheese Party 1 x 72 - x w 48 - w 120 Party 2 y 66 - y 36 - y 18 + y 120 Party 3 z 162 - z 364 - z 34 + z 560 Total 800 300 500 Given, of the 36 Normal Cheese pizzas delivered to party 2, 50% or 18 were of Thin Crust variety ∴ y = 18. Difference between 66 – y and 18 + y = 48 –2y = 48 – 36 = 12",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 37,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 37,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s2-q38",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If 25% of the Normal Cheese pizzas delivered to Party 1 were of Deep Dish variety, what was the total bill for Party 1?",
+    "options": [
+      "Rs. 59480",
+      "Rs. 59840",
+      "Rs. 42520",
+      "Rs. 45240"
+    ],
+    "answer": 0,
+    "explanation": "Thin Crust Deep Dish Normal Cheese Extra Cheese Normal Cheese Extra Cheese Party 1 x 72 - x w 48 - w 120 Party 2 y 66 - y 36 - y 18 + y 120 Party 3 z 162 - z 364 - z 34 + z 560 Total 800 300 500 We already know, w + x = 16 Further, we’re told that of the x + w Normal Cheese pizzas delivered to party 1, 25% are of Deep Dish variety. So, x = 12 and w = 4 Cost of a T-EC pizza = Rs. 500 Cost of a D-EC pizza = Rs. 550 Cost of a T-NC pizza = Rs. 330 Cost of a D-NC pizza = Rs. 330 Total pizza bill for part 1 = 12 (330) + 60(500) + 4(330) + 44(550) = Rs. 59,480",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 38,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 38,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s2-q64",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How many different sequences are allowed for any given person's original scan?",
+    "options": [
+      "7",
+      "5",
+      "8",
+      "13"
+    ],
+    "answer": 2,
+    "explanation": "Let the original scan be: TIMRL (1) All sequence as original = 1 way (2) Interchange of TI = 1 way (TI) + (RL) = 1 way → 2 way (3) Interchange of IM = 1 way (IM) + (RL) = 1 way →2 way (4) Interchange of MR = 1 way (MR) + (TI) = 1 way →2 way (5) Interchange of RL = 1 way Total = 1 + 2 + 2 + 2 + 1 = 8 ways. Choice (3)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 64,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 64,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s2-q53",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If the tea from Munnar did not get the minimum rating, what was the rating of the tea from Wayanad?",
+    "options": [
+      "3",
+      "5",
+      "1",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "Let the ratings be such that the tea with the highest rating is ranked 1 and the tea with the lowest rating is ranked 6. From (2) and (5), we get the following: Ranking Place Cup No Rating 1 Ooty 2 3 4 5 6 Cup 2 From (4), only two cups have been given even numbered ratings and one of them is given to the tea in Cup 2 (from (5)) From (3), it can be inferred that the rating of the tea in Cup 3, is an even number. Hence, the rating of the tea in Cup 5 is an odd number. Besides, the tea in Cup 3 has a higher rating than those in Cup 5, Cup 2 and Cup 1 (from (6)) Actual CAT 2017 Slot II (Answer Keys) Therefore, the ranking of Cup 3 is either 2 or 3. It cannot be 1 since the tea from Ooty is not in Cup 6. From (5), the rating of the tea in Cup 2 can either be 2 or 4. Any other even number below 10 cannot be assigned to it since there are five other cups in which the tea has been rated from 1 to 10 and all the ratings are distinct numbers. If the rating of the tea in Cup 2 is 4, the minimum possible rating for the tea in Cup 5 will be 5 and from that, the rating of the tea in Cup 3 will be 10. But 10 is the highest rating and it is not given to the tea in Cup 3 (from (2)). Therefore, the tea in Cup 2 has a rating of 2. The only rating that can be given to the tea in Cup 5 is 3. (Since it cannot be an even number and it has to be less than 5). Therefore, the rank of the tea in Cup 5 will be 5 with a rating of 3. Hence, the rating of the tea in Cup 3 will be 6. Between the ratings 3 and 6, only one rating is possible i.e. 5, because there are only two even ratings that are given to the tea in Cup 3 and Cup 2. Also, the tea in Cup 1 has a less rating than the tea in Cup 3. So the only possibility is that the tea in Cup 1 has a rating of 5 and is ranked fourth and the tea in Cup 3 has a rating of 6 and is ranked third. From (1), only the tea which has got the second highest rating can belong to Himachal and it is the tea in Cup 6. Therefore, the tea from Himachal is in Cup 6 and it has the second highest rating. The rating has to be an odd number greater than 6 and less than 10. The only number possible is 7. If it were 9, then the tea from Ooty has to be given a rating of 10 but there are only two even ratings. Hence, the tea from Himachal has got a rating of 7. The tea from Ooty will be in Cup 4. The rating of the tea from Ooty should be an odd number greater than 7 and less than 10. The only possible value is 9. The final table will be as follows: Ranking Place Cup No Rating 1 Ooty Cup 4 9 2 Himachal Cup 6 7 3 Cup 3 6 4 Cup 1 5 5 Cup 5 3 6 Cup 2 2 It is given that the rating of the tea from Munnar is less than that of the teas from Wayanad and Assam. So it can be ranked either fifth or sixth. If the tea from Munnar did not get the minimum rating, it will be ranked fifth with a rating of 3. Therefore, the teas from Assam and Wayanad will be ranked third and fourth respectively. Hence, the rating of the tea from Wayanad will be 5. Choice (2)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 53,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 53,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s2-q54",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If cups containing teas from Wayanad and Ooty had consecutive numbers, which of the following statements may be true?",
+    "options": [
+      "Cup 5 contains tea from Assam",
+      "Cup 1 contains tea from Darjeeling",
+      "Tea from Wayanad has got a rating of 6",
+      "Tea from Darjeeling got the minimum rating"
+    ],
+    "answer": 1,
+    "explanation": "Let the ratings be such that the tea with the highest rating is ranked 1 and the tea with the lowest rating is ranked 6. From (2) and (5), we get the following: Ranking Place Cup No Rating 1 Ooty 2 3 4 5 6 Cup 2 From (4), only two cups have been given even numbered ratings and one of them is given to the tea in Cup 2 (from (5)) From (3), it can be inferred that the rating of the tea in Cup 3, is an even number. Hence, the rating of the tea in Cup 5 is an odd number. Besides, the tea in Cup 3 has a higher rating than those in Cup 5, Cup 2 and Cup 1 (from (6)) Therefore, the ranking of Cup 3 is either 2 or 3. It cannot be 1 since the tea from Ooty is not in Cup 6. From (5), the rating of the tea in Cup 2 can either be 2 or 4. Any other even number below 10 cannot be assigned to it since there are five other cups in which the tea has been rated from 1 to 10 and all the ratings are distinct numbers. If the rating of the tea in Cup 2 is 4, the minimum possible rating for the tea in Cup 5 will be 5 and from that, the rating of the tea in Cup 3 will be 10. But 10 is the highest rating and it is not given to the tea in Cup 3 (from (2)). Therefore, the tea in Cup 2 has a rating of 2. The only rating that can be given to the tea in Cup 5 is 3. (Since it cannot be an even number and it has to be less than 5). Therefore, the rank of the tea in Cup 5 will be 5 with a rating of 3. Hence, the rating of the tea in Cup 3 will be 6. Between the ratings 3 and 6, only one rating is possible i.e. 5, because there are only two even ratings that are given to the tea in Cup 3 and Cup 2. Also, the tea in Cup 1 has a less rating than the tea in Cup 3. So the only possibility is that the tea in Cup 1 has a rating of 5 and is ranked fourth and the tea in Cup 3 has a rating of 6 and is ranked third. From (1), only the tea which has got the second highest rating can belong to Himachal and it is the tea in Cup 6. Therefore, the tea from Himachal is in Cup 6 and it has the second highest rating. The rating has to be an odd number greater than 6 and less than 10. The only number possible is 7. If it were 9, then the tea from Ooty has to be given a rating of 10 but there Actual CAT 2017 Slot II (Answer Keys) are only two even ratings. Hence, the tea from Himachal has got a rating of 7. The tea from Ooty will be in Cup 4. The rating of the tea from Ooty should be an odd number greater than 7 and less than 10. The only possible value is 9. The final table will be as follows: Ranking Place Cup No Rating 1 Ooty Cup 4 9 2 Himachal Cup 6 7 3 Cup 3 6 4 Cup 1 5 5 Cup 5 3 6 Cup 2 2 If the cups containing teas from Wayanad and Ooty have consecutive numbers, then the Cup containing tea from Wayanad can either be Cup 5 or Cup 3. But the tea from Wayanad cannot be in Cup 3 because the tea from Assam got a higher rating than the tea from Wayanad. Therefore, the tea from Wayanad should be in Cup 5. In this case, the tea from Munnar will be in Cup 2 and the tea from Darjeeling can either be in Cup 1 or Cup 3. Choice (2)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 54,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 54,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  }
+]

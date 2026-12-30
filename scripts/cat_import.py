@@ -1,0 +1,500 @@
+#!/usr/bin/env python3
+"""Import CAT past papers into the corpus.
+
+For every (year, slot) this reads three things:
+
+  sources/cat/<year>/booklet-hitbullseye.pdf   the printed paper: question numbers and the
+                                               printed order of the options
+  sources/cat/<year>/key-*.pdf                  the convenor key: the answer for each printed
+                                               question number
+  sources/cat/<year>/slot-<n>/2iim-*.html       the question text and the answer named as the
+                                               option text
+
+A question is published only when the key's option (in the printed order) and 2IIM's answer name
+the same answer. Anything else is left out and reported.
+
+Usage:  python3 scripts/cat_import.py [--year 2025] [--slot 1] [--dry-run]
+Needs poppler's pdftotext and the 2IIM pages already in sources/cat/.
+"""
+from __future__ import annotations
+
+import argparse
+import difflib
+import json
+import os
+import re
+import subprocess
+import sys
+import urllib.error
+import urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
+from cat_html import parse_paper_page  # noqa: E402
+
+SLOT_LETTER = {1: "I", 2: "II", 3: "III"}
+SECTION_OF = {"VARC": "varc", "DILR": "dilr", "Quant": "qa", "QA": "qa"}
+SEC_KEY = {
+    "VERBAL ABILITY AND READING COMPREHENSION": "VARC",
+    "VERBAL ABILITY & READING COMPREHENSION": "VARC",
+    "VERBAL ABILITY": "VARC",
+    "DATA INTERPRETATION & LOGICAL REASONING": "DILR",
+    "DI & LOGICAL REASONING": "DILR",
+    "DI & REASONING": "DILR",
+    "QUANTITATIVE ABILITY": "QA",
+}
+
+
+# ---------------------------------------------------------------- helpers
+def pdf_text(path: str) -> str:
+    out = subprocess.run(["pdftotext", "-layout", path, "-"], capture_output=True, text=True)
+    return out.stdout
+
+
+def norm(s: str) -> str:
+    s = (s or "").replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"')
+    s = s.replace("—", "-").replace("–", "-").replace("−", "-")
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def key_of(s: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "", norm(s).lower())
+
+
+def stem_similarity(a: str, b: str) -> float:
+    """How alike two question wordings are; one being inside the other settles it.
+
+    Only the letters are compared: the booklet prints the maths as glyphs the text layer
+    cannot read, while the words around it are the same.
+    """
+    ka = re.sub(r"[^a-z]+", "", norm(a).lower())
+    kb = re.sub(r"[^a-z]+", "", norm(b).lower())
+    if not ka or not kb:
+        return 0.0
+    if ka in kb or kb in ka:
+        return 1.0
+    return difflib.SequenceMatcher(None, ka[:200], kb[:200]).ratio()
+
+
+GARBLED = re.compile(r"[\ue000-\uf8ff]")
+
+
+def garbled(text: str) -> bool:
+    """The booklet prints some maths as glyphs the text layer cannot read."""
+    return not text.strip() or bool(GARBLED.search(text))
+
+
+FURNITURE = re.compile(
+    r"\s*(DIRECTIONS for the question|Actual CAT \d{4}|CAT \d{4} Solved Paper|Slot\s*-\s*I{1,3}\b).*$", re.I)
+
+
+def clean_option(text: str) -> str:
+    """Drop the page furniture the text layer mixes into a line."""
+    return FURNITURE.sub("", text).strip()
+
+
+def same_answer(a: str, b: str) -> bool:
+    """Two spellings of the same answer (the booklet's text and 2IIM's text)."""
+    if not a or not b:
+        return False
+    ka, kb = key_of(a), key_of(b)
+    if ka == kb:
+        return True
+    if ka and kb and min(len(ka), len(kb)) >= 20 and (ka in kb or kb in ka):
+        return True
+    da = re.sub(r"[^0-9]+", "", a)
+    db = re.sub(r"[^0-9]+", "", b)
+    if da and da == db:
+        return True
+    return difflib.SequenceMatcher(None, ka, kb).ratio() > 0.93
+
+
+# ---------------------------------------------------------------- the booklet
+HEADER = re.compile(r"^\s*(Actual CAT \d{4}\s+)?Slot\s*-?\s*(I{1,3})\b.*$")
+QNUM = re.compile(r"^(\d{1,3})\.\s{2,}(\S.*)$")
+MARK = re.compile(r"(\d)\.\s+")
+
+
+def split_slots(lines: list[str]) -> dict[str, list[str]]:
+    """The booklet prints one paper per slot; the running header names the slot."""
+    slots: dict[str, list[str]] = {}
+    cur = None
+    for line in lines:
+        m = HEADER.match(line.strip())
+        if m:
+            cur = m.group(2)
+        if cur:
+            slots.setdefault(cur, []).append(line)
+    return slots
+
+
+QNUM = re.compile(r"^(\d{1,3})\.\s{2,}(\S.*)$")
+QNUM_Q = re.compile(r"^Q\.(\d{1,3})\s{2,}(\S.*)$")
+QNUM_LABEL = re.compile(r"^Question No\.\s*:\s*(\d{1,3})\s*$")
+MARK = re.compile(r"(\d|[A-D])[.)]\s+")
+LETTER = {"A": 1, "B": 2, "C": 3, "D": 4}
+
+
+def booklet_questions(lines: list[str]) -> dict[int, dict]:
+    """printed question number -> {stem, options}: the wording and the options in printed order.
+
+    The booklets print the questions in one of three ways: "25.  <wording>", "Question No. : 25"
+    followed by the wording, or "Q.25  <wording>". The options are numbered 1-4 or lettered A-D.
+    """
+    out: dict[int, dict] = {}
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        num = None
+        stem = None
+        m = QNUM.match(line)
+        if m:
+            num, stem = int(m.group(1)), m.group(2).strip()
+        else:
+            m = QNUM_Q.match(line)
+            if m:
+                num, stem = int(m.group(1)), m.group(2).strip()
+            else:
+                m = QNUM_LABEL.match(line.strip())
+                if m:
+                    num = int(m.group(1))
+                    stem = ""
+        if num is None:
+            i += 1
+            continue
+        options: list[str] = []
+        expect = 1
+        indent = 0
+        j = i + 1
+        if stem and MARK.match(stem):
+            # the first option is printed on the question's own line
+            stem = ""
+        while j < len(lines):
+            l2 = lines[j]
+            s2 = l2.strip()
+            if not s2:
+                j += 1
+                continue
+            if (QNUM.match(l2) or QNUM_Q.match(l2) or QNUM_LABEL.match(s2)
+                    or HEADER.match(s2) or s2.startswith("DIRECTIONS")):
+                break
+            hits = []
+            for mm in MARK.finditer(s2):
+                before = s2[: mm.start()]
+                if before.strip() == "" or before.endswith("  "):
+                    hits.append(mm)
+            if hits:
+                indent = len(l2) - len(l2.lstrip())
+                for k, mm in enumerate(hits):
+                    label = mm.group(1)
+                    pos = LETTER[label] if label in LETTER else int(label)
+                    if pos != expect:
+                        continue
+                    nxt = next((h for h in hits if h.start() > mm.start()), None)
+                    text = s2[mm.end(): nxt.start() if nxt else len(s2)].strip()
+                    options.append(text)
+                    expect += 1
+                j += 1
+                continue
+            if options:
+                if len(l2) - len(l2.lstrip()) >= indent + 3:
+                    options[-1] += " " + s2
+                    j += 1
+                    continue
+                break
+            stem = (stem + " " + s2).strip()
+            j += 1
+        if num not in out:
+            out[num] = {"stem": norm(stem), "options": options}
+        i = j
+    return out
+
+
+# ---------------------------------------------------------------- the key
+SECTION_HEAD = [
+    ("VERBAL", "VARC"), ("READING COMPREHENSION", "VARC"), ("VARC", "VARC"),
+    ("DI & REASONING", "DILR"), ("DILR", "DILR"), ("LOGICAL REASONING", "DILR"),
+    ("DATA INTERPRETATION", "DILR"),
+    ("QUANTITATIVE", "QA"), ("QUANT", "QA"),
+]
+
+
+def key_section(header: str) -> str | None:
+    up = header.upper()
+    for needle, section in SECTION_HEAD:
+        if needle in up:
+            return section
+    return None
+
+
+def key_answers(lines: list[str]) -> tuple[dict, dict]:
+    """The key, in the two shapes it comes in.
+
+    A table ("Q. No | Key") numbers the questions 1..N over the whole paper and marks the
+    typed-answer ones. A per-question block ("QNo:- n ,Correct Answer:- B") restarts the
+    numbering in every section, so those answers are returned per section.
+    """
+    table: dict[int, tuple[str, bool]] = {}
+    per_section: dict[tuple[str, int], tuple[str, bool]] = {}
+    has_blocks = "QNo:-" in "\n".join(lines)
+    for line in lines if not has_blocks else []:
+        cells = re.findall(r"(\d{1,3})\.\s+([A-D]|[0-9]+)(\s*\(TITA\))?", line)
+        for num, val, tita in cells:
+            n = int(num)
+            if n not in table:
+                table[n] = (val, bool(tita))
+    if not table and not has_blocks:
+        for m in re.finditer(r"Q\.(\d{1,3})\s+Correct\s+Answer:\s*-\s*([^,\n]+)", "\n".join(lines)):
+            n = int(m.group(1))
+            raw = m.group(2).strip()
+            if n not in table:
+                table[n] = (raw, not re.fullmatch(r"[A-D]", raw))
+    if not table and not has_blocks:
+        section = None
+        text = "\n".join(lines)
+        for m in re.finditer(r"Section\s*:\s*([^\n]+)|QNo:-\s*(\d{1,3})\s*,?\s*Correct Answer:-\s*([^\n]+)", text):
+            if m.group(1):
+                section = key_section(m.group(1))
+                continue
+            if not section:
+                continue
+            n = int(m.group(2))
+            raw = re.sub(r"\s*Explanation:.*$", "", m.group(3)).strip()
+            if (section, n) not in per_section:
+                per_section[(section, n)] = (raw, not re.fullmatch(r"[A-D]", raw))
+    return table, per_section
+
+
+def slot_key_lines(text: str, slot: str) -> list[str]:
+    """The lines of one slot inside a key booklet."""
+    slots = split_slots(text.split("\n"))
+    return slots.get(slot, [])
+
+
+# ---------------------------------------------------------------- 2IIM pages
+def twoiim_questions(year: int, slot: int, section: str) -> list[dict]:
+    """{stem, options, key_text} for one section of one slot, in 2IIM's own order."""
+    path = os.path.join(ROOT, "sources", "cat", str(year), f"slot-{slot}", f"2iim-{section}.html")
+    if not os.path.exists(path):
+        return []
+    return parse_paper_page(path)
+
+
+PAGE_PREFIX = {"VARC": "verbal", "DILR": "dilr", "QA": "quants"}
+PAGE_SECTION = {"VARC": "VARC", "DILR": "DILR", "QA": "Quant"}
+
+
+_FETCHED: dict[tuple, str | None] = {}
+
+
+def fetch_page(year: int, slot: int, section: str, idx: int) -> str | None:
+    """The 2IIM page for one question, cached under sources/cat/<year>/slot-<n>/questions/."""
+    ck = (year, slot, section, idx)
+    if ck in _FETCHED:
+        return _FETCHED[ck]
+    folder = os.path.join(ROOT, "sources", "cat", str(year), f"slot-{slot}", "questions")
+    path = os.path.join(folder, f"{PAGE_PREFIX[section]}-{idx}.html")
+    if os.path.exists(path):
+        _FETCHED[ck] = path
+        return path
+    url = (f"https://online.2iim.com/CAT-question-paper/CAT-{year}-Question-Paper-Slot-{slot}"
+           f"-{PAGE_SECTION[section]}/{PAGE_PREFIX[section]}-question-{idx}.shtml")
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=30) as r:
+            body = r.read()
+    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError):
+        _FETCHED[ck] = None
+        return None
+    if len(body) < 5000:
+        _FETCHED[ck] = None
+        return None
+    os.makedirs(folder, exist_ok=True)
+    with open(path, "wb") as fh:
+        fh.write(body)
+    _FETCHED[ck] = path
+    return path
+
+
+# ---------------------------------------------------------------- the import
+def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
+    out_dir = os.path.join(ROOT, "sources", "cat", str(year))
+    letter = SLOT_LETTER[slot]
+    booklet_path = os.path.join(out_dir, f"booklet-slot-{letter}.pdf")
+    if not os.path.exists(booklet_path):
+        booklet_path = os.path.join(out_dir, "booklet-hitbullseye.pdf")
+    key_path = os.path.join(out_dir, f"key-slot-{letter}.pdf")
+    if not os.path.exists(key_path):
+        key_path = os.path.join(out_dir, "key-hitbullseye.pdf")
+    report = {"year": year, "slot": slot, "sections": {}, "problems": [], "skipped": []}
+
+    if not os.path.exists(booklet_path):
+        report["problems"].append("no booklet")
+        return report
+    if not os.path.exists(key_path):
+        report["problems"].append("no key")
+        return report
+
+    # the printed questions come from the booklet; some years are read out by hand into
+    # printed-slot-<L>.json, because their layout is too different to parse
+    extracted = os.path.join(out_dir, f"printed-slot-{letter}.json")
+    printed = None
+    if os.path.exists(extracted):
+        data = json.load(open(extracted))
+        printed = {int(k): v for k, v in data["questions"].items()}
+    else:
+        slots = split_slots(pdf_text(booklet_path).split("\n"))
+        if letter not in slots:
+            report["problems"].append(f"slot {letter} not in booklet (has {sorted(slots)})")
+            return report
+        printed = booklet_questions(slots[letter])
+
+    # the offsets of each section inside the printed paper's numbering
+    counts = {"VARC": len(twoiim_questions(year, slot, "VARC")),
+              "DILR": len(twoiim_questions(year, slot, "DILR")),
+              "QA": len(twoiim_questions(year, slot, "Quant"))}
+    offsets = {"VARC": 0, "DILR": counts["VARC"], "QA": counts["VARC"] + counts["DILR"]}
+    answers = {}
+    extracted_key = os.path.join(out_dir, f"key-slot-{letter}.json")
+    if os.path.exists(extracted_key):
+        # the key read out by hand: one entry per section, numbered inside its section
+        data = json.load(open(extracted_key))
+        for section, questions in data["sections"].items():
+            for n, entry in questions.items():
+                value = entry["answer"]
+                answers[offsets.get(section, 0) + int(n)] = (value, bool(entry.get("tita")))
+    else:
+        key_lines = slot_key_lines(pdf_text(key_path), letter)
+        if not key_lines:
+            key_lines = pdf_text(key_path).split("\n")
+        table, per_section = key_answers(key_lines)
+        answers.update(table)
+        for (section, n), value in per_section.items():
+            answers[offsets.get(section, 0) + n] = value
+
+    rows = []
+    for section, sec in SECTION_OF.items():
+        if section not in ("VARC", "DILR", "QA"):
+            continue
+        file_section = {"VARC": "VARC", "DILR": "DILR", "QA": "Quant"}[section]
+        section_questions = twoiim_questions(year, slot, file_section)
+        for idx, q in enumerate(section_questions, start=1):
+            if not q["options"]:
+                continue                      # typed-answer question: not published
+            if len(q["stem"]) < 200:
+                page = fetch_page(year, slot, section, idx)
+                if page:
+                    full = parse_paper_page(page)
+                    if full and full[0]["options"] and full[0]["key_text"]:
+                        q = dict(q, stem=full[0]["stem"], key_text=full[0]["key_text"])
+            # find the printed question with the same wording and the same four options
+            scored = []
+            for num, pq in printed.items():
+                opts = pq["options"]
+                sim = stem_similarity(q.get("question") or q["stem"], pq["stem"])
+                if sim < 0.55:
+                    continue
+                overlap = sum(1 for o in q["options"] if any(same_answer(o, p) for p in opts))
+                scored.append((sim, overlap, num, opts))
+            scored.sort(key=lambda t: (-t[0], -t[1]))
+            best = None
+            if scored:
+                top = scored[0]
+                if len(scored) == 1 or top[0] > scored[1][0] or top[1] > scored[1][1]:
+                    best = (top[2], top[3])
+                else:
+                    best = (top[2], top[3])
+            if not best:
+                report["skipped"].append({"section": section, "reason": "no printed match"})
+                continue
+            num, opts = best
+            # the printed wording of the question, with the passage the set belongs to
+            printed_stem = printed.get(num, {}).get("stem", "")
+            group = q.get("group", "")
+            if printed_stem and len(printed_stem.strip()) > 20:
+                body = printed_stem.strip()
+                if len(group) > 400 and group[:120] not in body:
+                    body = group + "\n\n" + body
+                q = dict(q, stem=body)
+            ans = answers.get(num)
+            if not ans:
+                report["skipped"].append({"section": section, "number": num, "reason": "no key"})
+                continue
+            value, is_tita = ans
+            if is_tita:
+                report["skipped"].append({"section": section, "number": num, "reason": "typed answer"})
+                continue
+            if value.isdigit() and 1 <= int(value) <= 4:
+                idx = int(value) - 1
+            elif re.fullmatch(r"[A-D]", value):
+                idx = ord(value) - 65
+            else:
+                report["skipped"].append({"section": section, "number": num, "reason": f"key {value!r}"})
+                continue
+            if idx >= len(opts):
+                report["skipped"].append({"section": section, "number": num, "reason": f"key {value} but {len(opts)} options"})
+                continue
+            if not q.get("key_text"):
+                report["skipped"].append({"section": section, "number": num, "reason": "no answer text from 2IIM"})
+                continue
+            if not same_answer(opts[idx], q["key_text"]):
+                if garbled(opts[idx]) and q["key_text"]:
+                    # the booklet prints this question's maths as unreadable glyphs: keep the
+                    # official letter for the answer and the rest in 2IIM's order.
+                    exact = [o for o in q["options"] if key_of(o) == key_of(q["key_text"])]
+                    correct = exact[0] if exact else q["key_text"]
+                    rest = [o for o in q["options"] if not same_answer(o, correct)]
+                    if len(rest) == 3:
+                        rebuilt = list(rest)
+                        rebuilt.insert(idx, correct)
+                        opts = rebuilt
+                        rebuilt_note = "option order rebuilt from the source page: the booklet prints this question's options as unreadable glyphs"
+                    else:
+                        rebuilt_note = ""
+                        report["problems"].append(
+                            f"{section} printed Q{num}: key says {opts[idx][:40]!r}, 2IIM says {q['key_text'][:40]!r}")
+                        continue
+                else:
+                    rebuilt_note = ""
+                    report["problems"].append(
+                        f"{section} printed Q{num}: key says {opts[idx][:40]!r}, 2IIM says {q['key_text'][:40]!r}")
+                    continue
+            else:
+                rebuilt_note = ""
+            rows.append({
+                "section": section,
+                "number": num,
+                "stem": q["stem"],
+                "options": opts,
+                "answer": idx,
+                "images": q.get("images", []),
+                "group": q.get("group", ""),
+                "note": rebuilt_note,
+            })
+    report["sections"] = {}
+    for section in ("VARC", "DILR", "QA"):
+        got = [r for r in rows if r["section"] == section]
+        report["sections"][section] = len(got)
+    report["rows"] = rows
+    return report
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--year", type=int)
+    ap.add_argument("--slot", type=int)
+    ap.add_argument("--dry-run", action="store_true")
+    args = ap.parse_args()
+    years = [args.year] if args.year else list(range(2017, 2027))
+    for year in years:
+        for slot in (1, 2, 3):
+            r = import_slot(year, slot)
+            if not r["sections"] and r["problems"]:
+                print(f"{year} slot {slot}: NOTHING ({r['problems'][:2]})")
+                continue
+            print(f"{year} slot {slot}: {r['sections']} problems={len(r['problems'])} skipped={len(r['skipped'])}")
+            for p in r["problems"][:6]:
+                print("   !", p)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,173 @@
+{
+  "answers": [
+    {
+      "idx": 1,
+      "type": "mcq",
+      "option_index": 0,
+      "option_text": "18",
+      "why": "The target 2a+3b-3c is in the span of the two constraint rows: solve alpha*(1,-6,6)+beta*(6,3,-3)=(2,3,-3) gives alpha=-4/13, beta=5/13 (third equation consistent). So 2a+3b-3c = (-4/13)*4 + (5/13)*50 = (-16+250)/13 = 234/13 = 18. Option index 0.",
+      "confidence": "high"
+    },
+    {
+      "idx": 2,
+      "type": "mcq",
+      "option_index": 0,
+      "option_text": "880",
+      "why": "Type x bread x size = 5*4*2 = 40 base orders. Sauces: choose up to 2 of 6 = C(6,0)+C(6,1)+C(6,2) = 1+6+15 = 22. Total = 40*22 = 880. Option index 0.",
+      "confidence": "high"
+    },
+    {
+      "idx": 3,
+      "type": "mcq",
+      "option_index": 1,
+      "option_text": "0",
+      "why": "Base 1/4 < 1, so log_{1/4}(X) > 0 requires 0 < X < 1, i.e. 0 < n^2-7n+11 < 1. The second inequality gives n^2-7n+10 < 0 -> (n-2)(n-5) < 0 -> 2 < n < 5, so n in {3,4}. But n=3 gives n^2-7n+11 = -1 and n=4 gives -1, both negative, so the log is undefined. (n=2 and n=5 give exactly 1 -> log = 0.) Hence 0 valid integers. Option index 1.",
+      "confidence": "high"
+    },
+    {
+      "idx": 4,
+      "type": "mcq",
+      "option_index": 0,
+      "option_text": "41",
+      "why": "Sum of 1..57 odd = 29^2 = 841. Sum below k = ((k-1)/2)^2 = t^2 with k = 2t+1. Sum above k = 841 - t^2 - (2t+1). Setting them equal: t^2 = 841 - t^2 - 2t - 1 -> 2t^2 + 2t - 840 = 0 -> t^2 + t - 420 = 0 -> (t-20)(t+21) = 0 -> t = 20 -> k = 41. Option index 0.",
+      "confidence": "high"
+    },
+    {
+      "idx": 5,
+      "type": "tita",
+      "value": 6,
+      "why": "Digits are non-zero, so from {1..9}; perfect squares excluded (1,4,9), leaving {2,3,5,6,7,8}. Exactly one digit prime means one from {2,3,5,7} and two from the non-prime {6,8}. Minimum 3-digit number = 268. 268 = 2^2 * 67, so number of factors = (2+1)(1+1) = 6.",
+      "confidence": "high"
+    },
+    {
+      "idx": 6,
+      "type": "mcq",
+      "option_index": 3,
+      "option_text": "3221",
+      "why": "Simple interest per year = (18960-13920)/3.5 = 1440; P = 13920 - 3*1440 = 9600; rate = 1440/9600 = 15% p.a. Compounded half-yearly for 2 years: A = 9600*(1.075)^4 = 9600*1.335469 = 12820.50, so interest = 3220.50, nearest to 3221. Option index 3.",
+      "confidence": "high"
+    },
+    {
+      "idx": 7,
+      "type": "tita",
+      "value": 3,
+      "why": "Integer roots r,s need r+s = 5 and rs = k >= 0. Writing s = 0..5 gives k = s(5-s) = 0, 4, 6, 6, 4, 0; any s <= -1 gives k < 0. Distinct non-negative k: {0, 4, 6} -> 3 values.",
+      "confidence": "high"
+    },
+    {
+      "idx": 8,
+      "type": "mcq",
+      "option_index": 3,
+      "option_text": "$\\frac{1}{2}$",
+      "why": "min f = 8c - 4c^2 (at x = 2c); max g = 9c^2/4 - 2c (at x = 3c/2). Need 8c - 4c^2 > 9c^2/4 - 2c -> multiply by 4: 40c - 25c^2 > 0 -> 5c(8 - 5c) > 0 -> 0 < c < 8/5. Among the options only c = 1/2 qualifies (c = 2 fails: min f = 16-16 = 0 vs max g = 9-4 = 5). Option index 3.",
+      "confidence": "high"
+    },
+    {
+      "idx": 9,
+      "type": "mcq",
+      "option_index": 1,
+      "option_text": "25",
+      "why": "Start 200 L with 60 L acid. Replace 20% (40 L) with water: 160 L, 36 L acid. Replace 10% (16 L) with acid: 160 L, 32.4 + 16 = 48.4 L acid. Replace 15% (24 L) with water: 160 L, 48.4 - 7.26 = 41.14 L acid. Acid % = 41.14/160 = 25.71%, nearest to 25. Option index 1.",
+      "confidence": "high"
+    },
+    {
+      "idx": 10,
+      "type": "mcq",
+      "option_index": 3,
+      "option_text": "86400",
+      "why": "Times in AP summing to 180 min with first 30 -> 30,40,50,60. Let speeds (m/min) be 960, 960+d, 960+2d, 960+3d. Total distance = sum (960+(i-1)d)(30+10(i-1)) = 172800 + 320d = 224000 -> d = 160. Speeds 960,1120,1280,1440; fourth part distance = 1440*60 = 86400 m (and check 28800+44800+64000+86400 = 224000). Option index 3.",
+      "confidence": "high"
+    },
+    {
+      "idx": 11,
+      "type": "mcq",
+      "option_index": 3,
+      "option_text": "99",
+      "why": "Morning = 13x, afternoon = 9x; after 21 transfer: (13x-21)/(9x+21) = 19/14 -> 182x - 294 = 171x + 399 -> x = 63, so 819 and 567, becoming 798 and 588. New students 3y and 8y: (798+3y)/(588+8y) = 5/4 -> 3192+12y = 2940+40y -> y = 9 -> new students = 11*9 = 99. Option index 3.",
+      "confidence": "high"
+    },
+    {
+      "idx": 12,
+      "type": "mcq",
+      "option_index": 2,
+      "option_text": "$20(3+\\sqrt{14})$",
+      "why": "With angle PQC = 45 deg, the right triangle from C to the midpoint of PQ is isoceles, so half-chord = distance d1 and d1^2 + d1^2 = R^2 = 72 -> d1 = 6, so PQ = 12. Ratio 3:2 with the chords on opposite sides of a diameter gives d2 = 4, so SR = 2*sqrt(72-16) = 4 sqrt(14). Height between chords = d1 + d2 = 10. Area = (1/2)(12 + 4 sqrt(14))(10) = 60 + 20 sqrt(14) = 20(3 + sqrt(14)). Option index 2.",
+      "confidence": "medium"
+    },
+    {
+      "idx": 13,
+      "type": "mcq",
+      "option_index": 1,
+      "option_text": "$\\frac{29}{9}$",
+      "why": "Fourth vertex S = P + R - Q = (-3,-2) + (9,1) - (1,-5) = (5,4). Diagonal from Q(1,-5) to S(5,4): parameter t with y = -5 + 9t = 0 -> t = 5/9, x = 1 + 4*(5/9) = 29/9. Option index 1.",
+      "confidence": "high"
+    },
+    {
+      "idx": 14,
+      "type": "tita",
+      "value": 55,
+      "why": "Remaining girls 0.6G = remaining boys 0.4B + 8 -> 3G = 2B + 40. Since 40% of G and 60% of B must be whole numbers, G is a multiple of 5 and B is a multiple of 5, and 2B+40 must be divisible by 3 -> B = 1 (mod 3). With B > 10, the smallest multiple of 5 with B = 1 mod 3 is B = 25, giving G = (50+40)/3 = 30 (a multiple of 5). Check: girls left 12, boys left 10, difference 8. Total students = 25 + 30 = 55.",
+      "confidence": "medium"
+    },
+    {
+      "idx": 15,
+      "type": "tita",
+      "value": 60,
+      "why": "Area = (1/2)d1 d2 = 396 -> d1 d2 = 792; and d1^2 + d2^2 = 4s^2 = 4*36^2 = 5184. Then (d1 - d2)^2 = 5184 - 2*792 = 3600, so |d1 - d2| = 60.",
+      "confidence": "high"
+    },
+    {
+      "idx": 16,
+      "type": "tita",
+      "value": 175,
+      "why": "Cost of 13 chairs = 1300; with 26% profit, revenue = 1300*1.26 = 1638. The customer pays the discounted price of 12 chairs, so revenue = 12*0.78*M = 9.36M = 1638 -> M = 175.",
+      "confidence": "high"
+    },
+    {
+      "idx": 17,
+      "type": "tita",
+      "value": 16,
+      "why": "x + y < 14 with x > y >= 3 integers: x <= 13 - y, so y + 1 <= 13 - y -> y <= 6. For y = 3,4,5,6 the counts of x are 7 (x=4..10), 5 (5..9), 3 (6..8), 1 (7), total = 16.",
+      "confidence": "high"
+    },
+    {
+      "idx": 18,
+      "type": "mcq",
+      "option_index": 3,
+      "option_text": "38400",
+      "why": "Cost per unit of work: Arun 2160*24 = 51840, Varun 2400*21 = 50400, Tarun 2160*15 = 32400. So use Tarun for the maximum 10 days (10/15 = 2/3 of the work, cost 21600); the remaining 1/3 needs 7 Varun days (7/21 = 1/3, cost 16800). Total 38400 rupees. Using Arun instead would cost 21600 + 2160*8 = 38880, which is higher. Option index 3.",
+      "confidence": "medium"
+    },
+    {
+      "idx": 19,
+      "type": "mcq",
+      "option_index": 2,
+      "option_text": "58",
+      "why": "LHS = prod_{k=1}^{20} (3^k)^k = 3^{sum k^2} = 3^{20*21*41/6} = 3^{2870}. RHS = 3^{sum_{k=21}^{20+m} k} = 3^{(20+m)(21+m)/2 - 210}. Need (20+m)(21+m)/2 - 210 > 2870 -> (m+20)(m+21) > 6160 -> m^2 + 41m - 5740 > 0. m = 58 gives 3364 + 2378 = 5742 > 5740 (sum 21..78 = 3081 - 210 = 2871 > 2870); m = 57 gives sum 21..77 = 3003 - 210 = 2793 < 2870. So m = 58. Option index 2.",
+      "confidence": "high"
+    },
+    {
+      "idx": 20,
+      "type": "tita",
+      "value": 15,
+      "why": "10 shares of A = 1200, so B + C = 2100 with b + c = 20 and 90b + 150c = 2100 -> 90(20-c) + 150c = 2100 -> 1800 + 60c = 2100 -> c = 5, b = 15.",
+      "confidence": "high"
+    },
+    {
+      "idx": 21,
+      "type": "tita",
+      "value": 900,
+      "why": "Let gold = G, bonds = 0.25G, stocks = 100000 - 1.25G. Gain: 0.10(100000 - 1.25G) + 0.06(0.25G) + 0.08G = 8200 -> 10000 - 0.125G + 0.015G + 0.08G = 8200 -> -0.03G = -1800 -> G = 60000, so bonds = 15000 and gain from bonds = 0.06*15000 = 900.",
+      "confidence": "high"
+    },
+    {
+      "idx": 22,
+      "type": "mcq",
+      "option_index": 3,
+      "option_text": "$(3, \\sqrt{10}) \\cup[5, \\sqrt{26}) \\cup\\{6\\}$",
+      "why": "With n = [x]: for x in [3,4) need [x^2] = 9 -> x in [3, sqrt(10)); for x in [4,5) need [x^2] = 16 -> x in [4, sqrt(17)); for x in [5,6) need [x^2] = 25 -> x in [5, sqrt(26)); x = 6 works since [36] = 36 = 6^2. So S = [3,sqrt10) u [4,sqrt17) u [5,sqrt26) u {6}. Option 0 wrongly includes points up to sqrt27 (x^2 = 26 or 27 there); options 1 and 2 include endpoint sqrt10 / sqrt26 where floor(x^2) != n^2. Option 3 is entirely inside S. Option index 3.",
+      "confidence": "high"
+    }
+  ],
+  "notes": "All 22 questions answered from the text alone; no external sources consulted. Items where the wording required an interpretation assumption: idx 12 (assumes 'separated by one of the diameters' means the chords lie on opposite sides of the centre, giving distance ratio 3:2 as d1:d2 = 6:4 = 3:2) and idx 14 (assumes the percentages that leave must be whole students, forcing B and G to be multiples of 5; without that integer constraint the minimum would be B = 13, G = 22, total 35). idx 18 assumes multiple workers may work on the same day. idx 3 legitimately has answer 0 because the argument of the log is negative for the only candidate integers."
+}

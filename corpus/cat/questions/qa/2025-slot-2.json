@@ -1,0 +1,497 @@
+[
+  {
+    "id": "cat-2025-s2-q49",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "  If If log 64 x 2  log8 y  3 log 512 y z  4, where x, y and z are positive real numbers, then the minimum possible value of (x + y + x) is",
+    "options": [
+      "96",
+      "36",
+      "24",
+      "48"
+    ],
+    "answer": 3,
+    "explanation": "log64x2 + log8y + 3log512 (z √y) = 4. Convert all logs to base 2 (since 64 = 26, 8 = 23, 512 = 29): log64x2 = (2log2x)/6 =1/3log2x ,log8√y = ½(log2y)/3 = 1/6log2y, and 3log512(z √y) = 3⋅log2(z √y)/9 =1/3(log2z + 1/2log2y) = 1/3log2z + 1/6log2y Adding the three pieces gives 1/3log2x + 1/6log2y + (1/3log2z + 1/6log2y) = 1/3(log2x + log2y + log2z) = 4. So, log2(xyz) =12 ⟹ xyz =212. By AM – GM for positive x, y, z x + y + z ≥ 3(xyz)1/3 = 3⋅24 = 48,with equality when x = y = z = 16. Hence the minimum possible value of x + y + z is 48.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 2",
+      "year": 2025,
+      "version": "Slot 2",
+      "number": 49,
+      "file": "sources/cat/2025/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 49,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2025-s2-q60",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "  If 9 x  23  4 3 x  2 x  2  27  0 , then the products of all possible value of x is 2 2",
+    "options": [
+      "15",
+      "20",
+      "5",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "Put t = x^2+2x-2: the equation becomes y^2/9 - 4y + 27 = 0 with y = 3^t, i.e. y^2 - 36y + 243 = 0, so y = 27 or 9, giving x^2+2x-5=0 or x^2+2x-4=0; the product of all four roots is (-5)(-4) = 20.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 2",
+      "year": 2025,
+      "version": "Slot 2",
+      "number": 60,
+      "file": "sources/cat/2025/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 60,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "20",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2025-s2-q48",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "Let ABCDEF be a regular hexagon and P and Q be the midpoints of AB and CD, respectively. Then, the ratio of the areas of trapezium PBCQ and hexagon ABCDEF is",
+    "options": [
+      "6 : 19",
+      "5 : 24",
+      "7 : 24",
+      "6 : 25"
+    ],
+    "answer": 1,
+    "explanation": "With side 2 the trapezium has parallel sides 3 and 2 and height sqrt(3)/2, giving area 5sqrt(3)/4, while the hexagon has area 6sqrt(3); the ratio is 5:24.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 2",
+      "year": 2025,
+      "version": "Slot 2",
+      "number": 48,
+      "file": "sources/cat/2025/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 48,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "5 : 24",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2025-s2-q53",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Let an be the nth term of a decreasing infinite geometric progression if a1 + a2 + a3 = 52 and a1a2 + a2a3 + a3a1 = 624, then the sum of this geometric progression is",
+    "options": [
+      "54",
+      "60",
+      "57",
+      "63 andgx   x                   x"
+    ],
+    "answer": 0,
+    "explanation": "Since a1a2+a2a3+a3a1 = a1 r (a1+a2+a3) = 624, we get a1 r = 12 and a1(1+r+r^2)=52, giving 3r^2-10r+3=0 so r=1/3 (decreasing) and a1=36; the sum is 36/(1-1/3) = 54.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 2",
+      "year": 2025,
+      "version": "Slot 2",
+      "number": 53,
+      "file": "sources/cat/2025/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 53,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "54",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2025-s2-q67",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "The ratio of expenditures of Lakshmi and Meenakshi is 2 : 3, and the ratio of income of Lakshmi to expenditure of Meenakshi is 6 : 7. If excess of income over expenditure is saved by Lakshmi and Meenakshi, and the ratio of their savings is 4 : 9, then the ratio of their incomes is",
+    "options": [
+      "3 : 5",
+      "5 : 6",
+      "7 : 8",
+      "2 : 1"
+    ],
+    "answer": 0,
+    "explanation": "Taking expenditures 2k and 3k, Lakshmi's income is (6/7)(3k) = 18k/7 so her saving is 4k/7 and Meenakshi's saving 9k/7, giving her income 30k/7; the income ratio is 18:30 = 3:5.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 2",
+      "year": 2025,
+      "version": "Slot 2",
+      "number": 67,
+      "file": "sources/cat/2025/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 67,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3 : 5",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2025-s2-q50",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "The set of all real values of x for which (x2 - |x + 9| + x) > 0, is",
+    "options": [
+      "(– ∞, –3) ∪ (3, ∞)",
+      "(– 9, – 3) ∪ (3, ∞)",
+      "(– ∞, – 9) ∪ (9, ∞)",
+      "(– ∞, –9) ∪ (3, ∞)"
+    ],
+    "answer": 0,
+    "explanation": "For x >= -9 the expression is x^2-9 > 0, giving x < -3 or x > 3; for x < -9 it is (x+1)^2+8 > 0 always, so the set is (-inf,-3) union (3,inf).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 2",
+      "year": 2025,
+      "version": "Slot 2",
+      "number": 50,
+      "file": "sources/cat/2025/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 50,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "(– ∞, –3) ∪ (3, ∞)",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2025-s2-q65",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "An item with a cost price of Rs. 1650 is sold at a certain discount on a fixed marked price to earn a profit of 20% on the cost price. If the discount was doubled, the profit would have been Rs. 110. The rate of discount, in percentage, at which the profit percentage would be equal to the rate of discount, is nearest to",
+    "options": [
+      "18",
+      "12",
+      "16",
+      "14"
+    ],
+    "answer": 3,
+    "explanation": "From 1980 = MP(1-d) and 1760 = MP(1-2d) we get d = 10% and MP = 2200; setting profit% = discount% gives (550-2200r)/1650 = r, so r = 1/7 = 14.3%, nearest 14.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 2",
+      "year": 2025,
+      "version": "Slot 2",
+      "number": 65,
+      "file": "sources/cat/2025/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 65,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "14",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2025-s2-q47",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "The equations 3x2-5x + p = 0 and 2x2 - 2x + q = 0 have one common root. The sum of the other roots of these two equations is 8 1 2 2 8 3 2 3",
+    "options": [
+      "$ \\frac { 2 } { 3 } - p + \\frac { 3 } { 2 } q $",
+      "$ \\frac { 8 } { 3 } + p + \\frac { 1 } { 3 } q $",
+      "$ \\frac { 8 } { 3 } - p + \\frac { 3 } { 2 } q $",
+      "$ \\frac { 2 } { 3 } - 2 p + \\frac { 2 } { 3 } q $"
+    ],
+    "answer": 2,
+    "explanation": "With the common root alpha: 3a^2-5a+p=0 and 2a^2-2a+q=0 give 4alpha = 2p-3q, so alpha = (2p-3q)/4; the other roots are 5/3-alpha and 1-alpha, whose sum is 8/3 - 2alpha = 8/3 - p + 3q/2.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 2",
+      "year": 2025,
+      "version": "Slot 2",
+      "number": 47,
+      "file": "sources/cat/2025/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 47,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "option order rebuilt from the source page: the booklet prints this question's options as unreadable glyphs",
+      "blind_solve": "$ \\frac { 8 } { 3 } - p + \\frac { 3 } { 2 } q $",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2025-s2-q57",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A mixture of coffee and cocoa, 16% of which is coffee, costs Rs 240 per kg. Another mixture of coffee and cocoa, of which 36% is coffee, costs Rs 320 per kg. If a new mixture of coffee and cocoa costs Rs 376 per kg, then the quantity, in kg, of coffee in 10 kg of this new mixture is",
+    "options": [
+      "6",
+      "2.5",
+      "4",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "Solving 0.16C + 0.84K = 240 and 0.36C + 0.64K = 320 gives pure coffee at Rs 576/kg and cocoa at Rs 176/kg; a mixture at Rs 376/kg is 50% coffee, so 10 kg holds 5 kg of coffee.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 2",
+      "year": 2025,
+      "version": "Slot 2",
+      "number": 57,
+      "file": "sources/cat/2025/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 57,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "5",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2025-s2-q55",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A loan of Rs 1000 is fully repaid by two installments of Rs 530 and Rs 594, paid at the end of first and second year, respectively. If the interest is compounded annually, then the rate of interest, in percentage, is",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "answer": 0,
+    "explanation": "530/(1+r) + 594/(1+r)^2 = 1000 gives r = 0.08, i.e. 8% (check: 530/1.08 + 594/1.1664 = 490.74 + 509.26 = 1000).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 2",
+      "year": 2025,
+      "version": "Slot 2",
+      "number": 55,
+      "file": "sources/cat/2025/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 55,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "8",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2025-s2-q62",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "In a ∆ABC, points D and E are on the sides BC and AC, respectively. BE and AD intersect at point T such that AD : AT = 4 : 3, and BE : BT = 5 : 4. Point F lies on AC such that DF is parallel to BE. Then, BD : CD is",
+    "options": [
+      "9 : 4",
+      "7 : 4",
+      "15 : 4",
+      "11 : 4"
+    ],
+    "answer": 3,
+    "explanation": "With AT:TD = 3:1 and BT:TE = 4:1, mass points give (mB+mC)/mA = 3 and (mA+mC)/mB = 4, so mC:mB = 11:4, hence BD:DC = 11:4.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 2",
+      "year": 2025,
+      "version": "Slot 2",
+      "number": 62,
+      "file": "sources/cat/2025/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 62,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "11 : 4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2025-s2-q51",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A certain amount of money was divided among Pinu, Meena, Rinu and Seema. Pinu received 20% of the total amount and Meena received 40% of the remaining amount. If Seema received 20% less than Pinu, the ratio of the amounts received by Pinu and Rinu is",
+    "options": [
+      "2 : 1",
+      "5 : 8",
+      "1 : 2",
+      "8 : 5"
+    ],
+    "answer": 1,
+    "explanation": "Pinu gets 0.2T, Meena 0.4(0.8T)=0.32T, Seema 0.8(0.2T)=0.16T, so Rinu gets 0.32T; Pinu:Rinu = 0.2:0.32 = 5:8.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 2",
+      "year": 2025,
+      "version": "Slot 2",
+      "number": 51,
+      "file": "sources/cat/2025/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 51,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "5 : 8",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  }
+]

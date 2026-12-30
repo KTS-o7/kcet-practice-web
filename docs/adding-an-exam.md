@@ -37,6 +37,8 @@ One object. **Unknown keys are rejected**, so a typo is an error, not a silent n
 | `full_label` | string | required | Title of a full test, e.g. `"Full KCET"`. |
 | `sections` | array | required | One entry per section, in the order the paper runs. Not empty. |
 | `paper` | object | required | `{questions, duration_s}`. The default paper for the exam and for every section without its own. Both numbers must be positive. |
+| `paper_label` | string | empty | Words added to the title of every year paper, e.g. `"(MCQs only)"` gives the paper the title `CAT 2025 Slot 1 (MCQs only)`. Use it when the year paper is not the whole paper. |
+| `paper_by_version` | boolean | `false` | `true` keeps one paper per version instead of one per year and section. The version comes from the question's `source.version` (a slot, say), and the paper id becomes `<exam-id>-<year>-<version>-<section-id>`. |
 | `practice_note` | string | empty | Short disclosure shown on the exam home and setup screens. Use it to explain any format differences or repeated content. |
 | `resources` | array | empty | Optional external references on the exam home page. Each entry needs a nonempty `label` and an HTTPS `url` without credentials. |
 | `quick` | object | required | `{seconds_per_question, counts, default_count, max_count}` for quick drills. |
@@ -149,7 +151,9 @@ A question's rules are resolved in this order, each step overriding the one befo
 
 Year papers are built from the questions whose `source.type` equals `past_paper_source_type` and
 whose `source.year` is above zero. They are ordered by `source.number`, one paper per year and
-section, and the paper id is `<exam-id>-<year>-<section-id>`.
+section, and the paper id is `<exam-id>-<year>-<section-id>`. With `paper_by_version` the paper
+also splits on the question's `source.version`, so an exam that keeps one paper per slot has one
+paper per slot: `<exam-id>-<year>-<version>-<section-id>`.
 
 Only **verified** questions are checked for a stem, options, answers and images. A question that
 is not verified still needs a valid id of its own and a `subject` that matches its folder.

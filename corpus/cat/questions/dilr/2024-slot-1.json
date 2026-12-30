@@ -1,0 +1,430 @@
+[
+  {
+    "id": "cat-2024-s1-q39",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Six web surfers M, N, O, P, X, and Y each had 30 stars which they distributed\n\namong four bloggers A, B, C, and D. The number of stars received by A and B from the six web\n\nsurfers is shown in the figure below.\n\n\n\nThe following additional facts are known regarding the number\n\nof stars received by the bloggers from the surfers.\n\n1. The numbers of stars\n\nreceived by the bloggers from the surfers were all multiples of 5 (including 0).\n\n2. The\n\ntotal numbers of stars received by the bloggers were the same.\n\n3. Each blogger received\n\na different number of stars from M.\n\n4. Two surfers gave all their stars to a single\n\nblogger.\n\n5. D received more stars than C from Y.\n\nWhat was the number of stars received by D from Y?",
+    "options": [
+      "10",
+      "0",
+      "5",
+      "cannot be determined"
+    ],
+    "answer": 2,
+    "explanation": "As shown in the table, D would receive 5 stars from Y. Hence option C.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2024-s1-32842_332818_0_25976760_q8583.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 1",
+      "year": 2024,
+      "version": "Slot 1",
+      "number": 39,
+      "file": "sources/cat/2024/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 39,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s1-q41",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Six web surfers M, N, O, P, X, and Y each had 30 stars which they distributed\n\namong four bloggers A, B, C, and D. The number of stars received by A and B from the six web\n\nsurfers is shown in the figure below.\n\n\n\nThe following additional facts are known regarding the number\n\nof stars received by the bloggers from the surfers.\n\n1. The numbers of stars\n\nreceived by the bloggers from the surfers were all multiples of 5 (including 0).\n\n2. The\n\ntotal numbers of stars received by the bloggers were the same.\n\n3. Each blogger received\n\na different number of stars from M.\n\n4. Two surfers gave all their stars to a single\n\nblogger.\n\n5. D received more stars than C from Y.\n\nWhich of the following can be determined with certainty? I. The number of stars received by C from M II. The number of stars received by D from O",
+    "options": [
+      "Neither I nor II",
+      "Both I and II",
+      "Only I",
+      "Only II"
+    ],
+    "answer": 2,
+    "explanation": "As shown in the table, the number of stars received by C from M can be uniquely determined as 15. But we cannot determine the number of stars received by D from O. They could be either 0 or 30. Hence option C.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2024-s1-32842_332818_0_25976760_q8583.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 1",
+      "year": 2024,
+      "version": "Slot 1",
+      "number": 41,
+      "file": "sources/cat/2024/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 41,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s1-q33",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "The chart below provides complete information about the number of countries\n\nvisited by Dheeraj, Samantha and Nitesh, in Asia, Europe and the rest of the world\n\n(ROW).\n\n\n\nThe following additional facts are known about the countries visited\n\nby them.\n\n1. 32 countries were visited by at least one of them.\n\n2. USA (in\n\nROW) is the only country that was visited by all three of them.\n\n3. China (in Asia) is\n\nthe only country that was visited by both Dheeraj and Nitesh, but not by Samantha.\n\n4.\n\nFrance (in Europe) is the only country outside Asia, which was visited by both Dheeraj and\n\nSamantha, but not by Nitesh.\n\n5. Half of the countries visited by both Samantha and\n\nNitesh are in Europe.\n\nHow many countries in Europe were visited by exactly one of Dheeraj, Samantha and Nitesh?",
+    "options": [
+      "5",
+      "10",
+      "12",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "As shown in the table above, 6 + 4 + 2 = 12 countries in Europe were visited by exactly one of Dheeraj, Samantha and Nitesh. Hence option C.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2024-s1-32842_332818_0_26395165_sa11111.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 1",
+      "year": 2024,
+      "version": "Slot 1",
+      "number": 33,
+      "file": "sources/cat/2024/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 33,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s1-q27",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The game of QUIET is played between two teams. Six teams, numbered 1, 2, 3, 4,\n\n5, and 6, play in a QUIET tournament. These teams are divided equally into two groups. In\n\nthe tournament, each team plays every other team in the same group only once, and each team\n\nin the other group exactly twice. The tournament has several rounds, each of which consists\n\nof a few games. Every team plays exactly one game in each round.\n\nThe following\n\nadditional facts are known about the schedule of games in the tournament.\n\n1. Each team\n\nplayed against a team from the other group in Round 8.\n\n2. In Round 4 and Round 7, the\n\nmatch-ups, that is the pair of teams playing against each other, were identical. In Round 5\n\nand Round 8, the match-ups were identical.\n\n3. Team 4 played Team 6 in both Round 1 and\n\nRound 2.\n\n4. Team 1 played Team 5 ONLY once and that was in Round 2.\n\n5. Team 3\n\nplayed Team 4 in Round 3. Team 1 played Team 6 in Round 6.\n\n6. In Round 8, Team 3\n\nplayed Team 6, while Team 2 played Team 5.\n\nWhich team among the teams numbered 2, 3, 4, and 5 was not part of the same group?",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "We can see that Team 5 was not part of the same group as Teams 2,3 and 4. Hence option B.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 1",
+      "year": 2024,
+      "version": "Slot 1",
+      "number": 27,
+      "file": "sources/cat/2024/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 27,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s1-q34",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "The chart below shows the price data for seven shares - A, B, C, D, E, F, and G\n\nas a candlestick plot for a particular day. The vertical axis shows the price of the share\n\nin rupees. A share whose closing price (price at the end of the day) is more than its\n\nopening price (price at the start of the day) is called a bullish share; otherwise, it is\n\ncalled a bearish share. All bullish and bearish shares are shown in green and red colour\n\nrespectively.\n\n\n\nDaily Share Price Variability (SPV) is defined as (Day's high price - Day's low price) /(Average of the opening and closing prices during the day). Which among the shares A, C, D and F had the highest SPV on that day?",
+    "options": [
+      "A",
+      "C",
+      "F",
+      "D"
+    ],
+    "answer": 3,
+    "explanation": "2400  1200 1200 3 Daily Share Price Variability (SPV) for A =                           2000         2000 5 1400  800 600 3 Daily Share Price Variability (SPV) for C =                         1000       1000 5 2000  1200 800          8 Daily Share Price Variability (SPV) for F =                          1700        1700 17 1200  300 900 6 Daily Share Price Variability (SPV) for D =                        750        750 5 We can see that value of Daily Share Price Variability (SPV) for D is max as it is the only value which is greater than 1. All other values are less than 1. Hence option D. Actual CAT 2024 26 Slot - I",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2024-s1-32842_332818_0_25976758_kitkat_dilr_nd.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 1",
+      "year": 2024,
+      "version": "Slot 1",
+      "number": 34,
+      "file": "sources/cat/2024/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 34,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s1-q36",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "The chart below shows the price data for seven shares - A, B, C, D, E, F, and G\n\nas a candlestick plot for a particular day. The vertical axis shows the price of the share\n\nin rupees. A share whose closing price (price at the end of the day) is more than its\n\nopening price (price at the start of the day) is called a bullish share; otherwise, it is\n\ncalled a bearish share. All bullish and bearish shares are shown in green and red colour\n\nrespectively.\n\n\n\nDaily loss for a share is defined as (Opening price - Closing price) / (Opening price). Which among the shares A, B, F and G had the highest daily loss on that day?",
+    "options": [
+      "G",
+      "F",
+      "A",
+      "B"
+    ],
+    "answer": 2,
+    "explanation": "2200  1800 400 4 2 Daily Loss for A =                                  0.18 2200        2200 22 11 2000  1700     300       3 Daily Loss for B =                                 0.15 2000        2000 20 1800  1600 200          2 1 Daily Loss for F =                                 0.11 1800        1800 18 9 1200  1700       500        5 Daily Loss for G =                              0.42 1200         1200       12 From the above table, we can see that value of Daily Loss for A is maximum. Hence option C.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2024-s1-32842_332818_0_25976758_kitkat_dilr_nd.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 1",
+      "year": 2024,
+      "version": "Slot 1",
+      "number": 36,
+      "file": "sources/cat/2024/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 36,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s1-q42",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Two students, Amiya and Ramya are the only candidates in an election for the\n\nposition of class representative. Students will vote based on the intensity level of Amiya's\n\nand Ramya's campaigns and the type of campaigns they run. Each campaign is said to have a\n\nlevel of 1 if it is a staid campaign and a level of 2 if it is a vigorous campaign.\n\nCampaigns can be of two types, they can either focus on issues, or on attacking the other\n\ncandidate.\n\nIf Amiya and Ramya both run campaigns focusing on issues, then\n\n• The percentage of students voting in the election will be 20 times the sum of the\n\nlevels of campaigning of the two students. For example, if Amiya and Ramya both run vigorous\n\ncampaigns, then 20 × (2+2)%, that is, 80% of the students will vote in the\n\nelection.\n\n• Among voting students, the percentage of votes for each candidate will be\n\nproportional to the levels of their campaigns. For example, if Amiya runs a staid (i.e.,\n\nlevel 1) campaign while Ramya runs a vigorous (i.e., level 2) campaign, then Amiya will\n\nreceive 1/3 of the votes cast, and Ramya will receive the other 2/3.\n\nThe\n\nabove-mentioned percentages change as follows if at least one of them runs a campaign\n\nattacking their opponent.\n\n• If Amiya runs a campaign attacking Ramya and Ramya runs a\n\ncampaign focusing on issues, then 10% of the students who would have otherwise voted for\n\nAmiya will vote for Ramya, and another 10% who would have otherwise voted for Amiya, will\n\nnot vote at all.\n\n• If Ramya runs a campaign attacking Amiya and Amiya runs a campaign\n\nfocusing on issues, then 20% of the students who would have otherwise voted for Ramya will\n\nvote for Amiya, and another 5% who would have otherwise voted for Ramya, will not vote at\n\nall.\n\n• If both run campaigns attacking each other, then 10% of the students who would\n\nhave otherwise voted for them had they run campaigns focusing on issues, will not vote at\n\nall.\n\nIf both of them run staid campaigns attacking the other, then what percentage of students will vote in the election?",
+    "options": [
+      "60%",
+      "64%",
+      "40%",
+      "36%"
+    ],
+    "answer": 3,
+    "explanation": "If both of them run staid campaigns focussing on issues, then the percentage of students voting in the election will be 20 times the sum of the levels of campaigning of the two students. So the percentage would be 20(1 + 1) % = 40%. But as both of them run staid campaigns attacking the other, then 10% of 40% will not vote at all. Hence answer would be 90% of 40% which is equal to 36%. Hence option D.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 1",
+      "year": 2024,
+      "version": "Slot 1",
+      "number": 42,
+      "file": "sources/cat/2024/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 42,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s1-q43",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Two students, Amiya and Ramya are the only candidates in an election for the\n\nposition of class representative. Students will vote based on the intensity level of Amiya's\n\nand Ramya's campaigns and the type of campaigns they run. Each campaign is said to have a\n\nlevel of 1 if it is a staid campaign and a level of 2 if it is a vigorous campaign.\n\nCampaigns can be of two types, they can either focus on issues, or on attacking the other\n\ncandidate.\n\nIf Amiya and Ramya both run campaigns focusing on issues, then\n\n• The percentage of students voting in the election will be 20 times the sum of the\n\nlevels of campaigning of the two students. For example, if Amiya and Ramya both run vigorous\n\ncampaigns, then 20 × (2+2)%, that is, 80% of the students will vote in the\n\nelection.\n\n• Among voting students, the percentage of votes for each candidate will be\n\nproportional to the levels of their campaigns. For example, if Amiya runs a staid (i.e.,\n\nlevel 1) campaign while Ramya runs a vigorous (i.e., level 2) campaign, then Amiya will\n\nreceive 1/3 of the votes cast, and Ramya will receive the other 2/3.\n\nThe\n\nabove-mentioned percentages change as follows if at least one of them runs a campaign\n\nattacking their opponent.\n\n• If Amiya runs a campaign attacking Ramya and Ramya runs a\n\ncampaign focusing on issues, then 10% of the students who would have otherwise voted for\n\nAmiya will vote for Ramya, and another 10% who would have otherwise voted for Amiya, will\n\nnot vote at all.\n\n• If Ramya runs a campaign attacking Amiya and Amiya runs a campaign\n\nfocusing on issues, then 20% of the students who would have otherwise voted for Ramya will\n\nvote for Amiya, and another 5% who would have otherwise voted for Ramya, will not vote at\n\nall.\n\n• If both run campaigns attacking each other, then 10% of the students who would\n\nhave otherwise voted for them had they run campaigns focusing on issues, will not vote at\n\nall.\n\nWhat is the minimum percentage of students who will vote in the election?",
+    "options": [
+      "32%",
+      "40%",
+      "36%",
+      "38%"
+    ],
+    "answer": 2,
+    "explanation": "Minimum percentage of students who will vote will be obtained when they run staid campaign as it of level 1. Also if they run staid campaigns attacking the other, then percentage voting would be further reduced. So minimum percentage will be obtained as 90% of 20(1 + 1)% = 90% of 40% = 36%. Hence option C.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 1",
+      "year": 2024,
+      "version": "Slot 1",
+      "number": 43,
+      "file": "sources/cat/2024/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 43,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s1-q44",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Two students, Amiya and Ramya are the only candidates in an election for the\n\nposition of class representative. Students will vote based on the intensity level of Amiya's\n\nand Ramya's campaigns and the type of campaigns they run. Each campaign is said to have a\n\nlevel of 1 if it is a staid campaign and a level of 2 if it is a vigorous campaign.\n\nCampaigns can be of two types, they can either focus on issues, or on attacking the other\n\ncandidate.\n\nIf Amiya and Ramya both run campaigns focusing on issues, then\n\n• The percentage of students voting in the election will be 20 times the sum of the\n\nlevels of campaigning of the two students. For example, if Amiya and Ramya both run vigorous\n\ncampaigns, then 20 × (2+2)%, that is, 80% of the students will vote in the\n\nelection.\n\n• Among voting students, the percentage of votes for each candidate will be\n\nproportional to the levels of their campaigns. For example, if Amiya runs a staid (i.e.,\n\nlevel 1) campaign while Ramya runs a vigorous (i.e., level 2) campaign, then Amiya will\n\nreceive 1/3 of the votes cast, and Ramya will receive the other 2/3.\n\nThe\n\nabove-mentioned percentages change as follows if at least one of them runs a campaign\n\nattacking their opponent.\n\n• If Amiya runs a campaign attacking Ramya and Ramya runs a\n\ncampaign focusing on issues, then 10% of the students who would have otherwise voted for\n\nAmiya will vote for Ramya, and another 10% who would have otherwise voted for Amiya, will\n\nnot vote at all.\n\n• If Ramya runs a campaign attacking Amiya and Amiya runs a campaign\n\nfocusing on issues, then 20% of the students who would have otherwise voted for Ramya will\n\nvote for Amiya, and another 5% who would have otherwise voted for Ramya, will not vote at\n\nall.\n\n• If both run campaigns attacking each other, then 10% of the students who would\n\nhave otherwise voted for them had they run campaigns focusing on issues, will not vote at\n\nall.\n\nIf Amiya runs a campaign focusing on issues, then what is the maximum percentage of votes that she can get?",
+    "options": [
+      "40%",
+      "36%",
+      "48%",
+      "44%"
+    ],
+    "answer": 2,
+    "explanation": "If both of them run vigorous campaigns focussing on issues, then the percentage of students voting in the election will be 20 times the sum of the levels of campaigning of the two students. So the percentage would be 20(2+2) % = 80%. Hence each of them would get 40% votes. It is given that Amiya runs a campaign focusing on issues. To maximise percentage of votes she gets, will be obtained when Ramya run a campaign attacking their opponent. So the reduction in the percentage of votes obtained by Ramya would be 20% of 40% = 8% which would be added to percentage of votes of Amiya. So Amiya would get 40% + 8% = 48% votes. Also 5% who would have otherwise voted for Ramya, will not vote at all. Hence total reduction in the percentage of votes for Ramya would be 8% + 5% of 40% = 10%. So answer of this question is 48%. Hence option C.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 1",
+      "year": 2024,
+      "version": "Slot 1",
+      "number": 44,
+      "file": "sources/cat/2024/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 44,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s1-q45",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Two students, Amiya and Ramya are the only candidates in an election for the\n\nposition of class representative. Students will vote based on the intensity level of Amiya's\n\nand Ramya's campaigns and the type of campaigns they run. Each campaign is said to have a\n\nlevel of 1 if it is a staid campaign and a level of 2 if it is a vigorous campaign.\n\nCampaigns can be of two types, they can either focus on issues, or on attacking the other\n\ncandidate.\n\nIf Amiya and Ramya both run campaigns focusing on issues, then\n\n• The percentage of students voting in the election will be 20 times the sum of the\n\nlevels of campaigning of the two students. For example, if Amiya and Ramya both run vigorous\n\ncampaigns, then 20 × (2+2)%, that is, 80% of the students will vote in the\n\nelection.\n\n• Among voting students, the percentage of votes for each candidate will be\n\nproportional to the levels of their campaigns. For example, if Amiya runs a staid (i.e.,\n\nlevel 1) campaign while Ramya runs a vigorous (i.e., level 2) campaign, then Amiya will\n\nreceive 1/3 of the votes cast, and Ramya will receive the other 2/3.\n\nThe\n\nabove-mentioned percentages change as follows if at least one of them runs a campaign\n\nattacking their opponent.\n\n• If Amiya runs a campaign attacking Ramya and Ramya runs a\n\ncampaign focusing on issues, then 10% of the students who would have otherwise voted for\n\nAmiya will vote for Ramya, and another 10% who would have otherwise voted for Amiya, will\n\nnot vote at all.\n\n• If Ramya runs a campaign attacking Amiya and Amiya runs a campaign\n\nfocusing on issues, then 20% of the students who would have otherwise voted for Ramya will\n\nvote for Amiya, and another 5% who would have otherwise voted for Ramya, will not vote at\n\nall.\n\n• If both run campaigns attacking each other, then 10% of the students who would\n\nhave otherwise voted for them had they run campaigns focusing on issues, will not vote at\n\nall.\n\nIf Ramya runs a campaign attacking Amiya, then what is the minimum percentage of votes that she is guaranteed to get?",
+    "options": [
+      "30%",
+      "15%",
+      "12%",
+      "18%"
+    ],
+    "answer": 1,
+    "explanation": "Minimum percentage of students who will vote will be obtained when they run staid campaign as it of level 1. If both of them run staid campaigns focussing on issues, then the percentage of students voting in the election will be 20 times the sum of the levels of campaigning of the two students. So the percentage would be 20(1 + 1) % = 40%. Hence each of them would get 20% votes. It is given that Ramya runs a campaign attacking their opponent. So the reduction in the percentage of votes obtained by Ramya would be 20% of 20% = 4% which would be added to percentage of votes of Amiya. Actual CAT 2024 28 Slot - I",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 1",
+      "year": 2024,
+      "version": "Slot 1",
+      "number": 45,
+      "file": "sources/cat/2024/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 45,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s1-q46",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Two students, Amiya and Ramya are the only candidates in an election for the\n\nposition of class representative. Students will vote based on the intensity level of Amiya's\n\nand Ramya's campaigns and the type of campaigns they run. Each campaign is said to have a\n\nlevel of 1 if it is a staid campaign and a level of 2 if it is a vigorous campaign.\n\nCampaigns can be of two types, they can either focus on issues, or on attacking the other\n\ncandidate.\n\nIf Amiya and Ramya both run campaigns focusing on issues, then\n\n• The percentage of students voting in the election will be 20 times the sum of the\n\nlevels of campaigning of the two students. For example, if Amiya and Ramya both run vigorous\n\ncampaigns, then 20 × (2+2)%, that is, 80% of the students will vote in the\n\nelection.\n\n• Among voting students, the percentage of votes for each candidate will be\n\nproportional to the levels of their campaigns. For example, if Amiya runs a staid (i.e.,\n\nlevel 1) campaign while Ramya runs a vigorous (i.e., level 2) campaign, then Amiya will\n\nreceive 1/3 of the votes cast, and Ramya will receive the other 2/3.\n\nThe\n\nabove-mentioned percentages change as follows if at least one of them runs a campaign\n\nattacking their opponent.\n\n• If Amiya runs a campaign attacking Ramya and Ramya runs a\n\ncampaign focusing on issues, then 10% of the students who would have otherwise voted for\n\nAmiya will vote for Ramya, and another 10% who would have otherwise voted for Amiya, will\n\nnot vote at all.\n\n• If Ramya runs a campaign attacking Amiya and Amiya runs a campaign\n\nfocusing on issues, then 20% of the students who would have otherwise voted for Ramya will\n\nvote for Amiya, and another 5% who would have otherwise voted for Ramya, will not vote at\n\nall.\n\n• If both run campaigns attacking each other, then 10% of the students who would\n\nhave otherwise voted for them had they run campaigns focusing on issues, will not vote at\n\nall.\n\nWhat is the maximum possible voting margin with which one of the candidates can win?",
+    "options": [
+      "20%",
+      "29%",
+      "26%",
+      "28%"
+    ],
+    "answer": 1,
+    "explanation": "Maximum possible voting margin with which one of the candidates can win will be obtained when one of them runs vigorous campaign and the other runs staid campaign. If Amiya runs vigorous campaign focussing on issues and Ramya runs staid campaigns focussing on issues, then the percentage of students voting in the election will be 20 times the sum of the levels of campaigning of the two students. So the percentage would be 20(2+1) % = 60%. Hence Amiya would get 40% votes and Ramya would get 40% votes.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 1",
+      "year": 2024,
+      "version": "Slot 1",
+      "number": 46,
+      "file": "sources/cat/2024/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 46,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  }
+]

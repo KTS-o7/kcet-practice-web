@@ -1,0 +1,496 @@
+[
+  {
+    "id": "cat-2024-s3-q68",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "For some constant real numbers p, k and a consider the following system of linear equations in x and y: px - 4y = 2 3x + ky = a A necessary condition for the system to have no solution for (x, y) is",
+    "options": [
+      "ap – 6 = 0",
+      "2",
+      "2a + k ≠ 0",
+      "kp + 12 ≠ 0"
+    ],
+    "answer": 2,
+    "explanation": "The condition for a system of linear equations to have no solution is a 2 b2 c2       a 2 b2 c2 4 2 Therefore,      k    a ⇒ –4a ≠ 2k ⇒ 2a + k ≠ 0",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 3",
+      "year": 2024,
+      "version": "Slot 3",
+      "number": 68,
+      "file": "sources/cat/2024/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 68,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s3-q56",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "  2 If a  b 3  52  30 3 , where a and b are natural numbers, then a + b equals",
+    "options": [
+      "8",
+      "10",
+      "7",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "(a + b√3)2 = 52 + 30√3 a2 + 3b2 + 2× √3 × ab = 52 + 30√3 a2 + 3b2 + 2 × √3 × ab = 52 + 30√3 Means a × b must be 15 and a2 + 3b2 = 52 Rewriting it a2 + 3b2 + 2 × √3 × ab = 25 + 27 + 2 × 5 × 3√3 So a = 5 and b = 3 So a + b = 8.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 3",
+      "year": 2024,
+      "version": "Slot 3",
+      "number": 56,
+      "file": "sources/cat/2024/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 56,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s3-q55",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "In a group of 250 students, the percentage of girls was at least 44% and at most 60%.The rest of the students were boys. Each student opted for either swimming or running or both. If 50% of the boys and 80% of the girls opted for swimming while 70%of the boys and 60% of the girls opted for running, then the minimum and maximum possible number of students who opted for both swimming and running, are",
+    "options": [
+      "75 and 96, respectively",
+      "75 and 90, respectively",
+      "72 and 88, respectively",
+      "72 and 80, respectively"
+    ],
+    "answer": 3,
+    "explanation": "In a group of 250 students, the percentage of girls was at least 44% and at most 60%. Min      Max Girl =      110      150 Boy =       140      100 Case I = Girl = 110, Boy = 140 Swim Run Girl =      88       66 Boy =       70       98 Total = 158          164 S + R – S ∩ R = 250 S ∩ R = 72 Case II = Girl = 150, Boy = 110 Swim Run Girl =      120      90 Boy = 50             70 Total = 170          160 S + R – S ∩ R = 250 S ∩ R = 80 So, the minimum and maximum possible number of students who opted for both swimming and running, are 72 and 80.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 3",
+      "year": 2024,
+      "version": "Slot 3",
+      "number": 55,
+      "file": "sources/cat/2024/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 55,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s3-q53",
+    "subject": "qa",
+    "chapter": "numbers",
+    "stem": "If 1068 is divided by 13, the remainder is",
+    "options": [
+      "9",
+      "5",
+      "8",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "Here 13 is a prime number, Euler of 13 will be 12, means 1012 will leave a remainder 1 13 68 can be broken as 12 × 5 + 8 10 8 We are left with = 13 10 6  2  13 (10 6  10 2 )  13 (1000  1) 2  (91  9)                            {Because 103 =1000 and 102 = 100} 13 = (-1)2 × (9) = 9",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 3",
+      "year": 2024,
+      "version": "Slot 3",
+      "number": 53,
+      "file": "sources/cat/2024/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 53,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s3-q65",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "After two successive increments, Gopal's salary became 187.5% of his initial salary. If the percentage of salary increase in the second increment was twice of that in the first increment, then the percentage of salary increase in the first increment was",
+    "options": [
+      "20",
+      "25",
+      "27.5",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "ab 50 If we go by the options using the formula for net % change = a + b +           i.e., 25 + 50 + 25 ×     = 87.5. 100                        100 We can see that 25 satisfies the condition properly. Therefore it is the answer.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 3",
+      "year": 2024,
+      "version": "Slot 3",
+      "number": 65,
+      "file": "sources/cat/2024/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 65,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s3-q66",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Sam can complete a job in 20 days when working alone. Mohit is twice as fast as Sam and thrice as fast as Ayna is the same job. The undertake a job with an arrangement where Sam and Mohit work together on the first day, Sam and Ayna on the second day, Mohit and Ayna on the third day, and this three-day pattern is repeated till the work gets completed. Then, the fraction of total work done by Sam is 3 3 1 1",
+    "options": [
+      "3/20",
+      "3/10",
+      "1/20",
+      "1/5"
+    ],
+    "answer": 1,
+    "explanation": "If Mohit is 2 times as efficient as Sam then Efficiency of Mohit : Efficiency of Sam = 2 : 1 i.e. (M : S = 2 : 1) If Mohit is 3 times as efficient as Ayna (M : A = 3 : 1) therefore S : M : A = 3 : 6 : 2 Total work = 3 * 20 = 60 According to the question Sam & Mohit work on the 1st day (So, S + M will complete 3 + 6 = 9 unit work in one day.) Sam & Ayna work on the 2nd day (So, S + A will complete 3 + 2 = 5 unit work in one day.) Mohit & Ayna work on the 2nd day (So, M + A will complete 6 + 2 = 8 unit work in one day.) So, in 3 days 9 + 5 + 8 = 22 unit work gets finished & in 6 days 22 × 2 = 44 unit gets completed On 7th day S + M will complete 9 unit work On 8th day S + A will do 5 unit work On 9th day M + A will do 2 unit work. So, in total the work gets completed on the 9th day but S works on 6 days in total i.e. 1st, 2nd, 4th, 5th, 7th and 8th day 63 3 Therefore the fraction of the work done by Sam in those 6 days will be             60 10",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 3",
+      "year": 2024,
+      "version": "Slot 3",
+      "number": 66,
+      "file": "sources/cat/2024/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 66,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "option order rebuilt from the source page: the booklet prints this question's options as unreadable glyphs",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s3-q62",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Gopi marks a price on a product in order to make 20% profit. Ravi gets 10% discount on this marked price, and thus saves Rs 15. Then, the profit, in rupees, made by Gopi by selling the product to Ravi, is",
+    "options": [
+      "10",
+      "20",
+      "15",
+      "25"
+    ],
+    "answer": 0,
+    "explanation": "Ravi gets 10% discount on this marked price, and thus saves Rs 15 Means 10% of MP = 15Rs MP = 150 Rs.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 3",
+      "year": 2024,
+      "version": "Slot 3",
+      "number": 62,
+      "file": "sources/cat/2024/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 62,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s3-q50",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A train travelled a certain distance at a uniform speed. Had the speed been 6 km per hour more, it would have needed 4 hours less. Had the speed been 6 km per hour less, it would have needed 6 hours more. The distance, in km, travelled by the train is",
+    "options": [
+      "800",
+      "720",
+      "780",
+      "640"
+    ],
+    "answer": 1,
+    "explanation": "Let the actual speed of the train be x km/hr and let the actual time taken be y hours. Distance covered is xy km If the speed is increased by 6 km/hr, then time of journey is reduced by 4 hours i.e., when speed is (x + 6) km/hr, time of journey is (y − 4) hours. ∴ Distance covered = (x + 6) (y − 4) ⇒ xy = (x + 6) (y − 4) ⇒ −4x + 6y − 24 = 0 ⇒ −2x + 3y − 12 = 0 ………….(i) Similarly xy = (x − 6) (y + 6) ⇒ 6x − 6y − 36 = 0 ⇒ x − y − 6 = 0 ……………(ii) Actual CAT 2024                29 Slot - III",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 3",
+      "year": 2024,
+      "version": "Slot 3",
+      "number": 50,
+      "file": "sources/cat/2024/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 50,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s3-q63",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Consider the sequence t1 = 1, t2 = -1 and tn =   tn-2 for n ≥ 3. The, the value of the sum  n 1  1 1 1 1 1    ......   , is t2 t4 t6 t 2022 t 2024",
+    "options": [
+      "–1022121",
+      "–1026169",
+      "–1024144",
+      "–1023132"
+    ],
+    "answer": 2,
+    "explanation": "1 1 1 1 1 The sum              .....                 is : t 2 t 4 t6              t 2022 t 2024 43           1 At n = 4, t4          × t2 = 4 1          3 63            1 At n = 6, t6 =         × t4 = 6 1          5 And so on. 1 t2024 = 2023 1   1     1              1         1       .....                    = (–1 –3 – 5 ….. –2023) t 2 t4 t6              t 2022 t 2024 = –(1 + 3 + 5 + 7 ………+ 2023) 2024 Total terms are           = 1012 2 Sum of first n odd natural number = n2 –(1 + 3 + 5 + 7 ………+ 2023) = –(1012) 2 = –1024144",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 3",
+      "year": 2024,
+      "version": "Slot 3",
+      "number": 63,
+      "file": "sources/cat/2024/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 63,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s3-q51",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "Rajesh and Vimal own 20 hectares and 30 hectares of agricultural land, respectively, which are entirely covered by wheat and mustard crops. The cultivation area of wheat and mustard in the land owned by Vimal are in the ratio of 5 : 3. If the total cultivation area of wheat and mustard are in the ratio 11 : 9, then the ratio of cultivation area of wheat and mustard in the land owned by Rajesh is",
+    "options": [
+      "4 : 3",
+      "3 : 7",
+      "1 : 1",
+      "7 : 9"
+    ],
+    "answer": 3,
+    "explanation": "Vimal has total 30 hectares. The cultivation area of wheat and mustard in the land owned by Vimal are in the ratio of 5 : 3. 5                             3 Means Wheat = × 30 = 18.75 ad mustard = × 30 = 11.25 8                             8 Total area is 20 + 30 = 50 hectares the total cultivation area of wheat and mustard are in the ratio 11 : 9 11                              9 Total Wheat         × 50 = 27.5 and mustard =      × 50 = 22.5 20                              20 Subtracting we get cultivation area of wheat and mustard in the land owned by Rajesh is, Wheat = 27.5 – 18.75 = 8.75 Mustard = 22.5 – 11.25 = 11.25 So the ratio of cultivation area of wheat and mustard in the land owned by Rajesh is = 8.75 : 11.25 = 7 : 9",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 3",
+      "year": 2024,
+      "version": "Slot 3",
+      "number": 51,
+      "file": "sources/cat/2024/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 51,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s3-q61",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "For any non-zero real number x, let f(x) + 2 f   = 3x. Then, the sum of all possible values of x for x which f(x) = 3, is",
+    "options": [
+      "–2",
+      "3",
+      "2",
+      "–3"
+    ],
+    "answer": 3,
+    "explanation": "1 Given f(x) + 2f   = 3x --------- {I} x 1           1               3 For , we get f   + 2f(x) =   --------{II} x           x               x Putting the value of f(x) = 3 in I , we get 1 3 + 2f   = 3x x  1  (3x  3) f  =           -----------{III} x        2",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 3",
+      "year": 2024,
+      "version": "Slot 3",
+      "number": 61,
+      "file": "sources/cat/2024/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 61,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s3-q67",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "A regular octagon ABCDEFGH has sides on length 6 cm each. Then the area, in sq. cm, of the square ACEG is ",
+    "options": [
+      "36 2  2                       ",
+      "72 1  2                       ",
+      "36 1  2                      ",
+      "72 2  2   "
+    ],
+    "answer": 0,
+    "explanation": "As per the given figure below",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 3",
+      "year": 2024,
+      "version": "Slot 3",
+      "number": 67,
+      "file": "sources/cat/2024/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 67,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2024-s3-q58",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "The sum of all distinct real values of x that satisfy the equation 10 x  x  , is 10 2",
+    "options": [
+      "log10 2",
+      "3log10 2",
+      "2log10 2",
+      "4log10 2"
+    ],
+    "answer": 2,
+    "explanation": "Let 10x = A We get 4 81 A+       = A      2 2A2 – 81A + 8 = 0 It’s a quadratic equation, means 10x will have 2 values, let it be 10x1 and 10x2 8 Product of roots =      =4 2 10x1 × 10x2 = 4 = (2)2 (10)x1 + x2 = (2)2 Taking log base 10 on both sides Log10(10)x1 + x2 = log10 (2)2 (x1 + x2) Log10(10) = 2log10 (2) (x1 + x2) = 2log10 (2) So, sum of all distinct real values of x that satisfy the equation will be 2log10 (2)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 3",
+      "year": 2024,
+      "version": "Slot 3",
+      "number": 58,
+      "file": "sources/cat/2024/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 58,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  }
+]

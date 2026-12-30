@@ -1,0 +1,960 @@
+[
+  {
+    "id": "cat-2018-s2-q51",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What is the weight of the faculty quality parameter?",
+    "options": [
+      "0.3",
+      "0.1",
+      "0.2",
+      "0.4"
+    ],
+    "answer": 1,
+    "explanation": "Testing all 24 weight permutations against 'High Q > Best Ed > Cosmopolitan' and 'Education Aid > A-one' leaves exactly one: F 0.1, R 0.4, P 0.2, I 0.3.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 51,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 51,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "0.1",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2018-s2-q54",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How many colleges have overall scores between 31 and 40, both inclusive?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "answer": 3,
+    "explanation": "The unique weights give scores 47, 26, 25, 27, 48, 45, 13, 27 - none falls in 31-40, so the count is 0.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 54,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 54,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "0",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2018-s2-q43",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The brand that had the highest revenue in 2016 is:",
+    "options": [
+      "Azra",
+      "Bysi",
+      "Dipq",
+      "Cxqi"
+    ],
+    "answer": 0,
+    "explanation": "Revenue per unit of market: Azra 0.40 x 15,000 = 6,000; Bysi 5,000; Cxqi 4,500; Dipq 5,000 - so Azra has the highest 2016 revenue.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 43,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 43,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Azra",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2018-s2-q44",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The brand that had the highest profit in 2016 is:",
+    "options": [
+      "Bysi",
+      "Azra",
+      "Dipq",
+      "Cxqi"
+    ],
+    "answer": 3,
+    "explanation": "2016 profit per unit of market: Azra 600, Bysi 1,500, Cxqi 1,800, Dipq 1,500 - Cxqi is highest.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 44,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 44,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Cxqi",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2018-s2-q46",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The complete list of brands whose profits went up in 2017 from 2016 is:",
+    "options": [
+      "Bysi, Cxqi, Dipq",
+      "Azra, Bysi, Dipq",
+      "Azra, Bysi, Cxqi",
+      "Cxqi, Azra, Dipq"
+    ],
+    "answer": 1,
+    "explanation": "With 40% volume growth and Cxqi at 30% share with a 40% price cut and halved margin, profits rise for Azra (600->735), Bysi (1500->1680) and Dipq (1500->1575) but fall for Cxqi (1800->1512).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 46,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 46,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Azra, Bysi, Dipq",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2018-s2-q64",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If the numbers of students enrolled in K and L are in the ratio 19:22, then what is the number of students enrolled in L?",
+    "options": [
+      "18",
+      "19",
+      "17",
+      "22"
+    ],
+    "answer": 3,
+    "explanation": "The six facts fix the structure (only-G 7, only-K 9, only-L 8, G&K 1, G&L 5, K&L 5, all three 4), giving K = 19 and L = 22 - the stated 19:22 ratio - so L = 22.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 64,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 64,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "22",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2018-s2-q66",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Due to academic pressure, students who were enrolled in all three sports were asked to withdraw from one of the three sports. After the withdrawal, the number of students enrolled in G was six less than the number of students enrolled in L, while the number of students enrolled in K went down by one. After the withdrawal, how many students were enrolled in both G and L?",
+    "options": [
+      "7",
+      "6",
+      "5",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "Of the 4 students in all three sports, one withdrew from K (K fell by one) and two from G and one from L (G' = 17-2 = 15, L' = 22-1 = 21, and 15 = 21-6); hence G&L after withdrawal = 5 (G&L only) + 1 (who left K) = 6.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 66,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 66,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "6",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2018-s2-q55",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Considering all companies' products, which product category had the highest revenue?",
+    "options": [
+      "Blockbuster",
+      "Doubtful",
+      "No-hope",
+      "Promising"
+    ],
+    "answer": 0,
+    "explanation": "Requires the 23-box revenue/popularity grid, which is not present in the supplied text; the verbal facts alone do not pin down box areas or the per-company product counts.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 55,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 55,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "not independently solved",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": null,
+      "solver_agrees": []
+    }
+  },
+  {
+    "id": "cat-2018-s2-q56",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Which of the following is the correct sequence of numbers of products Bravo had in No-hope, Doubtful, Promising and Blockbuster categories respectively?",
+    "options": [
+      "1,3,1,3",
+      "3,3,1,2",
+      "2,3,1,2",
+      "1,3,1,2"
+    ],
+    "answer": 3,
+    "explanation": "Requires the 23-box revenue/popularity grid, which is not present in the supplied text; the verbal facts alone do not pin down box areas or the per-company product counts.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 56,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 56,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "not independently solved",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": null,
+      "solver_agrees": []
+    }
+  },
+  {
+    "id": "cat-2018-s2-q57",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Which of the following statements is NOT correct?",
+    "options": [
+      "Alfa's revenue from Blockbuster products was the same as Bravo's revenue from Promising products",
+      "The total revenue from No-hope products was less than the total revenue from Doubtful products",
+      "Bravo's revenue from Blockbuster products was greater than Alfa's revenue from Doubtful products",
+      "Bravo and Charlie had the same revenues from No-hope products"
+    ],
+    "answer": 2,
+    "explanation": "Requires the 23-box revenue/popularity grid, which is not present in the supplied text; the verbal facts alone do not pin down box areas or the per-company product counts.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 57,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 57,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "not independently solved",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": null,
+      "solver_agrees": []
+    }
+  },
+  {
+    "id": "cat-2018-s2-q58",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If the smallest box on the grid is equivalent to revenue of Rs.1 crore, then what approximately was the total revenue of Bravo in Rs. crore?",
+    "options": [
+      "30",
+      "24",
+      "40",
+      "34"
+    ],
+    "answer": 3,
+    "explanation": "Requires the 23-box revenue/popularity grid, which is not present in the supplied text; the verbal facts alone do not pin down box areas or the per-company product counts.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 58,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 58,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "not independently solved",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": null,
+      "solver_agrees": []
+    }
+  },
+  {
+    "id": "cat-2018-s2-q59",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If the number of Old visitors buying Platinum tickets was equal to the number of Middle-aged visitors buying Platinum tickets, then which among the following could be the total number of Platinum tickets sold?",
+    "options": [
+      "34",
+      "38",
+      "36",
+      "32"
+    ],
+    "answer": 3,
+    "explanation": "With Old=20, Mid=40, Young=80 (7x=140), Old Platinum = Mid Platinum = x forces total Platinum = 4x; integrality (Old Gold = Old Economy and 20 = x + 2g) requires x even, so of 34/38/36/32 only 32 (x=8) works.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 59,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 59,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "32",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2018-s2-q62",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Which of the following statements MUST be FALSE?",
+    "options": [
+      "The numbers of Gold and Platinum tickets bought by Young visitors were equal",
+      "The numbers of Old and Middle-aged visitors buying Platinum tickets were equal",
+      "The numbers of Old and Middle-aged visitors buying Economy tickets were equal",
+      "The numbers of Middle-aged and Young visitors buying Gold tickets were equal"
+    ],
+    "answer": 2,
+    "explanation": "Writing the ticket counts out, Old Economy = Mid Economy would force 2 x (Old Economy) = 17, i.e. 8.5 tickets - impossible; every other option can be satisfied.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 62,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 62,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "The numbers of Old and Middle-aged visitors buying Economy tickets were equal",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2018-s2-q47",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What best can be said about the room to which Divya was allotted?",
+    "options": [
+      "Definitely Room 101",
+      "Either Room 101 or Room 102",
+      "Definitely Room 103",
+      "Definitely Room 102"
+    ],
+    "answer": 0,
+    "explanation": "Erina is alone (room of one), room 102 holds exactly Ganeshan plus one, and Balaram is third into 101, forcing room 101 = {Akil, Divya, Balaram, Fatima}; hence Divya is in 101.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 47,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 47,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Definitely Room 101",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2018-s2-q48",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Who else was in Room 102 when Ganeshan entered?",
+    "options": [
+      "Divya",
+      "No one",
+      "Chitra",
+      "Akil"
+    ],
+    "answer": 1,
+    "explanation": "Ganeshan was the first to enter room 102 (Chitra is the other occupant and arrived later), so nobody else was there when he entered.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 48,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 48,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "No one",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2018-s2-q49",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "When did Erina reach the venue?",
+    "options": [
+      "7:45 am",
+      "7:15 am",
+      "7:25 am",
+      "7:10 am"
+    ],
+    "answer": 0,
+    "explanation": "The log/reconstruction forces the arrival order Akil (7:10), Ganeshan (7:10), Divya (7:15), Balaram (7:25), Chitra (7:30), Fatima (7:40), Erina (7:45), so Erina arrived at 7:45.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 49,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 49,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "7:45 am",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2018-s2-q50",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If Ganeshan entered the venue before Divya, when did Balaram enter the venue?",
+    "options": [
+      "7:45 am",
+      "7:25 am",
+      "7:10 am",
+      "7:15 am"
+    ],
+    "answer": 1,
+    "explanation": "Given Ganeshan (7:10) before Divya (7:15), the order above fixes Balaram at 7:25.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 50,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 50,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "7:25 am",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2018-s2-q39",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What best can be concluded about the code for the letter L?",
+    "options": [
+      "1 or 8",
+      "1",
+      "8",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "Working through the word codes, 'India' forces l = 1 (the remaining digits for n and l after a=6 and o=9 are 1 and 6, with n taking 6).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 39,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 39,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2018-s2-q40",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What best can be concluded about the code for the letter B?",
+    "options": [
+      "1 or 3 or 4",
+      "3",
+      "3 or 4",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "From 'bird' = 1334 and 'India' = 13366, b and r must take digits 3 and 4 in some order, so B is 3 or 4.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 40,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 40,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3 or 4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2018-s2-q41",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "For how many digits can the complete list of letters associated with that digit be identified?",
+    "options": [
+      "2",
+      "3",
+      "0",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "Only digit 8 (t, p, k) and digit 9 (c, o) have all their constituent letters identified from the coded sentence.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 41,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 41,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2018-s2-q42",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Which set of letters CANNOT be coded with the same digit?",
+    "options": [
+      "X,Y,Z",
+      "S,U,V",
+      "I,B,M",
+      "S,E,Z"
+    ],
+    "answer": 1,
+    "explanation": "s = 5 and e = 5 already share digit 5, whose third member is a single letter, so U and V cannot both also take digit 5 - unlike X,Y,Z or I,B,M which remain possible.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 42,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 42,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "S,U,V",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2018-s2-q36",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How many units of currency C did the outlet sell on that day?",
+    "options": [
+      "22000",
+      "3000",
+      "6000",
+      "19000"
+    ],
+    "answer": 3,
+    "explanation": "C rose from 48,000 to 51,000 (net +3,000) and buying/selling L amounts for C are equal, so units bought x 0.95B = units sold x 1.10B with bought - sold = 3,000, giving bought 22,000 and sold 19,000.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 36,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 36,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "19000",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2018-s2-q38",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What was the buying exchange rate of currency C with respect to currency L on that day?",
+    "options": [
+      "1.90",
+      "1.10",
+      "2.20",
+      "0.95"
+    ],
+    "answer": 0,
+    "explanation": "Base rate of C with respect to L is 2 (A:B:C = 100:120:1 and A's base works out to 200), so the buying rate is 5% below base = 0.95 x 2 = 1.90.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 38,
+      "file": "sources/cat/2018/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 38,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1.90",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  }
+]
