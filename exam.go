@@ -9,6 +9,7 @@ import (
 	"net/url"
 	"path"
 	"regexp"
+	"slices"
 	"sort"
 	"strings"
 )
@@ -415,16 +416,61 @@ func (l *examLoader) checkQuestion(e *Exam, q *Question) error {
 	if q.Chapter != "" && !contentIDRE.MatchString(q.Chapter) {
 		return fmt.Errorf("invalid chapter %q", q.Chapter)
 	}
-	if strings.TrimSpace(q.Stem) == "" || len(q.Options) < 2 || len(q.Options) > 26 {
-		return errors.New("a stem and 2 to 26 options are required")
+	if strings.TrimSpace(q.Stem) == "" {
+		return errors.New("a stem is required")
+	}
+	if err := e.resolveRule(q); err != nil {
+		return err
+	}
+	if q.rule.Selection == "typed" {
+		if err := q.checkTyped(); err != nil {
+			return err
+		}
+	} else if err := q.checkOptions(); err != nil {
+		return err
+	}
+	for _, name := range q.Images {
+		if !imageRE.MatchString(name) {
+			return fmt.Errorf("invalid image name %q", name)
+		}
+		info, err := fs.Stat(l.fsys, path.Join(e.Profile.ID, "images", name))
+		if err != nil || !info.Mode().IsRegular() || info.Size() == 0 {
+			return fmt.Errorf("missing or empty image %q", name)
+		}
+	}
+	return nil
+}
+
+// checkTyped checks a typed question and stores its key in the form answers are compared in.
+func (q *Question) checkTyped() error {
+	if len(q.Options) > 0 || q.Answer != nil || len(q.Accepted) > 0 {
+		return errors.New("a typed question takes accepted_text, not options, answer or accepted")
+	}
+	if len(q.AcceptedText) == 0 {
+		return errors.New("a typed question requires accepted_text")
+	}
+	for i, key := range q.AcceptedText {
+		n, ok := typedNumber(key)
+		if !ok || slices.Contains(q.AcceptedText[:i], n) {
+			return fmt.Errorf("invalid or duplicate accepted_text %q", key)
+		}
+		q.AcceptedText[i] = n
+	}
+	q.Options = []string{} // the client reads a list, never null
+	return nil
+}
+
+func (q *Question) checkOptions() error {
+	if len(q.AcceptedText) > 0 {
+		return errors.New("accepted_text is for typed questions only")
+	}
+	if len(q.Options) < 2 || len(q.Options) > 26 {
+		return errors.New("2 to 26 options are required")
 	}
 	for _, option := range q.Options {
 		if strings.TrimSpace(option) == "" {
 			return errors.New("empty option")
 		}
-	}
-	if err := e.resolveRule(q); err != nil {
-		return err
 	}
 	seen := map[int]bool{}
 	for _, key := range q.Accepted {
@@ -438,15 +484,6 @@ func (l *examLoader) checkQuestion(e *Exam, q *Question) error {
 	}
 	if q.Answer == nil || *q.Answer < 0 || *q.Answer >= len(q.Options) || (len(seen) > 0 && !seen[*q.Answer]) {
 		return errors.New("answer must be a valid accepted option")
-	}
-	for _, name := range q.Images {
-		if !imageRE.MatchString(name) {
-			return fmt.Errorf("invalid image name %q", name)
-		}
-		info, err := fs.Stat(l.fsys, path.Join(e.Profile.ID, "images", name))
-		if err != nil || !info.Mode().IsRegular() || info.Size() == 0 {
-			return fmt.Errorf("missing or empty image %q", name)
-		}
 	}
 	return nil
 }

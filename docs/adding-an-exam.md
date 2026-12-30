@@ -42,7 +42,7 @@ One object. **Unknown keys are rejected**, so a typo is an error, not a silent n
 | `quick` | object | required | `{seconds_per_question, counts, default_count, max_count}` for quick drills. |
 | `past_paper_source_type` | string | required | The `source.type` that builds year papers, e.g. `"pyq"`. Must not be blank. |
 | `scoring` | object | `{correct: 1, wrong: 0}` | Marks for the exam. See [Scoring](#scoring). |
-| `selection` | string | `"single"` | `"single"` or `"multiple"`. The exam's default for every question. |
+| `selection` | string | `"single"` | `"single"`, `"multiple"` or `"typed"`. The exam's default for every question. |
 | `timing` | string | `"shared"` | `"shared"` (one clock for the whole test) or `"section"` (each section opens in order on fixed server times). |
 | `chapter_groups` | array | `[]` | `{key, label}` headings for the chapter picker. The key is compared with the chapter's `class` as text. |
 | `features` | object | `{}` | `{out_of_syllabus: boolean}`. Shows the out-of-syllabus toggle. |
@@ -60,7 +60,7 @@ be empty and must rise strictly, every count must sit between 1 and `max_count`,
 | `name` | string | required | Full name, e.g. `"Physics"`. |
 | `short_name` | string | required | Short name for chips, e.g. `"Phy"`. |
 | `color` | string | required | One of `amber`, `teal`, `purple`, `blue`, `rose`, `green`. |
-| `selection` | string | inherit | `"single"` or `"multiple"`. Empty means "use the exam's". |
+| `selection` | string | inherit | `"single"`, `"multiple"` or `"typed"`. Empty means "use the exam's". |
 | `scoring` | object | inherit | Marks for this section. |
 | `paper` | object | the exam's `paper` | `{questions, duration_s}` for this section only. Both positive. |
 | `subsections` | array | `[]` | Ordered parts of the section. See below. |
@@ -76,7 +76,7 @@ Either way `questions` and `duration_s` must be positive.
 | `name` | string | required | Shown to the student, e.g. `"Part B"`. |
 | `questions` | number | required | How many questions this subsection contributes. Must be positive. |
 | `answer_limit` | number | none | Answer any **K** of the subsection's questions. Between 1 and `questions`. |
-| `selection` | string | inherit | `"single"` or `"multiple"`. |
+| `selection` | string | inherit | `"single"`, `"multiple"` or `"typed"`. |
 | `scoring` | object | inherit | Marks for this subsection. |
 
 When a section has subsections, their `questions` must add up to the section's `paper.questions`.
@@ -132,20 +132,44 @@ Each entry of a question file is one question.
 | `chapter` | string | `""` | The chapter id. If it is not in `chapters.json`, the app shows the id with dashes turned into spaces. |
 | `subsection` | string | `""` | The subsection id. Required when the section has subsections. |
 | `stem` | string | required | The question. Markdown, with `$…$` or `$$…$$` for LaTeX. |
-| `options` | array of strings | required | 2 to 26 options. None may be blank. |
+| `options` | array of strings | required | 2 to 26 options. None may be blank. Left out of a typed question. |
 | `answer` | number | first accepted | The index of the main correct option, counting from 0. |
 | `accepted` | array of numbers | `[answer]` | Every option index that is correct. Alternate answers live here. |
+| `accepted_text` | array of strings | — | Typed questions only: every number that is correct, e.g. `["42"]`. See [Typed answers](#typed-answers). |
 | `images` | array of strings | `[]` | File names in this exam's `images/` folder. |
 | `status` | string | `""` | `"verified"` questions are checked and drawn. Anything else (e.g. `"flagged"`) is kept in the bank, counted as flagged, and never drawn. A question with no `status` is not verified, so it is never drawn. |
 | `in_syllabus` | boolean | `true` | `false` marks it out of syllabus: kept out of the draw unless the student asks for out-of-syllabus questions. |
 | `source` | object | `{}` | `{type, name, year, version, number, file, page, key_file}`. |
-| `selection` | string | inherit | Per-question `"single"` or `"multiple"`. |
+| `selection` | string | inherit | Per-question `"single"`, `"multiple"` or `"typed"`. |
 | `scoring` | object | inherit | Per-question marks. |
 | `explanation` | string | empty | Plain text solution returned only after a practice reveal or submission. |
 | `checks` | anything | — | Extra notes. The loader keeps them and ignores them. |
 
 A question's rules are resolved in this order, each step overriding the one before:
 **exam → section → subsection → question**. `answer_limit` comes from the subsection only.
+
+### Typed answers
+
+A question with `"selection": "typed"` has no options. The student types a number, as in CAT's
+type-in-the-answer questions, and `accepted_text` holds the key:
+
+```json
+{
+  "id": "cat-2025-s1-qa-52", "subject": "qa", "stem": "…",
+  "selection": "typed", "scoring": { "correct": 3, "wrong": 0 }, "accepted_text": ["42"]
+}
+```
+
+- Leave out `options`, `answer` and `accepted`. The loader refuses a typed question that has them.
+- An answer is right when it is **exactly** one of the accepted numbers. Only the spelling is
+  forgiven: spaces around it, leading zeros and trailing decimal zeros, so `042`, `42.0` and `42`
+  are the same answer. There is no rounding and no tolerance: `0.33` is not `1/3`. List every
+  form the official key accepts.
+- An answer is a plain decimal number of up to 20 characters: digits, one `.`, a leading `-`.
+  Words, fractions, commas and units are refused. An order such as `3142` is a number too.
+- CAT takes no marks off for a wrong typed answer, so write `"wrong": 0`. When a question makes
+  itself typed in an exam with negative marking it must state its own `scoring`, so the penalty is
+  never inherited by accident.
 
 Year papers are built from the questions whose `source.type` equals `past_paper_source_type` and
 whose `source.year` is above zero. They are ordered by `source.number`, one paper per year and
@@ -183,7 +207,7 @@ year, so a **replacement needs a new file name**.
 - the id does not match the folder name, or is not lower-case letters, digits and dashes, or is
   `all`;
 - `name`, `full_label` or `past_paper_source_type` is blank;
-- `selection` is not `single` or `multiple`, or `timing` is not `shared` or `section`;
+- `selection` is not `single`, `multiple` or `typed`, or `timing` is not `shared` or `section`;
 - a label is blank, or a chapter group has a blank key or label, or two groups share a key;
 - there are no sections, a section id is repeated, is `all`, or has a bad shape;
 - a section's `color` is not one of the six palette names;
@@ -201,6 +225,9 @@ year, so a **replacement needs a new file name**.
 - a verified question has no stem, fewer than 2 or more than 26 options, a blank option, an
   accepted option that is out of range or repeated, or an answer that is out of range or not an
   accepted option;
+- a typed question has options, `answer` or `accepted`, has no `accepted_text`, has one that is not
+  a number or is repeated, or inherits negative marking without its own `scoring`; or a choice
+  question has `accepted_text`;
 - a multiple-selection question has no accepted options, or its partial marks could reach its
   full marks;
 - a question names a subsection that does not exist, or a section with subsections has a question
@@ -221,7 +248,7 @@ It prints one line per exam and stops:
 
 ```
 kcet: 3 sections, 7870 questions (13 flagged), 57 papers
-demo-exam: 2 sections, 8 questions (1 flagged), 2 papers
+demo-exam: 2 sections, 9 questions (1 flagged), 2 papers
 ```
 
 Exit code 0 means every exam loaded. Exit code 1 means one did not, and the loader's message is
@@ -234,8 +261,8 @@ exam folders, for example `dev/sample-corpus`.
 
 `dev/sample-corpus/` is a corpus folder that holds a small KCET and a synthetic `demo-exam`. The
 demo exam is built to show what a second exam needs: two sections, a per-section paper, a
-subsection with an answer limit, multiple selection with partial marks, a wrong-answer penalty
-and `"timing": "section"`.
+subsection with an answer limit, multiple selection with partial marks, a typed answer, a
+wrong-answer penalty and `"timing": "section"`.
 
 ```sh
 go run . -dev -corpus dev/sample-corpus -db /tmp/kcet-dev.db -addr 127.0.0.1:8080

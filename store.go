@@ -100,6 +100,10 @@ func OpenStore(path string) (*Store, error) {
 	if err := addColumn(db, "responses", "choices", "TEXT"); err != nil {
 		return nil, err
 	}
+	// v9: the number typed for a typed question. NULL for every other answer.
+	if err := addColumn(db, "responses", "typed", "TEXT"); err != nil {
+		return nil, err
+	}
 	return &Store{db}, nil
 }
 
@@ -240,7 +244,7 @@ func (s *Store) CreateAttempt(a *Attempt) error {
 
 const attemptCols = `id,user_id,exam,subject,mode,practice,title,duration_s,started_at,submitted_at,
   COALESCE(marks,score*100),COALESCE(max_marks,total*100),total,settings,section_scores,
-  (SELECT COUNT(*) FROM responses r WHERE r.attempt_id = attempts.id AND r.choice IS NOT NULL)`
+  (SELECT COUNT(*) FROM responses r WHERE r.attempt_id = attempts.id AND (r.choice IS NOT NULL OR r.typed IS NOT NULL))`
 
 func scanAttempt(row interface{ Scan(...any) error }, detail bool) (*Attempt, error) {
 	var a Attempt
@@ -325,7 +329,7 @@ func (s *Store) expiredAttempts(userID int64, exam string, now int64) ([]*Attemp
 type Response struct {
 	QID      string `json:"qid"`
 	Choice   *int   `json:"choice"`
-	Choices  []int  `json:"choices"`
+	Answer
 	Marked   bool   `json:"marked"`
 	TimeMS   int64  `json:"time_ms"`
 	Revealed bool   `json:"revealed"`
@@ -350,7 +354,7 @@ type queryer interface {
 }
 
 func responses(db queryer, attemptID string) (map[string]*Response, error) {
-	rows, err := db.Query(`SELECT qid,choice,choices,marked,time_ms,revealed FROM responses WHERE attempt_id = ?`, attemptID)
+	rows, err := db.Query(`SELECT qid,choice,choices,COALESCE(typed,''),marked,time_ms,revealed FROM responses WHERE attempt_id = ?`, attemptID)
 	if err != nil {
 		return nil, err
 	}
@@ -359,7 +363,7 @@ func responses(db queryer, attemptID string) (map[string]*Response, error) {
 	for rows.Next() {
 		var r Response
 		var raw *string
-		if err := rows.Scan(&r.QID, &r.Choice, &raw, &r.Marked, &r.TimeMS, &r.Revealed); err != nil {
+		if err := rows.Scan(&r.QID, &r.Choice, &raw, &r.Text, &r.Marked, &r.TimeMS, &r.Revealed); err != nil {
 			return nil, err
 		}
 		r.Choices, err = savedChoices(r.Choice, raw)
@@ -390,7 +394,7 @@ func (s *Store) SaveResponse(a *Attempt, rule QuestionRule, r *Response) error {
 	if !a.canSave(rule.Subject, r.Revealed, now) {
 		return errSectionLocked
 	}
-	if rule.AnswerLimit > 0 && r.Choice != nil {
+	if rule.AnswerLimit > 0 && !r.blank() {
 		saved, err := responses(tx, a.ID)
 		if err != nil {
 			return err
@@ -405,15 +409,16 @@ func (s *Store) SaveResponse(a *Attempt, rule QuestionRule, r *Response) error {
 		val := string(b)
 		raw = &val
 	}
-	err = tx.QueryRow(`INSERT INTO responses(attempt_id,qid,choice,choices,marked,time_ms,revealed,updated_at) VALUES(?,?,?,?,?,?,?,?)
+	err = tx.QueryRow(`INSERT INTO responses(attempt_id,qid,choice,choices,typed,marked,time_ms,revealed,updated_at) VALUES(?,?,?,?,NULLIF(?,''),?,?,?,?)
     ON CONFLICT(attempt_id,qid) DO UPDATE SET
       choice = CASE WHEN responses.revealed THEN responses.choice ELSE excluded.choice END,
       choices = CASE WHEN responses.revealed THEN responses.choices ELSE excluded.choices END,
+      typed = CASE WHEN responses.revealed THEN responses.typed ELSE excluded.typed END,
       marked = CASE WHEN excluded.revealed THEN responses.marked ELSE excluded.marked END,
       time_ms = MAX(responses.time_ms, excluded.time_ms),
       revealed = MAX(responses.revealed, excluded.revealed),
       updated_at = excluded.updated_at
-    RETURNING choice,choices`, a.ID, r.QID, r.Choice, raw, r.Marked, r.TimeMS, r.Revealed, now).Scan(&r.Choice, &raw)
+    RETURNING choice,choices,COALESCE(typed,'')`, a.ID, r.QID, r.Choice, raw, r.Text, r.Marked, r.TimeMS, r.Revealed, now).Scan(&r.Choice, &raw, &r.Text)
 	if err != nil {
 		return err
 	}
@@ -477,7 +482,7 @@ func (s *Store) DeleteUnsubmitted(attemptID string, userID int64) error {
 type HistRow struct {
 	AttemptID string
 	QID       string
-	Choices   []int
+	Answer
 	Multiple  bool
 	TimeMS    int64
 	Submitted int64
@@ -486,14 +491,15 @@ type HistRow struct {
 func (h HistRow) correct(q *Question) bool {
 	rule:=QuestionRule{Selection:"single"}
 	if h.Multiple {rule.Selection="multiple"}
-	correct,_:=rule.grade(q,h.Choices)
+	if h.Text != "" {rule.Selection="typed"}
+	correct,_:=rule.grade(q,h.Answer)
 	return correct
 }
 
 // Start from the draw, not just saved responses: an unvisited question is a skip.
 // Include unfinished draws when ranking candidates, to avoid repeating them.
 func (s *Store) History(userID int64, exam string, includeOpen bool) ([]HistRow, error) {
-	rows, err := s.db.Query(`SELECT a.id,q.value,r.choice,r.choices,COALESCE(r.time_ms,0),COALESCE(a.submitted_at,0)
+	rows, err := s.db.Query(`SELECT a.id,q.value,r.choice,r.choices,COALESCE(r.typed,''),COALESCE(r.time_ms,0),COALESCE(a.submitted_at,0)
     FROM attempts a JOIN json_each(a.question_ids) q
     LEFT JOIN responses r ON a.id=r.attempt_id AND r.qid=q.value
     WHERE a.user_id=? AND a.exam=? AND (? OR a.submitted_at IS NOT NULL)
@@ -507,7 +513,7 @@ func (s *Store) History(userID int64, exam string, includeOpen bool) ([]HistRow,
 		var h HistRow
 		var choice *int
 		var raw *string
-		if err := rows.Scan(&h.AttemptID, &h.QID, &choice, &raw, &h.TimeMS, &h.Submitted); err != nil {
+		if err := rows.Scan(&h.AttemptID, &h.QID, &choice, &raw, &h.Text, &h.TimeMS, &h.Submitted); err != nil {
 			return nil, err
 		}
 		h.Multiple = raw != nil

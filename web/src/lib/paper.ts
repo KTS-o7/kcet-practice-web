@@ -1,4 +1,4 @@
-import type { Attempt, Meta, PaperSpec, Scoring } from './types'
+import type { Attempt, Meta, PaperSpec, Scoring, Selection } from './types'
 
 /** Preview the server's draw. A spare question in one part cannot fill another part. */
 export function examPlan(meta: Meta, includeOOS: boolean) {
@@ -28,6 +28,10 @@ export function examPlan(meta: Meta, includeOOS: boolean) {
 
 export function secondsForYear(config: PaperSpec, count: number) {
   return count ? Math.max(1, Math.floor((config.duration_s * count) / config.questions)) : 0
+}
+
+export function selectionLabel(selection: Selection | undefined) {
+  return selection === 'multiple' ? 'Select all that apply' : selection === 'typed' ? 'Typed answer' : 'Single choice'
 }
 
 export function marksLabel(rule: Scoring) {

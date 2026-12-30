@@ -113,7 +113,7 @@ export const api = {
   saveResponse: (
     id: string,
     qid: string,
-    body: { choices: number[]; marked: boolean; time_ms: number },
+    body: { choices: number[]; text?: string; marked: boolean; time_ms: number },
     keepalive = false,
   ) =>
     request<{ ok: boolean }>(
@@ -122,7 +122,7 @@ export const api = {
       body,
       { keepalive },
     ),
-  reveal: (id: string, qid: string, body: { choices: number[]; time_ms: number }) =>
+  reveal: (id: string, qid: string, body: { choices: number[]; text?: string; time_ms: number }) =>
     request<ReviewItem>('POST', `/api/attempts/${encodeURIComponent(id)}/reveal/${encodeURIComponent(qid)}`, body),
   submit: (id: string) =>
     request<AttemptDetail>('POST', `/api/attempts/${encodeURIComponent(id)}/submit?detail=1`).then(

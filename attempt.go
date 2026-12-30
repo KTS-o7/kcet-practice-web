@@ -133,9 +133,9 @@ func (a *Attempt) grade(exam *Exam, responses map[string]*Response, now int64) i
 		}
 		rule := a.rule(q)
 		var marks Marks
-		if r := responses[id]; r != nil && len(r.Choices) > 0 {
+		if r := responses[id]; r != nil && !r.blank() {
 			a.Answered++
-			ok, m := rule.grade(q, r.Choices)
+			ok, m := rule.grade(q, r.Answer)
 			if ok {
 				correct++
 			}
@@ -180,7 +180,7 @@ func (a *Attempt) canSave(subject string, reveal bool, now int64) bool {
 func (a *Attempt) checkLimit(rule QuestionRule, id string, responses map[string]*Response) error {
 	count := 0
 	for qid, r := range responses {
-		if id != qid && r.Choice != nil && a.Rules[qid].group() == rule.group() {
+		if id != qid && !r.blank() && a.Rules[qid].group() == rule.group() {
 			count++
 		}
 	}

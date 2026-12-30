@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { api, ApiError, isTransient } from './api'
 
 export type SaveStatus = 'idle' | 'saving' | 'saved' | 'retrying'
-export type Payload = { choices: number[]; marked: boolean; time_ms: number }
+export type Payload = { choices: number[]; text?: string; marked: boolean; time_ms: number }
 
 export interface AutosaveHandlers {
   /** The server says the attempt is closed: nothing more can be saved. */

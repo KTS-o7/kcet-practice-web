@@ -49,7 +49,7 @@ export default function Results({ d }: { d: AttemptDetail }) {
     return d.questions.map((q, i) => {
       const r = rmap.get(q.id)
       const rv = d.review[q.id]
-      return { i, q, r, rv, status: outcomeOf(r?.choices, rv), time: r?.time_ms ?? 0, marks: rv?.marks ?? 0 }
+      return { i, q, r, rv, status: outcomeOf(r, rv), time: r?.time_ms ?? 0, marks: rv?.marks ?? 0 }
     })
   }, [d])
 
