@@ -310,7 +310,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many individual ratings cannot be determined from the above information?",
-    "explanation": "To solve this set, following definitions we need to know: Median = middle value after arranging the data in either ascending or descending order. Mode = the number which is appearing highest number of times Range = Maximum number – Minimum number By using Mean formula; we can calculate total of all ratings given by all restaurants to each worker. For Ullas, U = 2.2 × 5 = 11 V = 3.8 × 5 = 19 W = 3.4 × 5 = 17 X = 3.6 × 5 = 18 Y = 2.6 × 5 = 13 For Ullas, median rating is 2 i.e. middle most rating is 2. So, two lowest ratings are £ 2. Also, mode is 2. It means there should be atleast two 2’s in ratings. Range = 3. That means Max rating – Min. rating = 3. R1 awarded rating of 1 to U. Means maximum rating can be 4 only. So far we have deducted 4 ratings of U and they are are 1, 4, 2, 2. Since total is 11. So, all ratings are 1, 2, 2, 2, 4. For V, total is 19. If we give 5 rating every time we will get total of 20. It means ratings are 2, 4, 4, 4, 5. (Because range Actual CAT 2023 Slot I (Answer Keys) is 3.) For w, Similarly we can say, ratings are 1, 2, 4, 5, 5. For x, ratings are 1, 3, 4, 5, 5. For y, there are two modes 1 & 4. It means 1 and 4 will occur atleast twice. So, ratings are 1, 1, 3, 4, 4. B1 < B2 < B3 < B4 < B5 where Bi = ratings i B1 B2 B3 B4 B5 Total U 1 2 2 2 4 11 V 2 4 4 4 5 19 W 1 2 4 5 5 17 X 1 3 4 5 5 18 Y 1 1 3 4 4 13 Now Let us try to find a link between workers and restaurants. R1 R2 R3 R4 R5 Ratings Total U 1 2 4 2 2 1, 2, 2, 2, 4 11 V 4 2 4 4 5 2, 4, 4, 4, 5 19 W 5 1 5 2/4 4/2 1, 2, 4, 5, 5 17 X 1/3/4 5 5 1/3/4 1/3/4 1, 3, 4, 5, 5 18 Y 3/4/4 1 1 3/4/4 3/4/4 1, 1, 3, 4, 4 13 Total 3.4×5=17 2.2×5=11 3.8×5=19 2.8×5=14 17 Since total of ratings given by R3 is 19. It is possible only if remaining ratings are 4 & 4. Because all 5’s are used. Let us think, for R4; Possible ratings are 2, 4, 2/4, 1/3/4 or 3/4/4 Total = 14 So, possible cases are 2, 4, 2, 3, 3 or 2, 4, 4, 1, 3 But by putting 2, 4, 2, 3, 3, the table is not satisfied. So, now we can make a new table: R1 R2 R3 R4 R5 U 1 2 4 2 2 V 4 2 4 4 5 W 5 1 5 4 2 X 3 5 5 1 4 Y 4 1 1 3 4 Ans is 0",
+    "explanation": "The 5x5 table of restaurant ratings is fully determined (R1: 1,4,5,3,4; R2: 2,2,1,5,1; R3: 4,4,5,5,1; R4: 2,4,4,1,3; R5: 2,5,2,4,4 for Ullas, Vasu, Waman, Xavier, Yusuf) - it is the only arrangement consistent with every restaurant mean (3.4, 2.2, 3.8, 2.8, 3.4) and every worker's minimum, maximum, median and mode. So none of the 25 individual ratings is left undetermined.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -331,9 +331,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "0",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -349,7 +353,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "To how many workers did R2 give a rating of 4?",
-    "explanation": "To solve this set, following definitions we need to know: Median = middle value after arranging the data in either ascending or descending order. Mode = the number which is appearing highest number of times Range = Maximum number – Minimum number By using Mean formula; we can calculate total of all ratings given by all restaurants to each worker. For Ullas, U = 2.2 × 5 = 11 V = 3.8 × 5 = 19 W = 3.4 × 5 = 17 X = 3.6 × 5 = 18 Y = 2.6 × 5 = 13 For Ullas, median rating is 2 i.e. middle most rating is 2. So, two lowest ratings are £ 2. Also, mode is 2. It means there Actual CAT 2023 Slot I (Answer Keys) should be atleast two 2’s in ratings. Range = 3. That means Max rating – Min. rating = 3. R1 awarded rating of 1 to U. Means maximum rating can be 4 only. So far we have deducted 4 ratings of U and they are are 1, 4, 2, 2. Since total is 11. So, all ratings are 1, 2, 2, 2, 4. For V, total is 19. If we give 5 rating every time we will get total of 20. It means ratings are 2, 4, 4, 4, 5. (Because range is 3.) For w, Similarly we can say, ratings are 1, 2, 4, 5, 5. For x, ratings are 1, 3, 4, 5, 5. For y, there are two modes 1 & 4. It means 1 and 4 will occur atleast twice. So, ratings are 1, 1, 3, 4, 4. B1 < B2 < B3 < B4 < B5 where Bi = ratings i B1 B2 B3 B4 B5 Total U 1 2 2 2 4 11 V 2 4 4 4 5 19 W 1 2 4 5 5 17 X 1 3 4 5 5 18 Y 1 1 3 4 4 13 Now Let us try to find a link between workers and restaurants. R1 R2 R3 R4 R5 Ratings Total U 1 2 4 2 2 1, 2, 2, 2, 4 11 V 4 2 4 4 5 2, 4, 4, 4, 5 19 W 5 1 5 2/4 4/2 1, 2, 4, 5, 5 17 X 1/3/4 5 5 1/3/4 1/3/4 1, 3, 4, 5, 5 18 Y 3/4/4 1 1 3/4/4 3/4/4 1, 1, 3, 4, 4 13 Total 3.4×5=17 2.2×5=11 3.8×5=19 2.8×5=14 17 Since total of ratings given by R3 is 19. It is possible only if remaining ratings are 4 & 4. Because all 5’s are used. Let us think, for R4; Possible ratings are 2, 4, 2/4, 1/3/4 or 3/4/4 Total = 14 So, possible cases are 2, 4, 2, 3, 3 or 2, 4, 4, 1, 3 But by putting 2, 4, 2, 3, 3, the table is not satisfied. So, now we can make a new table: R1 R2 R3 R4 R5 U 1 2 4 2 2 V 4 2 4 4 5 W 5 1 5 4 2 X 3 5 5 1 4 Y 4 1 1 3 4 Ans is 0",
+    "explanation": "R2's ratings are Ullas 2, Vasu 2, Waman 1, Xavier 5, Yusuf 1 (mean 2.2). No worker got a 4 from R2.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -370,9 +374,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "0",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -388,7 +396,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What rating did R1 give to Xavier?",
-    "explanation": "To solve this set, following definitions we need to know: Median = middle value after arranging the data in either ascending or descending order. Mode = the number which is appearing highest number of times Range = Maximum number – Minimum number By using Mean formula; we can calculate total of all ratings given by all restaurants to each worker. For Ullas, U = 2.2 × 5 = 11 Actual CAT 2023 Slot I (Answer Keys) V = 3.8 × 5 = 19 W = 3.4 × 5 = 17 X = 3.6 × 5 = 18 Y = 2.6 × 5 = 13 For Ullas, median rating is 2 i.e. middle most rating is 2. So, two lowest ratings are £ 2. Also, mode is 2. It means there should be atleast two 2’s in ratings. Range = 3. That means Max rating – Min. rating = 3. R1 awarded rating of 1 to U. Means maximum rating can be 4 only. So far we have deducted 4 ratings of U and they are are 1, 4, 2, 2. Since total is 11. So, all ratings are 1, 2, 2, 2, 4. For V, total is 19. If we give 5 rating every time we will get total of 20. It means ratings are 2, 4, 4, 4, 5. (Because range is 3.) For w, Similarly we can say, ratings are 1, 2, 4, 5, 5. For x, ratings are 1, 3, 4, 5, 5. For y, there are two modes 1 & 4. It means 1 and 4 will occur atleast twice. So, ratings are 1, 1, 3, 4, 4. B1 < B2 < B3 < B4 < B5 where Bi = ratings i B1 B2 B3 B4 B5 Total U 1 2 2 2 4 11 V 2 4 4 4 5 19 W 1 2 4 5 5 17 X 1 3 4 5 5 18 Y 1 1 3 4 4 13 Now Let us try to find a link between workers and restaurants. R1 R2 R3 R4 R5 Ratings Total U 1 2 4 2 2 1, 2, 2, 2, 4 11 V 4 2 4 4 5 2, 4, 4, 4, 5 19 W 5 1 5 2/4 4/2 1, 2, 4, 5, 5 17 X 1/3/4 5 5 1/3/4 1/3/4 1, 3, 4, 5, 5 18 Y 3/4/4 1 1 3/4/4 3/4/4 1, 1, 3, 4, 4 13 Total 3.4×5=17 2.2×5=11 3.8×5=19 2.8×5=14 17 Since total of ratings given by R3 is 19. It is possible only if remaining ratings are 4 & 4. Because all 5’s are used. Let us think, for R4; Possible ratings are 2, 4, 2/4, 1/3/4 or 3/4/4 Total = 14 So, possible cases are 2, 4, 2, 3, 3 or 2, 4, 4, 1, 3 But by putting 2, 4, 2, 3, 3, the table is not satisfied. So, now we can make a new table: R1 R2 R3 R4 R5 U 1 2 4 2 2 V 4 2 4 4 5 W 5 1 5 4 2 X 3 5 5 1 4 Y 4 1 1 3 4 Ans is 3",
+    "explanation": "In the unique table, R1 rated Xavier 3 (R1's row: 1,4,5,3,4 -> mean 3.4).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -409,9 +417,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -427,7 +439,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is the median of the ratings given by R3 to the five workers?",
-    "explanation": "To solve this set, following definitions we need to know: Actual CAT 2023 Slot I (Answer Keys) Median = middle value after arranging the data in either ascending or descending order. Mode = the number which is appearing highest number of times Range = Maximum number – Minimum number By using Mean formula; we can calculate total of all ratings given by all restaurants to each worker. For Ullas, U = 2.2 × 5 = 11 V = 3.8 × 5 = 19 W = 3.4 × 5 = 17 X = 3.6 × 5 = 18 Y = 2.6 × 5 = 13 For Ullas, median rating is 2 i.e. middle most rating is 2. So, two lowest ratings are £ 2. Also, mode is 2. It means there should be atleast two 2’s in ratings. Range = 3. That means Max rating – Min. rating = 3. R1 awarded rating of 1 to U. Means maximum rating can be 4 only. So far we have deducted 4 ratings of U and they are are 1, 4, 2, 2. Since total is 11. So, all ratings are 1, 2, 2, 2, 4. For V, total is 19. If we give 5 rating every time we will get total of 20. It means ratings are 2, 4, 4, 4, 5. (Because range is 3.) For w, Similarly we can say, ratings are 1, 2, 4, 5, 5. For x, ratings are 1, 3, 4, 5, 5. For y, there are two modes 1 & 4. It means 1 and 4 will occur atleast twice. So, ratings are 1, 1, 3, 4, 4. B1 < B2 < B3 < B4 < B5 where Bi = ratings i B1 B2 B3 B4 B5 Total U 1 2 2 2 4 11 V 2 4 4 4 5 19 W 1 2 4 5 5 17 X 1 3 4 5 5 18 Y 1 1 3 4 4 13 Now Let us try to find a link between workers and restaurants. R1 R2 R3 R4 Ratings R5 Total U 1 2 4 2 2 1, 2, 2, 2, 4 11 V 4 2 4 4 5 2, 4, 4, 4, 5 19 W 5 1 5 2/4 4/2 1, 2, 4, 5, 5 17 X 1/3/4 5 5 1/3/4 1/3/4 1, 3, 4, 5, 5 18 Y 3/4/4 1 1 3/4/4 3/4/4 1, 1, 3, 4, 4 13 Total 3.4×5=17 2.2×5=11 3.8×5=19 2.8×5=14 17 Since total of ratings given by R3 is 19. It is possible only if remaining ratings are 4 & 4. Because all 5’s are used. Let us think, for R4; Possible ratings are 2, 4, 2/4, 1/3/4 or 3/4/4 Total = 14 So, possible cases are 2, 4, 2, 3, 3 or 2, 4, 4, 1, 3 But by putting 2, 4, 2, 3, 3, the table is not satisfied. So, now we can make a new table: R1 R2 R3 R4 R5 U 1 2 4 2 2 V 4 2 4 4 5 W 5 1 5 4 2 X 3 5 5 1 4 Y 4 1 1 3 4 Ratings are 1, 4, 4, 5, 5. So, median is 4. Actual CAT 2023 Slot I (Answer Keys)",
+    "explanation": "R3's ratings are 4,4,5,5,1; sorted: 1,4,4,5,5 -> median 4.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -448,9 +460,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -466,7 +482,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many UK applications were scheduled on that day?",
-    "explanation": "Given slots are twenty 15 minutes slots starting at 9AM and ending at 2PM. Then applicants are scheduled in each slot. Total number of applicants = 10 × 20 = 200 No. of US applications = 50% of Total = 50% of 200 = 100 Since the number of US applications was the same in all slots. It is given that I, V and N were scheduled for Schengen visa processing in that order. Their slot was 9:15 AM. It means the number of shengen applicants in each slot is at least 3. Similarly, it is given that M and O were scheduled in the 9:30AM slot in others category. So, the number of applicants in other category in each slot is at least 2. Since the number of applicants in each slots is 10. So, it can be inferred that number of Schengen and others applicants is 3 and 2 respectively. Hence the number of UK applicants is 0 in each slot. Total number of counters = 10 US counters = 4 UK counters = 2 Schengen counters = 2 Others counters = 2 Given that US and UK application requires 10 mins of processing time. Vijay was called at 9:25 A.M. (5th in line). It is possible if processing time for Schengen visa is 12.5 mins. On a particular day, I, V and N were scheduled for Schengen visa processing in given order. They had 9:15 AM slot but entered at 9:20 A.M. when they entered VPO, exactly 6 out of 10 counters were either processing applications or had finished processing ones and ready to start processing the next. Hence at 9:20 A.M. there are exactly 4 free counters. Out of these 4 free counters, 2 would be UK and 2 would be others. So, for US (Processing time is 10 mins) slots counter-wise are, C1 : 9:10, 9:20, 9:30, 9:40, 9:55, 10:10, 10:20 C2 : 9:10, 9:25, 9:35, 9:45, 9:55, 10:10 C3 : 9:10, 9:25, 9:40, 9:50, 10:00, 10:10 C4 : 9:10, 9:25, 9:40, 9:55, 10:05, 10:15 For Schengen visa (12.5 mins) slots are C1 : 9:12.30, 9:25. 9:37.30 C2 : 9:12.30, 9:32.30, 9:45 For others (5 mins) slots are C1 → 9:05, 9:20, 9:35 C2 → 9:05, 9:20, 9:35 0 is the answer.",
+    "explanation": "20 slots x 10 applications = 200; US = 50% = 100, so 5 US per slot. The 9:15 Schengen slot holds at least the 3 latecomers and the 9:30 Others slot at least Mahira and Osman, so per slot Schengen = 3 and Others = 2, leaving 10-5-3-2 = 0 for UK. Hence no UK applications were scheduled that day.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -487,9 +503,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "0",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -505,7 +525,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is the maximum possible value of the total time (in minutes, nearest to its integer value) required to process all applications in the Others category on that day?",
-    "explanation": "Given slots are twenty 15 minutes slots starting at 9AM and ending at 2PM. Then applicants are scheduled in each slot. Total number of applicants = 10 × 20 = 200 No. of US applications = 50% of Total = 50% of 200 = 100 Since the number of US applications was the same in all slots. Actual CAT 2023 Slot I (Answer Keys) It is given that I, V and N were scheduled for Schengen visa processing in that order. Their slot was 9:15 AM. It means the number of shengen applicants in each slot is at least 3. Similarly, it is given that M and O were scheduled in the 9:30AM slot in others category. So, the number of applicants in other category in each slot is at least 2. Since the number of applicants in each slots is 10. So, it can be inferred that number of Schengen and others applicants is 3 and 2 respectively. Hence the number of UK applicants is 0 in each slot. Total number of counters = 10 US counters = 4 UK counters = 2 Schengen counters = 2 Others counters = 2 Given that US and UK application requires 10 mins of processing time. Vijay was called at 9:25 A.M. (5th in line). It is possible if processing time for Schengen visa is 12.5 mins. On a particular day, I, V and N were scheduled for Schengen visa processing in given order. They had 9:15 AM slot but entered at 9:20 A.M. when they entered VPO, exactly 6 out of 10 counters were either processing applications or had finished processing ones and ready to start processing the next. Hence at 9:20 A.M. there are exactly 4 free counters. Out of these 4 free counters, 2 would be UK and 2 would be others. So, for US (Processing time is 10 mins) slots counter-wise are, C1 : 9:10, 9:20, 9:30, 9:40, 9:55, 10:10, 10:20 C2 : 9:10, 9:25, 9:35, 9:45, 9:55, 10:10 C3 : 9:10, 9:25, 9:40, 9:50, 10:00, 10:10 C4 : 9:10, 9:25, 9:40, 9:55, 10:05, 10:15 For Schengen visa (12.5 mins) slots are C1 : 9:12.30, 9:25. 9:37.30 C2 : 9:12.30, 9:32.30, 9:45 For others (5 mins) slots are C1 → 9:05, 9:20, 9:35 C2 → 9:05, 9:20, 9:35 For the others, the time taken to process are application is 5 mins. Time taken to process 40 applications is 40 × 5 = 200 mins.",
+    "explanation": "Each slot has 2 Others applications. At 9:20 am exactly 6 of 10 counters were busy: 4 US counters (10-min jobs), 1 Schengen counter (Schengen job of 12.5 min) and 1 Schengen counter just free but ready for the three latecomers, while the 2 Others counters must be idle - so an Others job can take at most 5 minutes (a 9:15 Others job must be finished before 9:20). The last Others applications (slot at 1:45 pm) therefore finish at most at 1:50 pm, i.e. 290 minutes after the 9:00 am start.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -526,9 +546,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve typed '290', the key says '200'; the key stands a blind solve typed '290', the key says '200'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "290",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -544,7 +566,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "How many houses are vacant in Block XX?",
-    "explanation": "We can determine following by reading the set: 1. Row 1 has two occupied houses one in each block means one out of A1, B1, C1 is occupied. One out of D1, E1, F1 is occupied Also, it means 4 are vacant. 2. E1 and E2 are vacant. 3. The costeliest house (vacant) in block xx is worth 24 lacs. 4. The cheapest house (vacant) in block yy is worth 15 lacs. 5. One out of E1 or E2 is of worth 15 lacs. 6. There is only are house with parking space in block yy. Let a = road adjacency value Let b = neighbor count. Where a = 0/1/2 Where b = 0/1/2/3 There can be 2 possibilities for the house worth 24 lacs: Case 1: - A house has parking space: Quoted price = 12 + 5a + 3b = 24 ⇒ 5a + 3b = 12 The only possible solution is a = 0, b = 4. But b can’t be 4 as maximum no. of neighbors can be 3. Case 2:- House has not parking space. Quoted price = 10 + 5a + 3b = 24 ⇒ 5a + 3b = 14 ⇒ a = 1, b = 3 It means the house has 1 roads adjacent and 3 neighbours i.e. occupied houses. The only possibility is B2 So, we can determine B2 is vacant and worth 24 lacs. Also A2, B1 and C2 are unoccupied. From condition (1), we can say A1 & C1 are unoccupied. Actual CAT 2023 Slot I (Answer Keys) For Block YY: Both E1 and E2 are vacant. By condition 4, either price of E1 or E2 is 15 Lacs. Two cases arise:- Case 1: If E1 is of 15 Lacs. Road adjacency value = 0. If this house has no parking space then 10 + 5 × 0 + 3b = 15 ⇒ 3b = 5 Never possible. If E1 has parking space, 12 + 5 × 0 + 3b = 15 ⇒ 3b = 3 ⇒ b = 1. Means E1 has one occupied neighboring house. E2 is already vacant. So, It can be either D1 or F1. So, there would be 2 possibilities √ × × × × √ D1 E1 F1 or D1 E1 F1 × × √ √ × × D2 E2 F2 D2 E2 F2 Case 2: If E2 is of 15 Lacs. We already know a = 1. If E2 has parking space: 12+ 5 × 1 + 3b = 15 ⇒ 3b = - 2 (Not possible) If E2 has no parking space: 10 + 5 × 1 + 3b = 15 ⇒ b = 0 Means D2, E1 and F2 are vacant. That implies D1 & F1 are occupied by condition that column D and column F has at least one occupied house. But it is a contradiction to condition 1. So, this is an invalid case. Answer is 3.",
+    "explanation": "In Block XX the max quoted price of 24 lakhs can only be a row-1-adjacent house (road value 1) with no parking and 3 occupied neighbours: only B2 has three neighbours, so B1, A2 and C2 are occupied. Row 1 has exactly one occupied house (B1), so A1 and C1 are vacant: Block XX has 4 occupied and 2 vacant houses.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -567,9 +589,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve typed '2', the key says '3'; the key stands a blind solve typed '2', the key says '3'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -585,7 +609,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "What is the maximum possible quoted price (in lakhs of Rs.) for a vacant house in Column-E?",
-    "explanation": "We can determine following by reading the set: 1. Row 1 has two occupied houses one in each block means one out of A1, B1, C1 is occupied. One out of D1, E1, F1 is occupied Also, it means 4 are vacant. 2. E1 and E2 are vacant. 3. The costeliest house (vacant) in block xx is worth 24 lacs. 4. The cheapest house (vacant) in block yy is worth 15 lacs. 5. One out of E1 or E2 is of worth 15 lacs. 6. There is only are house with parking space in block yy. Let a = road adjacency value Let b = neighbor count. Where a = 0/1/2 Where b = 0/1/2/3 There can be 2 possibilities for the house worth 24 lacs: Actual CAT 2023 Slot I (Answer Keys) Case 1: - A house has parking space: Quoted price = 12 + 5a + 3b = 24 ⇒ 5a + 3b = 12 The only possible solution is a = 0, b = 4. But b can’t be 4 as maximum no. of neighbors can be 3. Case 2:- House has not parking space. Quoted price = 10 + 5a + 3b = 24 ⇒ 5a + 3b = 14 ⇒ a = 1, b = 3 It means the house has 1 roads adjacent and 3 neighbours i.e. occupied houses. The only possibility is B2 So, we can determine B2 is vacant and worth 24 lacs. Also A2, B1 and C2 are unoccupied. From condition (1), we can say A1 & C1 are unoccupied. For Block YY: Both E1 and E2 are vacant. By condition 4, either price of E1 or E2 is 15 Lacs. Two cases arise:- Case 1: If E1 is of 15 Lacs. Road adjacency value = 0. If this house has no parking space then 10 + 5 × 0 + 3b = 15 ⇒ 3b = 5 Never possible. If E1 has parking space, 12 + 5 × 0 + 3b = 15 ⇒ 3b = 3 ⇒ b = 1. Means E1 has one occupied neighboring house. E2 is already vacant. So, It can be either D1 or F1. So, there would be 2 possibilities √ × × × × √ D1 E1 F1 or D1 E1 F1 × × √ √ × × D2 E2 F2 D2 E2 F2 Case 2: If E2 is of 15 Lacs. We already know a = 1. If E2 has parking space: 12+ 5 × 1 + 3b = 15 ⇒ 3b = - 2 (Not possible) If E2 has no parking space: 10 + 5 × 1 + 3b = 15 ⇒ b = 0 Means D2, E1 and F2 are vacant. That implies D1 & F1 are occupied by condition that column D and column F has at least one occupied house. But it is a contradiction to condition 1. So, this is an invalid case. Actual CAT 2023 Slot I (Answer Keys) Maximum possible quoted price = 10 + 5 × 1 + 3 ×2 = 21 Lacs.",
+    "explanation": "In Block YY, E1 is the single house with a parking space (it is the 15-lakh house: 12 + 3x1) and the only parking space, so E2 gets no parking. E2's quoted price = 10 + 5x1 (front road) + 3x(neighbours). F1 is occupied and D2 is occupied (Column D needs an occupied house as D1 is vacant), so E2 can have at most 2 occupied neighbours -> 10+5+6 = 21.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -608,9 +632,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "21",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

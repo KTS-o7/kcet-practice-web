@@ -499,7 +499,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "Two tangents drawn from a point $ P $ touch a circle with center $ O $ at points $ Q $ and $ R $. Points $ A $ and $ B $ lie on $ P Q $ and $ P R $, respectively, such that $ A B $ is also a tangent to the same circle. If $ \\angle A O B = 50 ^ { \\circ } $, then $ \\angle A P B $, in degrees, equals",
-    "explanation": "The three lines PQ, PR, and AB are all tangents to the same circle, so they form a triangle PAB for which the given circle is the incircle. Hence the centre O of the circle is the incenter of triangle PAB. A standard incenter fact: for any triangle the angle at the                        R incenter between the rays to two vertices equals 90∘ −1/2 of                             A the angle at the third vertex. Applied to triangle PAB this gives ∠AOB = 90∘ − 1/2 ∠APB.                                                       O Given ∠AOB = 50∘ we get                                                                             P 50∘ = 90∘ −1/2 ∠APB ⟹ 1/2∠APB = 40∘, so ∠APB = 80∘.                                                         B Q",
+    "explanation": "The circle is tangent to PQ and PR at Q, R and also to AB, so O is the ex-centre opposite P of triangle PAB: angle AOB = 90 - P/2 = 50 -> P = 80.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -520,9 +520,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "80",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -538,7 +542,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The sum of digits of the number $ ( 625 ) ^ { 65 } \\times ( 128 ) ^ { 36 } $, is",
-    "explanation": "(625)^65 = (5^4)^65 = 5^260. (128)^36 = (2^7)^36 = 2^252. Product = 2^252 × 5^260 = 2^252 × 5^252 × 5^8 = 10^252 × 5^8 = 390625 × 10^252. So the number is 390625 followed by 252 zeros. Sum of digits = 3 + 9 + 0 + 6 + 2 + 5 = 25. Final Answer = 25.",
+    "explanation": "625^65 x 128^36 = 5^260 x 2^252 = 10^252 x 5^8 = 10^252 x 390625 -> digit sum 3+9+0+6+2+5 = 25.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -559,9 +563,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "25",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

@@ -422,7 +422,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "In how many of the years between 2013-24, were only two of these four musicians training under these three Gurus?",
-    "explanation": "He years are 2017,2018,2023 and 2024 30 -   As given in Point 1 In 2016, B, C, E, and A, had ranks 1, 2, 3, and 4 respectively. graph first we can find",
+    "explanation": "The only feasible schedule: Meghnath (4-year spans) Ananya 2013-16, Charu 2015-18, Devendra 2019-22, Bhaskar 2021-24; Samiran (3-year) Bhaskar 2013-15, Devendra 2016-18, Charu 2019-21, Ananya 2022-24; Raghunath (2-year) Charu and Devendra 2013-14, Ananya and Bhaskar 2019-20. Counting the trainees per year gives 4, 4, 3, 3, 2, 2, 3, 3, 4, 4, 3, 3 -> 4 years with exactly two musicians training.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -443,9 +443,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -461,7 +465,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was the total number of two-author and three-author papers written by Brajen?",
-    "explanation": "the total number of two-author and three-author papers written by Brajen = 2 + 2 =4",
+    "explanation": "In every arrangement consistent with the charts and facts, Brajen wrote no two-author and no three-author papers (his two-author and single-author counts are equal and the three-author counts of Chintan and Devon exceed his), so the total is 0.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -484,9 +488,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve typed '0', the key says '4'; the key stands a blind solve typed '0', the key says '4'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "0",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -525,9 +531,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "not independently solved",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": null,
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [

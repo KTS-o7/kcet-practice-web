@@ -498,7 +498,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The number of distinct integer solutions $(x, y)$ of the equation $|x+y|+|x-y|=2$, is",
-    "explanation": "Putting X = 0, we get y = 1 Putting Y = 0, we get x = 1                           –1,1          0,1 1,1 Putting X = - 1, we get y = 1/-1 Putting X = 1, we get y = 1 /-1 So, in total there will be 8 integral solutions     –1,0                      1,0",
+    "explanation": "|x+y| + |x-y| = 2 max(|x|,|y|) = 2 -> max(|x|,|y|) = 1 -> x, y in {-1,0,1} with at least one of them +-1: 9 - 1 = 8.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -519,9 +519,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "8",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -537,7 +541,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "The midpoints of sides AB, BC, and AC in △ ABC are M, N, and P, respectively. The medians drawn from A, B, and C intersect the line segments MP, MN and NP at X, Y, and Z, respectively. If the area of △ ABC is 1440 sq cm, then the area, in sq cm, of △ XYZ is",
-    "explanation": "In any triangle, the medians divide the triangle into six smaller triangles of equal area. The area of the medial triangle formed by the midpoints of the sides of the original triangle (in this case, △XYZ) is exactly one- fourth of the area of the original triangle. Since the area of △ABC is given as 1440 sq cm, the area of △XYZ, which is the medial triangle, is: Area of △XYZ = 14 × 1440 = 360 sq cm However, we must consider the area of the triangle formed by the medians, which is half the area of the medial triangle. Therefore, the area of △XYZ is: {90} sq cm",
+    "explanation": "X, Y, Z are the midpoints of the medians AN, BP, CM, so triangle XYZ is similar to ABC with ratio 1/4 -> area = 1440/16 = 90.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -558,9 +562,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "90",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -576,7 +584,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "A certain amount of water was poured into a 300 litre container and the remaining portion of the container was filled with milk. Then an amount of this solution was taken out from the container which was twice the volume of water that was earlier poured into it, and water was poured to refill the container again. If the resulting solution contains 72% milk, then the amount of water, in litres, that was initially poured into the container was",
-    "explanation": "Here if you think carefully and assume initially the whole container was filled with milk. Firstly x litre of milk was replaced with water. Second time 2x litre of mixture was replaced with water. Resultant milk left is 72%. So water is 28%. (2 x ) (–x) + (–2x) + (–x)            = –28 100 ( 2 x 2) (–3x) +            = –28 100 Solving it we get x = 10%",
+    "explanation": "Water w, milk 300-w. After removing 2w of the mixture and refilling with water, milk = (300-w)(300-2w)/300 = 216 -> w = 30 (or 420, invalid).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -597,9 +605,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "30",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -615,7 +627,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Aman invests Rs 4000 in a bank at a certain rate of interest, compounded annually. If the ratio of the value of the investment after 3 years to the value of the investment after 5 years is 25 : 36, then the minimum number of years required for the value of the investment to exceed Rs 20000 is",
-    "explanation": "2 Amount after 5 years 36  6          Amount after 3 years 25  5  Solving it for rate, we get rate = 20% n      r  A = P 1           100  n     20  20,000 = 4000 1          100  Solving it we get n = 9.",
+    "explanation": "4000/(1+r)^2 = 25/36 -> (1+r)^2 = 36/25 -> r = 0.2; 4000(1.2)^n > 20000 -> (1.2)^n > 5 -> n = 9.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -636,9 +648,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "9",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -654,7 +670,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The average of three distinct real numbers is 28. If the smallest number is increased by 7 and the largest number is reduced by 10, the order of the numbers remains unchanged, and the new arithmetic mean becomes 2 more than the middle number, while the difference between the largest and the smallest numbers becomes 64. Then, the largest number in the original set of three numbers is",
-    "explanation": "Here average of a, b, c is given as 28 where a < b < c (a  b  c)  28 3 a + b + c = 84 If the smallest number is increased by 7 and the largest number is reduced by 10, the order of the numbers remains unchanged, and the new arithmetic mean becomes 2 more than the middle number, means (a + 7) + b + (c – 10) = 84 a + b + c = 81 New average = 27 = b + 2 b=2 Means, a + c = 59 ----- {I} The difference between the largest and the smallest numbers becomes 64 (c – 10) – (a + 7) = 64 c – a = 81 ----- {II} Solving I and II, we get c = 70 Actual CAT 2024 30 Slot - III",
+    "explanation": "New mean = (84 + 7 - 10)/3 = 27 = middle + 2 -> middle = 25; new range (c-10) - (a+7) = 64 -> c - a = 81 with a + c = 59 -> c = 70.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -675,9 +691,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "70",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -693,7 +713,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The number of all positive integers up to 500 with non-repeating digits is",
-    "explanation": "We will consider the cases of 1 digit, 2 digit and 3 digit numbers satisfying the above condition separately. 1 digit numbers with non-repeating digits = 9 2 digit numbers with non-repeating digits = 9 × 9 = 81 3 digit numbers with non-repeating digits = 4 × 9 × 8 = 288 Total 378 such numbers exist",
+    "explanation": "1-digit 9, 2-digit 81, 3-digit 648, 4-digit (1000-4999) 4 x 9 x 8 x 7 = 2016 -> 2754.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -714,9 +734,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve typed '2754', the key says '378'; the key stands a blind solve typed '2754', the key says '378'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2754",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -732,7 +754,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The number of distinct real values of $x$, satisfying the equation $\\max \\{x, 2\\}-\\min \\{x, 2\\}=|x+2|-|x-2|$, is",
-    "explanation": "Here we need to check in three ranges Case 1⇒ x ≥ 2, we get x – 2 = x + 2 – (x – 2) x = 6 (Satisfied) Case 2 ⇒ – 2 ≤ x < 2, we get 2 – x = x + 2 – [–(x – 2)] 2 x = (Satisfied) 3 Case 3 ⇒ x < –2, we get Actual CAT 2024            31 Slot - III",
+    "explanation": "max{x,2}-min{x,2} = |x-2|; the right side is 4 for x >= 2 (x = 6 works) and 2x for -2 <= x < 2 (x = 2/3 works); for x < -2 the right side is -4, impossible. Two solutions.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -753,9 +775,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

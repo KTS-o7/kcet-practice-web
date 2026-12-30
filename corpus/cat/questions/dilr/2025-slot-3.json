@@ -390,7 +390,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "What was the duration of calls (in minutes) from Bijay to Anu?",
-    "explanation": "The duration of calls from Bijay to Anu = 50 minutes",
+    "explanation": "Anu's incoming minutes from Xitel = 50 come only from Bijay, so Bijay->Anu = 50.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -413,9 +413,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "50",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -431,7 +435,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "What was the total duration of calls (in minutes) made by Anu to friends having mobile numbers from Operator Yocel?",
-    "explanation": "The total duration of calls made by Anu to friends having mobile numbers from Operator Yocel = 525 minutes",
+    "explanation": "Anu->Bijay = 100 (Anu's outgoing to Xitel) and Anu->Eshan = 100 (Eshan's incoming from Xitel is 100 and Bijay->Eshan = 0). From the totals, Anu->C + Anu->D + Anu->F = 425, so Anu's outgoing to Yocel friends = 425 + 100 = 525.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -454,9 +458,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "525",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -472,7 +480,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "What is the sum of Travel Costs for all travelers in Zentars?",
-    "explanation": "The sum of Travel Costs for all travelers in Zentars = 7000 + 16000 + 18000 = 41000",
+    "explanation": "Flight costs 4000 (Jano), 6000 (Kira), 5000 (Lian); exchange rates 1 Aurel = 2 Zentars, 1 Brin = 4 Zentars, 1 Crown = 0.5 Zentars; spends Jano 1000 A + 2000 C, Kira 1000 A + 2000 B, Lian 3000 B + 2000 C. Travel costs in Zentars: Jano 7000, Kira 16000, Lian 18000 -> total 41000.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -493,9 +501,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "41000",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -511,7 +523,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "How many Zentars did Lian spend in the two countries he visited?",
-    "explanation": "Lian spend 3000B + 2000C = 12000Z + 1000Z = 13000Z in the two countries he visited.",
+    "explanation": "Lian spent 3000 Brins (= 12000 Zentars) and 2000 Crowns (= 1000 Zentars) -> 13000 Zentars.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -532,9 +544,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "13000",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -550,7 +566,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "What was Jano's total spend in the two countries he visited, in Aurels?",
-    "explanation": "Jano spent 3000Z = 1500A in the two countries he visited.",
+    "explanation": "Jano spent 1000 Aurels in Aurevia plus 2000 Crowns in Cyrenia; 2000 Crowns = 1000 Zentars = 500 Aurels -> 1500 Aurels.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -571,9 +587,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1500",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -589,7 +609,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "How many minutes did Suranjan take to solve the third visual puzzle in the competition?",
-    "explanation": "For S, the total time consumed when he solved 3rd visual puzzle = 28 min. This was his 8th puzzle overall. Time taken to complete 7th puzzle = 26 min. So time taken to complete his 3rd visual puzzle = 28 – 26 = 2 min",
+    "explanation": "Reading the visual-puzzle chart, Suranjan (blue) completes his 1st visual puzzle at 5 min, the 2nd at 18, the 3rd at 28 and the 4th at 30.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -612,9 +632,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve typed '28', the key says '2'; the key stands a blind solve typed '28', the key says '2'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "28",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -630,7 +652,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "At what number in the sequence was the fourth number-based puzzle?",
-    "explanation": "The fourth number-based puzzle was actually their 6th puzzle overall.",
+    "explanation": "Combining the two charts, the four visual puzzles are positions 1, 4, 8 and 9 in the sequence (Anirbid, Suranjan and Koushik all agree), so the number-based puzzles are 2, 3, 5, 6, 7, 10 and the 4th number-based puzzle is number 7.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -653,9 +675,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve typed '7', the key says '6'; the key stands a blind solve typed '7', the key says '6'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "7",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -671,7 +695,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "How much is exported from C to X, in IC?",
-    "explanation": "Exports from C to X = 48 IC",
+    "explanation": "C's exports are 800 (balance -20% with imports 1200 from P only), 6% of which go to X -> 48.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -692,9 +716,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "48",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -710,7 +738,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "How much is exported from P to ROW, in IC?",
-    "explanation": "Exports from P to ROW = 200 IC",
+    "explanation": "Solving the trade balances (P 0%, X 10%, C -20%) with the percentage facts gives X's exports 1100, C's 800, ROW's 2100 and P's exports to ROW 200.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -731,9 +759,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "200",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -749,7 +781,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "How much is exported from ROW to ROW, in IC?",
-    "explanation": "Exports from ROW to ROW = 1008 IC",
+    "explanation": "ROW's exports: 12% to X (252), 40% to P (840) and the remaining 48% to ROW itself = 1008.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -770,9 +802,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1008",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

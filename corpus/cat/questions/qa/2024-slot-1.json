@@ -384,7 +384,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Renu would take 15 days working 4 hours per day to complete a certain task whereas Seema would take 8 days working 5 hours per day to complete the same task. They decide to work together to complete this task. Seema agrees to work for double the number of hours per day as Renu, while Renu agrees to work for double the number of days as Seema. If Renu works 2 hours per day, then the number of days Seema will work, is",
-    "explanation": "Total number of hours for which Renu worked is 15 × 4 = 60 hrs Total number of hours for which Seema worked is 8 × 5 = 40 hrs Total work is taken as LCM of (60, 40) = 120 units 120 Efficiency of Renu is       = 2 units/hours 60 120 Efficiency of Seema is        = 3 units/hours 40 As per the question Renu works 2 hours per day, So Seema works for 4 hours per day. Total work completed by Renu is 2 × 2 = 4 units/day Total work completed by Seema is 3 × 4 = 12 units/day As per the question number of day taken by Renu is double of Seema. Let number of day taken by Seema is ‘x’ so number of days taken by Renu is ‘2x’. Total work will be completed by 4 × 2x + 12x = 120 x = 6 days.",
+    "explanation": "Renu: 60 hours, Seema: 40 hours. Renu works 2 h/day and Seema 4 h/day; Renu works twice as many days as Seema, so if Seema works d days, Renu works 2d days x 2 h = 4d hours and Seema 4d hours. Work = 4d/60 + 4d/40 = d/6 = 1 -> d = 6.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -405,9 +405,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "6",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -423,7 +427,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The sum of all four-digit numbers that can be formed with the distinct non-zero digits $a, b, c$, and $d$, with each digit appearing exactly once in every number, is $153310+n$, where $n$ is a single digit natural number. Then, the value of $(a+b+c+d+n)$ is",
-    "explanation": "Here to form all 4-digit numbers using the distinct non-zero digits a, b, c, d and each digit appears exactly Actual CAT 2024              29 Slot - I",
+    "explanation": "Sum of the 24 four-digit numbers = 6666 x (a+b+c+d) = 153310 + n; 6666 x 23 = 153318 so a+b+c+d = 23 and n = 8; 23+8 = 31.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -444,9 +448,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "31",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -462,7 +470,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "There are four numbers such that average of first two numbers is 1 more than the first number, average of first three numbers is 2 more than average of first two numbers, and average of first four numbers is 3 more than average of first three numbers. Then, the difference between the largest and the smallest numbers, is",
-    "explanation": "Let the four numbers be p, q, r, and s. pq By first condition,        =p+1 2 q=p+2 pqr pq By second condition,                     +2 3         2 r=p+7 pqr s pqr By third condition,                         3 4            3  s = p + 15 Thus the numbers are p, p + 2, p + 7 and p + 15. So, the difference between the largest and the smallest number = p + 15 – p = 15.",
+    "explanation": "(a1+a2)/2 = a1+1 -> a2 = a1+2; average of first three = a1+3 -> a3 = a1+7; average of first four = a1+6 -> a4 = a1+15. Range = 15.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -483,9 +491,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "15",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
