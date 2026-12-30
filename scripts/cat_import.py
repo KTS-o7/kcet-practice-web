@@ -30,7 +30,7 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
-from cat_html import parse_paper_page  # noqa: E402
+from cat_html import parse_paper_page, clean_math  # noqa: E402
 
 SLOT_LETTER = {1: "I", 2: "II", 3: "III"}
 SECTION_OF = {"VARC": "varc", "DILR": "dilr", "Quant": "qa", "QA": "qa"}
@@ -91,6 +91,68 @@ FURNITURE = re.compile(
 def clean_option(text: str) -> str:
     """Drop the page furniture the text layer mixes into a line."""
     return FURNITURE.sub("", text).strip()
+
+
+def typed_value(text):
+    """The number a typed question expects, or nothing when the answer is not one number."""
+    if text is None:
+        return None
+    t = str(text).strip()
+    if not re.fullmatch(r"-?\d+(\.\d+)?", t):
+        return None
+    return t
+
+
+def find_printed(lines, needle):
+    """The line of the booklet that holds this wording."""
+    for i, line in enumerate(lines):
+        if needle.lower() in norm(line).lower():
+            return i
+    return None
+
+
+def printed_range_for(lines, stem):
+    """The printed question numbers a question's wording belongs to.
+
+    The booklet prints "DIRECTIONS for questions 4-5:" above the questions of a group, and the
+    question itself sits further down, so the wording is looked up and the nearest number or
+    range above it is what is wanted.
+    """
+    words = norm(stem).split()
+    if len(words) < 4:
+        return None
+    for size in (10, 8, 6):
+        needle = " ".join(words[:size])
+        if find_printed(lines, needle) is not None:
+            break
+    else:
+        return None
+    for i, line in enumerate(lines):
+        if needle.lower() not in norm(line).lower():
+            continue
+        for j in range(i, max(-1, i - 60), -1):
+            m = re.search(r"DIRECTIONS for questions?\s+(\d{1,3})\s*(?:-|&|and|to)?\s*(\d{1,3})?", norm(lines[j]), re.I)
+            if m:
+                lo = int(m.group(1))
+                hi = int(m.group(2)) if m.group(2) else lo
+                return list(range(lo, hi + 1))
+            m = QNUM.match(lines[j]) or QNUM_Q.match(lines[j])
+            if m:
+                return [int(m.group(1))]
+            m = QNUM_LABEL.match(lines[j].strip())
+            if m:
+                return [int(m.group(1))]
+    return None
+
+
+def booklet_lines(year, slot):
+    """The booklet's lines for one slot."""
+    letter = SLOT_LETTER[slot]
+    folder = os.path.join(ROOT, "sources", "cat", str(year))
+    path = os.path.join(folder, f"booklet-slot-{letter}.pdf")
+    if not os.path.exists(path):
+        path = os.path.join(folder, "booklet-hitbullseye.pdf")
+    return split_slots(pdf_text(path).split("\n")).get(letter, [])
 
 
 def same_answer(a: str, b: str) -> bool:
@@ -355,6 +417,9 @@ def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
     offsets = {"VARC": 0, "DILR": counts["VARC"], "QA": counts["VARC"] + counts["DILR"]}
     answers = {}
     extracted_key = os.path.join(out_dir, f"key-slot-{letter}.json")
+    # the key republished by Hitbullseye is the provisional one: IIM Kozhikode accepted one
+    # objection in Shift 1 QA on 17 Dec 2025 and the log question's key changed from 2 to 0.
+    final_fix = {48: "1"} if (year == 2025 and slot == 1) else {}
     if os.path.exists(extracted_key):
         # the key read out by hand: one entry per section, numbered inside its section
         data = json.load(open(extracted_key))
@@ -370,8 +435,12 @@ def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
         answers.update(table)
         for (section, n), value in per_section.items():
             answers[offsets.get(section, 0) + n] = value
+    for n, letter_key in final_fix.items():
+        if n in answers:
+            answers[n] = (letter_key, False)
 
     rows = []
+    typed_candidates = []
     for section, sec in SECTION_OF.items():
         if section not in ("VARC", "DILR", "QA"):
             continue
@@ -379,7 +448,26 @@ def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
         section_questions = twoiim_questions(year, slot, file_section)
         for idx, q in enumerate(section_questions, start=1):
             if not q["options"]:
-                continue                      # typed-answer question: not published
+                # a typed-answer question: the student types a number. It has no options, so it
+                # is matched on its wording, and the key and 2IIM must give the same number.
+                value = typed_value(q.get("key_text"))
+                if not value:
+                    report["skipped"].append({"section": section, "reason": "the typed answer is not one number"})
+                    continue
+                stem = q.get("question") or q["stem"]
+                numbers = printed_range_for(booklet_lines(year, slot), stem)
+                if not numbers:
+                    report["skipped"].append({"section": section, "reason": "no printed match for a typed question"})
+                    continue
+                # the key names the value of every typed question; the wording only says which
+                # group it is in, so the value picks the question out of that group.
+                hits = [n for n in numbers
+                        if n in answers and typed_value(answers[n][0]) == value]
+                if len(hits) != 1:
+                    report["skipped"].append({"section": section, "reason": f"the typed answer {value!r} does not pick one question"})
+                    continue
+                typed_candidates.append((section, hits[0], value, stem, q))
+                continue
             if len(q["stem"]) < 200:
                 page = fetch_page(year, slot, section, idx)
                 if page:
@@ -470,6 +558,18 @@ def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
                 "group": q.get("group", ""),
                 "note": rebuilt_note,
             })
+    taken = {row["number"] for row in rows}
+    for section, num, value, stem, q in typed_candidates:
+        if num in taken:
+            report["skipped"].append({"section": section, "number": num, "reason": "the printed number is already a choice question"})
+            continue
+        body = clean_math(re.sub(r"\s*\(?TITA\)?\s*$", "", norm(stem)))
+        rows.append({
+            "section": section, "number": num, "stem": body, "options": [],
+            "answer": -1, "images": q.get("images", []), "group": q.get("group", ""),
+            "note": "", "typed": value,
+        })
+        taken.add(num)
     report["sections"] = {}
     for section in ("VARC", "DILR", "QA"):
         got = [r for r in rows if r["section"] == section]

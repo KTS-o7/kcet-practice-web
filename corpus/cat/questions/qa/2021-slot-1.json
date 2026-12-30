@@ -4,13 +4,6 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The number of integers n that satisfy the inequalities |n -60| < |n-100| <| n-20| is",
-    "options": [
-      "19",
-      "20",
-      "18",
-      "21"
-    ],
-    "answer": 0,
     "explanation": "|n-60|<|n-100| requires n<80 and |n-100|<|n-20| requires n>60, so n = 61,...,79: 19 integers.",
     "status": "verified",
     "in_syllabus": true,
@@ -39,20 +32,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "19",
+      "20",
+      "18",
+      "21"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2021-s1-q61",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Identical chocolate pieces are sold in boxes of two sizes, small and large. The large box is sold for twice the price of the small\nbox. If the selling price per gram of chocolate in the large box is 12% less than that in the small box, then the percentage by\nwhich the weight of chocolate in the large box exceeds that in the small box is nearest to",
-    "options": [
-      "127",
-      "124",
-      "144",
-      "135"
-    ],
-    "answer": 0,
     "explanation": "With p_L = 2p_s and p_L/w_L = 0.88 p_s/w_s, w_L/w_s = 2/0.88 = 2.2727, i.e. 127.27% more, nearest 127.",
     "status": "verified",
     "in_syllabus": true,
@@ -81,20 +74,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "127",
+      "124",
+      "144",
+      "135"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2021-s1-q56",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A basket of 2 apples, 4 oranges and 6 mangoes costs the same as a basket of 1 apple,4 oranges and 8 mangoes, or a basket of\n8 oranges and 7 mangoes. Then the number of mangoes in a basket of mangoes that has the same cost as the other baskets is",
-    "options": [
-      "12",
-      "13",
-      "10",
-      "11"
-    ],
-    "answer": 1,
     "explanation": "a = 2m and 2a = 4o + m give o = 3m/4; the basket costs 2(2m)+4(3m/4)+6m = 13m, i.e. 13 mangoes.",
     "status": "verified",
     "in_syllabus": true,
@@ -123,20 +116,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "12",
+      "13",
+      "10",
+      "11"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2021-s1-q58",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "If the area of a regular hexagon is equal to the area of an equilateral triangle of side 12 cm, then the length, in cm, of each side\nof the hexagon is",
-    "options": [
-      "6√6",
-      "2√6",
-      "√6",
-      "4√6"
-    ],
-    "answer": 1,
     "explanation": "Equilateral triangle area = 36√3; hexagon area = (3√3/2)s^2 = 36√3 gives s^2 = 24, s = 2√6 cm.",
     "status": "verified",
     "in_syllabus": true,
@@ -165,20 +158,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "6√6",
+      "2√6",
+      "√6",
+      "4√6"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2021-s1-q63",
     "subject": "qa",
     "chapter": "numbers",
     "stem": "Onion is sold for 5 consecutive months at the rate of Rs 10, 20, 25, 25, and 50 per kg, respectively. A family spends a fixed\namount of money on onion for each of the first three months, and then spends half that amount on onion for each of the next\ntwo months. The average expense for onion, in rupees per kg, for the family over these 5months is closest to",
-    "options": [
-      "26",
-      "16",
-      "18",
-      "20"
-    ],
-    "answer": 2,
     "explanation": "With fixed spend X for three months and X/2 for two months, total spend = 4X and total kg = X(1/10+1/20+1/25+1/50+1/100) = 0.22X, so average price = 4X/0.22X = 18.2, closest to 18.",
     "status": "verified",
     "in_syllabus": true,
@@ -207,20 +200,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "26",
+      "16",
+      "18",
+      "20"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2021-s1-q52",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "If r a constant such that |x2 - 4x - 13| = r has exactly three distinct real roots, then the value of r is",
-    "options": [
-      "17",
-      "18",
-      "15",
-      "21"
-    ],
-    "answer": 0,
     "explanation": "x^2-4x-13 has minimum -17 at x=2, so |f|=r has 2+2=4 roots for r<17, 1+2=3 distinct roots at r=17, and 2 for r>17.",
     "status": "verified",
     "in_syllabus": true,
@@ -249,20 +242,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "17",
+      "18",
+      "15",
+      "21"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2021-s1-q53",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Anil invests some money at a fixed rate of interest, compounded annually. If the interests accrued during the second and third\nyear are ₹ 806.25 and ₹ 866.72, respectively, the interest accrued, in INR, during the fourth year is nearest to",
-    "options": [
-      "931.72",
-      "926.84",
-      "934.65",
-      "929.48"
-    ],
-    "answer": 0,
     "explanation": "Ratio of year-3 to year-2 interest gives 1+r = 866.72/806.25 = 1.075, so year-4 interest = 806.25 x 1.075^2 = 931.72.",
     "status": "verified",
     "in_syllabus": true,
@@ -291,20 +284,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "931.72",
+      "926.84",
+      "934.65",
+      "929.48"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2021-s1-q64",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Suppose the length of each side of a regular hexagon ABCDEF is 2 cm. It T is the mod point of CD, then the length of AT, in cm,\nis",
-    "options": [
-      "√13",
-      "√15",
-      "√14",
-      "√12"
-    ],
-    "answer": 0,
     "explanation": "With A(2,0), C(-1,√3), D(-2,0), the midpoint T of CD is (-1.5, √3/2), so AT^2 = 3.5^2 + 0.75 = 13.",
     "status": "verified",
     "in_syllabus": true,
@@ -333,20 +326,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "√13",
+      "√15",
+      "√14",
+      "√12"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2021-s1-q47",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The amount Neeta and Geeta together earn in a day equals what Sita alone earns in 6days. The amount Sita and Neeta\ntogether earn in a day equals what Geeta alone earns in 2 days. The ratio of the daily earnings of the one who earns the most\nto that of the one who earns the least is",
-    "options": [
-      "7 : 3",
-      "11 : 7",
-      "11 : 3",
-      "3 : 2"
-    ],
-    "answer": 2,
     "explanation": "n+g = 6s and s+n = 2g give g = 7s/3 and n = 11s/3, so the ratio max:min = n:s = 11:3.",
     "status": "verified",
     "in_syllabus": true,
@@ -375,20 +368,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "7 : 3",
+      "11 : 7",
+      "11 : 3",
+      "3 : 2"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2021-s1-q62",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The natural numbers are divided into groups as (1), (2, 3, 4), (5, 6, 7, 8, 9), ….. and so on. Then, the sum of the numbers in the\n15th group is equal to",
-    "options": [
-      "6119",
-      "6090",
-      "7471",
-      "4941"
-    ],
-    "answer": 0,
     "explanation": "Group n ends at n^2, so group 15 runs 197 to 225 and its sum is (197+225)x29/2 = 6119.",
     "status": "verified",
     "in_syllabus": true,
@@ -417,20 +410,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "6119",
+      "6090",
+      "7471",
+      "4941"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2021-s1-q48",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Anu, Vinu and Manu can complete a work alone in 15 days, 12 days and 20 days, respectively. Vinu works everyday. Anu works only on alternate days\nstarting from the first day while Manu works only on alternate days starting from the second day. Then, the number of days needed to complete the work\nis",
-    "options": [
-      "6",
-      "7",
-      "8",
-      "5"
-    ],
-    "answer": 1,
     "explanation": "Per two days: Vinu 2/12, Anu 1/15, Manu 1/20 = 17/60 of the work; 7 days give 59.5/60 < 1, and the 8th day completes it.",
     "status": "verified",
     "in_syllabus": true,
@@ -453,24 +446,24 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve chose '8', the key says '7'; the key stands",
+      "notes": "a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands a blind solve chose '8', the key says '7'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "8",
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "6",
+      "7",
+      "8",
+      "5"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2021-s1-q55",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Two trains cross each other in 14 seconds when running in opposite directions along parallel tracks. The faster train is 160 m\nlong and crosses a lamp post in 12 seconds. If the speed of the other train is 6 km/hr less than the faster one, its length, in m,\nis",
-    "options": [
-      "190",
-      "184",
-      "192",
-      "180"
-    ],
-    "answer": 0,
     "explanation": "Faster train speed = 160/12 m/s = 48 km/h; slower = 42 km/h = 11.667 m/s; total length = (13.333+11.667) x 14 = 350 m, so the other train is 190 m.",
     "status": "verified",
     "in_syllabus": true,
@@ -499,6 +492,298 @@
       "solver_agrees": [
         "blind-solve"
       ]
+    },
+    "options": [
+      "190",
+      "184",
+      "192",
+      "180"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "cat-2021-s1-q59",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Amal purchases some pens at ₹ 8 each. To sell these, he hires an employee at a fixed wage. He sells 100 of these pens at ₹ 12 each. If the remaining pens are sold at ₹ 11 each, then he makes a net profit of ₹ 300, while he makes a net loss of ₹ 300 if the remaining pens are sold at ₹ 9 each. The wage of the employee, in INR, is",
+    "explanation": "Let number of pens = n Fixed salary = k CP of n pens = 8n Rs. So According to question [12 × 100 + (n-100)×11] - [k+8n] = 300 …………. (1) Also [12 × 100 + (n-100) × 9] - [k+8n] = -300 Solving we get = n = 400 and k = 1000 ∴ Salary = 1000 Rs.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 1",
+      "year": 2021,
+      "version": "Slot 1",
+      "number": 59,
+      "file": "sources/cat/2021/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 59,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "1000"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2021-s1-q45",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "The strength of an indigo solution in percentage is equal to the amount of indigo in grams per 100 cc of water. Two 800 cc bottles are filled with indigo solutions of strengths 33% and 17%, respectively. A part of the solution from the first bottle is thrown away and replaced by an equal volume of the solution from the second bottle. If the strength of the indigo solution in the first bottle has now changed to 21% then the volume, in cc, of the solution left in the second bottle is",
+    "explanation": "Bottle 1 holds 800 cc at 33% (264 g indigo), bottle 2 holds 800 cc at 17% (136 g). Removing x cc from bottle 1 and adding x cc of bottle 2 leaves 0.33(800 - x) + 0.17x = 0.21 x 800 = 168, so 264 - 0.16x = 168 and x = 600. So 600 cc were taken from bottle 2, leaving 800 - 600 = 200 cc in the second bottle.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 1",
+      "year": 2021,
+      "version": "Slot 1",
+      "number": 45,
+      "file": "sources/cat/2021/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 45,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "200",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "200"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2021-s1-q57",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Amar, Akbar and Anthony are working on a project. Working together Amar and Akbar can complete the project in 1 year, Akbar and Anthony can complete in 16 months, Anthony and Amar can complete in 2 years. If the person who is neither the fastest nor the slowest works alone, the time in months he will take to complete the project is",
+    "explanation": "Amar and Akbar can do work in 12 months Akbar and Anthony in 16 months Anthony and Amar in 24 months Let total work = 48 units ∴ Amar + Akbar will 48/12 = 4 units/month Akbar + Anthony will 48/16 = 3 units/month Anthony + Amar will do 48/24 = 2 units/months ∴ 2 (Amar + Akbar + Anthony) will do 4 + 3 + 2 = 9 units/month ∴ Amar + Akbar + Anthony do 9/2 = 4.5 units/month ∴ Anthony will do 4.5 - 4 = .5 units/month Hence will do work in 48/.5 = 96 months So neither fastest non slowest will do in 32 months.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 1",
+      "year": 2021,
+      "version": "Slot 1",
+      "number": 57,
+      "file": "sources/cat/2021/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 57,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "32"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2021-s1-q66",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "The number of groups of three or more distinct numbers that can be chosen from 1, 2, 3, 4, 5, 6, 7 and 8 so that the groups always include 3 and 5, while 7 and 8 are never included together is",
+    "explanation": "As 3, 5 are fixed. So we have to select remaining digits such that 7, 8 are not together. Three digits number = 6c1 = 6 (as only 1 digit is selected out of ) 4 digit number = 6c2 -1 = 14 5 digits number = 6c3 - 4 = 16 6 digits number = 6c4 - 6 = 9 7 digits number = 6c5 - 4c3 = 2 8 digit number will not be possible as (7,8) will be together' ∴ number of groups = 6 + 14 + 16 + 9 + 2 = 47 Actual CAT 2021 Slot II (Answer Keys) Directions of Test Test Name Actual CAT 2021 Slot II Total Questions 66 Total Time 120 Mins Section Name No. of Questions Time limit Marks per Question Negative Marking Verbal Ability 24 0:40(h:m) 3 1/3 DI & Reasoning 20 0:40(h:m) 3 1/3 Quantitative Ability 22 0:40(h:m) 3 1/3 Section : Verbal Ability",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 1",
+      "year": 2021,
+      "version": "Slot 1",
+      "number": 66,
+      "file": "sources/cat/2021/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 66,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "47"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2021-s1-q54",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "A circle of diameter 8 inches is inscribed in a triangle ABC where ∠ABC = 90°. If BC = 10 inches then the area of the triangle in square inches is",
+    "explanation": "Right angle at B, so AB and BC are the legs; the circle of diameter 8 is the incircle, so r = 4 = (AB + BC - AC)/2. With BC = 10 and AC = x: (x + 10 - AC)/2 = 4 -> AC = x + 2, and AC^2 = x^2 + 100 -> x^2 + 4x + 4 = x^2 + 100 -> x = 24. Area = (1/2)(24)(10) = 120 sq inches.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 1",
+      "year": 2021,
+      "version": "Slot 1",
+      "number": 54,
+      "file": "sources/cat/2021/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 54,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "120",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "120"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2021-s1-q51",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Suppose hospital A admitted 21 less Covid infected patients than hospital B, and all eventually recovered. The sum of recovery days for patients in hospitals A and B were 200 and 152, respectively. If the average recovery days for patients admitted in hospital A was 3 more than the average in hospital B then the number admitted in hospital A was",
+    "explanation": "Let patient in hospital B = x Patient in hospital A = x - 21 Patient/day in B = B Patient/day in A= B+3 According to question xB = 152 (x-21) (B+3) = 200 152x - 3192 + 3x2 + 630 = 200x 3x2 - 11x - 3192 = 0 x2 - 37x - 1064 = 0 (x-56) (x+19) = 0 ⇒ x = 56 So patient in A = x - 21 = 56 - 21 = 35 Actual CAT 2021 Slot I (Answer Keys)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 1",
+      "year": 2021,
+      "version": "Slot 1",
+      "number": 51,
+      "file": "sources/cat/2021/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 51,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "35"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2021-s1-q46",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "How many three-digit numbers are greater than 100 and increase by 198 when the three digits are arranged in the reverse order?",
+    "explanation": "For the number 100a + 10b + c the reversed number is 100c + 10b + a; the increase is 99(c - a) = 198, so c = a + 2. The hundreds digit a can be 1..7 (so c <= 9) and b is any of 0..9, giving 7 x 10 = 70 three-digit numbers.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 1",
+      "year": 2021,
+      "version": "Slot 1",
+      "number": 46,
+      "file": "sources/cat/2021/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 46,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "70",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "70"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
     }
   }
 ]

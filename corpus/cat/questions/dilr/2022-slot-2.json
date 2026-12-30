@@ -4,13 +4,6 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "A few salesmen are employed to sell a product called TRICCEK among households in various housing complexes. On each day, a salesman is assigned to visit one housing complex. Once a salesman enters a housing complex, he can meet any number of households in the time available. However, if a household makes a complaint against the salesman, then he must leave the housing complex immediately and cannot meet any other household on that day. A household may buy any number of TRICCEK items or may not buy any item. The salesman needs to record the total number of TRICCEK items sold as well as the number of households met in each day. The success rate of a salesman for a day is defined as the ratio of the number of items sold to the number of households met on that day. Some details about the performances of three salesmen - Tohri, Hokli and Lahur, on two particular days are given below.\n\n1. Over the two days, all three of them met the same total number of households, and each of them sold a total of 100 items.\n\n2. On both days, Lahur met the same number of households and sold the same number of items.\n\n3. Hokli could not sell any item on the second day because the first household he met on that day complained against him.\n\n4. Tohri met 30 more households on the second day than on the first day.\n\n5. Tohri's success rate was twice that of Lahur's on the first day, and it was 75% of Lahur's on the second day.\n\nHow many households did Lahur meet on the second day?",
-    "options": [
-      "20 or less",
-      "Between 21 and 29",
-      "More than 35",
-      "Between 30 and 35"
-    ],
-    "answer": 1,
     "explanation": "Lahur sells 50 items on each day (100 total), so let L be households met each day. Solving with Tohri (t households on day 1, t+30 on day 2, X items day 1) gives L = t + 15 and L = 1.375t + 11.25, hence t = 10 and L = 25.",
     "status": "verified",
     "in_syllabus": true,
@@ -38,20 +31,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "20 or less",
+      "Between 21 and 29",
+      "More than 35",
+      "Between 30 and 35"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2022-s2-q43",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "A few salesmen are employed to sell a product called TRICCEK among households in various housing complexes. On each day, a salesman is assigned to visit one housing complex. Once a salesman enters a housing complex, he can meet any number of households in the time available. However, if a household makes a complaint against the salesman, then he must leave the housing complex immediately and cannot meet any other household on that day. A household may buy any number of TRICCEK items or may not buy any item. The salesman needs to record the total number of TRICCEK items sold as well as the number of households met in each day. The success rate of a salesman for a day is defined as the ratio of the number of items sold to the number of households met on that day. Some details about the performances of three salesmen - Tohri, Hokli and Lahur, on two particular days are given below.\n\n1. Over the two days, all three of them met the same total number of households, and each of them sold a total of 100 items.\n\n2. On both days, Lahur met the same number of households and sold the same number of items.\n\n3. Hokli could not sell any item on the second day because the first household he met on that day complained against him.\n\n4. Tohri met 30 more households on the second day than on the first day.\n\n5. Tohri's success rate was twice that of Lahur's on the first day, and it was 75% of Lahur's on the second day.\n\nHow many households did Tohri meet on the first day?",
-    "options": [
-      "Between 21 and 40",
-      "10 or less",
-      "More than 40",
-      "Between 11 and 20"
-    ],
-    "answer": 1,
     "explanation": "Same system as Q42: with L = t + 15 (equal total households across the three men over two days) and the success-rate conditions giving L = 1.375t + 11.25, we get t = 10 households met by Tohri on day 1.",
     "status": "verified",
     "in_syllabus": true,
@@ -79,20 +72,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Between 21 and 40",
+      "10 or less",
+      "More than 40",
+      "Between 11 and 20"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2022-s2-q44",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "A few salesmen are employed to sell a product called TRICCEK among households in various housing complexes. On each day, a salesman is assigned to visit one housing complex. Once a salesman enters a housing complex, he can meet any number of households in the time available. However, if a household makes a complaint against the salesman, then he must leave the housing complex immediately and cannot meet any other household on that day. A household may buy any number of TRICCEK items or may not buy any item. The salesman needs to record the total number of TRICCEK items sold as well as the number of households met in each day. The success rate of a salesman for a day is defined as the ratio of the number of items sold to the number of households met on that day. Some details about the performances of three salesmen - Tohri, Hokli and Lahur, on two particular days are given below.\n\n1. Over the two days, all three of them met the same total number of households, and each of them sold a total of 100 items.\n\n2. On both days, Lahur met the same number of households and sold the same number of items.\n\n3. Hokli could not sell any item on the second day because the first household he met on that day complained against him.\n\n4. Tohri met 30 more households on the second day than on the first day.\n\n5. Tohri's success rate was twice that of Lahur's on the first day, and it was 75% of Lahur's on the second day.\n\nWhich of the following statements is FALSE?",
-    "options": [
-      "Among the three, Tohri had the highest success rate on the second day.",
-      "Tohri had a higher success rate on the first day compared to the second day.",
-      "Among the three, Tohri had the highest success rate on the first day.",
-      "Among the three, Lahur had the lowest success rate on the first day."
-    ],
-    "answer": 0,
     "explanation": "Day-2 rates: Lahur 50/25 = 2, Tohri 60/40 = 1.5, Hokli 0 - so Tohri was not the highest on day 2. Day-1 rates: Tohri 4, Hokli 100/49 ~ 2.04, Lahur 2, making the other three statements true.",
     "status": "verified",
     "in_syllabus": true,
@@ -120,20 +113,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Among the three, Tohri had the highest success rate on the second day.",
+      "Tohri had a higher success rate on the first day compared to the second day.",
+      "Among the three, Tohri had the highest success rate on the first day.",
+      "Among the three, Lahur had the lowest success rate on the first day."
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2022-s2-q32",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Every day a widget supplier supplies widgets from the warehouse (W) to four locations - Ahmednagar (A), Bikrampore (B), Chitrachak (C), and Deccan Park (D). The daily demand for widgets in each location is uncertain and independent of each other. Demands and corresponding probability values (in parenthesis) are given against each location (A, B, C, and D) in the figure below. For example, there is a 40% chance that the demand in Ahmednagar will be 50 units and a 60% chance that the demand will be 70 units. The lines in the figure connecting the locations and warehouse represent two-way roads connecting those places with the distances (in km) shown beside the line. The distances in both the directions along a road are equal. For example, the road from Ahmednagar to Bikrampore and the road from Bikrampore to Ahmednagar are both 6 km long.\n\n\n\nEvery day the supplier gets the information about the demand values of the four locations and creates the travel route that starts from the warehouse and ends at a location after visiting all the locations exactly once. While making the route plan, the supplier goes to the locations in decreasing order of demand. If there is a tie for the choice of the next location, the supplier will go to the location closest to the current location. Also, while creating the route, the supplier can either follow the direct path (if available) from one location to another or can take the path via the warehouse. If both paths are available (direct and via warehouse), the supplier will choose the path with minimum distance.\n\nWhat is the chance that the total number of widgets delivered in a day is 260 units and the route ends at Bikrampore?",
-    "options": [
-      "10.80%",
-      "17.64%",
-      "33.33%",
-      "7.56%"
-    ],
-    "answer": 3,
     "explanation": "Requires the demand distributions and road distances in the figure (figa/756_489168_0_1011657_dilr22_sb_psg1.jpg), which is not included in the text.",
     "status": "verified",
     "in_syllabus": true,
@@ -161,20 +154,20 @@
       "notes": "",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "10.80%",
+      "17.64%",
+      "33.33%",
+      "7.56%"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2022-s2-q33",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Every day a widget supplier supplies widgets from the warehouse (W) to four locations - Ahmednagar (A), Bikrampore (B), Chitrachak (C), and Deccan Park (D). The daily demand for widgets in each location is uncertain and independent of each other. Demands and corresponding probability values (in parenthesis) are given against each location (A, B, C, and D) in the figure below. For example, there is a 40% chance that the demand in Ahmednagar will be 50 units and a 60% chance that the demand will be 70 units. The lines in the figure connecting the locations and warehouse represent two-way roads connecting those places with the distances (in km) shown beside the line. The distances in both the directions along a road are equal. For example, the road from Ahmednagar to Bikrampore and the road from Bikrampore to Ahmednagar are both 6 km long.\n\n\n\nEvery day the supplier gets the information about the demand values of the four locations and creates the travel route that starts from the warehouse and ends at a location after visiting all the locations exactly once. While making the route plan, the supplier goes to the locations in decreasing order of demand. If there is a tie for the choice of the next location, the supplier will go to the location closest to the current location. Also, while creating the route, the supplier can either follow the direct path (if available) from one location to another or can take the path via the warehouse. If both paths are available (direct and via warehouse), the supplier will choose the path with minimum distance.\n\nIf the first location visited from the warehouse is Ahmednagar, then what is the chance that the total distance covered in the route is 40 km?",
-    "options": [
-      "3.24%",
-      "30%",
-      "18%",
-      "5.4%"
-    ],
-    "answer": 2,
     "explanation": "Requires the demand distributions and road distances in the figure, which is not included in the text.",
     "status": "verified",
     "in_syllabus": true,
@@ -202,20 +195,20 @@
       "notes": "",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "3.24%",
+      "30%",
+      "18%",
+      "5.4%"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2022-s2-q34",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Every day a widget supplier supplies widgets from the warehouse (W) to four locations - Ahmednagar (A), Bikrampore (B), Chitrachak (C), and Deccan Park (D). The daily demand for widgets in each location is uncertain and independent of each other. Demands and corresponding probability values (in parenthesis) are given against each location (A, B, C, and D) in the figure below. For example, there is a 40% chance that the demand in Ahmednagar will be 50 units and a 60% chance that the demand will be 70 units. The lines in the figure connecting the locations and warehouse represent two-way roads connecting those places with the distances (in km) shown beside the line. The distances in both the directions along a road are equal. For example, the road from Ahmednagar to Bikrampore and the road from Bikrampore to Ahmednagar are both 6 km long.\n\n\n\nEvery day the supplier gets the information about the demand values of the four locations and creates the travel route that starts from the warehouse and ends at a location after visiting all the locations exactly once. While making the route plan, the supplier goes to the locations in decreasing order of demand. If there is a tie for the choice of the next location, the supplier will go to the location closest to the current location. Also, while creating the route, the supplier can either follow the direct path (if available) from one location to another or can take the path via the warehouse. If both paths are available (direct and via warehouse), the supplier will choose the path with minimum distance.\n\nIf Ahmednagar is not the first location to be visited in a route and the total route distance is 29 km, then which of the following is a possible number of widgets delivered on that day?",
-    "options": [
-      "220",
-      "210",
-      "200",
-      "250"
-    ],
-    "answer": 1,
     "explanation": "Requires the demand distributions and road distances in the figure, which is not included in the text.",
     "status": "verified",
     "in_syllabus": true,
@@ -243,20 +236,20 @@
       "notes": "",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "220",
+      "210",
+      "200",
+      "250"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2022-s2-q26",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "A speciality supermarket sells 320 products. Each of these products was either a cosmetic product or a nutrition product. Each of these products was also either a foreign product or a domestic product. Each of these products had at least one of the two approvals - FDA or EU.\n\nThe following facts are also known:\n\n1. There were equal numbers of domestic and foreign products.\n\n2. Half of the domestic products were FDA approved cosmetic products.\n\n3. None of the foreign products had both the approvals, while 60 domestic products had both the approvals.\n\n4. There were 140 nutrition products, half of them were foreign products.\n\n5. There were 200 FDA approved products. 70 of them were foreign products and 120 of them were cosmetic products.\n\nHow many cosmetic products did not have FDA approval?",
-    "options": [
-      "Cannot be determined",
-      "10",
-      "60",
-      "50"
-    ],
-    "answer": 2,
     "explanation": "Cosmetics total = 320 - 140 nutrition = 180; FDA-approved cosmetics = 120; so cosmetics without FDA = 180 - 120 = 60.",
     "status": "verified",
     "in_syllabus": true,
@@ -284,20 +277,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Cannot be determined",
+      "10",
+      "60",
+      "50"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2022-s2-q27",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "A speciality supermarket sells 320 products. Each of these products was either a cosmetic product or a nutrition product. Each of these products was also either a foreign product or a domestic product. Each of these products had at least one of the two approvals - FDA or EU.\n\nThe following facts are also known:\n\n1. There were equal numbers of domestic and foreign products.\n\n2. Half of the domestic products were FDA approved cosmetic products.\n\n3. None of the foreign products had both the approvals, while 60 domestic products had both the approvals.\n\n4. There were 140 nutrition products, half of them were foreign products.\n\n5. There were 200 FDA approved products. 70 of them were foreign products and 120 of them were cosmetic products.\n\nWhich among the following options best represents the number of domestic cosmetic products that had both the approvals?",
-    "options": [
-      "At least 10 and at most 60",
-      "At least 10 and at most 80",
-      "At least 20 and at most 50",
-      "At least 20 and at most 70"
-    ],
-    "answer": 0,
     "explanation": "Domestic cosmetics = 90 of which 80 are FDA-approved, so 10 domestic cosmetics are EU-only. Let y = domestic cosmetics with both approvals; then domestic nutrition with both = 60 - y, so domestic nutrition FDA-only = 50 - (60 - y) = y - 10 >= 0 gives y >= 10, and y <= 80 since only 80 domestic cosmetics are FDA-approved.",
     "status": "verified",
     "in_syllabus": true,
@@ -320,23 +313,23 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve chose 'At least 10 and at most 80', the key says 'At least 10 and at most 60'; the key stands",
+      "notes": "a blind solve chose 'At least 10 and at most 80', the key says 'At least 10 and at most 60'; the key stands a blind solve chose 'At least 10 and at most 80', the key says 'At least 10 and at most 60'; the key stands a blind solve chose 'At least 10 and at most 80', the key says 'At least 10 and at most 60'; the key stands a blind solve chose 'At least 10 and at most 80', the key says 'At least 10 and at most 60'; the key stands a blind solve chose 'At least 10 and at most 80', the key says 'At least 10 and at most 60'; the key stands a blind solve chose 'At least 10 and at most 80', the key says 'At least 10 and at most 60'; the key stands a blind solve chose 'At least 10 and at most 80', the key says 'At least 10 and at most 60'; the key stands a blind solve chose 'At least 10 and at most 80', the key says 'At least 10 and at most 60'; the key stands a blind solve chose 'At least 10 and at most 80', the key says 'At least 10 and at most 60'; the key stands a blind solve chose 'At least 10 and at most 80', the key says 'At least 10 and at most 60'; the key stands",
       "blind_solve": "At least 10 and at most 80",
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "At least 10 and at most 60",
+      "At least 10 and at most 80",
+      "At least 20 and at most 50",
+      "At least 20 and at most 70"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2022-s2-q28",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "A speciality supermarket sells 320 products. Each of these products was either a cosmetic product or a nutrition product. Each of these products was also either a foreign product or a domestic product. Each of these products had at least one of the two approvals - FDA or EU.\n\nThe following facts are also known:\n\n1. There were equal numbers of domestic and foreign products.\n\n2. Half of the domestic products were FDA approved cosmetic products.\n\n3. None of the foreign products had both the approvals, while 60 domestic products had both the approvals.\n\n4. There were 140 nutrition products, half of them were foreign products.\n\n5. There were 200 FDA approved products. 70 of them were foreign products and 120 of them were cosmetic products.\n\nIf 70 cosmetic products did not have EU approval, then how many nutrition products had both the approvals?",
-    "options": [
-      "10",
-      "50",
-      "20",
-      "30"
-    ],
-    "answer": 0,
     "explanation": "Cosmetics without EU = FDA-only cosmetics = 70; FDA cosmetics = 120, so cosmetics with both = 50. Total products with both approvals = 60 (all domestic, since no foreign product has both), so nutrition with both = 60 - 50 = 10.",
     "status": "verified",
     "in_syllabus": true,
@@ -364,20 +357,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "10",
+      "50",
+      "20",
+      "30"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2022-s2-q35",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "The two plots below show data for four companies code-named A, B, C, and D over three years - 2019, 2020, and 2021.\n\nThe first plot shows the revenues and costs incurred by the companies during these years. For example, in 2021, company C earned Rs.100 crores in revenue and spent Rs.30 crores. The profit of a company is defined as its revenue minus its costs.\n\n\n\nThe second plot shows the number of employees employed by the company (employee strength) at the start of each of these three years, as well as the number of new employees hired each year (new hires). For example, Company B had 250 employees at the start of 2021, and 30 new employees joined the company during the year.\n\n\n\nConsidering all three years, which company had the highest annual profit?",
-    "options": [
-      "Company B",
-      "Company C",
-      "Company A",
-      "Company D"
-    ],
-    "answer": 1,
     "explanation": "Requires the revenue/cost plots (figa/756_489168_0_1011658_p1.jpg), which are not in the text.",
     "status": "verified",
     "in_syllabus": true,
@@ -406,20 +399,20 @@
       "notes": "",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "Company B",
+      "Company C",
+      "Company A",
+      "Company D"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2022-s2-q36",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "The two plots below show data for four companies code-named A, B, C, and D over three years - 2019, 2020, and 2021.\n\nThe first plot shows the revenues and costs incurred by the companies during these years. For example, in 2021, company C earned Rs.100 crores in revenue and spent Rs.30 crores. The profit of a company is defined as its revenue minus its costs.\n\n\n\nThe second plot shows the number of employees employed by the company (employee strength) at the start of each of these three years, as well as the number of new employees hired each year (new hires). For example, Company B had 250 employees at the start of 2021, and 30 new employees joined the company during the year.\n\n\n\nWhich of the four companies experienced the highest annual loss in any of the years?",
-    "options": [
-      "Company A",
-      "Company C",
-      "Company D",
-      "Company B"
-    ],
-    "answer": 2,
     "explanation": "Requires the revenue/cost plots, which are not in the text.",
     "status": "verified",
     "in_syllabus": true,
@@ -448,20 +441,20 @@
       "notes": "",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "Company A",
+      "Company C",
+      "Company D",
+      "Company B"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2022-s2-q37",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "The two plots below show data for four companies code-named A, B, C, and D over three years - 2019, 2020, and 2021.\n\nThe first plot shows the revenues and costs incurred by the companies during these years. For example, in 2021, company C earned Rs.100 crores in revenue and spent Rs.30 crores. The profit of a company is defined as its revenue minus its costs.\n\n\n\nThe second plot shows the number of employees employed by the company (employee strength) at the start of each of these three years, as well as the number of new employees hired each year (new hires). For example, Company B had 250 employees at the start of 2021, and 30 new employees joined the company during the year.\n\n\n\nThe ratio of a company's annual profit to its annual costs is a measure of its performance. Which of the four companies had the lowest value of this ratio in 2019?",
-    "options": [
-      "Company A",
-      "Company B",
-      "Company D",
-      "Company C"
-    ],
-    "answer": 0,
     "explanation": "Requires the revenue/cost plots, which are not in the text.",
     "status": "verified",
     "in_syllabus": true,
@@ -490,20 +483,20 @@
       "notes": "",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "Company A",
+      "Company B",
+      "Company D",
+      "Company C"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2022-s2-q38",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "The two plots below show data for four companies code-named A, B, C, and D over three years - 2019, 2020, and 2021.\n\nThe first plot shows the revenues and costs incurred by the companies during these years. For example, in 2021, company C earned Rs.100 crores in revenue and spent Rs.30 crores. The profit of a company is defined as its revenue minus its costs.\n\n\n\nThe second plot shows the number of employees employed by the company (employee strength) at the start of each of these three years, as well as the number of new employees hired each year (new hires). For example, Company B had 250 employees at the start of 2021, and 30 new employees joined the company during the year.\n\n\n\nThe total number of employees lost in 2019 and 2020 was the least for:",
-    "options": [
-      "Company C",
-      "Company B",
-      "Company A",
-      "Company D"
-    ],
-    "answer": 1,
     "explanation": "Requires the employee-strength/new-hires plot (figa/756_489168_0_1011658_p2.jpg), which is not in the text.",
     "status": "verified",
     "in_syllabus": true,
@@ -532,20 +525,20 @@
       "notes": "",
       "blind_solve": null,
       "solver_agrees": []
-    }
-  },
-  {
-    "id": "cat-2022-s2-q39",
-    "subject": "dilr",
-    "chapter": "data-interpretation",
-    "stem": "The two plots below show data for four companies code-named A, B, C, and D over three years - 2019, 2020, and 2021.\n\nThe first plot shows the revenues and costs incurred by the companies during these years. For example, in 2021, company C earned Rs.100 crores in revenue and spent Rs.30 crores. The profit of a company is defined as its revenue minus its costs.\n\n\n\nThe second plot shows the number of employees employed by the company (employee strength) at the start of each of these three years, as well as the number of new employees hired each year (new hires). For example, Company B had 250 employees at the start of 2021, and 30 new employees joined the company during the year.\n\n\n\nProfit per employee is the ratio of a company's profit to its employee strength. For this purpose, the employee strength in a year is the average of the employee strength at the beginning of that year and the beginning of the next year. In 2020, which of the four companies had the highest profit per employee?",
+    },
     "options": [
       "Company C",
       "Company B",
       "Company A",
       "Company D"
     ],
-    "answer": 1,
+    "answer": 1
+  },
+  {
+    "id": "cat-2022-s2-q39",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "The two plots below show data for four companies code-named A, B, C, and D over three years - 2019, 2020, and 2021.\n\nThe first plot shows the revenues and costs incurred by the companies during these years. For example, in 2021, company C earned Rs.100 crores in revenue and spent Rs.30 crores. The profit of a company is defined as its revenue minus its costs.\n\n\n\nThe second plot shows the number of employees employed by the company (employee strength) at the start of each of these three years, as well as the number of new employees hired each year (new hires). For example, Company B had 250 employees at the start of 2021, and 30 new employees joined the company during the year.\n\n\n\nProfit per employee is the ratio of a company's profit to its employee strength. For this purpose, the employee strength in a year is the average of the employee strength at the beginning of that year and the beginning of the next year. In 2020, which of the four companies had the highest profit per employee?",
     "explanation": "Requires both the profit data plot and the employee plot, which are not in the text.",
     "status": "verified",
     "in_syllabus": true,
@@ -574,6 +567,13 @@
       "notes": "",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "Company C",
+      "Company B",
+      "Company A",
+      "Company D"
+    ],
+    "answer": 1
   }
 ]

@@ -4,13 +4,6 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "If f(5 + x) = f(5- x) for every real x, and f(x) = 0 has four distinct real roots, then the sum of these roots is",
-    "options": [
-      "10",
-      "0",
-      "40",
-      "20"
-    ],
-    "answer": 3,
     "explanation": "f(5 + x) = f(5- x) x→x-5 ⇒ f(5 + x - 5) = f(5- x + 5) ⇒ f (x) = f (10 - x) Given, f (x) = 0 ∴ Also, f (10 - x) = 0 Given that these are four distinct solutions ⇒ f (α) = 0, f (β) = 0 ⇒ f (10 - α) = 0, f (10 - β) = 0 Sum of these roots = α + β + 10 - α + 10 - β = 20",
     "status": "verified",
     "in_syllabus": true,
@@ -35,20 +28,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "10",
+      "0",
+      "40",
+      "20"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2020-s1-q56",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A train travelled at one-thirds of its usual speed, and hence reached the destination 30 minutes after the scheduled time. On its return journey, the train initially travelled at its usual speed for 5 minutes but then stopped for 4 minutes for an emergency. The percentage by which the train must now increase its usual speed so as to reach the destination at the scheduled time, is nearest to",
-    "options": [
-      "58",
-      "61",
-      "50",
-      "67"
-    ],
-    "answer": 3,
     "explanation": "Let usual speed is x and time is t If speed becomes 1/3 time will become 3 times so, time taken is 3t Given that 3t –t = 30. So t is 15 min. On return journey, in 5 minutes, it will cover 1/3rd return journey, in 5 minutes, it will cover 1/3rd distance, Ti cover the remaining distance, it has 10 minutes at usual speed but as it stopped for 4 minutes, remaining time is 6 minutes. Ratio of normal time to new time is 5:3. Actual CAT 2020 Slot I (Answer Keys) Ratio of normal speed to new speed is 3:5. So speed increased by 2/3 or 66.77%",
     "status": "verified",
     "in_syllabus": true,
@@ -73,20 +66,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "58",
+      "61",
+      "50",
+      "67"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2020-s1-q57",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The number of real-valued solutions of the equation 2^x + 2^(-x) = 2 - (x - 2)^2 is",
-    "options": [
-      "1",
-      "0",
-      "Infinite",
-      "2"
-    ],
-    "answer": 1,
     "explanation": "2x + 2-x = 2 –(x-2)2 LHS equation will always be greater than or equal to 2, whereas RHS equation will always be less than or equal to 2. This means this can only be equal when LHS and RHS both are 2, which is not possible as they will be equal to 2 at two different values of x.",
     "status": "verified",
     "in_syllabus": true,
@@ -111,20 +104,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "1",
+      "0",
+      "Infinite",
+      "2"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2020-s1-q61",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A straight road connects points A and B. Car 1 travels from A to B and Car 2 travels from B to A, both leaving at the same time. After meeting each other, they take 45 minutes and 20 minutes, respectively, to complete their journeys. If Car 1 travels at the speed of 60 km/hr, then the speed of Car 2, in km/hr, is",
-    "options": [
-      "100",
-      "80",
-      "90",
-      "70"
-    ],
-    "answer": 2,
     "explanation": "Time taken to meet together will be the square root of the product of time taken to reach their destination after the meeting point. Actual CAT 2020 Slot I (Answer Keys) Distance = Speed × time",
     "status": "verified",
     "in_syllabus": true,
@@ -149,20 +142,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "100",
+      "80",
+      "90",
+      "70"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2020-s1-q59",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Let A, B and C be three positive integers such that the sum of A and the mean of B and C is 5. In addition, the sum of B and the mean of A and C is 7. Then the sum of A and B is",
-    "options": [
-      "5",
-      "4",
-      "7",
-      "6"
-    ],
-    "answer": 3,
     "explanation": "(2) – (1) ⇒ B – A = 4 This means sum of A and B must be greater than 4 and it should also be even because if the sum of A and B will be odd then value of A and B will not be integer. Therefore, only one option ⇒ A + B = 6",
     "status": "verified",
     "in_syllabus": true,
@@ -187,20 +180,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "5",
+      "4",
+      "7",
+      "6"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2020-s1-q73",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The mean of all 4-digit even natural numbers of the form 'aabb', where a > 0, is",
-    "options": [
-      "5050",
-      "4864",
-      "5544",
-      "4466"
-    ],
-    "answer": 2,
     "explanation": "aa bb a>0 So, numbers are 1100 2200 1122 2222 1144 2244 1166 2266 1188 2288 ↓ ↓ Mean Mean and so on 1144 2244 Average of 1144, 2244, 3344, 4444, 5544, 6644, 7744, 8844, 9944 is 5544",
     "status": "verified",
     "in_syllabus": true,
@@ -225,20 +218,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "5050",
+      "4864",
+      "5544",
+      "4466"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2020-s1-q51",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Among 100 students, x1 have birthdays in January, x2 have birthday in February, and so on. If x0 = max (x1, x2,……., x12), then the smallest possible value of x0 is",
-    "options": [
-      "12",
-      "9",
-      "8",
-      "10"
-    ],
-    "answer": 1,
     "explanation": "We want the least value of the maximum function, which is possible when the values inside the brackets are as close as possible. As number of students must be integer, therefore values of x1, x2……………..x12 can be 8 or 9 (i.e Actual CAT 2020 Slot I (Answer Keys) 8,8,8,8,8,8,8,8,9,9,9,9). Therefore max value of x0 is 9.",
     "status": "verified",
     "in_syllabus": true,
@@ -263,20 +256,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "12",
+      "9",
+      "8",
+      "10"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2020-s1-q64",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Two persons are walking beside a railway track at respective speeds of 2 and 4 km per hour in the same direction. A train came from behind them and crossed them in 90 and 100 seconds, respectively. The time, in seconds, taken by the train to cross an electric post is nearest to",
-    "options": [
-      "78",
-      "87",
-      "75",
-      "82"
-    ],
-    "answer": 3,
     "explanation": "Time taken Relative speed Length of train → 90 →S-2 Length of train → 100 →S-4 Length of train → ? →S ⇒ 9S - 18 = 10S - 40 ⇒ S = 22",
     "status": "verified",
     "in_syllabus": true,
@@ -301,20 +294,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "78",
+      "87",
+      "75",
+      "82"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2020-s1-q76",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "How many distinct positive integer-valued solutions exist to the equation (x^2 - 7x + 11)^(x^2 - 13x + 42) = 1?",
-    "options": [
-      "4",
-      "6",
-      "8",
-      "2"
-    ],
-    "answer": 1,
     "explanation": "As a0 = 1 ⇒ x2 – 13x + 42 = 0 ⇒ x = 6, 7 Also, x2 – 7x + 11 =1, x2 – 7x + 10 = 0 ⇒ x = 2, 5 Also, x2 – 7x +11 = -1, x2 – 7x + 12 = 0 ⇒ x = 3, 4 Actual CAT 2020 Slot II (Answer Keys) Section : Verbal Ability",
     "status": "verified",
     "in_syllabus": true,
@@ -339,20 +332,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "4",
+      "6",
+      "8",
+      "2"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2020-s1-q63",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "A solid right circular cone of height 27 cm is cut into pieces along a plane parallel to its base at a height of 18 cm from the base. If the difference in volume of the two pieces is 225 cc, the volume, in cc, of the original cone is",
-    "options": [
-      "243",
-      "232",
-      "256",
-      "264"
-    ],
-    "answer": 0,
     "explanation": "⇒ Volume of cone = 243",
     "status": "verified",
     "in_syllabus": true,
@@ -377,20 +370,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "243",
+      "232",
+      "256",
+      "264"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2020-s1-q65",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "A circle is inscribed in a rhombus with diagonals 12 cm and 16 cm. The ratio of the area of circle to the area of rhombus is",
-    "options": [
-      "2π/15",
-      "3π/25",
-      "6π/25",
-      "5π/18"
-    ],
-    "answer": 2,
     "explanation": "Actual CAT 2020 Slot I (Answer Keys) Explanation:- By Pythagoras, AB will be = 10 cm Now, area of ∆ AOB = ½ × 6 / 8 Also ∆AOB = ½ × 10 × OC ⇒ ½ × 6 × 8 = ½ × 10 × OC ⇒ 4.8cm = r .",
     "status": "verified",
     "in_syllabus": true,
@@ -415,20 +408,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "2π/15",
+      "3π/25",
+      "6π/25",
+      "5π/18"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2020-s1-q55",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Leaving home at the same time, Amal reaches office at 10:15 am if he travels at 8 km/hr, and at 9:40 am if he travels at 15 km/hr. Leaving home at 9:10, at what speed, in km/hr, must be travel so as to reach office exactly at 10 am?",
-    "options": [
-      "14",
-      "11",
-      "13",
-      "12"
-    ],
-    "answer": 3,
     "explanation": "As, distance covered is same with both the speed, (where, t is the time taken in minutes by Amal when his speed is 8km/hr) This means, Amal started from his house at 9:00 AM and taken 75 minutes to reach office with the speed of 8 km/hr. Now, Amal starts at 9:10 Am and wanted to reach office at 10:00 AM, i.e. is 50 minutes.",
     "status": "verified",
     "in_syllabus": true,
@@ -453,20 +446,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "14",
+      "11",
+      "13",
+      "12"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2020-s1-q70",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "If a, b and c are positive integers such that ab = 432, bc = 96 and c < 9, then the smallest possible value of a + b + c is",
-    "options": [
-      "59",
-      "49",
-      "56",
-      "46"
-    ],
-    "answer": 3,
     "explanation": "Case I ⇒ when C = 8 ⇒ bc = 96 ⇒ b = 12 ∴ ab = 432 ⇒ a = 36 ⇒ a + b + c = 8 + 12 + 36 = 56 Case II ⇒ when C = 7 ⇒ bc = 96 ⇒ b will not be integer ∴ c = 7 not possible Case III ⇒ when C = 6 ⇒ bc = 96 ⇒ b = 16 ∴ ab = 432 ⇒ a = 432/16 = 27 ⇒ a + b + c = 49 Case IV ⇒ C = 5 (not possible) because b will not be integer Case V ⇒ C = 4 ∴ bc = 96 ⇒ b = 24 ∴ ab = 432 ⇒ a = 432/24 = 18 ∴ a + b + c = 46 No, need to check further, of 46 is the least option given Actual CAT 2020 Slot I (Answer Keys)",
     "status": "verified",
     "in_syllabus": true,
@@ -491,20 +484,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "59",
+      "49",
+      "56",
+      "46"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2020-s1-q68",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "On a rectangular metal sheet of area 135 sq in, a circle is painted such that the circle touches two opposite sides. If the area of the sheet left unpainted is two-thirds of the painted area then the perimeter of the rectangle in inches is",
-    "options": [
-      "3√π(5 + 12/π)",
-      "3√π(5/2 + 6/π)",
-      "5√π(3 + 9/π)",
-      "4√π(3 + 9/π)"
-    ],
-    "answer": 0,
     "explanation": "Actual CAT 2020 Slot I (Answer Keys) Let the area of circle be x (let, ℓ be the other side of rectangle) Perimeter = 2 (ℓ + b)",
     "status": "verified",
     "in_syllabus": true,
@@ -529,20 +522,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "3√π(5 + 12/π)",
+      "3√π(5/2 + 6/π)",
+      "5√π(3 + 9/π)",
+      "4√π(3 + 9/π)"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2020-s1-q72",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "In a group of people, 28% of the members are young while the rest are old. If 65% of the members are literates, and 25% of the literates are young, then the percentage of old people among the illiterates is nearest to",
-    "options": [
-      "59",
-      "55",
-      "66",
-      "62"
-    ],
-    "answer": 2,
     "explanation": "65% lit. 35% Illiterates ↓ 25% 16.25% young Given, 28% are young in which 16.25% are literates (from above) and 11.75% are illiterates. ∴ out of 35% illiterates 23.25% are old, that means ⇒ 66.428% old illiterates",
     "status": "verified",
     "in_syllabus": true,
@@ -567,20 +560,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "59",
+      "55",
+      "66",
+      "62"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2020-s1-q74",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "An alloy is prepared by mixing three metals A, B and c in the proportion 3 : 4 : 7 by volume. Weights of the same volume of the metals A, B and C are in the ratio 5 : 2 : 6. In 130 kg of the alloy, the weight, in kg, of the metal C is",
-    "options": [
-      "48",
-      "70",
-      "84",
-      "96"
-    ],
-    "answer": 2,
     "explanation": "A B C Volume 3 4 7 Weight of 5 2 6 volume Weight 15 8 42 Actual CAT 2020 Slot I (Answer Keys)",
     "status": "verified",
     "in_syllabus": true,
@@ -605,6 +598,13 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "48",
+      "70",
+      "84",
+      "96"
+    ],
+    "answer": 2
   }
 ]

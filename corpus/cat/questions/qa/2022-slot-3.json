@@ -4,13 +4,6 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Suppose k is any integer such that the equation 2x2 + kx + 5 = 0 has no real roots and the equation x2 + (k - 5) x + 1 = 0 has two distinct real roots for x. Then, the number of possible values of k is",
-    "options": [
-      "8",
-      "9",
-      "7",
-      "13"
-    ],
-    "answer": 1,
     "explanation": "2x^2 + kx + 5 = 0 has no real roots => k^2 - 4*2*5 < 0 => k^2 < 40 => k = -6 ... 6 (integers). x^2 + (k-5)x + 1 = 0 has two distinct real roots => (k-5)^2 - 4 > 0 => |k - 5| > 2 => k < 3 or k > 7. Intersecting with -6 <= k <= 6: k = -6, -5, -4, -3, -2, -1, 0, 1, 2 - nine values (the k > 7 branch is empty).",
     "status": "verified",
     "in_syllabus": true,
@@ -38,20 +31,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "8",
+      "9",
+      "7",
+      "13"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2022-s3-q55",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A glass contains 500 cc of milk and a cup contains 500 cc of water. From the glass, 150 cc of milk is transferred to the cup and mixed thoroughly. Next, 150 cc of this mixture is transferred from the cup to the glass. Now, the amount of water in the glass and the amount of milk in the cup are in the ratio",
-    "options": [
-      "10 : 3",
-      "1 : 1",
-      "3 : 10",
-      "10 : 13 3x  y                        6xy             y 6 x  7                  875      4a             2a "
-    ],
-    "answer": 1,
     "explanation": "Step 1: 150 cc of milk moves from the glass to the cup, so the glass has 350 cc milk and the cup has 150 cc milk + 500 cc water = 650 cc (milk fraction 3/13, water fraction 10/13). Step 2: the 150 cc of mixed cup returned to the glass contains milk 150*(3/13) = 450/13 cc and water 150*(10/13) = 1500/13 cc. Final state - glass: milk 350 + 450/13 = 5000/13 cc, water 1500/13 cc; cup: milk 150 - 450/13 = 1500/13 cc, water 5000/13 cc. Therefore water in the glass : milk in the cup = 1500/13 : 1500/13 = 1 : 1.",
     "status": "verified",
     "in_syllabus": true,
@@ -79,20 +72,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "10 : 3",
+      "1 : 1",
+      "3 : 10",
+      "10 : 13 3x  y                        6xy             y 6 x  7                  875      4a             2a "
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2022-s3-q66",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Nitu has an initial capital of Rs. 20,000. Out of this, she invests Rs. 8,000 at 5.5% in bank A, Rs. 5,000 at 5.6% in bank B and the remaining amount at x% in bank C, each rate being simple interest per annum. Her combined annual interest income from these investments is equal to 5% of the initial capital. If she had invested her entire initial capital in back C alone, then her annual interest income, in rupees, would have been",
-    "options": [
-      "800",
-      "700",
-      "1000",
-      "900"
-    ],
-    "answer": 0,
     "explanation": "Interest from bank A = 8000 * 5.5% = 440; from bank B = 5000 * 5.6% = 280. Combined interest equals 5% of the initial 20000 = 1000, so the remaining 7000 in bank C must earn 1000 - 440 - 280 = 280, i.e. 7000 * x% = 280 => x = 4%. Had the entire 20000 been in bank C, the annual interest would be 20000 * 4% = 800.",
     "status": "verified",
     "in_syllabus": true,
@@ -120,20 +113,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "800",
+      "700",
+      "1000",
+      "900"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2022-s3-q61",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Two cars travel from different locations at constant speeds. To meet each other after starting at the same time, they take 1.5 hours if they travel towards each other, but 10.5 hours if they travel in the same direction. If the speed of the slower car is 60 km/hr, then the distance traveled, in km, by the slower car when it meets the other car while traveling towards each other, is",
-    "options": [
-      "90",
-      "100",
-      "150",
-      "120"
-    ],
-    "answer": 0,
     "explanation": "Let the faster car's speed be v km/h and the distance between the two starting points be D. Towards each other: D = 1.5(v + 60). Same direction: D = 10.5(v - 60). Equating: 1.5v + 90 = 10.5v - 630 => 9v = 720 => v = 80. Then D = 1.5 * (80 + 60) = 210 km, and the slower car travels 60 * 1.5 = 90 km before they meet.",
     "status": "verified",
     "in_syllabus": true,
@@ -161,20 +154,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "90",
+      "100",
+      "150",
+      "120"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2022-s3-q62",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Consider six distinct natural numbers such that the average of the two smallest numbers is 14, and the average of the two largest numbers is 28. Then, the maximum possible value of the average of these six numbers is",
-    "options": [
-      "22.5",
-      "24",
-      "23",
-      "23.5 16x 49y"
-    ],
-    "answer": 0,
     "explanation": "Let a1 < a2 < ... < a6 with a1 + a2 = 28 and a5 + a6 = 56. Since a6 > a5, we need 2a5 + 1 <= 56, so a5 <= 27, hence a4 <= 26 and a3 <= 25. The largest possible middle sum is a3 + a4 = 25 + 26 = 51 (attainable, e.g. with a2 = 15, a1 = 13, a5 = 27, a6 = 29). Total = 28 + 51 + 56 = 135, so the maximum average is 135/6 = 22.5. Any smaller a5 forces smaller a4 and a3, so 22.5 is the maximum.",
     "status": "verified",
     "in_syllabus": true,
@@ -202,20 +195,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "22.5",
+      "24",
+      "23",
+      "23.5 16x 49y"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2022-s3-q45",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "A group of N people worked on a project. They finished 35% of the project by working 7 hours a day for 10 days. Thereafter, 10 people left the group and the remaining people finished the rest of the project in 14 days by working 10 hours a day. Then the value of N is",
-    "options": [
-      "140",
-      "36",
-      "23",
-      "150"
-    ],
-    "answer": 0,
     "explanation": "Take total work = 100 units. First phase: N people x 7 hours x 10 days = 70N person-hours does 35 units, so 1 unit = 2N person-hours. Second phase: (N - 10) people x 10 hours x 14 days = 140(N - 10) person-hours must do the remaining 65 units = 130N person-hours. So 140N - 1400 = 130N => 10N = 1400 => N = 140.",
     "status": "verified",
     "in_syllabus": true,
@@ -243,20 +236,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "140",
+      "36",
+      "23",
+      "150"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2022-s3-q54",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "In a triangle ABC, AB = AC = 8cm. A circle drawn with BC as diameter passes through A. Another circle drawn with center at A passes through B and C. Then the area, in sq. cm, of the overlapping region between the two circles is",
-    "options": [
-      "32 (π - 1)",
-      "32π",
-      "16 (π - 1)",
-      "16π"
-    ],
-    "answer": 0,
     "explanation": "The circle with BC as diameter passes through A, so angle BAC = 90 degrees (Thales). With AB = AC = 8, BC = 8*sqrt(2), so the first circle has centre O (midpoint of BC) and radius r = 4*sqrt(2); the second circle is centred at A with radius R = 8. The distance AO is the altitude to the hypotenuse = (8*8)/(8*sqrt(2)) = 4*sqrt(2), which equals r. Applying the two-circle overlap formula with d = 4*sqrt(2), R = 8, r = 4*sqrt(2): the half-angle terms are cos^-1((d^2 + R^2 - r^2)/(2dR)) = cos^-1(0) = 90 degrees and cos^-1((d^2 + r^2 - R^2)/(2dr)) = cos^-1(1/sqrt(2)) = 45 degrees, and the triangle term is (1/2)*sqrt((-d+R+r)(d+R-r)(d-R+r)(d+R+r)) = (1/2)*sqrt(8*8*(8sqrt(2)-8)(8sqrt(2)+8)) = (1/2)*sqrt(64*64) = 32. Overlap = 64*(pi/4) + 32*(pi/2) - 32 = 16pi + 16pi - 32 = 32pi - 32 = 32(pi - 1) sq cm.",
     "status": "verified",
     "in_syllabus": true,
@@ -284,20 +277,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "32 (π - 1)",
+      "32π",
+      "16 (π - 1)",
+      "16π"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2022-s3-q59",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "Two ships are approaching a port along straight routes at constant speeds. Initially, the two ships and the port formed an equilateral triangle with sides of length 24 km. When the slower ship travelled 8 km, the triangle formed by the new positions of the two ships and the port became right-angled. When the faster ship reaches the port, the distance, in km, between the other ship and the port will be",
-    "options": [
-      "12",
-      "4",
-      "6",
-      "8"
-    ],
-    "answer": 0,
     "explanation": "Initially the port P and the two ships form an equilateral triangle of side 24, so the angle at P between the two routes is 60 degrees and both ships are 24 km from P. Let the slower ship have speed u and the faster speed v. When the slower ship has travelled 8 km it is 16 km from P; let the faster ship then be f km from P. The distance between them satisfies SF^2 = 16^2 + f^2 - 2*16*f*cos(60) = 256 + f^2 - 16f. The angle at P is still 60 degrees, so the right angle is at one of the ships: it cannot be at the slower ship (then the farther, faster ship would have to be the hypotenuse shorter than a leg), so it is at the faster ship, giving PS^2 = PF^2 + SF^2: 256 = f^2 + (256 + f^2 - 16f) => 2f^2 - 16f = 0 => f = 8. So when the slower ship moved 8 km the faster had moved 24 - 8 = 16 km, i.e. v/u = 2. The faster ship has 8 km left, taking 8/v = 8/(2u) = 4/u hours, in which the slower ship moves 4 km. The slower ship is then 16 - 4 = 12 km from the port.",
     "status": "verified",
     "in_syllabus": true,
@@ -325,20 +318,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "12",
+      "4",
+      "6",
+      "8"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2022-s3-q49",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "The lengths of all four sides of a quadrilateral are integer valued. If three of its sides are of length 1 cm, 2 cm and 4 cm, then the total number of possible lengths of the fourth side is",
-    "options": [
-      "4",
-      "5",
-      "6",
-      "3 x 2  6x  10"
-    ],
-    "answer": 1,
     "explanation": "A non-degenerate quadrilateral with sides 1, 2, 4 and d exists iff the longest side is less than the sum of the other three. If d <= 4 we need 4 < 1 + 2 + d, i.e. d > 1, giving d = 2, 3, 4. If d > 4 we need d < 1 + 2 + 4 = 7, giving d = 5, 6. (d = 1 and d = 7 give degenerate figures.) The possible lengths are 2, 3, 4, 5, 6 - five values.",
     "status": "verified",
     "in_syllabus": true,
@@ -366,6 +359,13 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "4",
+      "5",
+      "6",
+      "3 x 2  6x  10"
+    ],
+    "answer": 1
   }
 ]

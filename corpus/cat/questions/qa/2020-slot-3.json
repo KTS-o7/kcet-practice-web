@@ -4,13 +4,6 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "If x1 = -1 and xm = xm+1 + (m + 1) for every positive integer m, then x100 equals",
-    "options": [
-      "-5150",
-      "-5051",
-      "-5050",
-      "-5151"
-    ],
-    "answer": 2,
     "explanation": "X1 = -1, X2 = -3 , X3 = -6, X4 = -10 So you can observe the pattern Xn = -n(n+1)/2 X100 = -100x101/2 = - 5050",
     "status": "verified",
     "in_syllabus": true,
@@ -35,20 +28,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "-5150",
+      "-5051",
+      "-5050",
+      "-5151"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2020-s3-q56",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "If log_a 30 = A, log_a(5/3) = -B and log_2 a = 1/3, then log_3 a equals",
-    "options": [
-      "2/(A+B) - 3",
-      "2/(A+B - 3)",
-      "(A+B)/2 - 3",
-      "(A+B - 3)/2"
-    ],
-    "answer": 1,
     "explanation": "A+B = loga5 + loga6 - loga5 + loga3 = loga18 loga2 =3 So loga18 = loga2 +2 loga3 So A+B = 3 + 2loga3 loga3 = (A+B-3)/2 So log3a = 2/(A+B-3)",
     "status": "verified",
     "in_syllabus": true,
@@ -73,20 +66,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "2/(A+B) - 3",
+      "2/(A+B - 3)",
+      "(A+B)/2 - 3",
+      "(A+B - 3)/2"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2020-s3-q53",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "The area, in sq. units, enclosed by the lines x = 2, y = |x - 2| + 4, the X-axis and the Y-axis is equal to",
-    "options": [
-      "10",
-      "8",
-      "6",
-      "12"
-    ],
-    "answer": 0,
     "explanation": "The figure is a trapezium Area = ½ x (4 + 6) × 2 = 10",
     "status": "verified",
     "in_syllabus": true,
@@ -111,20 +104,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "10",
+      "8",
+      "6",
+      "12"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2020-s3-q73",
     "subject": "qa",
     "chapter": "numbers",
     "stem": "How many of the integers 1, 2, ….., 120, are divisible by none of 2, 5 and 7?",
-    "options": [
-      "40",
-      "42",
-      "41",
-      "43"
-    ],
-    "answer": 2,
     "explanation": "Euler Number of 120 is 120 x 1/2 x 4/5 = 48. So 48 numbers are there which are neither divisible by 2, nor by 5. But since the question is asking for the numbers which are not divisible by 7 also, so we need to find odd multiples of 7 but not to take multiples of 5 in them. So the numbers which have to be deleted are 7 x 1 = 7, 7 x 3 = 21, 7 x 7 = 49, 7 x 9 = 63, 7 x 11 = 77, 7 x 13 = 91 and 7 x 17 = 119. Hence these 7 numbers will be subtracted from the 48 numbers which we have just calculated. Hence required answer = 48 - 7 = 41.",
     "status": "verified",
     "in_syllabus": true,
@@ -149,20 +142,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "40",
+      "42",
+      "41",
+      "43"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2020-s3-q55",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "In the final examination, Bishnu scored 52% and Asha scored 64%. The marks obtained by Bishnu is 23 less, and that by Asha is 34 more than the marks obtained by Ramesh. The marks obtained by Geeta, who scored 84%, is",
-    "options": [
-      "399",
-      "417",
-      "439",
-      "357"
-    ],
-    "answer": 0,
     "explanation": "Bishnu scored 52% and Asha scored 64%. Difference between their actual marks = 23 + 34 =57 Difference in their percentages = 12% So 12% of Total = 57 Total = 57×100/12 Score of Geeta = (57 × 100/12) × 84/100 = 399",
     "status": "verified",
     "in_syllabus": true,
@@ -187,20 +180,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "399",
+      "417",
+      "439",
+      "357"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2020-s3-q58",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "If f(x + y) = f (x) f (y) and f(5) = 4, then f (10) - f (-10) is equal to",
-    "options": [
-      "14.0625",
-      "3",
-      "0",
-      "15.9375"
-    ],
-    "answer": 3,
     "explanation": "F(5 + 5) = F(5)2 = 16 similarly F(-5)= 1/4 , So F(-10) = 1/16 So 16 - 1/16 = 15.9375",
     "status": "verified",
     "in_syllabus": true,
@@ -225,20 +218,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "14.0625",
+      "3",
+      "0",
+      "15.9375"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2020-s3-q71",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Let m and n be natural numbers such that n is even and 0.2 < (m/20)·(n/m)·(n/11) < 0.5. Then m - 2n equals",
-    "options": [
-      "2",
-      "4",
-      "3",
-      "1"
-    ],
-    "answer": 3,
     "explanation": "As N is even and N/11 lies between 0.2 and 0.5, So N has to be 4. N/M is less than 0.5, So M has to be greater than 8 but has to be less than 10 as M/20 is also less than 0.5 So M = 9 M – 2N = 9 – 8= 1",
     "status": "verified",
     "in_syllabus": true,
@@ -263,20 +256,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2020-s3-q52",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Anil, Sunil, and Ravi run along a circular path of length 3 km, starting from the same point at the same time, and going in the clockwise direction. If they run at speeds of 15 km/hr, 10 km/hr, and 8 km/hr, respectively, how much distance in km will Ravi have run when Anil and Sunil meet again for the first time at the starting point?",
-    "options": [
-      "5.2",
-      "4.6",
-      "4.8",
-      "4.2"
-    ],
-    "answer": 2,
     "explanation": "Actual CAT 2020 Slot III (Answer Keys) Explanation:- Time taken by Anil to complete one round = 3/15 Time taken by Sunil to complete one round = 3/10 Time taken by Anil and Sunil to meet at the starting point first time = 3/5 hrs Distance travelled by Ravi in 3/5 hrs = 8×3/5 = 4.8 kms",
     "status": "verified",
     "in_syllabus": true,
@@ -301,20 +294,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "5.2",
+      "4.6",
+      "4.8",
+      "4.2"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2020-s3-q61",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A man buys 35 kg of sugar and sets a marked price in order to make a 20% profit. He sells 5 kg at this price, and 15 kg at a 10% discount. Accidentally, 3 kg of sugar is wasted. He sells the remaining sugar by raising the marked price by p percent so as to make an overall profit of 15%. Then p is nearest to",
-    "options": [
-      "25",
-      "22",
-      "31",
-      "35"
-    ],
-    "answer": 0,
     "explanation": "Let cost per kg = 1 Mark Price = 1.2/kg Total cost = 35 Total selling price = 35x 1.15 = 40.25 [(5x1.2 )+ (15x 1.2 x 0.9)+ (3× 0) + (12×1.2× (1 + p/100 ))] = 40.25 p= 25",
     "status": "verified",
     "in_syllabus": true,
@@ -339,20 +332,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "25",
+      "22",
+      "31",
+      "35"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2020-s3-q65",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Let k be a constant. The equations kx + y = 3 and 4x + ky = 4 have a unique solution if and only if",
-    "options": [
-      "k ≠ 2",
-      "|k| = 2",
-      "k = 2",
-      "|k| ≠ 2"
-    ],
-    "answer": 3,
     "explanation": "K/4 = 1/K So K2 = 4 |K| = 2",
     "status": "verified",
     "in_syllabus": true,
@@ -377,20 +370,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "k ≠ 2",
+      "|k| = 2",
+      "k = 2",
+      "|k| ≠ 2"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2020-s3-q64",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "A batsman played n + 2 innings and got out on all occasions. His average score in these n + 2 innings was 29 runs and he scored 38 and 15 runs in the last two innings. The batsman scored less than 38 runs in each of the first n innings. In these n innings, his average score was 30 runs and lowest score was x runs. The smallest possible value of x is",
-    "options": [
-      "1",
-      "2",
-      "3",
-      "4"
-    ],
-    "answer": 1,
     "explanation": "Total score of (n+2) innings = 29x(n+2) = 29n + 58 Actual CAT 2020 Slot III (Answer Keys) Total score of n innings = 29n + 58 – 38 – 15 = 30n So n=5 So total score in 5 innings = 30 × 5 = 150 Maximum score in any inning = 37 So 150 – (37× 4) = 2",
     "status": "verified",
     "in_syllabus": true,
@@ -415,20 +408,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2020-s3-q51",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "Two alcohol solutions, A and B, are mixed in the proportion 1:3 by volume. The volume of the mixture is then doubled by adding solution A such that the resulting mixture has 72% alcohol. If solution A has 60% alcohol, then the percentage of alcohol in solution B is",
-    "options": [
-      "90%",
-      "92%",
-      "94%",
-      "89%"
-    ],
-    "answer": 1,
     "explanation": "Let initial volume of A and B be 1 lt and 3 lt. Now 4lt of A is added. Now A = 5 lt and B = 3lt. Let % of alcohol in B is p%. So according to the question: 8×72/100 = (5 × 60/100) + (3 × p/100) On solving this we get p= 92",
     "status": "verified",
     "in_syllabus": true,
@@ -453,20 +446,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "90%",
+      "92%",
+      "94%",
+      "89%"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2020-s3-q67",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "The vertices of a triangle are (0, 0), and (4, 0) and (3, 9). The area of the circle passing through these three points is",
-    "options": [
-      "12π/5",
-      "14π/5",
-      "205π/9",
-      "123π/7"
-    ],
-    "answer": 2,
     "explanation": "Let coordinates of the circumcenter be (x, y) Now just equating the distance of this point from the vertices of the triangle. x2 + y2 = (x – 4)2 + y2 x2 + y2 = (x – 3)2 + (y – 9)2 On solving these two equations we get x=2 and y= 13/3 So R2 = (22 + (13/3)2) = 205/9 Area = 205π/9",
     "status": "verified",
     "in_syllabus": true,
@@ -491,20 +484,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "12π/5",
+      "14π/5",
+      "205π/9",
+      "123π/7"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2020-s3-q54",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A and B are two railway stations 90 km apart. A train leaves A at 9:00 am, heading towards B at a speed of 40 km/hr. Another train leaves B at 10:30 am, heading towards A at a speed of 20 km/hr. The trains meet each other at",
-    "options": [
-      "11 : 45 am",
-      "10 : 45 am",
-      "11 : 00 am",
-      "11 : 20 am"
-    ],
-    "answer": 2,
     "explanation": "Distance covered by Train from point A till 10:30 = 40 × 1.5 = 60 km So remaining distance = 90 – 60 = 30 km Time = 30/(40+20) = ½ hrs So trains meet each other at 11:00 am",
     "status": "verified",
     "in_syllabus": true,
@@ -529,20 +522,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "11 : 45 am",
+      "10 : 45 am",
+      "11 : 00 am",
+      "11 : 20 am"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2020-s3-q62",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Vimla starts for office every day at 9 am and reaches exactly on time if she drives at her usual speed of 40 km/hr. She is late by 6 minutes if she drives at 35 km/hr. One day, she covers two-thirds of her distance to office in one-thirds of her usual time to reach office, and then stops for 8 minutes. The speed, in km/hr, at which she should drive the remaining distance to reach office exactly on time is",
-    "options": [
-      "27",
-      "28",
-      "26",
-      "29"
-    ],
-    "answer": 1,
     "explanation": "Let usual time taken is t 40 x t = 35 x (t + 6) So t = 42 mins Distance = 40 x 42/60 = 28kms So 28 x 2/3 = 56/3 kms are covered in 42/3 = 14 mins Vimla stops for 8 mins. Time left = 42 – 14 – 8 = 20 mins So 28/3 kms are to be covered in 20 mins. Speed = (28/3)/(20/60) = 28kmph",
     "status": "verified",
     "in_syllabus": true,
@@ -567,20 +560,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "27",
+      "28",
+      "26",
+      "29"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2020-s3-q76",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Let m and n be positive integers, If x2 + mx + 2n = 0 and x2 + 2nx + m = 0 have real roots, then the smallest possible value of m + n is",
-    "options": [
-      "5",
-      "8",
-      "7",
-      "6"
-    ],
-    "answer": 3,
     "explanation": "m2 – 8n > = 0 and 4n2 – 4m > = 0 Now the smallest value m can take for the first equation is m=3 and n =1, but this will not satisfy the second equation. If m= 4 then n= 2 So m + n = 6",
     "status": "verified",
     "in_syllabus": true,
@@ -605,20 +598,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "5",
+      "8",
+      "7",
+      "6"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2020-s3-q70",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "The points (2, 1) and (-3, -4) are opposite vertices of a parallelogram. If the other two vertices lie on the line x + 9y + c = 0, then c is",
-    "options": [
-      "14",
-      "15",
-      "12",
-      "13"
-    ],
-    "answer": 0,
     "explanation": "The diagonals will intersect at the midpoint of the line joining (2,1) and (-3,-4). This point will be (-1/2 , -3/2). The line x+9y +c =0 will also pass through (-1/2 , -3/2) so -1/2 + 9x-3/2 + c = 0 c = 14 Actual CAT 2020 Slot III (Answer Keys)",
     "status": "verified",
     "in_syllabus": true,
@@ -643,20 +636,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "14",
+      "15",
+      "12",
+      "13"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2020-s3-q75",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "How many pairs (a, b) of positive integers are there such that a ≤ b and ab = 42017?",
-    "options": [
-      "2017",
-      "2019",
-      "2018",
-      "2020"
-    ],
-    "answer": 2,
     "explanation": "Ax B = 42017 A x B = 24034 Now A and B are factors of 24034 Total factors of the above number are 4035 So there are 4035 cases possible So there will be one case where A= B. (4035 – 1)/2 = 2017 cases will be there A>B, these cases are invalid. So 4035 – 2017 = 2018 cases",
     "status": "verified",
     "in_syllabus": true,
@@ -681,6 +674,13 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "2017",
+      "2019",
+      "2018",
+      "2020"
+    ],
+    "answer": 2
   }
 ]

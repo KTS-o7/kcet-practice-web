@@ -4,13 +4,6 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "In the XY-plane, the area, in sq. units, of the region defined by the inequalities y  x + 4 and - 4 ≤ x2 + y2 +_ 5 (x - y) ≤ 0 is",
-    "options": [
-      "3",
-      "2",
-      "",
-      "4"
-    ],
-    "answer": 1,
     "explanation": "Clearly we have equation of circle x2 + y2 + 2gx + 2fy + c = 0 x2 + y2 + 4x – 4y + 4 ≥ 0 x2 + y2 + 2 × 2x + 2 × (–2)y + 4 ≥ 0 Centre = (–g, –f) = (–2, 2) Radius =    g2  f 2  c",
     "status": "verified",
     "in_syllabus": true,
@@ -35,20 +28,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "3",
+      "2",
+      "",
+      "4"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2024-s1-q51",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "In September, the incomes of Kamal, Amal and Vimal are in the ratio 8 : 6 : 5. They rent a house together, and Kamal pays 15%, Amal pays 12% and Vimal pays 18% of their respective incomes to cover the total house rent in that month. In October, the house rent remains unchanged while their incomes increase by 10%, 12% and 15%, respectively. In October, the percentage of their total income that will be paid as house rent, is nearest to",
-    "options": [
-      "13.26",
-      "14.84",
-      "12.75",
-      "15.18"
-    ],
-    "answer": 0,
     "explanation": "Let the incomes of Kamal, Amal and Vimal in September be proportional to 8k, 6k, 5k respectively. The house rent paid by Kamal is 15% of 8k = 1.2k The house rent paid by Amal is 12% of 6k = 0.72k The house rent paid by Vimal is 18% of 5k = 0.9k Their total house rent = 1.2k + 0.72k + 0.9k = 2.82k In October their house rent remains same while their incomes increase by 10%, 12% and 15% respectively. Kamal's increased income = 8k × 1.1 = 8.8k Amal's increased income = 6k × 1.12 = 6.72k Vimal's increased income = 5k × 1.15 = 5.75k Total income in October = 8.8k + 6.72k + 5.75k = 21.27k The house rent remains the same at 2.82k. 2.82 k The percentage of their total income paid as rent in October =             100 = 13.26% (aprox.) 21.27 k",
     "status": "verified",
     "in_syllabus": true,
@@ -73,20 +66,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "13.26",
+      "14.84",
+      "12.75",
+      "15.18"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2024-s1-q58",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Consider two sets A = {2, 3, 5, 7, 11, 13} and B = {1, 8, 27}. Let f be a function from A to B such that for every element D in B, there is at least one element a in A such that f(a) = b. Then, the total number of such functions f is",
-    "options": [
-      "667",
-      "540",
-      "537",
-      "665"
-    ],
-    "answer": 1,
     "explanation": "Basically we are looking for onto function from A to B. Let n(A) = m, n(B) = n So, number of onto functions = nm – nC1(n – 1)m + nC2(n – 2)m – nC3(n – 3)m = 36 – 3C1(2)6 + 3C2(1)6 – 3C3(0) = 540",
     "status": "verified",
     "in_syllabus": true,
@@ -111,20 +104,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "667",
+      "540",
+      "537",
+      "665"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2024-s1-q55",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Let x, y, and z be real numbers satisfying 4(x2 + y2 + z2) = a 4(x - y - z) = 3 + a Then a equals 1",
-    "options": [
-      "1",
-      "3",
-      "1",
-      "4 3"
-    ],
-    "answer": 1,
     "explanation": "Since, 4(x2 + y2 + z2) = a and 4(x – y – z) = 3 + a On subtracring both equations we have, 4x2 – 4x + 4y2 + 4y + 4z2 + 4z = –3 Adding 1 to make it perfect square, we get, (4x2 – 4x + 1) + (4y2 + 4y + 1) + (4z2 + 4z + 1) = 0 (2x –1)2 + (2y + 1)2 + (2z + 1)2 = 0 1         1         1 x= ,y=– ,z=– 2         2         2 Now, 4(x2 + y2 + z2) = a 1 1 1  4     a 4 4 4 a=3",
     "status": "verified",
     "in_syllabus": true,
@@ -149,20 +142,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "1",
+      "3",
+      "1",
+      "4 3"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2024-s1-q47",
     "subject": "qa",
     "chapter": "numbers",
     "stem": "When 10100 is divided by 7, the remainder is",
-    "options": [
-      "6",
-      "1",
-      "4",
-      "3"
-    ],
-    "answer": 2,
     "explanation": "10100 (10 6 )16  10 4 1  10 4 By Euler theorem,                                    10000/7 remainder is 4. 7           7            7 48.",
     "status": "verified",
     "in_syllabus": true,
@@ -187,20 +180,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "6",
+      "1",
+      "4",
+      "3"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2024-s1-q52",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "An amount of Rs 10000 is deposited in bank A for a certain number of years at a simple interest of 5% per annum. On maturity, the total amount received is deposited in bank B for another 5 years at a simple interest of 6% per annum. If the interests received from bank A and bank B are in the ratio 10 : 13, then the investment period, in years, in bank A is",
-    "options": [
-      "4",
-      "6",
-      "3",
-      "5"
-    ],
-    "answer": 1,
     "explanation": "Since in bank A, P = 10000 rate of interest = 5% and let time be T. PRT 10000  5  T  SI =        =                  = 500 T. Maturity amount = 10000 + 500 T 100          100",
     "status": "verified",
     "in_syllabus": true,
@@ -225,20 +218,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "4",
+      "6",
+      "3",
+      "5"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2024-s1-q61",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A shop wants to sell a certain quantity (in kg) of grains. It sells half the quantity and an additional 3 kg of these grains to the first customer. Then, it sells half of the remaining quantity and an additional 3 kg of these grains to the second customer. Finally, when the shop sells half of the remaining quantity and an additional 3 kg of these grains to the third customer, there are no grains left. The initial quantity, in kg, of grains is",
-    "options": [
-      "42",
-      "18",
-      "36",
-      "50"
-    ],
-    "answer": 0,
     "explanation": "The best way to solve such questions is to move backwards. In the end 1 he is left with nothing. Just see that to the last person he has given 2 of the grains and then 0 grains. Actual CAT 2024 32 Slot - I",
     "status": "verified",
     "in_syllabus": true,
@@ -263,20 +256,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "42",
+      "18",
+      "36",
+      "50"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2024-s1-q66",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Suppose x1, x2, x3,….. x100 are in arithmetic progression such that x5 = -4 and 2x6, 2x9 = x11 + x13. Then, x100 equals.",
-    "options": [
-      "204",
-      "-194",
-      "206",
-      "-196"
-    ],
-    "answer": 1,
     "explanation": "x5 = – 4 a + 4d = – 4….(i) 2x6 + 2x9 = x11 + x13 2(x6 + x9) = x11 + x13 x  x13  x6 + x9 = 11 2 x6 + x9 = x12 a + 5d + a + 8d = a + 11 d a + 2d = 0……. (ii) Solving equation (i) and (ii), a = 4 and d = –2 x100 = a + 99d = 4 + 99 × (–2) = 4 – 198 = –194",
     "status": "verified",
     "in_syllabus": true,
@@ -301,20 +294,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "204",
+      "-194",
+      "206",
+      "-196"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2024-s1-q59",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "The surface area of a closed rectangular box, which is inscribed in a sphere, is 846 sq cm, and the sum of the lengths of all its edges is 144 cm. The volume, in cubic cm, of the sphere is",
-    "options": [
-      "1125 2",
-      "750 2",
-      "1125",
-      "750"
-    ],
-    "answer": 0,
     "explanation": "Total surface area of cuboid = 2(lb + bh + hl)  2(lb + bh + hl) = 846 cm2 The sum of lengths of all the edges = 4(l + b + h) =144  l + b + h = 36cm Now,(l + b + h)2 = l2 + b2 + h2 + 2(lb + bh + hl)  l2 + b2 + h2 = (l + b + h)2 – 2(lb + bh + hl)  l2 + b2 + h2 = 362 – 846 = 1296 – 846 = 450 Diametre of the sphere = body diagonal of the cuboid= l 2 + b 2 + h 2 = √450 cm 450 And the radius is        cm 2 3 4        4  450  Volume of sphere = R 3 =                   = 1125π√2 cm3 3        3  2 ",
     "status": "verified",
     "in_syllabus": true,
@@ -339,20 +332,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "1125 2",
+      "750 2",
+      "1125",
+      "750"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2024-s1-q57",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A glass is filled with milk. Two-thirds of its content is poured out and replaced with water. If this process of pouring out two-thirds the content and replacing with water is repeated three more times, then the final ratio of milk to water in the glass, is",
-    "options": [
-      "1 : 26",
-      "1 : 80",
-      "1 : 27",
-      "1 : 81"
-    ],
-    "answer": 1,
     "explanation": "n  y By dilution method, Milk left after nth operation / Total mixture = 1    x 2 The process repeatedly replaces of the glass's contents with water. 3 4      4  2  1      1  Milk left after nth operation / Total mixture = 1   =     3  3      81 1 Initially, the milk fraction is 1 (all milk). After four repetitions, the milk fraction becomes 81 1 80  the fraction of water = 1–       = 81 81 1 80 The final ratio of milk to water is     :   = 1 : 80 81 81",
     "status": "verified",
     "in_syllabus": true,
@@ -377,6 +370,130 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "1 : 26",
+      "1 : 80",
+      "1 : 27",
+      "1 : 81"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "cat-2024-s1-q67",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Renu would take 15 days working 4 hours per day to complete a certain task whereas Seema would take 8 days working 5 hours per day to complete the same task. They decide to work together to complete this task. Seema agrees to work for double the number of hours per day as Renu, while Renu agrees to work for double the number of days as Seema. If Renu works 2 hours per day, then the number of days Seema will work, is",
+    "explanation": "Total number of hours for which Renu worked is 15 × 4 = 60 hrs Total number of hours for which Seema worked is 8 × 5 = 40 hrs Total work is taken as LCM of (60, 40) = 120 units 120 Efficiency of Renu is       = 2 units/hours 60 120 Efficiency of Seema is        = 3 units/hours 40 As per the question Renu works 2 hours per day, So Seema works for 4 hours per day. Total work completed by Renu is 2 × 2 = 4 units/day Total work completed by Seema is 3 × 4 = 12 units/day As per the question number of day taken by Renu is double of Seema. Let number of day taken by Seema is ‘x’ so number of days taken by Renu is ‘2x’. Total work will be completed by 4 × 2x + 12x = 120 x = 6 days.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 1",
+      "year": 2024,
+      "version": "Slot 1",
+      "number": 67,
+      "file": "sources/cat/2024/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 67,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "6"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2024-s1-q50",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "The sum of all four-digit numbers that can be formed with the distinct non-zero digits $a, b, c$, and $d$, with each digit appearing exactly once in every number, is $153310+n$, where $n$ is a single digit natural number. Then, the value of $(a+b+c+d+n)$ is",
+    "explanation": "Here to form all 4-digit numbers using the distinct non-zero digits a, b, c, d and each digit appears exactly Actual CAT 2024              29 Slot - I",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 1",
+      "year": 2024,
+      "version": "Slot 1",
+      "number": 50,
+      "file": "sources/cat/2024/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 50,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "31"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2024-s1-q49",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "There are four numbers such that average of first two numbers is 1 more than the first number, average of first three numbers is 2 more than average of first two numbers, and average of first four numbers is 3 more than average of first three numbers. Then, the difference between the largest and the smallest numbers, is",
+    "explanation": "Let the four numbers be p, q, r, and s. pq By first condition,        =p+1 2 q=p+2 pqr pq By second condition,                     +2 3         2 r=p+7 pqr s pqr By third condition,                         3 4            3  s = p + 15 Thus the numbers are p, p + 2, p + 7 and p + 15. So, the difference between the largest and the smallest number = p + 15 – p = 15.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 1",
+      "year": 2024,
+      "version": "Slot 1",
+      "number": 49,
+      "file": "sources/cat/2024/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 49,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "15"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
     }
   }
 ]

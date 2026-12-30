@@ -4,13 +4,6 @@
     "subject": "qa",
     "chapter": "numbers",
     "stem": "When 3333 is divide by 11, the remainder is",
-    "options": [
-      "10",
-      "1",
-      "6",
-      "5"
-    ],
-    "answer": 3,
     "explanation": "[31 ] Remainder        3 11 [3 2 ] Remainder        9 11 [3 3 ] Remainder        5 11 [3 4 ] Remainder        4 11 [35 ] Remainder        1 11 3n So, the remainder cycle      is of 5 (3, 9, 5, 4, 1) 11 [3 333 ]                 [3 3 ] Hence, remainder           = remainder           =5 11                      11",
     "status": "verified",
     "in_syllabus": true,
@@ -35,20 +28,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "10",
+      "1",
+      "6",
+      "5"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2024-s2-q60",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "If x and y satisfy the equations |x| + x + y = 15 and x + |y| - y = 20, then (x - y) equals",
-    "options": [
-      "20",
-      "10",
-      "15",
-      "5 1           1"
-    ],
-    "answer": 2,
     "explanation": "|x| + x + y = 15 and x + |y| – y = 20 Case I x ≥ 0 and y ≥ 0              Case III x < 0 and y ≥ 0 2x + y = 15 and x = 20              y = 15 and x = 20 (not possible) => y = -25 (not possible) Case II x ≥ 0 and y < 0             Case IV x < 0 and y < 0 2x + y = 15 and x – 2y = 20         y = 15 and x – 2y = 20 4x + 2y = 30 and x – 2y = 20        => x = 50 and y = 15 (not possible) => x = 10 and y = -5 => x – y = 10 – (-5) = 15 Hence, x – y = 15",
     "status": "verified",
     "in_syllabus": true,
@@ -73,20 +66,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "20",
+      "10",
+      "15",
+      "5 1           1"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2024-s2-q55",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "A function f maps the set of natural numbers to whole numbers, such that f (xy) = f (x) f (y) + f (x) + f (y) for all x, y and f (p) = 1 for every prime number p. Then, the value of f (160000) is",
-    "options": [
-      "8191",
-      "2047",
-      "4095",
-      "1023 1  1 1   1    1   1    1    1   1   2        2     2        3        3     3"
-    ],
-    "answer": 2,
     "explanation": "f(xy) = f(x) f(y) + f(x) + f(y) Given, f(p) = 1 where p is a prime number => f(2) = 1 and f(5) = 1 => f(10) = f(2 × 5) = f(2) f(5) + f(2) + f(5) = 1 × 1 + 1 + 1 = 3 => f(100) = f(10 × 10) = f(10) f(10) + f(10) + f(10) = 3 × 3 + 3 + 3 = 15 => f(10000) = f(100 × 100) = f(100) f(100) + f(100) + f(100) = 15 × 15 + 15 + 15 = 255 Now, f(4) = f(2 × 2) = f(2) f(2) + f(2) + f(2) = 1 × 1 + 1 + 1 = 3 => f(16) = f(4 × 4) = f(4) f(4) + f(4) + f(4) = 3 × 3 + 3 + 3 = 15 Now, f(160000) = f(10000 × 16) = f(10000) f(16) + f(10000) + f(16) = 255 × 15 + 255 + 15 = 4095 1  1 1   1   1   1    1   1   1  ",
     "status": "verified",
     "in_syllabus": true,
@@ -111,20 +104,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "8191",
+      "2047",
+      "4095",
+      "1023 1  1 1   1    1   1    1    1   1   2        2     2        3        3     3"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2024-s2-q68",
     "subject": "qa",
     "chapter": "geometry",
     "stem": "ABCD is a trapezium in which AB is parallel to CD. The sides AD and BC when extended, intersect at point E. If AB = 2 cm, CD = 1 cm, and perimeter of ABCD is 6 cm, then the perimeter, in cm, of ∆AEB is",
-    "options": [
-      "8",
-      "10",
-      "9",
-      "7"
-    ],
-    "answer": 0,
     "explanation": "Given perimeter of trapezium ABCD = 6 => AB + BC + CD + DA = 6                                   E Let BC = y and DA = x => 2 + y + 1 + x = 6 => x + y = 3                                         x           y Since, AB//CD and CD = 1/2 AB => D is mid-points of AE                         D         1        C and C is mid-point of BE So, DE = x = AD And CE = y = BC                               x                       y Perimeter of AEB = AB + BE + AE = 2 + 2y + 2x                              A                            B 2 = 2 + 2(x + y) = 8 units",
     "status": "verified",
     "in_syllabus": true,
@@ -149,20 +142,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "8",
+      "10",
+      "9",
+      "7"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2024-s2-q47",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A company has 40 employees whose names are listed in a certain order. In the year 2022, the average bonus of the first 30 employees was Rs. 40000, of the last 30 employees was Rs. 60000, and of the first 10 and last 10 employees together was Rs. 50000. Next year, the average bonus of the first 10 employees increased by 100%, of the last 10 employees increased by 200% and of the remaining employees was unchanged. Then, the average bonus, in rupees, of all the 40 employees together in the year 2023 was",
-    "options": [
-      "90000",
-      "80000",
-      "95000",
-      "85000"
-    ],
-    "answer": 2,
     "explanation": "In 2022, Let the sum of employees (1-10) = a Let the sum of employees (11-30) = b Let the sum of employees (31-40) = c Given a + b = 30 × 40000 = 12 lakhs and b + c = 30 × 60000 = 18 lakhs Also given, a + c = 20 × 50000 = 10 lakhs Adding all 3 equations, 2 (a + b + c) = 40 lakhs => a + b + c = 20 lakhs Solving, a = 2 lakhs, b = 10 lakhs and c = 8 lakhs Now, if average is increased by certain percentage, sum will also increased by the same percentage In 2023, Actual CAT 2024      29 Slot - II",
     "status": "verified",
     "in_syllabus": true,
@@ -187,20 +180,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "90000",
+      "80000",
+      "95000",
+      "85000"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2024-s2-q52",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Anil invests Rs 22000 for 6 years in a scheme with 4% interest per annum, compounded half-yearly. Separately, Sunil invests a certain amount in the same scheme for 5 years, and then reinvests the entire amount he receives at the end of 5 years, for one year at 10% simple interest. If the amounts received by both at the end of 6 years are equal, then the initial investment, in rupees, made by Sunil is",
-    "options": [
-      "20860",
-      "20808",
-      "20480",
-      "20640"
-    ],
-    "answer": 1,
     "explanation": "62  (4 / 2)  Amount received by Anil = 22000 1                      = 22000 (1.02)12   100  Let the amount invested by Sunil = P 52              1  (4 / 2)                10  Amount received by Sunil = P1                    1      = P (1.02)10 (1.1)       100            100  Given, 22000 (1.02)12 = P (1.02)10 (1.1) Solving, P = Rs 20808",
     "status": "verified",
     "in_syllabus": true,
@@ -225,20 +218,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "20860",
+      "20808",
+      "20480",
+      "20640"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2024-s2-q61",
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The roots α, β of the equation 3x2 + λx - 1 = 0, satisfy   15.  2 2 The value of (α3 + β3)2, is",
-    "options": [
-      "16",
-      "4",
-      "1",
-      "9 1     1"
-    ],
-    "answer": 1,
     "explanation": "Given, 3x2 + λx – 1 = 0 α + β = -λ/3 and αβ = -1/3 1     1  2  15  2   2  2  15  2 2 (  ) 2  2  15 () 2 ( / 3) 2  2(1 / 3)  15 (1 / 3) 2 Actual CAT 2024 32 Slot - II",
     "status": "verified",
     "in_syllabus": true,
@@ -263,20 +256,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "16",
+      "4",
+      "1",
+      "9 1     1"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2024-s2-q54",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A bus starts at 9 am and follows a fixed route every day. One day, it traveled at a constant speed of 60 km per hour and reached its destination 3.5 hours later than its scheduled arrival time. Next day, it traveled two-thirds of its route in one-third of its total scheduled travel time, and the remaining part of the route at 40 km per hour to reach just on time. The scheduled arrival time of the bus is",
-    "options": [
-      "10:30 pm",
-      "7:00 pm",
-      "7:30 pm",
-      "9:00 pm"
-    ],
-    "answer": 2,
     "explanation": "Let the usual time taken = t hours Given, distance, d = 60 × (t + 3.5) Next day, 2d/3 of the distance covered in t/3 of the time Remaining distance, d/3 = 40 × 2t/3 => d = 80t => 80t = 60t + 210 => t = 10.5 hours The usual scheduled arrival time = 9 AM + 10.5 hrs = 7:30 PM",
     "status": "verified",
     "in_syllabus": true,
@@ -301,20 +294,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "10:30 pm",
+      "7:00 pm",
+      "7:30 pm",
+      "9:00 pm"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2024-s2-q59",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Three circles of equal radii touch (but not cross) each other externally. Two other circles, X and Y, are drawn such that both touch (but not cross) each of the three previous circles. If the radius of X is more than that of Y, the ratio of the radii of X and Y is",
-    "options": [
-      "4  2 3 : 1",
-      "7  4 3 : 1",
-      "2  3 : 1",
-      "4  3 : 1"
-    ],
-    "answer": 1,
     "explanation": "The given shape can be drawn as follows. Due to symmetry, the center of both the circles X and Y coincides at O (let) Let the radius of e circles of equal radii = R Let the radius of smaller circle Y = OA And radius of larger circle X = OC = OA + AC = OA + 2R Also, joining the center of 3 circles having radius R forms an equilateral triangle with each side = 2R",
     "status": "verified",
     "in_syllabus": true,
@@ -339,20 +332,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "4  2 3 : 1",
+      "7  4 3 : 1",
+      "2  3 : 1",
+      "4  3 : 1"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2024-s2-q50",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A vessel contained a certain amount of a solution of acid and water. When 2 litres of water was added to it, the new solution had 50% acid concentration. When 15 litres of acid was further added to this new solution, the final solution had 80% acid concentration. The ratio of water and acid in the original solution was",
-    "options": [
-      "4 : 5",
-      "3 : 5",
-      "5 : 3",
-      "5 : 4"
-    ],
-    "answer": 1,
     "explanation": "Let the initial water = w and initial acid = a Given, a = 50% (a + w + 2) => a = w + 2 Also, a + 15 = 80% (a + 15 + w + 2) => 5a + 75 = 8a + 60 => a = 5 and w = 3 Hence, initially water : acid = 3 : 5",
     "status": "verified",
     "in_syllabus": true,
@@ -377,20 +370,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "4 : 5",
+      "3 : 5",
+      "5 : 3",
+      "5 : 4"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2024-s2-q63",
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "When Rajesh's age was same as the present age of Garima, the ratio of their ages was 3 : 2. When Garima's age becomes the same as the present age of Rajesh, the ratio of the ages of Rajesh and Garima will become",
-    "options": [
-      "2 : 1",
-      "5 : 4",
-      "4 : 3",
-      "3 : 2"
-    ],
-    "answer": 1,
     "explanation": "Let the present age of Rajesh and Garima be R and G respectively Also, let Rajesh’s age was same as present age of Garima x years ago => x = R – G => G = R – x Rx 3  Gx 2 => 2G = 3G – 3x => G = 3x and R = 4x Now, Garima’s age becomes present age of Rajesh R  x 5x 5 Required ratio =           G  x 4x 4",
     "status": "verified",
     "in_syllabus": true,
@@ -415,6 +408,208 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "2 : 1",
+      "5 : 4",
+      "4 : 3",
+      "3 : 2"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "cat-2024-s2-q53",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Amal and Vimal together can complete a task in 150 days, while Vimal and Sunil together can complete the same task in 100 days. Amal starts working on the task and works for 75 days, then Vimal takes over and works for 135 days. Finally, Sunil takes over and completes the remaining task in 45 days. If Amal had started the task alone and worked on all days, Vimal had worked on every second day, and Sunil had worked on every third day, then the number of days required to complete the task would have been",
+    "explanation": "Given, A + V = W/150 and V + S = W/100 Let work, W = 300 units Actual CAT 2024 30 Slot - II",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 2",
+      "year": 2024,
+      "version": "Slot 2",
+      "number": 53,
+      "file": "sources/cat/2024/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 53,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "139"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2024-s2-q58",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Bina incurs 19% loss when she sells a product at Rs. 4860 to Shyam, who in turn sells this product to Hari. If Bina would have sold this product to Shyam at the purchase price of Hari, she would have obtained 17% profit. Then, the profit, in rupees, made by Shyam is",
+    "explanation": "Let the cost price of Bina = 100x Given, 100x – 19% of 100x = Rs 4860 => x = 60 So, the cost price of Bina = 100x = Rs 6000 Certain Price = 6000 + 17% of 6000 = Rs 7020 Profit of Shyam = 7020 – 4860 = Rs 2160",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 2",
+      "year": 2024,
+      "version": "Slot 2",
+      "number": 58,
+      "file": "sources/cat/2024/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 58,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "2160"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2024-s2-q64",
+    "subject": "qa",
+    "chapter": "counting",
+    "stem": "P, Q, R and S are four towns. One can travel between P and Q along 3 direct paths, between Q and S along 4 direct paths, and between P and R along 4 direct paths. There is no direct path between P and S, while there are few direct paths between Q and R, and between R and S. One can travel from P to S either via Q, or via R, or via Q followed by R, respectively, in exactly 62 possible ways. One can also travel from Q to R either directly, or via P, or via S, in exactly 27 possible ways. Then, the number of direct paths between Q and R is",
+    "explanation": "Given, paths between P and Q = 3, Q and S = 4 and P and R = 4 Let the number of paths between Q and R = p and R and S = q q R                     S",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 2",
+      "year": 2024,
+      "version": "Slot 2",
+      "number": 64,
+      "file": "sources/cat/2024/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 64,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "7"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2024-s2-q57",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A fruit seller has a stock of mangoes, bananas and apples with at least one fruit of each type. At the beginning of a day, the number of mangoes make up 40% of his stock. That day, he sells half of the mangoes, 96 bananas and 40% of the apples. At the end of the day, he ends up selling 50% of the fruits. The smallest possible total number of fruits in the stock at the beginning of the day is",
+    "explanation": "At the beginning, let the total number of fruits = 5x => Mangoes at the beginning = 40% of 5x = 2x Let the Apples at the beginning = 5a => Bananas at the beginning = 3x – 5a At the end of the day, 2x Mangoes sold =        = x, Bananas sold = 96 and Apples sold = 40% of 5a = 2a 2 Given, x + 96 + 2a = 50% of 5x => 1.5x = 2a + 96 => 3x = 4a + 192 The smallest possible value of a = 3 (at least 1 fruit of each type) Actual CAT 2024            31 Slot - II",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 2",
+      "year": 2024,
+      "version": "Slot 2",
+      "number": 57,
+      "file": "sources/cat/2024/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 57,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "340"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2024-s2-q65",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "The coordinates of the three vertices of a triangle are: (1, 2), (7, 2), and (1, 10). Then the radius of the incircle of the triangle is",
+    "explanation": "The given vertices are (1, 2), (7, 2) and (1, 10) The distance between (1, 2) and (7, 2) = 6 units The distance between (1, 2) and (1, 10) = 8 units The distance between (7, 2) and (1, 10) = 10 units So, the sides of the given triangle satisfies the Pythagoras Theorem, therefore forms a right angled triangle 1 Area of the right angled triangle =      × 6 × 8 = 24 units 2 Also, the area of the triangle = r × s (6  8  10) where r is the in-radius and s is the semi-perimeter, s =                 12 2 Hence, r × 12 = 24 => r = 2 units",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 2",
+      "year": 2024,
+      "version": "Slot 2",
+      "number": 65,
+      "file": "sources/cat/2024/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 65,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "2"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
     }
   }
 ]

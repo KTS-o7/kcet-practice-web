@@ -4,13 +4,6 @@
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Understanding the key properties of complex systems can help us clarify and deal with many new and existing global challenges, from pandemics to poverty . . . A recent study in Nature Physics found transitions to orderly states such as schooling in fish (all fish swimming in the same direction), can be caused, paradoxically, by randomness, or 'noise' feeding back on itself. That is, a misalignment among the fish causes further misalignment, eventually inducing a transition to schooling. Most of us wouldn't guess that noise can produce predictable behaviour. The result invites us to consider how technology such as contact-tracing apps, although informing us locally, might negatively impact our collective movement. If each of us changes our behaviour to avoid the infected, we might generate a collective pattern we had aimed to avoid: higher levels of interaction between the infected and susceptible, or high levels of interaction among the asymptomatic.\n\nComplex systems also suffer from a special vulnerability to events that don't follow a normal distribution or 'bell curve'. When events are distributed normally, most outcomes are familiar and don't seem particularly striking. Height is a good example: it's pretty unusual for a man to be over 7 feet tall; most adults are between 5 and 6 feet, and there is no known person over 9 feet tall. But in collective settings where contagion shapes behaviour - a run on the banks, a scramble to buy toilet paper - the probability distributions for possible events are often heavy-tailed. There is a much higher probability of extreme events, such as a stock market crash or a massive surge in infections. These events are still unlikely, but they occur more frequently and are larger than would be expected under normal distributions.\n\nWhat's more, once a rare but hugely significant 'tail' event takes place, this raises the probability of further tail events. We might call them second-order tail events; they include stock market gyrations after a big fall and earthquake aftershocks. The initial probability of second-order tail events is so tiny it's almost impossible to calculate - but once a first-order tail event occurs, the rules change, and the probability of a second-order tail event increases.\n\nThe dynamics of tail events are complicated by the fact that they result from cascades of other unlikely events. When COVID-19 first struck, the stock market suffered stunning losses followed by an equally stunning recovery. Some of these dynamics are potentially attributable to former sports bettors, with no sports to bet on, entering the market as speculators rather than investors. The arrival of these new players might have increased inefficiencies and allowed savvy long-term investors to gain an edge over bettors with different goals. . . .\n\nOne reason a first-order tail event can induce further tail events is that it changes the perceived costs of our actions and changes the rules that we play by. This game-change is an example of another key complex systems concept: nonstationarity. A second, canonical example of nonstationarity is adaptation, as illustrated by the arms race involved in the coevolution of hosts and parasites [in which] each has to 'run' faster, just to keep up with the novel solutions the other one presents as they battle it out in evolutionary time.\n\nAll of the following inferences are supported by the passage EXCEPT that:",
-    "options": [
-      "learning can change the rules that actors face. So, a rare shock can alter payoffs and raise the odds of subsequent large disturbances within the same system, which supports the idea of second-order tail events.",
-      "the text attributes the COVID-19 pandemic rebound in financial markets solely to displaced sports bettors and treats their entry as the overriding cause of the rapid recovery across assets and time horizons.",
-      "examples like runs on banks and toilet paper scrambles illustrate how contagion can amplify local choices into system-wide cascades that surprise participants and lead to patterns they did not intend to create.",
-      "heavy-tailed events make extreme outcomes more frequent and larger than bell curve expectations. This complicates forecasting and risk management in collective settings shaped by contagion and copying behaviour."
-    ],
-    "answer": 1,
     "explanation": "The passage discusses the stock-market rebound during COVID-19 as follows: “Some of these dynamics are potentially attributable to former sports bettors … The arrival of these new players might have increased inefficiencies…” The language is speculative and tentative, presenting the bettors’ entry as one possible factor among others. It does not state or imply that this was the sole or overriding cause of the rapid recovery across all assets and time horizons. Therefore, the inference drawn in option 2 is not supported by the passage. The other options are supported: Option 1 reflects the discussion of how a rare shock can change rules and raise the odds of second-order tail events. Option 3 captures the idea that contagion can amplify local choices into unintended system-wide cascades, illustrated by runs on banks and toilet-paper scrambles. Option 4 accurately summarizes the passage’s point about heavy-tailed distributions making extreme outcomes more frequent and complicating forecasting.",
     "status": "verified",
     "in_syllabus": true,
@@ -35,20 +28,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "learning can change the rules that actors face. So, a rare shock can alter payoffs and raise the odds of subsequent large disturbances within the same system, which supports the idea of second-order tail events.",
+      "the text attributes the COVID-19 pandemic rebound in financial markets solely to displaced sports bettors and treats their entry as the overriding cause of the rapid recovery across assets and time horizons.",
+      "examples like runs on banks and toilet paper scrambles illustrate how contagion can amplify local choices into system-wide cascades that surprise participants and lead to patterns they did not intend to create.",
+      "heavy-tailed events make extreme outcomes more frequent and larger than bell curve expectations. This complicates forecasting and risk management in collective settings shaped by contagion and copying behaviour."
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2025-s1-q24",
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Understanding the key properties of complex systems can help us clarify and deal with many new and existing global challenges, from pandemics to poverty . . . A recent study in Nature Physics found transitions to orderly states such as schooling in fish (all fish swimming in the same direction), can be caused, paradoxically, by randomness, or 'noise' feeding back on itself. That is, a misalignment among the fish causes further misalignment, eventually inducing a transition to schooling. Most of us wouldn't guess that noise can produce predictable behaviour. The result invites us to consider how technology such as contact-tracing apps, although informing us locally, might negatively impact our collective movement. If each of us changes our behaviour to avoid the infected, we might generate a collective pattern we had aimed to avoid: higher levels of interaction between the infected and susceptible, or high levels of interaction among the asymptomatic.\n\nComplex systems also suffer from a special vulnerability to events that don't follow a normal distribution or 'bell curve'. When events are distributed normally, most outcomes are familiar and don't seem particularly striking. Height is a good example: it's pretty unusual for a man to be over 7 feet tall; most adults are between 5 and 6 feet, and there is no known person over 9 feet tall. But in collective settings where contagion shapes behaviour - a run on the banks, a scramble to buy toilet paper - the probability distributions for possible events are often heavy-tailed. There is a much higher probability of extreme events, such as a stock market crash or a massive surge in infections. These events are still unlikely, but they occur more frequently and are larger than would be expected under normal distributions.\n\nWhat's more, once a rare but hugely significant 'tail' event takes place, this raises the probability of further tail events. We might call them second-order tail events; they include stock market gyrations after a big fall and earthquake aftershocks. The initial probability of second-order tail events is so tiny it's almost impossible to calculate - but once a first-order tail event occurs, the rules change, and the probability of a second-order tail event increases.\n\nThe dynamics of tail events are complicated by the fact that they result from cascades of other unlikely events. When COVID-19 first struck, the stock market suffered stunning losses followed by an equally stunning recovery. Some of these dynamics are potentially attributable to former sports bettors, with no sports to bet on, entering the market as speculators rather than investors. The arrival of these new players might have increased inefficiencies and allowed savvy long-term investors to gain an edge over bettors with different goals. . . .\n\nOne reason a first-order tail event can induce further tail events is that it changes the perceived costs of our actions and changes the rules that we play by. This game-change is an example of another key complex systems concept: nonstationarity. A second, canonical example of nonstationarity is adaptation, as illustrated by the arms race involved in the coevolution of hosts and parasites [in which] each has to 'run' faster, just to keep up with the novel solutions the other one presents as they battle it out in evolutionary time.\n\nThe passage suggests that contact tracing apps could inadvertently raise risky interactions by altering local behaviour. Which one of the assumptions below is most necessary for that suggestion to hold?",
-    "options": [
-      "Individuals base movement choices partly on observed infections and on the behaviour of others. So, local responses interact, which turns many small adjustments into large scale patterns that can frustrate the intended aim of risk reduction.",
-      "Most users uninstall apps within a week, which leaves only highly exposed individuals participating. This neutralises any systematic bias in routing decisions and prevents any predictable change in aggregate contact patterns.",
-      "App alerts always include precise location to within one metre and deliver real time updates for all users, which ensures that the data feed is perfectly accurate regardless of privacy settings, power limits, or network conditions.",
-      "Urban networks have uniform traffic conditions at all hours, which allows perfectly predictable routing independent of personal choices, social signals, or crowd reactions and, therefore, makes interdependence negligible in city movement decisions."
-    ],
-    "answer": 0,
     "explanation": "The passage’s suggestion that contact-tracing apps could inadvertently raise risky interactions rests on the idea that individual responses to local information can interact and produce unintended collective outcomes—similar to how noise (misalignment) among fish feeds back on itself to produce orderly schooling. For this to happen, the system must exhibit interdependence and feedback: people’s movement choices must be influenced both by infection information and by others’ behavior, so that many small adjustments aggregate into a large-scale pattern that may counter the app’s goal. Option 1 explicitly states this necessary assumption. The other options are not necessary for the suggestion to hold: Option 2 (most users uninstall apps quickly) would likely prevent the emergence of any systematic collective pattern. Option 3 (perfect technical accuracy of apps) is not required; even with imperfect data, local behavioral adjustments could still interact. Option 4 (uniform traffic conditions making interdependence negligible) would actually undermine the suggestion, as it denies the feedback mechanism central to the passage’s reasoning. 25 -   Let the number of tickets booked from various stations are as follows: 29. Destination Station A   B C D         E A    –    p q r        s B    –    – t u        v Start   C    –    – – w        x D    –    – – –        y E    –    – – –        –",
     "status": "verified",
     "in_syllabus": true,
@@ -73,20 +66,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "Individuals base movement choices partly on observed infections and on the behaviour of others. So, local responses interact, which turns many small adjustments into large scale patterns that can frustrate the intended aim of risk reduction.",
+      "Most users uninstall apps within a week, which leaves only highly exposed individuals participating. This neutralises any systematic bias in routing decisions and prevents any predictable change in aggregate contact patterns.",
+      "App alerts always include precise location to within one metre and deliver real time updates for all users, which ensures that the data feed is perfectly accurate regardless of privacy settings, power limits, or network conditions.",
+      "Urban networks have uniform traffic conditions at all hours, which allows perfectly predictable routing independent of personal choices, social signals, or crowd reactions and, therefore, makes interdependence negligible in city movement decisions."
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2025-s1-q23",
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Understanding the key properties of complex systems can help us clarify and deal with many new and existing global challenges, from pandemics to poverty . . . A recent study in Nature Physics found transitions to orderly states such as schooling in fish (all fish swimming in the same direction), can be caused, paradoxically, by randomness, or 'noise' feeding back on itself. That is, a misalignment among the fish causes further misalignment, eventually inducing a transition to schooling. Most of us wouldn't guess that noise can produce predictable behaviour. The result invites us to consider how technology such as contact-tracing apps, although informing us locally, might negatively impact our collective movement. If each of us changes our behaviour to avoid the infected, we might generate a collective pattern we had aimed to avoid: higher levels of interaction between the infected and susceptible, or high levels of interaction among the asymptomatic.\n\nComplex systems also suffer from a special vulnerability to events that don't follow a normal distribution or 'bell curve'. When events are distributed normally, most outcomes are familiar and don't seem particularly striking. Height is a good example: it's pretty unusual for a man to be over 7 feet tall; most adults are between 5 and 6 feet, and there is no known person over 9 feet tall. But in collective settings where contagion shapes behaviour - a run on the banks, a scramble to buy toilet paper - the probability distributions for possible events are often heavy-tailed. There is a much higher probability of extreme events, such as a stock market crash or a massive surge in infections. These events are still unlikely, but they occur more frequently and are larger than would be expected under normal distributions.\n\nWhat's more, once a rare but hugely significant 'tail' event takes place, this raises the probability of further tail events. We might call them second-order tail events; they include stock market gyrations after a big fall and earthquake aftershocks. The initial probability of second-order tail events is so tiny it's almost impossible to calculate - but once a first-order tail event occurs, the rules change, and the probability of a second-order tail event increases.\n\nThe dynamics of tail events are complicated by the fact that they result from cascades of other unlikely events. When COVID-19 first struck, the stock market suffered stunning losses followed by an equally stunning recovery. Some of these dynamics are potentially attributable to former sports bettors, with no sports to bet on, entering the market as speculators rather than investors. The arrival of these new players might have increased inefficiencies and allowed savvy long-term investors to gain an edge over bettors with different goals. . . .\n\nOne reason a first-order tail event can induce further tail events is that it changes the perceived costs of our actions and changes the rules that we play by. This game-change is an example of another key complex systems concept: nonstationarity. A second, canonical example of nonstationarity is adaptation, as illustrated by the arms race involved in the coevolution of hosts and parasites [in which] each has to 'run' faster, just to keep up with the novel solutions the other one presents as they battle it out in evolutionary time.\n\nWhich one of the options below best summarises the passage?",
-    "options": [
-      "The passage explains how speculative entrants always produce inefficiency after health shocks. Therefore, long-term investors invariably profit when new participants push prices away from fundamentals under pandemic conditions and comparable crises.",
-      "The passage explains how social outcomes generally follow normal distributions. So, extreme events are negligible, and policy should stabilise averages rather than learn from large shocks in fast-changing collective settings.",
-      "The passage explains how nonstationarity works in evolutionary biology and rejects applications in markets or public health because adaptation is exclusive to parasite-host systems and cannot arise in technology-mediated social dynamics.",
-      "The passage explains how noise can create order, then shows why complex systems with contagion are vulnerable to heavy-tailed cascades. It also explains why early shocks change rules through nonstationarity with a market illustration during the COVID-19 disruption."
-    ],
-    "answer": 3,
     "explanation": "The passage systematically develops three key ideas about complex systems: Noise can create order – illustrated by the fish-schooling example and the unintended consequences of contact-tracing apps. Vulnerability to heavy-tailed events – in collective settings where contagion shapes behavior, extreme events (like bank runs or infection surges) occur more frequently than a normal distribution would predict. Cascades and rule-changes – a first-order tail event raises the probability of further tail events (second-order events) because it changes the perceived costs and rules of the system (nonstationarity), exemplified by the COVID-19 stock-market rebound and the coevolutionary arms race of hosts and parasites. Option 4 accurately captures this progression and scope. The other options misrepresent the passage: Actual CAT 2025 24 Slot - I",
     "status": "verified",
     "in_syllabus": true,
@@ -111,20 +104,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "The passage explains how speculative entrants always produce inefficiency after health shocks. Therefore, long-term investors invariably profit when new participants push prices away from fundamentals under pandemic conditions and comparable crises.",
+      "The passage explains how social outcomes generally follow normal distributions. So, extreme events are negligible, and policy should stabilise averages rather than learn from large shocks in fast-changing collective settings.",
+      "The passage explains how nonstationarity works in evolutionary biology and rejects applications in markets or public health because adaptation is exclusive to parasite-host systems and cannot arise in technology-mediated social dynamics.",
+      "The passage explains how noise can create order, then shows why complex systems with contagion are vulnerable to heavy-tailed cascades. It also explains why early shocks change rules through nonstationarity with a market illustration during the COVID-19 disruption."
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2025-s1-q22",
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Understanding the key properties of complex systems can help us clarify and deal with many new and existing global challenges, from pandemics to poverty . . . A recent study in Nature Physics found transitions to orderly states such as schooling in fish (all fish swimming in the same direction), can be caused, paradoxically, by randomness, or 'noise' feeding back on itself. That is, a misalignment among the fish causes further misalignment, eventually inducing a transition to schooling. Most of us wouldn't guess that noise can produce predictable behaviour. The result invites us to consider how technology such as contact-tracing apps, although informing us locally, might negatively impact our collective movement. If each of us changes our behaviour to avoid the infected, we might generate a collective pattern we had aimed to avoid: higher levels of interaction between the infected and susceptible, or high levels of interaction among the asymptomatic.\n\nComplex systems also suffer from a special vulnerability to events that don't follow a normal distribution or 'bell curve'. When events are distributed normally, most outcomes are familiar and don't seem particularly striking. Height is a good example: it's pretty unusual for a man to be over 7 feet tall; most adults are between 5 and 6 feet, and there is no known person over 9 feet tall. But in collective settings where contagion shapes behaviour - a run on the banks, a scramble to buy toilet paper - the probability distributions for possible events are often heavy-tailed. There is a much higher probability of extreme events, such as a stock market crash or a massive surge in infections. These events are still unlikely, but they occur more frequently and are larger than would be expected under normal distributions.\n\nWhat's more, once a rare but hugely significant 'tail' event takes place, this raises the probability of further tail events. We might call them second-order tail events; they include stock market gyrations after a big fall and earthquake aftershocks. The initial probability of second-order tail events is so tiny it's almost impossible to calculate - but once a first-order tail event occurs, the rules change, and the probability of a second-order tail event increases.\n\nThe dynamics of tail events are complicated by the fact that they result from cascades of other unlikely events. When COVID-19 first struck, the stock market suffered stunning losses followed by an equally stunning recovery. Some of these dynamics are potentially attributable to former sports bettors, with no sports to bet on, entering the market as speculators rather than investors. The arrival of these new players might have increased inefficiencies and allowed savvy long-term investors to gain an edge over bettors with different goals. . . .\n\nOne reason a first-order tail event can induce further tail events is that it changes the perceived costs of our actions and changes the rules that we play by. This game-change is an example of another key complex systems concept: nonstationarity. A second, canonical example of nonstationarity is adaptation, as illustrated by the arms race involved in the coevolution of hosts and parasites [in which] each has to 'run' faster, just to keep up with the novel solutions the other one presents as they battle it out in evolutionary time.\n\nWhich one of the following observations would most strengthen the passage's claim that a first-order tail event raises the probability of further tail events in complex systems?",
-    "options": [
-      "After a major equity crash, researchers find dense clusters of large daily moves for several weeks, with extreme days occurring far more often than in normal circumstances for assets with customarily low volatility profiles.",
-      "Following large earthquakes, regional seismic activity returns to baseline within hours with no aftershock sequence once data are adjusted for reporting effects, which suggests independence across events rather than any elevation in subsequent tail probabilities.",
-      "In epidemic networks, initial super-spreading episodes are isolated spikes after which outbreak sizes match the baseline distribution from independent contact models across comparable cities with no rise in the frequency or size of later extreme clusters.",
-      "River discharge records show water levels fit a normal distribution with thin tails that match laboratory data, regardless of storms or floods."
-    ],
-    "answer": 0,
     "explanation": "The passage claims that a first-order tail event (e.g., a stock-market crash) raises the probability of further tail events (second-order tail events). Option 1 directly supports this by describing empirical evidence: after a major crash, large daily moves cluster together and extreme days occur much more frequently than usual. This matches the passage’s description of how an initial tail event changes the rules and increases the likelihood of subsequent extreme events. The other options do not strengthen the claim: Option 2 describes a return to baseline with no elevated aftershocks, which contradicts the claim. Option 3 states that initial super-spreading episodes do not raise the frequency or size of later extreme clusters, again weakening the claim. Option 4 discusses normal distributions with thin tails, which is irrelevant to the claim about tail events increasing subsequent tail-event probability. Thus, only option 1 provides observational evidence that would strengthen the passage’s claim.",
     "status": "verified",
     "in_syllabus": true,
@@ -149,20 +142,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "After a major equity crash, researchers find dense clusters of large daily moves for several weeks, with extreme days occurring far more often than in normal circumstances for assets with customarily low volatility profiles.",
+      "Following large earthquakes, regional seismic activity returns to baseline within hours with no aftershock sequence once data are adjusted for reporting effects, which suggests independence across events rather than any elevation in subsequent tail probabilities.",
+      "In epidemic networks, initial super-spreading episodes are isolated spikes after which outbreak sizes match the baseline distribution from independent contact models across comparable cities with no rise in the frequency or size of later extreme clusters.",
+      "River discharge records show water levels fit a normal distribution with thin tails that match laboratory data, regardless of storms or floods."
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2025-s1-q14",
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Understanding the key properties of complex systems can help us clarify and deal with many new and existing global challenges, from pandemics to poverty . . . A recent study in Nature Physics found transitions to orderly states such as schooling in fish (all fish swimming in the same direction), can be caused, paradoxically, by randomness, or 'noise' feeding back on itself. That is, a misalignment among the fish causes further misalignment, eventually inducing a transition to schooling. Most of us wouldn't guess that noise can produce predictable behaviour. The result invites us to consider how technology such as contact-tracing apps, although informing us locally, might negatively impact our collective movement. If each of us changes our behaviour to avoid the infected, we might generate a collective pattern we had aimed to avoid: higher levels of interaction between the infected and susceptible, or high levels of interaction among the asymptomatic.\n\nComplex systems also suffer from a special vulnerability to events that don't follow a normal distribution or 'bell curve'. When events are distributed normally, most outcomes are familiar and don't seem particularly striking. Height is a good example: it's pretty unusual for a man to be over 7 feet tall; most adults are between 5 and 6 feet, and there is no known person over 9 feet tall. But in collective settings where contagion shapes behaviour - a run on the banks, a scramble to buy toilet paper - the probability distributions for possible events are often heavy-tailed. There is a much higher probability of extreme events, such as a stock market crash or a massive surge in infections. These events are still unlikely, but they occur more frequently and are larger than would be expected under normal distributions.\n\nWhat's more, once a rare but hugely significant 'tail' event takes place, this raises the probability of further tail events. We might call them second-order tail events; they include stock market gyrations after a big fall and earthquake aftershocks. The initial probability of second-order tail events is so tiny it's almost impossible to calculate - but once a first-order tail event occurs, the rules change, and the probability of a second-order tail event increases.\n\nThe dynamics of tail events are complicated by the fact that they result from cascades of other unlikely events. When COVID-19 first struck, the stock market suffered stunning losses followed by an equally stunning recovery. Some of these dynamics are potentially attributable to former sports bettors, with no sports to bet on, entering the market as speculators rather than investors. The arrival of these new players might have increased inefficiencies and allowed savvy long-term investors to gain an edge over bettors with different goals. . . .\n\nOne reason a first-order tail event can induce further tail events is that it changes the perceived costs of our actions and changes the rules that we play by. This game-change is an example of another key complex systems concept: nonstationarity. A second, canonical example of nonstationarity is adaptation, as illustrated by the arms race involved in the coevolution of hosts and parasites [in which] each has to 'run' faster, just to keep up with the novel solutions the other one presents as they battle it out in evolutionary time.\n\nSentence: Historically, silver has been, and still is, an important element in the business of 'show' visible in private houses, churches, government and diplomacy. Paragraph: ____(1) ____. Timothy Schroder put it succinctly in suggesting that electric light and eating in the kitchen eroded this need. As he explained to the author, 'Silver, when illuminated by flickering candlelight, comes alive and almost dances before the eyes, but when lit by electric light it becomes flat and dead.' ____(2) ____. Domestic and economic changes may have worked against the market, but the London silver trade remained buoyant, thanks to the competition of collectors seeking grand display silver at the top end, and the buyers of 'collectables', like spoons and wine labels and 'novelties', at the bottom. ____(3) ____. Another factor that came into play was the systematic collection building of certain American museums over the period. Boston, Huntington Art Gallery and Williamsburg, among others, were largely supplied by London dealers. ____(4) ____.",
-    "options": [
-      "Option 1",
-      "Option 2",
-      "Option 3",
-      "Option 4"
-    ],
-    "answer": 2,
     "explanation": "The paragraph first discusses how changes in lighting and domestic habits reduced the traditional need for silver display, yet the trade remained buoyant due to collector demand. The missing sentence, placed at position (3), effectively explains this sustained interest by asserting silver’s enduring role in the “business of ‘show’” across various settings. It then naturally leads into the next factor—systematic collecting by American museums— which is another manifestation of silver’s continued importance for display and status. Placing the sentence earlier (e.g., at Option 1) would disrupt the logical flow from Schroder’s specific observation to the broader market analysis.",
     "status": "verified",
     "in_syllabus": true,
@@ -187,20 +180,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "Option 1",
+      "Option 2",
+      "Option 3",
+      "Option 4"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2025-s1-q03",
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Understanding the key properties of complex systems can help us clarify and deal with many new and existing global challenges, from pandemics to poverty . . . A recent study in Nature Physics found transitions to orderly states such as schooling in fish (all fish swimming in the same direction), can be caused, paradoxically, by randomness, or 'noise' feeding back on itself. That is, a misalignment among the fish causes further misalignment, eventually inducing a transition to schooling. Most of us wouldn't guess that noise can produce predictable behaviour. The result invites us to consider how technology such as contact-tracing apps, although informing us locally, might negatively impact our collective movement. If each of us changes our behaviour to avoid the infected, we might generate a collective pattern we had aimed to avoid: higher levels of interaction between the infected and susceptible, or high levels of interaction among the asymptomatic.\n\nComplex systems also suffer from a special vulnerability to events that don't follow a normal distribution or 'bell curve'. When events are distributed normally, most outcomes are familiar and don't seem particularly striking. Height is a good example: it's pretty unusual for a man to be over 7 feet tall; most adults are between 5 and 6 feet, and there is no known person over 9 feet tall. But in collective settings where contagion shapes behaviour - a run on the banks, a scramble to buy toilet paper - the probability distributions for possible events are often heavy-tailed. There is a much higher probability of extreme events, such as a stock market crash or a massive surge in infections. These events are still unlikely, but they occur more frequently and are larger than would be expected under normal distributions.\n\nWhat's more, once a rare but hugely significant 'tail' event takes place, this raises the probability of further tail events. We might call them second-order tail events; they include stock market gyrations after a big fall and earthquake aftershocks. The initial probability of second-order tail events is so tiny it's almost impossible to calculate - but once a first-order tail event occurs, the rules change, and the probability of a second-order tail event increases.\n\nThe dynamics of tail events are complicated by the fact that they result from cascades of other unlikely events. When COVID-19 first struck, the stock market suffered stunning losses followed by an equally stunning recovery. Some of these dynamics are potentially attributable to former sports bettors, with no sports to bet on, entering the market as speculators rather than investors. The arrival of these new players might have increased inefficiencies and allowed savvy long-term investors to gain an edge over bettors with different goals. . . .\n\nOne reason a first-order tail event can induce further tail events is that it changes the perceived costs of our actions and changes the rules that we play by. This game-change is an example of another key complex systems concept: nonstationarity. A second, canonical example of nonstationarity is adaptation, as illustrated by the arms race involved in the coevolution of hosts and parasites [in which] each has to 'run' faster, just to keep up with the novel solutions the other one presents as they battle it out in evolutionary time.\n\nZombie cells may contribute to age-related chronic inflammation: this finding could help scientists understand more about the aging process and why the immune system becomes less effective as we get older. Zombie or \"senescent\" cells are damaged cells that can no longer divide and grow like normal cells. Scientists think that these cells can contribute to chronic health problems when they accumulate in the body. In younger people, the immune system is more effective at clearing senescent cells from the body through a process called apoptosis, but as we age this process becomes less efficient. As a result, there is an accumulation of senescent cells in different organs in the body, either through increased production or reduced clearance by the immune system. The zombie cells continue to use energy though they do not divide, and often secrete chemicals that cause inflammation, which if persistent for longer periods of time can damage healthy cells leading to chronic diseases.",
-    "options": [
-      "A younger person’s immune system is healthy and is able to clear the damaged cells, but as people age, the zombie cells resist apoptosis, and start accumulating in the body.",
-      "Aging leads to less effective apoptosis, and therefore zombie cells start to accumulate in the body, causing inflammation, which accelerates aging and leads to chronic diseases.",
-      "Senescent “zombie” cells are inactive or malfunctioning cells that can be found throughout the body.",
-      "Dead cells accelerate chronic inflammation weakening the immune system and lead to aging."
-    ],
-    "answer": 1,
     "explanation": "Option 1: This is partially correct but incomplete and slightly misleading. It correctly states that a younger immune system clears the cells and that aging leads to accumulation. However, it says the cells \"resist apoptosis,\" which the passage does not claim. The passage states the immune system's clearance process becomes less efficient, not that the cells actively resist. Option 2: This is the most accurate and complete summary. It correctly links aging to less effective apoptosis, which leads to accumulation, which in turn causes inflammation and chronic diseases. It captures the essential cause-and-effect chain described in the passage. Option 3: This is merely a definition of the cells. It fails entirely to address the main point of the passage, which is the process of how their accumulation with age leads to health problems. Option 4: This is incorrect on several points. It calls the cells \"dead\" (they are senescent/alive but not dividing). It also reverses causality, suggesting inflammation weakens the immune system, while the passage states that a weakened immune system (less effective apoptosis) allows the cells to accumulate and cause inflammation.",
     "status": "verified",
     "in_syllabus": true,
@@ -225,20 +218,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "A younger person’s immune system is healthy and is able to clear the damaged cells, but as people age, the zombie cells resist apoptosis, and start accumulating in the body.",
+      "Aging leads to less effective apoptosis, and therefore zombie cells start to accumulate in the body, causing inflammation, which accelerates aging and leads to chronic diseases.",
+      "Senescent “zombie” cells are inactive or malfunctioning cells that can be found throughout the body.",
+      "Dead cells accelerate chronic inflammation weakening the immune system and lead to aging."
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2025-s1-q17",
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Often the well intentioned music lover or the traditionally-minded professional composer asks two basic questions when faced with the electronic music phenomena: (1) . . . is this type of artistic creation music at all? and, (2) given that the product is accepted as music of a new type or order, is not such music \"inhuman\"? . . . As Lejaren Hiller points out in his book Experimental Music (co-author Leonard M. Isaacson), two questions which often arise when music is discussed are: (a) the substance of musical communication and its symbolic and semantic significance, if any, and (b) the particular processes, both mental and technical, which are involved in creating and responding to musical composition. The ever-present popular concept of music as a direct, open, emotional expression and as a subjective form of communication from the composer, is, of course still that of the nineteenth century, when composers themselves spoke of music in those terms . . . But since the third decade of our century many composers have preferred more objective definitions of music, epitomized in Stravinsky's description of it as \"a form of speculation in terms of sound and time\". An acceptance of this more characteristic twentieth-century view of the art of musical composition will of course immediately bring the layman closer to an understanding of, and sympathetic response to, electronic music, even if the forms, sounds and approaches it uses will still be of a foreign nature to him.\n\nA communication problem however will still remain. The principal barrier that electronic music presents at large, in relation to the communication process, is that composers in this medium are employing a new language of forms . . . where terms like 'densities', 'indefinite pitch relations', 'dynamic serialization', 'permutation', etc., are substitutes (or remote equivalents) for the traditional concepts of harmony, melody, rhythm, etc. . . . When the new structural procedures of electronic music are at last fully understood by the listener the barriers between him and the work he faces will be removed. . . .\n\nThe medium of electronic music has of course tempted many kinds of composers to try their hand at it . . . But the serious-minded composer approaches the world of electronic music with a more sophisticated and profound concept of creation. Although he knows that he can reproduce and employ melodic, rhythmic patterns and timbres of a traditional nature, he feels that it is in the exploration of sui generis languages and forms that the aesthetic magic of the new medium lies. And, conscientiously, he plunges into this search.\n\nThe second objection usually levelled against electronic music is much more innocent in nature. When people speak-sometimes very vehemently-of the 'inhuman' quality of this music they seem to forget that the composer is the one who fires the machines, collects the sounds, manipulates them, pushes the buttons, programs the computer, filters the sounds, establishes pitches and scales, splices tape, thinks of forms, and rounds up the over-all structure of the piece, as well as every detail of it.\n\nWhat relation does the \"communication problem\" mentioned in paragraph 2 have to the questions that the author recounts at the beginning of the passage?",
-    "options": [
-      "Its unfamiliar “language of forms” and novel terms mean that we cannot see electronic music as music since it does not employ traditional musical concepts.",
-      "Unfamiliar forms and terms might get in the way of our seeing electronic music as music, but this can be overcome.",
-      "The communication problem is what allows us to see electronic music as music because music must be difficult to understand.",
-      "None; they are unrelated to one another and form parts of different discussions."
-    ],
-    "answer": 1,
     "explanation": "The two basic questions recounted at the start of the passage reflect a listener's potential difficulty in recognizing electronic music as legitimate music and in accepting it as human expression. The \"communication problem\" in paragraph 2—caused by electronic music's unfamiliar \"language of forms\" and technical terms—directly addresses the first of those questions. It explains why people might initially struggle to see electronic music as music, but the paragraph also states that this barrier can be overcome once the new structural procedures are understood. Thus, the communication problem is the specific obstacle that underlies the initial skepticism, but one that is surmountable.",
     "status": "verified",
     "in_syllabus": true,
@@ -263,20 +256,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "Its unfamiliar “language of forms” and novel terms mean that we cannot see electronic music as music since it does not employ traditional musical concepts.",
+      "Unfamiliar forms and terms might get in the way of our seeing electronic music as music, but this can be overcome.",
+      "The communication problem is what allows us to see electronic music as music because music must be difficult to understand.",
+      "None; they are unrelated to one another and form parts of different discussions."
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2025-s1-q18",
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Often the well intentioned music lover or the traditionally-minded professional composer asks two basic questions when faced with the electronic music phenomena: (1) . . . is this type of artistic creation music at all? and, (2) given that the product is accepted as music of a new type or order, is not such music \"inhuman\"? . . . As Lejaren Hiller points out in his book Experimental Music (co-author Leonard M. Isaacson), two questions which often arise when music is discussed are: (a) the substance of musical communication and its symbolic and semantic significance, if any, and (b) the particular processes, both mental and technical, which are involved in creating and responding to musical composition. The ever-present popular concept of music as a direct, open, emotional expression and as a subjective form of communication from the composer, is, of course still that of the nineteenth century, when composers themselves spoke of music in those terms . . . But since the third decade of our century many composers have preferred more objective definitions of music, epitomized in Stravinsky's description of it as \"a form of speculation in terms of sound and time\". An acceptance of this more characteristic twentieth-century view of the art of musical composition will of course immediately bring the layman closer to an understanding of, and sympathetic response to, electronic music, even if the forms, sounds and approaches it uses will still be of a foreign nature to him.\n\nA communication problem however will still remain. The principal barrier that electronic music presents at large, in relation to the communication process, is that composers in this medium are employing a new language of forms . . . where terms like 'densities', 'indefinite pitch relations', 'dynamic serialization', 'permutation', etc., are substitutes (or remote equivalents) for the traditional concepts of harmony, melody, rhythm, etc. . . . When the new structural procedures of electronic music are at last fully understood by the listener the barriers between him and the work he faces will be removed. . . .\n\nThe medium of electronic music has of course tempted many kinds of composers to try their hand at it . . . But the serious-minded composer approaches the world of electronic music with a more sophisticated and profound concept of creation. Although he knows that he can reproduce and employ melodic, rhythmic patterns and timbres of a traditional nature, he feels that it is in the exploration of sui generis languages and forms that the aesthetic magic of the new medium lies. And, conscientiously, he plunges into this search.\n\nThe second objection usually levelled against electronic music is much more innocent in nature. When people speak-sometimes very vehemently-of the 'inhuman' quality of this music they seem to forget that the composer is the one who fires the machines, collects the sounds, manipulates them, pushes the buttons, programs the computer, filters the sounds, establishes pitches and scales, splices tape, thinks of forms, and rounds up the over-all structure of the piece, as well as every detail of it.\n\nFrom the context in which it is placed, the phrase \"sui generis\" in paragraph 3 suggests which one of the following?",
-    "options": [
-      "Indescribable",
-      "Particular",
-      "Unaesthetic",
-      "Generic"
-    ],
-    "answer": 1,
     "explanation": "The phrase “sui generis” (Latin for “of its own kind”) is used in the context of electronic music composers exploring new languages and forms that are unique to the medium—distinct from traditional musical structures. Actual CAT 2025               23 Slot - I",
     "status": "verified",
     "in_syllabus": true,
@@ -301,20 +294,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "Indescribable",
+      "Particular",
+      "Unaesthetic",
+      "Generic"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2025-s1-q19",
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Often the well intentioned music lover or the traditionally-minded professional composer asks two basic questions when faced with the electronic music phenomena: (1) . . . is this type of artistic creation music at all? and, (2) given that the product is accepted as music of a new type or order, is not such music \"inhuman\"? . . . As Lejaren Hiller points out in his book Experimental Music (co-author Leonard M. Isaacson), two questions which often arise when music is discussed are: (a) the substance of musical communication and its symbolic and semantic significance, if any, and (b) the particular processes, both mental and technical, which are involved in creating and responding to musical composition. The ever-present popular concept of music as a direct, open, emotional expression and as a subjective form of communication from the composer, is, of course still that of the nineteenth century, when composers themselves spoke of music in those terms . . . But since the third decade of our century many composers have preferred more objective definitions of music, epitomized in Stravinsky's description of it as \"a form of speculation in terms of sound and time\". An acceptance of this more characteristic twentieth-century view of the art of musical composition will of course immediately bring the layman closer to an understanding of, and sympathetic response to, electronic music, even if the forms, sounds and approaches it uses will still be of a foreign nature to him.\n\nA communication problem however will still remain. The principal barrier that electronic music presents at large, in relation to the communication process, is that composers in this medium are employing a new language of forms . . . where terms like 'densities', 'indefinite pitch relations', 'dynamic serialization', 'permutation', etc., are substitutes (or remote equivalents) for the traditional concepts of harmony, melody, rhythm, etc. . . . When the new structural procedures of electronic music are at last fully understood by the listener the barriers between him and the work he faces will be removed. . . .\n\nThe medium of electronic music has of course tempted many kinds of composers to try their hand at it . . . But the serious-minded composer approaches the world of electronic music with a more sophisticated and profound concept of creation. Although he knows that he can reproduce and employ melodic, rhythmic patterns and timbres of a traditional nature, he feels that it is in the exploration of sui generis languages and forms that the aesthetic magic of the new medium lies. And, conscientiously, he plunges into this search.\n\nThe second objection usually levelled against electronic music is much more innocent in nature. When people speak-sometimes very vehemently-of the 'inhuman' quality of this music they seem to forget that the composer is the one who fires the machines, collects the sounds, manipulates them, pushes the buttons, programs the computer, filters the sounds, establishes pitches and scales, splices tape, thinks of forms, and rounds up the over-all structure of the piece, as well as every detail of it.\n\nThe goal of the author over the course of this passage is to:",
-    "options": [
-      "differentiate the modern composer from the nineteenth century composer.",
-      "defend electronic music from certain common charges.",
-      "differentiate between electronic music and other forms of music.",
-      "defend the “serious-minded composer” from Lejaren Hill and Stravinsky."
-    ],
-    "answer": 1,
     "explanation": "The passage is structured as a direct response to the two basic questions posed at the outset: whether electronic music qualifies as genuine music and whether it is “inhuman.” The author systematically addresses these charges by explaining how a modern understanding of music (paragraph 1), overcoming communication barriers through familiarity (paragraph 2), the serious composer’s creative exploration (paragraph 3), and the composer’s essential human role in the process (paragraph 4) all counter these criticisms. While the passage does touch on distinctions between modern and 19th-century composers and between electronic and traditional music, these points serve the larger purpose of defending electronic music against the initial doubts. The author does not aim primarily to differentiate composers or musical forms, nor to defend composers from Hiller or Stravinsky (indeed, the author cites them supportively). Therefore, the overarching goal is to defend electronic music from the common charges of being non-musical and inhuman.",
     "status": "verified",
     "in_syllabus": true,
@@ -339,20 +332,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "differentiate the modern composer from the nineteenth century composer.",
+      "defend electronic music from certain common charges.",
+      "differentiate between electronic music and other forms of music.",
+      "defend the “serious-minded composer” from Lejaren Hill and Stravinsky."
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2025-s1-q20",
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Often the well intentioned music lover or the traditionally-minded professional composer asks two basic questions when faced with the electronic music phenomena: (1) . . . is this type of artistic creation music at all? and, (2) given that the product is accepted as music of a new type or order, is not such music \"inhuman\"? . . . As Lejaren Hiller points out in his book Experimental Music (co-author Leonard M. Isaacson), two questions which often arise when music is discussed are: (a) the substance of musical communication and its symbolic and semantic significance, if any, and (b) the particular processes, both mental and technical, which are involved in creating and responding to musical composition. The ever-present popular concept of music as a direct, open, emotional expression and as a subjective form of communication from the composer, is, of course still that of the nineteenth century, when composers themselves spoke of music in those terms . . . But since the third decade of our century many composers have preferred more objective definitions of music, epitomized in Stravinsky's description of it as \"a form of speculation in terms of sound and time\". An acceptance of this more characteristic twentieth-century view of the art of musical composition will of course immediately bring the layman closer to an understanding of, and sympathetic response to, electronic music, even if the forms, sounds and approaches it uses will still be of a foreign nature to him.\n\nA communication problem however will still remain. The principal barrier that electronic music presents at large, in relation to the communication process, is that composers in this medium are employing a new language of forms . . . where terms like 'densities', 'indefinite pitch relations', 'dynamic serialization', 'permutation', etc., are substitutes (or remote equivalents) for the traditional concepts of harmony, melody, rhythm, etc. . . . When the new structural procedures of electronic music are at last fully understood by the listener the barriers between him and the work he faces will be removed. . . .\n\nThe medium of electronic music has of course tempted many kinds of composers to try their hand at it . . . But the serious-minded composer approaches the world of electronic music with a more sophisticated and profound concept of creation. Although he knows that he can reproduce and employ melodic, rhythmic patterns and timbres of a traditional nature, he feels that it is in the exploration of sui generis languages and forms that the aesthetic magic of the new medium lies. And, conscientiously, he plunges into this search.\n\nThe second objection usually levelled against electronic music is much more innocent in nature. When people speak-sometimes very vehemently-of the 'inhuman' quality of this music they seem to forget that the composer is the one who fires the machines, collects the sounds, manipulates them, pushes the buttons, programs the computer, filters the sounds, establishes pitches and scales, splices tape, thinks of forms, and rounds up the over-all structure of the piece, as well as every detail of it.\n\nThe mention of Stravinsky's description of music in the first paragraph does all the following EXCEPT:",
-    "options": [
-      "complicate our notion of what is communicated through music.",
-      "allow us to classify electronic music as music.",
-      "respond to and expand upon earlier understandings of music.",
-      "help us determine which sounds are musical and which are not."
-    ],
-    "answer": 3,
     "explanation": "Stravinsky’s description of music as “a form of speculation in terms of sound and time” serves in the passage to: Complicate our notion of what is communicated through music (option 1) by shifting from a 19th-century emotional-expression model to a more abstract, speculative one. Allow us to classify electronic music as music (option 2) because this broader, objective definition accommodates non-traditional forms. Respond to and expand upon earlier understandings of music (option 3) by offering a characteristically 20th-century view that contrasts with the earlier Romantic ideal. However, Stravinsky’s definition does not provide a criterion for distinguishing musical from non-musical sounds (option 4). It redefines the nature of musical composition but does not establish a test for which specific sounds qualify as music. Therefore, option 4 is the one that Stravinsky’s mention does not accomplish according to the passage.",
     "status": "verified",
     "in_syllabus": true,
@@ -377,20 +370,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "complicate our notion of what is communicated through music.",
+      "allow us to classify electronic music as music.",
+      "respond to and expand upon earlier understandings of music.",
+      "help us determine which sounds are musical and which are not."
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2025-s1-q01",
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Often the well intentioned music lover or the traditionally-minded professional composer asks two basic questions when faced with the electronic music phenomena: (1) . . . is this type of artistic creation music at all? and, (2) given that the product is accepted as music of a new type or order, is not such music \"inhuman\"? . . . As Lejaren Hiller points out in his book Experimental Music (co-author Leonard M. Isaacson), two questions which often arise when music is discussed are: (a) the substance of musical communication and its symbolic and semantic significance, if any, and (b) the particular processes, both mental and technical, which are involved in creating and responding to musical composition. The ever-present popular concept of music as a direct, open, emotional expression and as a subjective form of communication from the composer, is, of course still that of the nineteenth century, when composers themselves spoke of music in those terms . . . But since the third decade of our century many composers have preferred more objective definitions of music, epitomized in Stravinsky's description of it as \"a form of speculation in terms of sound and time\". An acceptance of this more characteristic twentieth-century view of the art of musical composition will of course immediately bring the layman closer to an understanding of, and sympathetic response to, electronic music, even if the forms, sounds and approaches it uses will still be of a foreign nature to him.\n\nA communication problem however will still remain. The principal barrier that electronic music presents at large, in relation to the communication process, is that composers in this medium are employing a new language of forms . . . where terms like 'densities', 'indefinite pitch relations', 'dynamic serialization', 'permutation', etc., are substitutes (or remote equivalents) for the traditional concepts of harmony, melody, rhythm, etc. . . . When the new structural procedures of electronic music are at last fully understood by the listener the barriers between him and the work he faces will be removed. . . .\n\nThe medium of electronic music has of course tempted many kinds of composers to try their hand at it . . . But the serious-minded composer approaches the world of electronic music with a more sophisticated and profound concept of creation. Although he knows that he can reproduce and employ melodic, rhythmic patterns and timbres of a traditional nature, he feels that it is in the exploration of sui generis languages and forms that the aesthetic magic of the new medium lies. And, conscientiously, he plunges into this search.\n\nThe second objection usually levelled against electronic music is much more innocent in nature. When people speak-sometimes very vehemently-of the 'inhuman' quality of this music they seem to forget that the composer is the one who fires the machines, collects the sounds, manipulates them, pushes the buttons, programs the computer, filters the sounds, establishes pitches and scales, splices tape, thinks of forms, and rounds up the over-all structure of the piece, as well as every detail of it.\n\nSentence: \"Everything is old-world, traditional techniques from Mexico,\" Ava emphasizes. Paragraph: The sisters embrace the ways their great-grandfather built and repaired instruments. ____(1) ____. When crafting a Mexican guitarrón used in mariachi music, they use tacote wood for the top of the instrument. Once the wood is cut, they carve the neck and heel from a single block using tools like hand saws, chisels and sandpaper rather than modern power tools - and believe that this traditional method improves the tone of the instrument. ____(2) ____. Their store has a three-year waitlist for instruments that take months to create. ____(3) ____. The family's artisanship has attracted stars like Los Lobos, who own custom guitars made by all three generations of the Delgado family. ____(4) ____. For the sisters, involvement in the family business started at an early age. They each built their first instruments at age 9.",
-    "options": [
-      "Option 3",
-      "Option 2",
-      "Option 4",
-      "Option 1"
-    ],
-    "answer": 3,
     "explanation": "The sentence to be inserted is a direct quote from Ava that summarizes the core theme of the paragraph: the use of historic, manual techniques from Mexico. To maintain logical flow and coherence, the quote should be placed where it can immediately introduce or emphasize this theme before specific details are provided. Position 1 follows the opening sentence, which states that the sisters \"embrace the ways their great-grandfather\" worked. Inserting Ava's quote here allows her statement to act as a thematic bridge, emphasizing the \"old-world, traditional\" nature of those ways before the paragraph elaborates with concrete examples (using hand saws, chisels, sandpaper, etc.). This creates a natural progression from general principle to specific practices. Position 2 comes after the description of techniques. While not entirely illogical, placing the quote here makes it feel more like an afterthought or repetition rather than an introductory emphasis. Position 3 and 4 are too far removed from the discussion of techniques. The paragraph shifts to topics like waitlists, clientele, and personal history, so inserting the quote there would disrupt the flow and weaken the connection to the relevant context. Therefore, Option 1 provides the most coherent and effective placement for the given sentence.",
     "status": "verified",
     "in_syllabus": true,
@@ -415,20 +408,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "Option 3",
+      "Option 2",
+      "Option 4",
+      "Option 1"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2025-s1-q02",
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Often the well intentioned music lover or the traditionally-minded professional composer asks two basic questions when faced with the electronic music phenomena: (1) . . . is this type of artistic creation music at all? and, (2) given that the product is accepted as music of a new type or order, is not such music \"inhuman\"? . . . As Lejaren Hiller points out in his book Experimental Music (co-author Leonard M. Isaacson), two questions which often arise when music is discussed are: (a) the substance of musical communication and its symbolic and semantic significance, if any, and (b) the particular processes, both mental and technical, which are involved in creating and responding to musical composition. The ever-present popular concept of music as a direct, open, emotional expression and as a subjective form of communication from the composer, is, of course still that of the nineteenth century, when composers themselves spoke of music in those terms . . . But since the third decade of our century many composers have preferred more objective definitions of music, epitomized in Stravinsky's description of it as \"a form of speculation in terms of sound and time\". An acceptance of this more characteristic twentieth-century view of the art of musical composition will of course immediately bring the layman closer to an understanding of, and sympathetic response to, electronic music, even if the forms, sounds and approaches it uses will still be of a foreign nature to him.\n\nA communication problem however will still remain. The principal barrier that electronic music presents at large, in relation to the communication process, is that composers in this medium are employing a new language of forms . . . where terms like 'densities', 'indefinite pitch relations', 'dynamic serialization', 'permutation', etc., are substitutes (or remote equivalents) for the traditional concepts of harmony, melody, rhythm, etc. . . . When the new structural procedures of electronic music are at last fully understood by the listener the barriers between him and the work he faces will be removed. . . .\n\nThe medium of electronic music has of course tempted many kinds of composers to try their hand at it . . . But the serious-minded composer approaches the world of electronic music with a more sophisticated and profound concept of creation. Although he knows that he can reproduce and employ melodic, rhythmic patterns and timbres of a traditional nature, he feels that it is in the exploration of sui generis languages and forms that the aesthetic magic of the new medium lies. And, conscientiously, he plunges into this search.\n\nThe second objection usually levelled against electronic music is much more innocent in nature. When people speak-sometimes very vehemently-of the 'inhuman' quality of this music they seem to forget that the composer is the one who fires the machines, collects the sounds, manipulates them, pushes the buttons, programs the computer, filters the sounds, establishes pitches and scales, splices tape, thinks of forms, and rounds up the over-all structure of the piece, as well as every detail of it.\n\nIn the dynamic realm of creativity, artists often find themselves at the crossroads between drawing inspiration from diverse cultures and inadvertently crossing into the territory of cultural appropriation. Inspiration is the lifeblood of creativity, driving artists to create works that resonate across borders. The globalized nature of the modern world invites artists to draw from a vast array of cultural influences. When approached respectfully, inspiration becomes a bridge, fostering understanding and appreciation of cultural diversity. However, the line between inspiration and cultural appropriation can be thin and easily blurred. Cultural appropriation occurs when elements from a particular culture are borrowed without proper understanding, respect, or acknowledgment. This leads to the commodification of sacred symbols, the reinforcement of stereotypes, and the erasure of the cultural context from which these elements originated. It's essential to recognize that the impact of cultural appropriation extends beyond the realm of artistic expression, influencing societal perceptions and perpetuating power imbalances.",
-    "options": [
-      "In today’s world of creativity, artists have to decide between respectfully acknowledging works that are inspired by diverse cultures and appropriating elements without respect for their contexts.",
-      "Artists must navigate the thin line between inspiration and cultural appropriation, where respectful inspiration fosters cultural understanding whereas appropriation involves borrowing without acknowledgement leading to commodification and reinforcement of stereotypes.",
-      "Artists in a globalised world must navigate between drawing inspiration from diverse cultures respectfully and cultural appropriation that involves borrowing without proper acknowledgement which has broader societal impacts including perpetuating power imbalances.",
-      "In a globalised world, artists must draw from diverse cultural influences to create works that appeal to all, and this results in instances of both inspiration and cultural appropriation."
-    ],
-    "answer": 2,
     "explanation": "Option 1 is incorrect because it misstates the choice as being between “respectfully acknowledging works” and appropriation, which does not accurately reflect the passage’s focus on the act of drawing inspiration itself. Option 2 captures the contrast between inspiration and appropriation and lists specific negative outcomes, but it omits the globalized context and the broader societal impacts (power imbalances) highlighted at the end of the passage. Option 3 successfully incorporates all key elements: the globalized setting, the need to navigate between respectful inspiration and appropriation, the definition of appropriation, and—most importantly—the extension of its impact to societal power imbalances. While it does not enumerate every specific consequence (e.g., commodification, stereotypes), the phrase “broader societal impacts” effectively encompasses them. Option 4 is too simplistic and misleading; it suggests artists “must” draw from diverse cultures to appeal to everyone, which is not stated, and it fails to address the distinction between respectful and disrespectful borrowing or the serious consequences of appropriation.",
     "status": "verified",
     "in_syllabus": true,
@@ -453,20 +446,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "In today’s world of creativity, artists have to decide between respectfully acknowledging works that are inspired by diverse cultures and appropriating elements without respect for their contexts.",
+      "Artists must navigate the thin line between inspiration and cultural appropriation, where respectful inspiration fosters cultural understanding whereas appropriation involves borrowing without acknowledgement leading to commodification and reinforcement of stereotypes.",
+      "Artists in a globalised world must navigate between drawing inspiration from diverse cultures respectfully and cultural appropriation that involves borrowing without proper acknowledgement which has broader societal impacts including perpetuating power imbalances.",
+      "In a globalised world, artists must draw from diverse cultural influences to create works that appeal to all, and this results in instances of both inspiration and cultural appropriation."
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2025-s1-q13",
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Studies showing that income inequality plays a positive role in economic growth are largely based on three arguments. The first argument focuses on investment indivisibilities wherein large sunk costs are required when implementing new fundamental innovations. Without stock markets and financial institutions to mobilize large sums of money, a high concentration of wealth is needed for individuals to undertake new industrial activities accompanied by high sunk costs . . . [One study] shows the relation between economic growth and income inequality for 45 countries during 1966-1995. [It was found] that the increase in income inequality has a significant positive relationship with economic growth in the short and medium term. Using system GMM, [another study estimated] the relation between income inequality and economic growth for 106 countries during 1965-2005 period. The results show that income inequality has a positive impact on economic growth in the short run, but the two are negatively correlated in the long run. The second argument is related to moral hazard and incentives . . . Because economic performance is determined by the unobservable level of effort that agents make, paying compensations without taking into account the economic performance achieved by individual agents will fail to elicit optimum effort from the agents. Thus, certain income inequalities contribute to growth by enhancing worker motivation . . . and by giving motivation to innovators and entrepreneurs . . . Finally, [another study] point[s] out that the concentration of wealth or stock ownership in relation to corporate governance contributes to growth. If stock ownership is distributed and owned by a large number of shareholders, it is not easy to make quick decisions due to the conflicting interests among shareholders, and this may also cause a free-rider problem in terms of monitoring and supervising managers and workers. . . .\n\nVarious studies have examined the relationships between income inequality and economic growth, and most of these assert that a negative correlation exists between the two. . . . Analyzing 159 countries for 1980-2012, they conclude that there exists a negative relation between income inequality and economic growth; when the income share of the richest 20% of population increases by 1%, the GDP decreases by 0.08%, whereas when the income share of the poorest 20% of population increases by 1%, the GDP increases by 0.38%. Some studies find that inequality has a negative impact on growth due to poor human capital accumulation and low fertility rates . . . while [others] point out that inequality creates political instability, resulting in lower investment. . . . [Some economists] argue that widening income inequality has a negative impact on economic growth because it negatively affects social consensus or social capital formation. One important research topic is the correlation between democratization and income redistribution. [Some scholars] explain that social pressure for income redistribution rises as income inequality increases in a democratic society. In other words, when democratization extends suffrage to a wider class of people, the increased political power of low- and middle-income voters results in broader support for income redistribution and social welfare expansion. However . . . if the rich have more political influence than the poor, the democratic system actually worsens income inequality rather than improving it.\n\nThe passage refers to \"democratization\". Choose the one option below that comes closest to the opposite of this process.",
-    "options": [
-      "The coalition imposed term limits and strengthened judicial review in order to further entrench autocratic rule.",
-      "Corporate donations were capped and parties received public funding which was portrayed as establishing an oligarchy.",
-      "Municipalities adopted participatory budgeting and recall elections which a press release called totalitarianism.",
-      "After the emergency decree, the regime shifted toward authoritarianism as suffrage narrowed and opposition parties were deregistered."
-    ],
-    "answer": 3,
     "explanation": "This option directly describes a reduction in suffrage and suppression of political pluralism—key features of de- democratization or autocratization, the clear opposite of the expansion of voting rights and inclusion highlighted in the passage. The other options either mislabel democratic practices as authoritarian (option 3), focus on entrenching autocracy without explicitly reducing suffrage (option 1), or discuss campaign finance reforms in the context of oligarchy (option 2), which do not as directly capture the reversal of the democratization process described.",
     "status": "verified",
     "in_syllabus": true,
@@ -491,20 +484,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "The coalition imposed term limits and strengthened judicial review in order to further entrench autocratic rule.",
+      "Corporate donations were capped and parties received public funding which was portrayed as establishing an oligarchy.",
+      "Municipalities adopted participatory budgeting and recall elections which a press release called totalitarianism.",
+      "After the emergency decree, the regime shifted toward authoritarianism as suffrage narrowed and opposition parties were deregistered."
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2025-s1-q10",
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Studies showing that income inequality plays a positive role in economic growth are largely based on three arguments. The first argument focuses on investment indivisibilities wherein large sunk costs are required when implementing new fundamental innovations. Without stock markets and financial institutions to mobilize large sums of money, a high concentration of wealth is needed for individuals to undertake new industrial activities accompanied by high sunk costs . . . [One study] shows the relation between economic growth and income inequality for 45 countries during 1966-1995. [It was found] that the increase in income inequality has a significant positive relationship with economic growth in the short and medium term. Using system GMM, [another study estimated] the relation between income inequality and economic growth for 106 countries during 1965-2005 period. The results show that income inequality has a positive impact on economic growth in the short run, but the two are negatively correlated in the long run. The second argument is related to moral hazard and incentives . . . Because economic performance is determined by the unobservable level of effort that agents make, paying compensations without taking into account the economic performance achieved by individual agents will fail to elicit optimum effort from the agents. Thus, certain income inequalities contribute to growth by enhancing worker motivation . . . and by giving motivation to innovators and entrepreneurs . . . Finally, [another study] point[s] out that the concentration of wealth or stock ownership in relation to corporate governance contributes to growth. If stock ownership is distributed and owned by a large number of shareholders, it is not easy to make quick decisions due to the conflicting interests among shareholders, and this may also cause a free-rider problem in terms of monitoring and supervising managers and workers. . . .\n\nVarious studies have examined the relationships between income inequality and economic growth, and most of these assert that a negative correlation exists between the two. . . . Analyzing 159 countries for 1980-2012, they conclude that there exists a negative relation between income inequality and economic growth; when the income share of the richest 20% of population increases by 1%, the GDP decreases by 0.08%, whereas when the income share of the poorest 20% of population increases by 1%, the GDP increases by 0.38%. Some studies find that inequality has a negative impact on growth due to poor human capital accumulation and low fertility rates . . . while [others] point out that inequality creates political instability, resulting in lower investment. . . . [Some economists] argue that widening income inequality has a negative impact on economic growth because it negatively affects social consensus or social capital formation. One important research topic is the correlation between democratization and income redistribution. [Some scholars] explain that social pressure for income redistribution rises as income inequality increases in a democratic society. In other words, when democratization extends suffrage to a wider class of people, the increased political power of low- and middle-income voters results in broader support for income redistribution and social welfare expansion. However . . . if the rich have more political influence than the poor, the democratic system actually worsens income inequality rather than improving it.\n\nAccording to the incentive or moral hazard argument, which one of the designs below is most consistent with the claim that some inequality can raise growth?",
-    "options": [
-      "A regime that concentrates stock ownership in relation to corporate governance.",
-      "Wages are determined by tenure rather than output to ensure equity.",
-      "Rents protected by market power that enlarge top incomes without linking pay to results.",
-      "Pay rewards on verifiable performance for highly productive workers."
-    ],
-    "answer": 3,
     "explanation": "The passage’s second argument links inequality to growth through incentives and moral hazard. It states that when compensation is not tied to economic performance, agents may not provide optimum effort. Therefore, performance-based pay — which naturally creates income differences between more and less productive workers — is seen as a way to enhance motivation and spur growth. Option 4 directly embodies this idea: rewarding verifiable performance creates inequality (higher pay for high performers) but aligns incentives with productivity, thereby raising growth. Option 1 refers to the third argument in the passage (concentration of stock ownership for corporate governance), not the incentive/moral hazard argument. Option 2 (wages by tenure) ignores performance and would likely reduce incentives for effort, contradicting the argument. Option 3 (rents protected by market power) describes inequality that is not linked to results, so it does not fit the incentive rationale described. Thus, only option 4 is consistent with the claim that some inequality can raise growth by improving incentives.",
     "status": "verified",
     "in_syllabus": true,
@@ -529,20 +522,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "A regime that concentrates stock ownership in relation to corporate governance.",
+      "Wages are determined by tenure rather than output to ensure equity.",
+      "Rents protected by market power that enlarge top incomes without linking pay to results.",
+      "Pay rewards on verifiable performance for highly productive workers."
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2025-s1-q12",
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Studies showing that income inequality plays a positive role in economic growth are largely based on three arguments. The first argument focuses on investment indivisibilities wherein large sunk costs are required when implementing new fundamental innovations. Without stock markets and financial institutions to mobilize large sums of money, a high concentration of wealth is needed for individuals to undertake new industrial activities accompanied by high sunk costs . . . [One study] shows the relation between economic growth and income inequality for 45 countries during 1966-1995. [It was found] that the increase in income inequality has a significant positive relationship with economic growth in the short and medium term. Using system GMM, [another study estimated] the relation between income inequality and economic growth for 106 countries during 1965-2005 period. The results show that income inequality has a positive impact on economic growth in the short run, but the two are negatively correlated in the long run. The second argument is related to moral hazard and incentives . . . Because economic performance is determined by the unobservable level of effort that agents make, paying compensations without taking into account the economic performance achieved by individual agents will fail to elicit optimum effort from the agents. Thus, certain income inequalities contribute to growth by enhancing worker motivation . . . and by giving motivation to innovators and entrepreneurs . . . Finally, [another study] point[s] out that the concentration of wealth or stock ownership in relation to corporate governance contributes to growth. If stock ownership is distributed and owned by a large number of shareholders, it is not easy to make quick decisions due to the conflicting interests among shareholders, and this may also cause a free-rider problem in terms of monitoring and supervising managers and workers. . . .\n\nVarious studies have examined the relationships between income inequality and economic growth, and most of these assert that a negative correlation exists between the two. . . . Analyzing 159 countries for 1980-2012, they conclude that there exists a negative relation between income inequality and economic growth; when the income share of the richest 20% of population increases by 1%, the GDP decreases by 0.08%, whereas when the income share of the poorest 20% of population increases by 1%, the GDP increases by 0.38%. Some studies find that inequality has a negative impact on growth due to poor human capital accumulation and low fertility rates . . . while [others] point out that inequality creates political instability, resulting in lower investment. . . . [Some economists] argue that widening income inequality has a negative impact on economic growth because it negatively affects social consensus or social capital formation. One important research topic is the correlation between democratization and income redistribution. [Some scholars] explain that social pressure for income redistribution rises as income inequality increases in a democratic society. In other words, when democratization extends suffrage to a wider class of people, the increased political power of low- and middle-income voters results in broader support for income redistribution and social welfare expansion. However . . . if the rich have more political influence than the poor, the democratic system actually worsens income inequality rather than improving it.\n\nThe primary function of the three-part case for a positive income inequality-economic growth link in the first half of the passage is to show that:",
-    "options": [
-      "inequality can aid short-term growth in settings with high sunk costs, incentive alignment, and concentrated ownership.",
-      "dispersed ownership speeds corporate decision-making and removes free rider problems.",
-      "inequality boosts growth in every period and type of economy, regardless of finance or governance conditions.",
-      "mature stock markets make wealth concentration unnecessary, yet they might still be harmful to investment."
-    ],
-    "answer": 0,
     "explanation": "The passage explicitly notes that empirical studies associated with these arguments show a positive impact of inequality on growth in the short or medium term (with long-term correlations turning negative). Thus, the primary function of this three-part case is to demonstrate the contextual mechanisms and settings—high sunk costs, incentive alignment, and concentrated ownership—through which inequality may temporarily support growth. Why the other options are incorrect: Option 2 directly contradicts the passage, which argues that dispersed ownership slows decision-making and creates free-rider problems. Option 3 is an overstatement; the passage does not claim inequality boosts growth in “every period and type of economy” but specifies certain conditions and notes the effect reverses in the long run. Option 4 mentions mature stock markets making wealth concentration unnecessary—a point loosely related to the first argument—but this is not the primary function of the three-part case; moreover, the option’s second clause (“might still be harmful to investment”) is not supported by the presented case for a positive link.",
     "status": "verified",
     "in_syllabus": true,
@@ -567,20 +560,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "inequality can aid short-term growth in settings with high sunk costs, incentive alignment, and concentrated ownership.",
+      "dispersed ownership speeds corporate decision-making and removes free rider problems.",
+      "inequality boosts growth in every period and type of economy, regardless of finance or governance conditions.",
+      "mature stock markets make wealth concentration unnecessary, yet they might still be harmful to investment."
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2025-s1-q11",
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Studies showing that income inequality plays a positive role in economic growth are largely based on three arguments. The first argument focuses on investment indivisibilities wherein large sunk costs are required when implementing new fundamental innovations. Without stock markets and financial institutions to mobilize large sums of money, a high concentration of wealth is needed for individuals to undertake new industrial activities accompanied by high sunk costs . . . [One study] shows the relation between economic growth and income inequality for 45 countries during 1966-1995. [It was found] that the increase in income inequality has a significant positive relationship with economic growth in the short and medium term. Using system GMM, [another study estimated] the relation between income inequality and economic growth for 106 countries during 1965-2005 period. The results show that income inequality has a positive impact on economic growth in the short run, but the two are negatively correlated in the long run. The second argument is related to moral hazard and incentives . . . Because economic performance is determined by the unobservable level of effort that agents make, paying compensations without taking into account the economic performance achieved by individual agents will fail to elicit optimum effort from the agents. Thus, certain income inequalities contribute to growth by enhancing worker motivation . . . and by giving motivation to innovators and entrepreneurs . . . Finally, [another study] point[s] out that the concentration of wealth or stock ownership in relation to corporate governance contributes to growth. If stock ownership is distributed and owned by a large number of shareholders, it is not easy to make quick decisions due to the conflicting interests among shareholders, and this may also cause a free-rider problem in terms of monitoring and supervising managers and workers. . . .\n\nVarious studies have examined the relationships between income inequality and economic growth, and most of these assert that a negative correlation exists between the two. . . . Analyzing 159 countries for 1980-2012, they conclude that there exists a negative relation between income inequality and economic growth; when the income share of the richest 20% of population increases by 1%, the GDP decreases by 0.08%, whereas when the income share of the poorest 20% of population increases by 1%, the GDP increases by 0.38%. Some studies find that inequality has a negative impact on growth due to poor human capital accumulation and low fertility rates . . . while [others] point out that inequality creates political instability, resulting in lower investment. . . . [Some economists] argue that widening income inequality has a negative impact on economic growth because it negatively affects social consensus or social capital formation. One important research topic is the correlation between democratization and income redistribution. [Some scholars] explain that social pressure for income redistribution rises as income inequality increases in a democratic society. In other words, when democratization extends suffrage to a wider class of people, the increased political power of low- and middle-income voters results in broader support for income redistribution and social welfare expansion. However . . . if the rich have more political influence than the poor, the democratic system actually worsens income inequality rather than improving it.\n\nWhich one of the options below best summarises the passage?",
-    "options": [
-      "The passage argues that income inequality accelerates economic growth while also emphasising the significance of concerns regarding human capital accumulation, fertility rates, and political instability.",
-      "The passage confines its discussion to financing gaps and corporate control while undercutting cross country evidence and overlooking the significance of concerns regarding human capital accumulation, fertility rates, and income redistribution under democratisation.",
-      "The passage outlines investment, incentive, and governance channels through which income inequality may support economic growth and reports short-term gains while noting long term drawbacks.",
-      "The passage claims that evaluating the effect of income inequality on economic growth without considering both short- and long-term consequences is misguided."
-    ],
-    "answer": 2,
     "explanation": "Option 1 is one-sided. The passage does not “argue that income inequality accelerates economic growth”; it neutrally presents both supporting and opposing evidence. Option 2 is inaccurate. The passage does not confine itself to financing and corporate control; it covers a broader range of factors (incentives, human capital, political effects). It also explicitly uses cross-country evidence and Actual CAT 2025 22 Slot - I",
     "status": "verified",
     "in_syllabus": true,
@@ -605,20 +598,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "The passage argues that income inequality accelerates economic growth while also emphasising the significance of concerns regarding human capital accumulation, fertility rates, and political instability.",
+      "The passage confines its discussion to financing gaps and corporate control while undercutting cross country evidence and overlooking the significance of concerns regarding human capital accumulation, fertility rates, and income redistribution under democratisation.",
+      "The passage outlines investment, incentive, and governance channels through which income inequality may support economic growth and reports short-term gains while noting long term drawbacks.",
+      "The passage claims that evaluating the effect of income inequality on economic growth without considering both short- and long-term consequences is misguided."
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2025-s1-q07",
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "How can we know what someone else is thinking or feeling, let alone prove it in court? In his 1863 book, A General View of the Criminal Law of England, James Fitzjames Stephen, among the most celebrated legal thinkers of his generation, was of the opinion that the assessment of a person's mental state was an inference made with \"little consciousness.\" In a criminal case, jurors, doctors, and lawyers could watch defendants-scrutinizing clothing, mannerisms, tone of voice-but the best they could hope for were clues. . . . Rounding these clues up to a judgment about a defendant's guilt, or a defendant's life, was an act of empathy and imagination. . . . The closer the resemblance between defendants and their judges, the easier it was to overlook the gap that inference filled. Conversely, when a defendant struck officials as unlike themselves, whether by dint of disease, gender, confession, or race, the precariousness of judgments about mental state was exposed.\n\nIn the nineteenth century, physicians who specialized in the study of madness and the care of the insane held themselves out as experts in the new field of mental science. Often called alienists or mad doctors, they were the predecessors of modern psychiatrists, neurologists, and psychologists. . . . The opinions of family and neighbors had once been sufficient to sift the sane from the insane, but a growing belief that insanity was a subtle condition that required expert, medical diagnosis pushed physicians into the witness box. . . . Lawyers for both prosecution and defense began to recruit alienists to assess defendants' sanity and to testify to it in court.\n\nIrresponsibility and insanity were not identical, however. Criminal responsibility was a legal concept and not, fundamentally, a medical one. Stephen explained: \"The question 'What are the mental elements of responsibility?' is, and must be, a legal question. It cannot be anything else, for the meaning of responsibility is liability to punishment.\" . . . Nonetheless, medical and legal accounts of what it meant to be mentally sound became entangled and mutually referential throughout the nineteenth century. Lawyers relied on medical knowledge to inform their opinions and arguments about the sanity of their clients. Doctors commented on the legal responsibility of their patients. Ultimately, the fields of criminal law and mental science were both invested in constructing an image of the broken and damaged psyche that could be contrasted with the whole and healthy one. This shared interest, and the shared space of the criminal courtroom, made it nearly impossible to consider responsibility without medicine, or insanity without law. . . .\n\nPhysicians and lawyers shared more than just concern for the mind. Class, race, and gender bound these middle-class, white, professional men together, as did family ties, patriotism, Protestantism, business ventures, the alumni networks of elite schools and universities, and structures of political patronage. But for all their affinities, men of medicine and law were divided by contests over the borders of criminal responsibility, as much within each profession as between them. Alienists steadily pushed the boundaries of their field, developing increasingly complex and capacious definitions of insanity. Eccentricity and aggression came to be classified as symptoms of mental disease, at least by some.\n\nStudy the following sets of concepts and identify the set that is conceptually closest to the concerns and arguments of the passage.",
-    "options": [
-      "Judgement, Belief, Accounts, Patronage.",
-      "Empathy, Prosecution, Knowledge, Business.",
-      "Judgement, Insanity, Punishment, Responsibility.",
-      "Assessment, Empathy, Prosecution, Patriotism."
-    ],
-    "answer": 2,
     "explanation": "The passage’s central concern is the challenge of assessing a defendant’s mental state in criminal law, the evolving role of medical experts (alienists) in defining insanity, and how these intersect with legal notions of responsibility and punishment. Each concept in option 3 is directly and repeatedly addressed in the text: Judgement: The passage begins by discussing how judgements about mental state are made through inference, empathy, and imagination, especially in court. Insanity: The role of alienists (early psychiatrists) in diagnosing insanity and testifying in court is a major theme in the second and fourth paragraphs. Punishment: Criminal responsibility is explicitly linked to “liability to punishment” in the third paragraph. Responsibility: The passage repeatedly examines the legal concept of criminal responsibility and its entanglement with medical views of insanity. The other options include concepts that are either peripheral (patronage, business, patriotism) or only partially relevant (empathy, prosecution) without capturing the core legal-medical debate that defines the passage’s argument.",
     "status": "verified",
     "in_syllabus": true,
@@ -643,20 +636,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "Judgement, Belief, Accounts, Patronage.",
+      "Empathy, Prosecution, Knowledge, Business.",
+      "Judgement, Insanity, Punishment, Responsibility.",
+      "Assessment, Empathy, Prosecution, Patriotism."
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2025-s1-q09",
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "How can we know what someone else is thinking or feeling, let alone prove it in court? In his 1863 book, A General View of the Criminal Law of England, James Fitzjames Stephen, among the most celebrated legal thinkers of his generation, was of the opinion that the assessment of a person's mental state was an inference made with \"little consciousness.\" In a criminal case, jurors, doctors, and lawyers could watch defendants-scrutinizing clothing, mannerisms, tone of voice-but the best they could hope for were clues. . . . Rounding these clues up to a judgment about a defendant's guilt, or a defendant's life, was an act of empathy and imagination. . . . The closer the resemblance between defendants and their judges, the easier it was to overlook the gap that inference filled. Conversely, when a defendant struck officials as unlike themselves, whether by dint of disease, gender, confession, or race, the precariousness of judgments about mental state was exposed.\n\nIn the nineteenth century, physicians who specialized in the study of madness and the care of the insane held themselves out as experts in the new field of mental science. Often called alienists or mad doctors, they were the predecessors of modern psychiatrists, neurologists, and psychologists. . . . The opinions of family and neighbors had once been sufficient to sift the sane from the insane, but a growing belief that insanity was a subtle condition that required expert, medical diagnosis pushed physicians into the witness box. . . . Lawyers for both prosecution and defense began to recruit alienists to assess defendants' sanity and to testify to it in court.\n\nIrresponsibility and insanity were not identical, however. Criminal responsibility was a legal concept and not, fundamentally, a medical one. Stephen explained: \"The question 'What are the mental elements of responsibility?' is, and must be, a legal question. It cannot be anything else, for the meaning of responsibility is liability to punishment.\" . . . Nonetheless, medical and legal accounts of what it meant to be mentally sound became entangled and mutually referential throughout the nineteenth century. Lawyers relied on medical knowledge to inform their opinions and arguments about the sanity of their clients. Doctors commented on the legal responsibility of their patients. Ultimately, the fields of criminal law and mental science were both invested in constructing an image of the broken and damaged psyche that could be contrasted with the whole and healthy one. This shared interest, and the shared space of the criminal courtroom, made it nearly impossible to consider responsibility without medicine, or insanity without law. . . .\n\nPhysicians and lawyers shared more than just concern for the mind. Class, race, and gender bound these middle-class, white, professional men together, as did family ties, patriotism, Protestantism, business ventures, the alumni networks of elite schools and universities, and structures of political patronage. But for all their affinities, men of medicine and law were divided by contests over the borders of criminal responsibility, as much within each profession as between them. Alienists steadily pushed the boundaries of their field, developing increasingly complex and capacious definitions of insanity. Eccentricity and aggression came to be classified as symptoms of mental disease, at least by some.\n\n\"Conversely, when a defendant struck officials as unlike themselves, whether by dint of disease, gender, confession, or race, the precariousness of judgments about mental state was exposed.\" Which one of the following best describes the use of the word \"confession\" in this sentence?",
-    "options": [
-      "Referring to the gender, race or disease claimed as a defence by the defendant, here it is a synonym for ‘professing’ a gender, race, or disease.",
-      "Referring to the practice of ‘confession’ in some faiths, here it is a metaphor for the religion of the defendant.",
-      "The defendants struck out at the officials and then confessed to the act.",
-      "Referring to the defendant’s confession of his or her crime as false, because ‘dint’ is an archaic form of ‘didn’t’ or ‘did not’."
-    ],
-    "answer": 1,
     "explanation": "In the sentence, “confession” is listed alongside disease, gender, and race as characteristics that could make a defendant appear “unlike” the officials judging them. In this context, “confession” does not refer to admitting guilt (a legal confession) but rather to professing a religious faith—a meaning rooted in its historical use to denote religious affiliation or creed (e.g., “the Protestant confession”). The sentence suggests that a defendant’s religion, like their gender, race, or health, could mark them as different from the typically white, middle-class, Protestant legal officials of the era, thereby making judgments about their mental state seem more precarious. Thus, the word is used metaphorically to stand for the defendant’s religion. The other options are incorrect: Option 1 incorrectly treats “confession” as synonymous with “professing” gender, race, or disease, which distorts the list of distinct categories. Option 3 misreads “struck” as physical violence and inserts an unrelated legal confession. Option 4 invents a false etymology for “dint” and misinterprets “confession” as a false admission of crime, which does not fit the context.",
     "status": "verified",
     "in_syllabus": true,
@@ -681,20 +674,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "Referring to the gender, race or disease claimed as a defence by the defendant, here it is a synonym for ‘professing’ a gender, race, or disease.",
+      "Referring to the practice of ‘confession’ in some faiths, here it is a metaphor for the religion of the defendant.",
+      "The defendants struck out at the officials and then confessed to the act.",
+      "Referring to the defendant’s confession of his or her crime as false, because ‘dint’ is an archaic form of ‘didn’t’ or ‘did not’."
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2025-s1-q06",
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "How can we know what someone else is thinking or feeling, let alone prove it in court? In his 1863 book, A General View of the Criminal Law of England, James Fitzjames Stephen, among the most celebrated legal thinkers of his generation, was of the opinion that the assessment of a person's mental state was an inference made with \"little consciousness.\" In a criminal case, jurors, doctors, and lawyers could watch defendants-scrutinizing clothing, mannerisms, tone of voice-but the best they could hope for were clues. . . . Rounding these clues up to a judgment about a defendant's guilt, or a defendant's life, was an act of empathy and imagination. . . . The closer the resemblance between defendants and their judges, the easier it was to overlook the gap that inference filled. Conversely, when a defendant struck officials as unlike themselves, whether by dint of disease, gender, confession, or race, the precariousness of judgments about mental state was exposed.\n\nIn the nineteenth century, physicians who specialized in the study of madness and the care of the insane held themselves out as experts in the new field of mental science. Often called alienists or mad doctors, they were the predecessors of modern psychiatrists, neurologists, and psychologists. . . . The opinions of family and neighbors had once been sufficient to sift the sane from the insane, but a growing belief that insanity was a subtle condition that required expert, medical diagnosis pushed physicians into the witness box. . . . Lawyers for both prosecution and defense began to recruit alienists to assess defendants' sanity and to testify to it in court.\n\nIrresponsibility and insanity were not identical, however. Criminal responsibility was a legal concept and not, fundamentally, a medical one. Stephen explained: \"The question 'What are the mental elements of responsibility?' is, and must be, a legal question. It cannot be anything else, for the meaning of responsibility is liability to punishment.\" . . . Nonetheless, medical and legal accounts of what it meant to be mentally sound became entangled and mutually referential throughout the nineteenth century. Lawyers relied on medical knowledge to inform their opinions and arguments about the sanity of their clients. Doctors commented on the legal responsibility of their patients. Ultimately, the fields of criminal law and mental science were both invested in constructing an image of the broken and damaged psyche that could be contrasted with the whole and healthy one. This shared interest, and the shared space of the criminal courtroom, made it nearly impossible to consider responsibility without medicine, or insanity without law. . . .\n\nPhysicians and lawyers shared more than just concern for the mind. Class, race, and gender bound these middle-class, white, professional men together, as did family ties, patriotism, Protestantism, business ventures, the alumni networks of elite schools and universities, and structures of political patronage. But for all their affinities, men of medicine and law were divided by contests over the borders of criminal responsibility, as much within each profession as between them. Alienists steadily pushed the boundaries of their field, developing increasingly complex and capacious definitions of insanity. Eccentricity and aggression came to be classified as symptoms of mental disease, at least by some.\n\nThe last paragraph of the passage refers to \"middle-class, white, professional men\". Which one of the following qualities best describes the connection among them?",
-    "options": [
-      "The borders of criminal responsibility.",
-      "Eccentricity and aggression.",
-      "Empathy and imagination.",
-      "The opinions of family and neighbours."
-    ],
-    "answer": 0,
     "explanation": "The last paragraph states that physicians and lawyers were bound together by shared class, race, gender, and various social networks, but their professional connection centered on their shared concern with the mind and criminal responsibility. Although the passage notes they were \"divided by contests over the borders of criminal Actual CAT 2025                21 Slot - I",
     "status": "verified",
     "in_syllabus": true,
@@ -719,20 +712,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "The borders of criminal responsibility.",
+      "Eccentricity and aggression.",
+      "Empathy and imagination.",
+      "The opinions of family and neighbours."
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2025-s1-q08",
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "How can we know what someone else is thinking or feeling, let alone prove it in court? In his 1863 book, A General View of the Criminal Law of England, James Fitzjames Stephen, among the most celebrated legal thinkers of his generation, was of the opinion that the assessment of a person's mental state was an inference made with \"little consciousness.\" In a criminal case, jurors, doctors, and lawyers could watch defendants-scrutinizing clothing, mannerisms, tone of voice-but the best they could hope for were clues. . . . Rounding these clues up to a judgment about a defendant's guilt, or a defendant's life, was an act of empathy and imagination. . . . The closer the resemblance between defendants and their judges, the easier it was to overlook the gap that inference filled. Conversely, when a defendant struck officials as unlike themselves, whether by dint of disease, gender, confession, or race, the precariousness of judgments about mental state was exposed.\n\nIn the nineteenth century, physicians who specialized in the study of madness and the care of the insane held themselves out as experts in the new field of mental science. Often called alienists or mad doctors, they were the predecessors of modern psychiatrists, neurologists, and psychologists. . . . The opinions of family and neighbors had once been sufficient to sift the sane from the insane, but a growing belief that insanity was a subtle condition that required expert, medical diagnosis pushed physicians into the witness box. . . . Lawyers for both prosecution and defense began to recruit alienists to assess defendants' sanity and to testify to it in court.\n\nIrresponsibility and insanity were not identical, however. Criminal responsibility was a legal concept and not, fundamentally, a medical one. Stephen explained: \"The question 'What are the mental elements of responsibility?' is, and must be, a legal question. It cannot be anything else, for the meaning of responsibility is liability to punishment.\" . . . Nonetheless, medical and legal accounts of what it meant to be mentally sound became entangled and mutually referential throughout the nineteenth century. Lawyers relied on medical knowledge to inform their opinions and arguments about the sanity of their clients. Doctors commented on the legal responsibility of their patients. Ultimately, the fields of criminal law and mental science were both invested in constructing an image of the broken and damaged psyche that could be contrasted with the whole and healthy one. This shared interest, and the shared space of the criminal courtroom, made it nearly impossible to consider responsibility without medicine, or insanity without law. . . .\n\nPhysicians and lawyers shared more than just concern for the mind. Class, race, and gender bound these middle-class, white, professional men together, as did family ties, patriotism, Protestantism, business ventures, the alumni networks of elite schools and universities, and structures of political patronage. But for all their affinities, men of medicine and law were divided by contests over the borders of criminal responsibility, as much within each profession as between them. Alienists steadily pushed the boundaries of their field, developing increasingly complex and capacious definitions of insanity. Eccentricity and aggression came to be classified as symptoms of mental disease, at least by some.\n\nAccording to the passage, who or what was an \"alienist\"?",
-    "options": [
-      "Professionals who pushed the boundaries of their fields till they became unrecognisable in the nineteenth century.",
-      "Physicians and lawyers who were responsible for the condition of immigrants or ‘aliens’ in the nineteenth century.",
-      "Physicians and lawyers who were responsible for examining accounts of extraterrestrials or ‘aliens’ in the nineteenth century.",
-      "Physicians who specialised in the study of madness and the care of the insane in the nineteenth century."
-    ],
-    "answer": 3,
     "explanation": "The passage explicitly defines the term “alienist” in the second paragraph: “In the nineteenth century……….neurologists, and psychologists.” This directly matches option 4. The other options misinterpret the term: Option 1 is too broad and does not capture the specific medical specialty. Options 2 and 3 incorrectly associate “alienist” with immigrants or extraterrestrials, which is not supported by the passage. Therefore, according to the passage, an alienist was a physician specializing in mental illness.",
     "status": "verified",
     "in_syllabus": true,
@@ -757,6 +750,130 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "Professionals who pushed the boundaries of their fields till they became unrecognisable in the nineteenth century.",
+      "Physicians and lawyers who were responsible for the condition of immigrants or ‘aliens’ in the nineteenth century.",
+      "Physicians and lawyers who were responsible for examining accounts of extraterrestrials or ‘aliens’ in the nineteenth century.",
+      "Physicians who specialised in the study of madness and the care of the insane in the nineteenth century."
+    ],
+    "answer": 3
+  },
+  {
+    "id": "cat-2025-s1-q04",
+    "subject": "varc",
+    "chapter": "reading-comprehension",
+    "stem": "Five jumbled sentences (labelled 1, 2, 3, 4, and 5), related to a topic, are given below. Four of them can be put together to form a coherent paragraph. Identify the odd sentence out and key in the number of that sentence as your answer. 1. The Bayeux tapestry was, therefore, an obvious way to tell people about the downfall of the English and the rise of the Normans. 2. So if we take expert in Anglo-Saxon culture Gale Owen-Crocker's idea that the tapestry was originally hung in a square with certain scenes facing each other, people would have stood in the centre. 3. Art historian Linda Neagley has argued that pre-Renaissance people interacted with art visually, kinaesthetically (sensory perception through bodily movement) and physically. 4. That would make it an 11th-century immersive space with scenes corresponding and echoing each other, drawing the viewer's attention, playing on their senses and understanding of the story they thought they knew. 5. The Bayeux tapestry would have been hung at eye level to enable this.",
+    "explanation": "Sentences 3, 5, 2, and 4 form a coherent paragraph discussing how the Bayeux tapestry was displayed to create an immersive viewer experience. The logical flow is: Sentence 3 introduces Linda Neagley's argument about how pre-Renaissance people interacted with art. Sentence 5 explains that the Bayeux tapestry was hung at eye level to enable such interaction. Sentence 2 presents Gale Owen-Crocker's idea about the tapestry being hung in a square arrangement. Sentence 4 describes how that arrangement created an immersive 11th-century space. Sentence 1, which states the tapestry's purpose as a storytelling medium about the Norman conquest, does not fit this sequence. It begins with \"therefore,\" implying a conclusion from prior information not present in the other sentences, and its focus on the tapestry's narrative function is separate from the paragraph's theme of physical display and viewer interaction.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 1",
+      "year": 2025,
+      "version": "Slot 1",
+      "number": 4,
+      "file": "sources/cat/2025/slot-1/2iim-VARC.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 4,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "1"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2025-s1-q15",
+    "subject": "varc",
+    "chapter": "reading-comprehension",
+    "stem": "The four sentences (labelled 1, 2, 3, and 4) given below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer. 1. But man, woman or otherwise, there is no denying that the quality of our life and character will be significantly shaped by the way we handle our anger. 2. Once the taboos have been broken, women usually experience letting their fists fly as intensely liberating. 3. Though this might seem a stereotype, women-unlike men, who are frequently applauded for unbridled aggression-are often socialized to keep a lid on their ire. 4. Many of them are so at odds with their aggressive feelings that, as a coach, I often have to stop them from pulling their punches and encourage them to extend their arms so their blows might actually reach their fleshy target.",
+    "explanation": "Sentence 3 introduces the main idea: the social expectation that women suppress anger, unlike men. Sentence 4 continues this idea by providing a concrete example from a coach’s experience, showing how this suppression manifests (women “pull their punches”). Sentence 2 presents the next step: the sense of liberation women feel when they do express their anger (“letting their fists fly”). Sentence 1 concludes by broadening the focus, stating that how we handle anger shapes our life and character— a point that applies to everyone, regardless of gender. When read in the order 3-4-2-1, the paragraph flows logically from describing a socialized behavior, to its practical effect, to the release from that behavior, and finally to a universal observation about anger management.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 1",
+      "year": 2025,
+      "version": "Slot 1",
+      "number": 15,
+      "file": "sources/cat/2025/slot-1/2iim-VARC.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 15,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "3421"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2025-s1-q05",
+    "subject": "varc",
+    "chapter": "reading-comprehension",
+    "stem": "Five jumbled sentences (labelled 1, 2, 3, 4, and 5), related to a topic, are given below. Four of them can be put together to form a coherent paragraph. Identify the odd sentence out and key in the number of that sentence as your answer. 1. Developments both technological and sociocultural have afforded us far greater freedom over death than we had in the past, and while we are still adapting ourselves to that freedom, we now appreciate the moral importance of this freedom. 2. But I believe that a type of freedom we can call freedom over death - that is, a freedom in which we shape the timing and circumstances of how we die - should be central to this conversation. 3. Legalising assisted dying is but a further step in realising this freedom over death. 4. Many people endorse, through their opinions or their choices, our freedom over death encompassing a right to medical assistance in hastening our deaths. 5. Freedom is a notoriously complex and contested philosophical notion, and I won't pretend to settle any of the big controversies it raises.",
+    "explanation": "Sentences 5, 2, 1, and 3 form a coherent paragraph that introduces the philosophical concept of freedom, narrows it to \"freedom over death,\" explains how developments have increased this freedom, and concludes that legalizing assisted dying is a further step in realizing it. Sentence 4, while related, introduces the specific idea of public endorsement of a right to medical assistance in hastening death, which disrupts the logical flow and is not necessary for the core argument presented in the other four sentences.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 1",
+      "year": 2025,
+      "version": "Slot 1",
+      "number": 5,
+      "file": "sources/cat/2025/slot-1/2iim-VARC.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 5,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "4"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
     }
   }
 ]

@@ -4,13 +4,6 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Which of the following is not possible?",
-    "options": [
-      "There are exactly 60 items of type d.",
-      "There are exactly 30 items of type b",
-      "There are exactly 45 items of type c",
-      "There are exactly 75 items of type e"
-    ],
-    "answer": 2,
     "explanation": "With type a = 1 and each next type at least double, 45 items of type c is impossible (c>=2b and d>=2c=90 would already exceed 100); 60 of type d (e.g. 1,10,29,60), 30 of type b (1,30,69) and 75 of type e (1,2,4,18,75) are all attainable.",
     "status": "verified",
     "in_syllabus": true,
@@ -39,20 +32,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "There are exactly 60 items of type d.",
+      "There are exactly 30 items of type b",
+      "There are exactly 45 items of type c",
+      "There are exactly 75 items of type e"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2019-s1-q46",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is the maximum possible number of different types of items?",
-    "options": [
-      "6",
-      "4",
-      "3",
-      "5"
-    ],
-    "answer": 3,
     "explanation": "Box 45's type has 31+1+43 = 75 items; the remaining 25 items split into at most 4 earlier types (1,2,4,18), so 5 types is the maximum.",
     "status": "verified",
     "in_syllabus": true,
@@ -81,20 +74,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "6",
+      "4",
+      "3",
+      "5"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2019-s1-q51",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Who is standing at intersection a?",
-    "options": [
-      "No one",
-      "Y",
-      "V",
-      "W"
-    ],
-    "answer": 0,
     "explanation": "The unique placement is X at b, Z at f, U at g, V at e, Y at k, W at l, leaving a empty.",
     "status": "verified",
     "in_syllabus": true,
@@ -123,20 +116,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "No one",
+      "Y",
+      "V",
+      "W"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2019-s1-q52",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Who can V see?",
-    "options": [
-      "U, W and Z only",
-      "Z only",
-      "U and Z only",
-      "U only"
-    ],
-    "answer": 2,
     "explanation": "V at e sees only the intersections on its lines: f (Z) and g (U), so V sees U and Z only.",
     "status": "verified",
     "in_syllabus": true,
@@ -165,20 +158,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "U, W and Z only",
+      "Z only",
+      "U and Z only",
+      "U only"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2019-s1-q53",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is the minimum number of street segments that X must cross to reach Y?",
-    "options": [
-      "1",
-      "4",
-      "3",
-      "2"
-    ],
-    "answer": 3,
     "explanation": "From X at b to Y at k the shortest walk is b-g (diagonal) then g-k, i.e. two street segments.",
     "status": "verified",
     "in_syllabus": true,
@@ -207,20 +200,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "1",
+      "4",
+      "3",
+      "2"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2019-s1-q54",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Should a new person stand at intersection d, who among the six would she see?",
-    "options": [
-      "U and Z only",
-      "V and X only",
-      "W and X only",
-      "U and W only"
-    ],
-    "answer": 2,
     "explanation": "A person at d sees intersections a, b, c (column), h and l (row): only X (b) and W (l) are occupied.",
     "status": "verified",
     "in_syllabus": true,
@@ -249,20 +242,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "U and Z only",
+      "V and X only",
+      "W and X only",
+      "U and W only"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2019-s1-q60",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "In the two states where the highest total number of cases are registered, the ratio of the total number of cases in IPC crimes to the total number in SLL crimes is closest to",
-    "options": [
-      "11:10",
-      "19:20",
-      "1:9",
-      "3:2"
-    ],
-    "answer": 2,
     "explanation": "West Bengal (520 cases, all SLL) and Delhi (~64 IPC, ~33 SLL) are the two highest totals: IPC total ~64 vs SLL total ~553, a ratio of about 1:9.",
     "status": "verified",
     "in_syllabus": true,
@@ -291,20 +284,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "11:10",
+      "19:20",
+      "1:9",
+      "3:2"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2019-s1-q61",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "i) Tamil Nadu: 2 ii) Puducherry: 3",
-    "options": [
-      "both i) and ii)",
-      "only i)",
-      "only ii)",
-      "neither i) , nor ii)"
-    ],
-    "answer": 0,
     "explanation": "In 'other crimes' only Delhi (about 43) exceeds Tamil Nadu (about 37), and only Delhi and Tamil Nadu exceed Puducherry (about 30); Maharashtra's rank of 8 confirms no other state/UT has more than 8, so the ranks are Tamil Nadu 2 and Puducherry 3.",
     "status": "verified",
     "in_syllabus": true,
@@ -333,20 +326,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "both i) and ii)",
+      "only i)",
+      "only ii)",
+      "neither i) , nor ii)"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2019-s1-q63",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "On which aspect is the median score of the five vendors the least?",
-    "options": [
-      "Quality",
-      "Cost",
-      "Customer Service",
-      "Reliability"
-    ],
-    "answer": 2,
     "explanation": "Medians from the radar chart: Reliability 52, Reach 62, Quality 61, Features 54, Customer Service about 51, Cost about 77 - Customer Service is the least.",
     "status": "verified",
     "in_syllabus": true,
@@ -375,20 +368,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Quality",
+      "Cost",
+      "Customer Service",
+      "Reliability"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2019-s1-q64",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "A vendor's final score is the average of their scores on all six aspects. Which vendor has the highest final score?",
-    "options": [
-      "Vendor 1",
-      "Vendor 2",
-      "Vendor 4",
-      "Vendor 3"
-    ],
-    "answer": 3,
     "explanation": "Averages over the six aspects: Vendor 3 about 65.5, Vendor 1 about 64, Vendor 4 about 60, Vendor 5 about 57, Vendor 2 about 55 - Vendor 3 is highest.",
     "status": "verified",
     "in_syllabus": true,
@@ -417,20 +410,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Vendor 1",
+      "Vendor 2",
+      "Vendor 4",
+      "Vendor 3"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2019-s1-q65",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "List of all the vendors who are among the top two scorers on the maximum number of aspects is:",
-    "options": [
-      "Vendor 2 and Vendor 5",
-      "Vendor 1 and Vendor 5",
-      "Vendor 1 and Vendor 2",
-      "Vendor 2, Vendor 3 and Vendor 4"
-    ],
-    "answer": 1,
     "explanation": "Top-two scorers by aspect: V3,V5 (Reliability), V1,V5 (Reach), V1,V2 (Quality), V4,V5 (Features), V4,V1 (Customer Service), V3,V2 (Cost); Vendor 1 and Vendor 5 each appear three times, the most.",
     "status": "verified",
     "in_syllabus": true,
@@ -459,20 +452,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Vendor 2 and Vendor 5",
+      "Vendor 1 and Vendor 5",
+      "Vendor 1 and Vendor 2",
+      "Vendor 2, Vendor 3 and Vendor 4"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2019-s1-q66",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "List of all the vendors who are among the top three vendors on all six aspects is:",
-    "options": [
-      "Vendor 1",
-      "None of the Vendors",
-      "Vendor 3",
-      "Vendor 1 and Vendor 3"
-    ],
-    "answer": 2,
     "explanation": "Vendor 3 is in the top three on Reliability, Reach, Quality, Features, Customer Service and Cost; no other vendor is.",
     "status": "verified",
     "in_syllabus": true,
@@ -501,20 +494,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Vendor 1",
+      "None of the Vendors",
+      "Vendor 3",
+      "Vendor 1 and Vendor 3"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2019-s1-q47",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "In how many different ways can the items be arranged on the shelves?",
-    "options": [
-      "4",
-      "1",
-      "2",
-      "8"
-    ],
-    "answer": 3,
     "explanation": "The constraints force biscuits = {A,B,I,J,L}, candies = {C,G,H}, savouries = {D,E,F,K}, savouries in shelves 13-16; the two group orders and the two internal orders of each group give 2 x 2 x 2 = 8 arrangements.",
     "status": "verified",
     "in_syllabus": true,
@@ -543,20 +536,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "4",
+      "1",
+      "2",
+      "8"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2019-s1-q48",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Which of the following items is not a type of biscuit?",
-    "options": [
-      "B",
-      "A",
-      "L",
-      "G"
-    ],
-    "answer": 3,
     "explanation": "Biscuits are {A,B,I,J,L}, so G (a candy, with C and H) is not a biscuit.",
     "status": "verified",
     "in_syllabus": true,
@@ -585,20 +578,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "B",
+      "A",
+      "L",
+      "G"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2019-s1-q49",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Which of the following can represent the numbers of the empty shelves in a possible arrangement?",
-    "options": [
-      "1,7,11,12",
-      "1,2,8,12",
-      "1,2,6,12",
-      "1,5,6,12"
-    ],
-    "answer": 2,
     "explanation": "A possible arrangement has empty shelves 1,2,6,12 (candies in 3-5, biscuits in 7-11, savouries in 13-16).",
     "status": "verified",
     "in_syllabus": true,
@@ -627,20 +620,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "1,7,11,12",
+      "1,2,8,12",
+      "1,2,6,12",
+      "1,5,6,12"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2019-s1-q50",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Which of the following statements is necessarily true?",
-    "options": [
-      "There are at least four shelves between items B and C.",
-      "There are two empty shelves between the biscuits and the candies",
-      "All candies are kept before biscuits.",
-      "All biscuits are kept before candies."
-    ],
-    "answer": 0,
     "explanation": "C is a candy at shelf 3-5 and B a biscuit at 8-9 (or 9-11 in the mirrored layout), so at least four shelves always lie between B and C.",
     "status": "verified",
     "in_syllabus": true,
@@ -669,20 +662,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "There are at least four shelves between items B and C.",
+      "There are two empty shelves between the biscuits and the candies",
+      "All candies are kept before biscuits.",
+      "All biscuits are kept before candies."
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2019-s1-q55",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was the highest total score?",
-    "options": [
-      "25",
-      "21",
-      "24",
-      "23"
-    ],
-    "answer": 0,
     "explanation": "Working the bull's-eye/extra-round constraints gives totals 15,15,15,12,24,25 - the highest total is 25 (and 25 = 2x12+1 as required).",
     "status": "verified",
     "in_syllabus": true,
@@ -711,20 +704,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "25",
+      "21",
+      "24",
+      "23"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2019-s1-q56",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was Zeneca's total score?",
-    "options": [
-      "21",
-      "22",
-      "23",
-      "24"
-    ],
-    "answer": 3,
     "explanation": "Zeneca's items are 5 (R1), 5 (R2), 4 (R3), 5 (R4), 5 (R5) = 24; his Round-3 score must differ from Tanzi's 1.",
     "status": "verified",
     "in_syllabus": true,
@@ -753,20 +746,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "21",
+      "22",
+      "23",
+      "24"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2019-s1-q57",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Which of the following statements is true?",
-    "options": [
-      "Xyla's score was 23",
-      "Xyla was the highest scorer",
-      "Zeneca was the highest scorer",
-      "Zeneca's score was 23"
-    ],
-    "answer": 1,
     "explanation": "Xyla's total is 25, above every other player's (Tanzi/Umeza/Yonita 15, Wangdu 12, Zeneca 24), so Xyla was the highest scorer.",
     "status": "verified",
     "in_syllabus": true,
@@ -795,20 +788,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Xyla's score was 23",
+      "Xyla was the highest scorer",
+      "Zeneca was the highest scorer",
+      "Zeneca's score was 23"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2019-s1-q58",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was Tanzi's score in Round 3?",
-    "options": [
-      "5",
-      "4",
-      "1",
-      "3"
-    ],
-    "answer": 2,
     "explanation": "Tanzi's total must equal Umeza's and Yonita's at 15, and with R2 = 4 and R4 = 5 his Round-3 score is 1.",
     "status": "verified",
     "in_syllabus": true,
@@ -837,20 +830,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "5",
+      "4",
+      "1",
+      "3"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2019-s1-q39",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Which of the following is true?",
-    "options": [
-      "The third performance was composed by Ashman",
-      "The second performance was composed by Dyu.",
-      "The second performance was composed by Gagan",
-      "The third performance was composed by Dyu"
-    ],
-    "answer": 1,
     "explanation": "Brute-force of the constraints gives the unique arrangement: performances 1-8 by Badal, Dyu, Gagan, Ashman, Ashman, Badal, Dyu, Gagan, so the second performance is Dyu's.",
     "status": "verified",
     "in_syllabus": true,
@@ -879,20 +872,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "The third performance was composed by Ashman",
+      "The second performance was composed by Dyu.",
+      "The second performance was composed by Gagan",
+      "The third performance was composed by Dyu"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2019-s1-q40",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Which of the following is FALSE?",
-    "options": [
-      "Queen did not perform in any item composed by Gagan",
-      "Samragni did not perform in any item composed by Ashman",
-      "Rani did not perform in any item composed by Badal",
-      "Princess did not perform in any item composed by Dyu"
-    ],
-    "answer": 0,
     "explanation": "With that arrangement Queen's items are Gagan (3rd) and Dyu (7th), so 'Queen did not perform in any item composed by Gagan' is false; the other three statements hold.",
     "status": "verified",
     "in_syllabus": true,
@@ -921,20 +914,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Queen did not perform in any item composed by Gagan",
+      "Samragni did not perform in any item composed by Ashman",
+      "Rani did not perform in any item composed by Badal",
+      "Princess did not perform in any item composed by Dyu"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2019-s1-q41",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The sixth performance was composed by:",
-    "options": [
-      "Gagan",
-      "Badal",
-      "Ashman",
-      "Dyu"
-    ],
-    "answer": 1,
     "explanation": "The sixth performance (Samragni's second item) is composed by Badal.",
     "status": "verified",
     "in_syllabus": true,
@@ -963,20 +956,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Gagan",
+      "Badal",
+      "Ashman",
+      "Dyu"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2019-s1-q42",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Which pair of performances were composed by the same composer?",
-    "options": [
-      "The third and the seventh",
-      "The first and the seventh",
-      "The first and the sixth",
-      "The second and the sixth"
-    ],
-    "answer": 2,
     "explanation": "Badal composes the first and the sixth performances (Ashman the 4th/5th, Dyu the 2nd/7th, Gagan the 3rd/8th).",
     "status": "verified",
     "in_syllabus": true,
@@ -1005,6 +998,325 @@
       "solver_agrees": [
         "blind-solve"
       ]
+    },
+    "options": [
+      "The third and the seventh",
+      "The first and the seventh",
+      "The first and the sixth",
+      "The second and the sixth"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "cat-2019-s1-q43",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What is the minimum possible number of different types of prizes? ?",
+    "explanation": "The number of items atleast doubles and there are total 100 boxes each containing an item. So minimum types can be 2 as 1st prize having 1 item of type A and 2nd having 99 items of type B.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 1",
+      "year": 2019,
+      "version": "Slot 1",
+      "number": 43,
+      "file": "sources/cat/2019/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 43,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "2"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s1-q44",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What is the maximum possible number of different types of prizes? ?",
+    "explanation": "Similarly to last one, 1 item of type A then 2 of type B then 4 of type C then 8 of type D then 16 of type E then 32 of type F will sum upto 63 items. There cannot be type G because that will cross 100 item barrier. Hence 6.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 1",
+      "year": 2019,
+      "version": "Slot 1",
+      "number": 44,
+      "file": "sources/cat/2019/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 44,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "6"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s1-q59",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What is the rank of Kerala in the 'IPC crimes' category?",
+    "explanation": "IPC SLL Others Total Telengana 4 15 6 25 Puducherry 1 30 31 Kerala 8 15 12 35 Haryana 3 28 7 38 Maharashtra 15 35 6 56 Tamil Nadu 2 25 36 63 Goa 27 34 19 80 Karnataka 16 49 26 91 Delhi 64 36 45 145 West Bengal 0 520 0 520 So that is the rank of Kerala in the ‘IPC crimes’ category is 5.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 1",
+      "year": 2019,
+      "version": "Slot 1",
+      "number": 59,
+      "file": "sources/cat/2019/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 59,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "5"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s1-q62",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What is the sum of the ranks of Delhi in the three categories of crimes?",
+    "explanation": "IPC SLL Others Total Telengana 4 15 6 25 Puducherry 1 30 31 Kerala 8 15 12 35 Haryana 3 28 7 38 Maharashtra 15 35 6 56 Tamil Nadu 2 25 36 63 Goa 27 34 19 80 Karnataka 16 49 26 91 Delhi 64 36 45 145 West Bengal 0 520 0 520 Delhi’s rank in IPC is 1 Delhi’s Rank in SLL is 3 (consider West Bengal also as West Bengalis at rank 1) Delhi’s rank in OTHERS is 1 Sum of ranks = 5",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 1",
+      "year": 2019,
+      "version": "Slot 1",
+      "number": 62,
+      "file": "sources/cat/2019/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 62,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "5"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s1-q35",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Which digit does the letter A represent?",
+    "explanation": "Starting with F, F+F gives us F. only possible F can be 0 here. B H A A G 0 A H J 0 K 0 Actual CAT 2019 Slot I (Answer Keys) A A 0 G C A 0 In column 5, A+0 gives us C. This is only possible if 1 is carried forward from column 5. This have 2 interpretations, 1) G+K is more than 10, 2) C is one more than A. Using 2nd and changing C’s into A+1. In column 3, H+H is equal 0. This can be done if H is 5 or 0. As F is 0, H can be 5 only. In column 2, B+A is also A. This is possible if B is 0 but F is already 0. Further B can also be 9 for which 1 can be carried forward from column 3. 9 5 A A G 0 A 5 J 0 K 0 A A 0 G A+1 A 0 As only 1 can be carried forward, A can only be 1. 9 5 1 1 G 0 1 5 J 0 K 0 1 1 0 G 2 1 0 In column 6, G+K ends up with 1, so G and K can be 6+5 or 7+4 or 8+3 or 9+2. But as 9 and 5 are already done, G and K can be 7/4 or 8/3 only. In column 4, 1+J is equal to G without any carried forward. Hence, J = G-1. Remaining values for D,E,G,J,K are 3,4,6,7,8. As J=G-1, G can be 4, 7 or 8. Hence, K can be 7, 4 or 3. J can be 3, 6 or 7.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 1",
+      "year": 2019,
+      "version": "Slot 1",
+      "number": 35,
+      "file": "sources/cat/2019/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 35,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "1"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s1-q36",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Which digit does the letter B represent?",
+    "explanation": "Starting with F, F+F gives us F. only possible F can be 0 here. B H A A G 0 A H J 0 K 0 A A 0 G C A 0 In column 5, A+0 gives us C. This is only possible if 1 is carried forward from column 5. This have 2 interpretations, 1) G+K is more than 10, 2) C is one more than A. Using 2nd and changing C’s into A+1. In column 3, H+H is equal 0. This can be done if H is 5 or 0. As F is 0, H can be 5 only. In column 2, B+A is also A. This is possible if B is 0 but F is already 0. Further B can also be 9 for which 1 can be carried forward from column 3. 9 5 A A G 0 A 5 J 0 K 0 A A 0 G A+1 A 0 As only 1 can be carried forward, A can only be 1. 9 5 1 1 G 0 1 5 J 0 K 0 1 1 0 G 2 1 0 In column 6, G+K ends up with 1, so G and K can be 6+5 or 7+4 or 8+3 or 9+2. But as 9 and 5 are already done, G and K can be 7/4 or 8/3 only. In column 4, 1+J is equal to G without any carried forward. Hence, J = G-1. Remaining values for D,E,G,J,K are 3,4,6,7,8. As J=G-1, G can be 4, 7 or 8. Hence, K can be 7, 4 or 3. J can be 3, 6 or 7.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 1",
+      "year": 2019,
+      "version": "Slot 1",
+      "number": 36,
+      "file": "sources/cat/2019/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 36,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "9"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s1-q37",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Which among the digits 3, 4, 6 and 7 cannot be represented by the letter D?",
+    "explanation": "Starting with F, F+F gives us F. only possible F can be 0 here. B H A A G 0 Actual CAT 2019 Slot I (Answer Keys) A H J 0 K 0 A A 0 G C A 0 In column 5, A+0 gives us C. This is only possible if 1 is carried forward from column 5. This have 2 interpretations, 1) G+K is more than 10, 2) C is one more than A. Using 2nd and changing C’s into A+1. In column 3, H+H is equal 0. This can be done if H is 5 or 0. As F is 0, H can be 5 only. In column 2, B+A is also A. This is possible if B is 0 but F is already 0. Further B can also be 9 for which 1 can be carried forward from column 3. 9 5 A A G 0 A 5 J 0 K 0 A A 0 G A+1 A 0 As only 1 can be carried forward, A can only be 1. 9 5 1 1 G 0 1 5 J 0 K 0 1 1 0 G 2 1 0 In column 6, G+K ends up with 1, so G and K can be 6+5 or 7+4 or 8+3 or 9+2. But as 9 and 5 are already done, G and K can be 7/4 or 8/3 only. In column 4, 1+J is equal to G without any carried forward. Hence, J = G-1. Remaining values for D,E,G,J,K are 3,4,6,7,8. As J=G-1, G can be 4, 7 or 8. Hence, K can be 7, 4 or 3. J can be 3, 6 or 7.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 1",
+      "year": 2019,
+      "version": "Slot 1",
+      "number": 37,
+      "file": "sources/cat/2019/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 37,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "7"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s1-q38",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Which among the digits 4, 6, 7 and 8 cannot be represented by the letter G?",
+    "explanation": "Starting with F, F+F gives us F. only possible F can be 0 here. B H A A G 0 A H J 0 K 0 A A 0 G C A 0 In column 5, A+0 gives us C. This is only possible if 1 is carried forward from column 5. This have 2 interpretations, 1) G+K is more than 10, 2) C is one more than A. Using 2nd and changing C’s into A+1. In column 3, H+H is equal 0. This can be done if H is 5 or 0. As F is 0, H can be 5 only. In column 2, B+A is also A. This is possible if B is 0 but F is already 0. Further B can also be 9 for which 1 can be carried forward from column 3. 9 5 A A G 0 A 5 J 0 K 0 A A 0 G A+1 A 0 As only 1 can be carried forward, A can only be 1. 9 5 1 1 G 0 1 5 J 0 K 0 1 1 0 G 2 1 0 In column 6, G+K ends up with 1, so G and K can be 6+5 or 7+4 or 8+3 or 9+2. But as 9 and 5 are already done, G and K can be 7/4 or 8/3 only. In column 4, 1+J is equal to G without any carried forward. Hence, J = G-1. Remaining values for D,E,G,J,K are 3,4,6,7,8. As J=G-1, G can be 4, 7 or 8. Hence, K can be 7, 4 or 3. J can be 3, 6 or 7.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 1",
+      "year": 2019,
+      "version": "Slot 1",
+      "number": 38,
+      "file": "sources/cat/2019/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 38,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "6"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
     }
   }
 ]

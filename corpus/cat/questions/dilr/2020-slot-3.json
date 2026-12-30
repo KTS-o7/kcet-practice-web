@@ -4,13 +4,6 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "A farmer had a rectangular land containing 205 trees. He distributed that land among his four daughters - Abha, Bina, Chitra and Dipti by dividing the land into twelve plots along three rows (X,Y,Z) and four Columns (1,2,3,4) as shown in the figure below:\n\n\n\nThe plots in rows X, Y, Z contained mango, teak and pine trees respectively. Each plot had trees in non-zero multiples of 3 or 4 and none of the plots had the same number of trees. Each daughter got an even number of plots. In the figure, the number mentioned in top left corner of a plot is the number of trees in that plot, while the letter in the bottom right corner is the first letter of the name of the daughter who got that plot (For example, Abha got the plot in row Y and column 1 containing 21 trees). Some information in the figure got erased, but the following is known:\n\n1. Abha got 20 trees more than Chitra but 6 trees less than Dipti.\n\n2. The largest number of trees in a plot was 32, but it was not with Abha.\n\n3. The number of teak trees in Column 3 was double of that in Column 2 but was half of that in Column 4.\n\n4. Both Abha and Bina got a higher number of plots than Dipti.\n\n5. Only Bina, Chitra and Dipti got corner plots.\n\n6. Dipti got two adjoining plots in the same row.\n\n7. Bina was the only one who got a plot in each row and each column.\n\n8. Chitra and Dipti did not get plots which were adjacent to each other (either in row / column / diagonal).\n\n9. The number of mango trees was double the number of teak trees.\n\nHow many mango trees were there in total?",
-    "options": [
-      "49",
-      "98",
-      "126",
-      "84"
-    ],
-    "answer": 1,
     "explanation": "1 2 3 4 12 X C 21 Y A A Z 9 28 B C Given Total number of trees = 205 A – C = 20 and D – A = 6 (from condition 1) Let number of teak trees in column 2,3 and 4 is x, 2x and 4x respectively (from condition 3) From condition 6 and 8, only possible plots for D is Row 1, column 3 and 4 From condition 7, plots for Bina are Row 1 column 2, Row 3 column 4 and Row 2 column 3. So Bina got 4 plots. From condition 4 Abha and Dipti got 4 and 2 plots respectively. (as each daughter got an even number of plots) Using all conditions we get, number of plots as A = 4, B = 4, C = 2 and D = 2 1 2 3 4 12 X M(2a) C B D D 21 Y T(a) A A B A 9 28 Z P B C A B x 2x 4x Now as each plot had trees in non-zero multiples of 3 or 4 and none of the plots had the same number of trees. So we cannot take x as 3 or 6. If x = 4 then 2x = 8 and 4x = 16 1 2 3 4 12 X M(98) C B D D 21 4 8 16 Y T(49) A A B A 9 28 Z P B C A B x 2x 4x So we have A = 50 From condition 1, C = 30 and D = 56 Þ B = 69 So we have 1 2 3 4 12 30 X M(98) C B D D 21 4 8 16 Y T(49) A A B A 3 18 9 28 Z P B C A B Actual CAT 2020 Slot III (Answer Keys) There are 98 mango trees in total",
     "status": "verified",
     "in_syllabus": true,
@@ -37,20 +30,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "49",
+      "98",
+      "126",
+      "84"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2020-s3-q46",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "A farmer had a rectangular land containing 205 trees. He distributed that land among his four daughters - Abha, Bina, Chitra and Dipti by dividing the land into twelve plots along three rows (X,Y,Z) and four Columns (1,2,3,4) as shown in the figure below:\n\n\n\nThe plots in rows X, Y, Z contained mango, teak and pine trees respectively. Each plot had trees in non-zero multiples of 3 or 4 and none of the plots had the same number of trees. Each daughter got an even number of plots. In the figure, the number mentioned in top left corner of a plot is the number of trees in that plot, while the letter in the bottom right corner is the first letter of the name of the daughter who got that plot (For example, Abha got the plot in row Y and column 1 containing 21 trees). Some information in the figure got erased, but the following is known:\n\n1. Abha got 20 trees more than Chitra but 6 trees less than Dipti.\n\n2. The largest number of trees in a plot was 32, but it was not with Abha.\n\n3. The number of teak trees in Column 3 was double of that in Column 2 but was half of that in Column 4.\n\n4. Both Abha and Bina got a higher number of plots than Dipti.\n\n5. Only Bina, Chitra and Dipti got corner plots.\n\n6. Dipti got two adjoining plots in the same row.\n\n7. Bina was the only one who got a plot in each row and each column.\n\n8. Chitra and Dipti did not get plots which were adjacent to each other (either in row / column / diagonal).\n\n9. The number of mango trees was double the number of teak trees.\n\nWhich of the following is the correct sequence of trees received by Abha, Bina, Chitra and Dipti in that order?",
-    "options": [
-      "60, 39, 40, 66",
-      "50, 69, 30, 56",
-      "44, 87, 24, 50",
-      "54, 57, 34, 60"
-    ],
-    "answer": 1,
     "explanation": "1 2 3 4 12 X C 21 Y A A Z 9 28 B C Given Total number of trees = 205 A – C = 20 and D – A = 6 (from condition 1) Let number of teak trees in column 2,3 and 4 is x, 2x and 4x respectively (from condition 3) From condition 6 and 8, only possible plots for D is Row 1, column 3 and 4 From condition 7, plots for Bina are Row 1 column 2, Row 3 column 4 and Row 2 column 3. So Bina got 4 plots. From condition 4 Abha and Dipti got 4 and 2 plots respectively. (as each daughter got an even number of plots) Using all conditions we get, number of plots as A = 4, B = 4, C = 2 and D = 2 1 2 3 4 12 X M(2a) C B D D 21 Y T(a) A A B A 9 28 Z P B C A B x 2x 4x Now as each plot had trees in non-zero multiples of 3 or 4 and none of the plots had the same number of trees. So we cannot take x as 3 or 6. If x = 4 then 2x = 8 and 4x = 16 1 2 3 4 12 X M(98) C B D D 21 4 8 16 Y T(49) A A B A 9 28 Z P B C A B x 2x 4x So we have A = 50 From condition 1, C = 30 and D = 56 Þ B = 69 So we have 1 2 3 4 12 30 X M(98) C B D D 21 4 8 16 Y T(49) A A B A 3 18 9 28 Z P B C A B 50, 69, 30, 56 is the correct sequence of trees received by Abha, Bina, Chitra and Dipti. Actual CAT 2020 Slot III (Answer Keys)",
     "status": "verified",
     "in_syllabus": true,
@@ -77,20 +70,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "60, 39, 40, 66",
+      "50, 69, 30, 56",
+      "44, 87, 24, 50",
+      "54, 57, 34, 60"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2020-s3-q47",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "A farmer had a rectangular land containing 205 trees. He distributed that land among his four daughters - Abha, Bina, Chitra and Dipti by dividing the land into twelve plots along three rows (X,Y,Z) and four Columns (1,2,3,4) as shown in the figure below:\n\n\n\nThe plots in rows X, Y, Z contained mango, teak and pine trees respectively. Each plot had trees in non-zero multiples of 3 or 4 and none of the plots had the same number of trees. Each daughter got an even number of plots. In the figure, the number mentioned in top left corner of a plot is the number of trees in that plot, while the letter in the bottom right corner is the first letter of the name of the daughter who got that plot (For example, Abha got the plot in row Y and column 1 containing 21 trees). Some information in the figure got erased, but the following is known:\n\n1. Abha got 20 trees more than Chitra but 6 trees less than Dipti.\n\n2. The largest number of trees in a plot was 32, but it was not with Abha.\n\n3. The number of teak trees in Column 3 was double of that in Column 2 but was half of that in Column 4.\n\n4. Both Abha and Bina got a higher number of plots than Dipti.\n\n5. Only Bina, Chitra and Dipti got corner plots.\n\n6. Dipti got two adjoining plots in the same row.\n\n7. Bina was the only one who got a plot in each row and each column.\n\n8. Chitra and Dipti did not get plots which were adjacent to each other (either in row / column / diagonal).\n\n9. The number of mango trees was double the number of teak trees.\n\nHow many pine trees did Chitra receive?",
-    "options": [
-      "18",
-      "15",
-      "21",
-      "30"
-    ],
-    "answer": 0,
     "explanation": "1 2 3 4 12 X C 21 Y A A Z 9 28 B C Given Total number of trees = 205 A – C = 20 and D – A = 6 (from condition 1) Let number of teak trees in column 2,3 and 4 is x, 2x and 4x respectively (from condition 3) From condition 6 and 8, only possible plots for D is Row 1, column 3 and 4 From condition 7, plots for Bina are Row 1 column 2, Row 3 column 4 and Row 2 column 3. So Bina got 4 plots. From condition 4 Abha and Dipti got 4 and 2 plots respectively. (as each daughter got an even number of plots) Using all conditions we get, number of plots as A = 4, B = 4, C = 2 and D = 2 1 2 3 4 12 X M(2a) C B D D 21 Y T(a) A A B A 9 28 Z P B C A B x 2x 4x Now as each plot had trees in non-zero multiples of 3 or 4 and none of the plots had the same number of trees. So we cannot take x as 3 or 6. If x = 4 then 2x = 8 and 4x = 16 1 2 3 4 12 X M(98) C B D D 21 4 8 16 Y T(49) A A B A 9 28 Z P B C A B x 2x 4x So we have A = 50 From condition 1, C = 30 and D = 56 Þ B = 69 So we have 1 2 3 4 12 30 X M(98) C B D D 21 4 8 16 Y T(49) A A B A 3 18 9 28 Z P B C A B Chitra receives 18 pine trees.",
     "status": "verified",
     "in_syllabus": true,
@@ -117,20 +110,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "18",
+      "15",
+      "21",
+      "30"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2020-s3-q48",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "A farmer had a rectangular land containing 205 trees. He distributed that land among his four daughters - Abha, Bina, Chitra and Dipti by dividing the land into twelve plots along three rows (X,Y,Z) and four Columns (1,2,3,4) as shown in the figure below:\n\n\n\nThe plots in rows X, Y, Z contained mango, teak and pine trees respectively. Each plot had trees in non-zero multiples of 3 or 4 and none of the plots had the same number of trees. Each daughter got an even number of plots. In the figure, the number mentioned in top left corner of a plot is the number of trees in that plot, while the letter in the bottom right corner is the first letter of the name of the daughter who got that plot (For example, Abha got the plot in row Y and column 1 containing 21 trees). Some information in the figure got erased, but the following is known:\n\n1. Abha got 20 trees more than Chitra but 6 trees less than Dipti.\n\n2. The largest number of trees in a plot was 32, but it was not with Abha.\n\n3. The number of teak trees in Column 3 was double of that in Column 2 but was half of that in Column 4.\n\n4. Both Abha and Bina got a higher number of plots than Dipti.\n\n5. Only Bina, Chitra and Dipti got corner plots.\n\n6. Dipti got two adjoining plots in the same row.\n\n7. Bina was the only one who got a plot in each row and each column.\n\n8. Chitra and Dipti did not get plots which were adjacent to each other (either in row / column / diagonal).\n\n9. The number of mango trees was double the number of teak trees.\n\nWho got the plot with the smallest number of trees and how many trees did that plot have?",
-    "options": [
-      "Bina, 3 trees",
-      "Dipti, 6 trees",
-      "Abha, 4 trees",
-      "Bina, 4 trees"
-    ],
-    "answer": 0,
     "explanation": "Actual CAT 2020 Slot III (Answer Keys) 1 2 3 4 12 X C 21 Y A A Z 9 28 B C Given Total number of trees = 205 A – C = 20 and D – A = 6 (from condition 1) Let number of teak trees in column 2,3 and 4 is x, 2x and 4x respectively (from condition 3) From condition 6 and 8, only possible plots for D is Row 1, column 3 and 4 From condition 7, plots for Bina are Row 1 column 2, Row 3 column 4 and Row 2 column 3. So Bina got 4 plots. From condition 4 Abha and Dipti got 4 and 2 plots respectively. (as each daughter got an even number of plots) Using all conditions we get, number of plots as A = 4, B = 4, C = 2 and D = 2 1 2 3 4 12 X M(2a) C B D D 21 Y T(a) A A B A 9 28 Z P B C A B x 2x 4x Now as each plot had trees in non-zero multiples of 3 or 4 and none of the plots had the same number of trees. So we cannot take x as 3 or 6. If x = 4 then 2x = 8 and 4x = 16 1 2 3 4 12 X M(98) C B D D 21 4 8 16 Y T(49) A A B A 9 28 Z P B C A B x 2x 4x So we have A = 50 From condition 1, C = 30 and D = 56 Þ B = 69 So we have 1 2 3 4 12 30 X M(98) C B D D 21 4 8 16 Y T(49) A A B A 3 18 9 28 Z P B C A B Bina got the plot with smallest number of trees i.e. 3.",
     "status": "verified",
     "in_syllabus": true,
@@ -157,20 +150,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "Bina, 3 trees",
+      "Dipti, 6 trees",
+      "Abha, 4 trees",
+      "Bina, 4 trees"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2020-s3-q49",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "A farmer had a rectangular land containing 205 trees. He distributed that land among his four daughters - Abha, Bina, Chitra and Dipti by dividing the land into twelve plots along three rows (X,Y,Z) and four Columns (1,2,3,4) as shown in the figure below:\n\n\n\nThe plots in rows X, Y, Z contained mango, teak and pine trees respectively. Each plot had trees in non-zero multiples of 3 or 4 and none of the plots had the same number of trees. Each daughter got an even number of plots. In the figure, the number mentioned in top left corner of a plot is the number of trees in that plot, while the letter in the bottom right corner is the first letter of the name of the daughter who got that plot (For example, Abha got the plot in row Y and column 1 containing 21 trees). Some information in the figure got erased, but the following is known:\n\n1. Abha got 20 trees more than Chitra but 6 trees less than Dipti.\n\n2. The largest number of trees in a plot was 32, but it was not with Abha.\n\n3. The number of teak trees in Column 3 was double of that in Column 2 but was half of that in Column 4.\n\n4. Both Abha and Bina got a higher number of plots than Dipti.\n\n5. Only Bina, Chitra and Dipti got corner plots.\n\n6. Dipti got two adjoining plots in the same row.\n\n7. Bina was the only one who got a plot in each row and each column.\n\n8. Chitra and Dipti did not get plots which were adjacent to each other (either in row / column / diagonal).\n\n9. The number of mango trees was double the number of teak trees.\n\nWhich of the following statements is NOT true?",
-    "options": [
-      "Bina got 32 pine trees",
-      "Dipti got 56 mango trees",
-      "Chitra got 12 mango trees",
-      "Abha got 41 teak trees"
-    ],
-    "answer": 0,
     "explanation": "1 2 3 4 12 X C Actual CAT 2020 Slot III (Answer Keys) 21 Y A A Z 9 28 B C Given Total number of trees = 205 A – C = 20 and D – A = 6 (from condition 1) Let number of teak trees in column 2,3 and 4 is x, 2x and 4x respectively (from condition 3) From condition 6 and 8, only possible plots for D is Row 1, column 3 and 4 From condition 7, plots for Bina are Row 1 column 2, Row 3 column 4 and Row 2 column 3. So Bina got 4 plots. From condition 4 Abha and Dipti got 4 and 2 plots respectively. (as each daughter got an even number of plots) Using all conditions we get, number of plots as A = 4, B = 4, C = 2 and D = 2 1 2 3 4 12 X M(2a) C B D D 21 Y T(a) A A B A 9 28 Z P B C A B x 2x 4x Now as each plot had trees in non-zero multiples of 3 or 4 and none of the plots had the same number of trees. So we cannot take x as 3 or 6. If x = 4 then 2x = 8 and 4x = 16 1 2 3 4 12 X M(98) C B D D 21 4 8 16 Y T(49) A A B A 9 28 Z P B C A B x 2x 4x So we have A = 50 From condition 1, C = 30 and D = 56 Þ B = 69 So we have 1 2 3 4 12 30 X M(98) C B D D 21 4 8 16 Y T(49) A A B A 3 18 9 28 Z P B C A B Statement 1 is wrong as Bina got 3 pine trees.",
     "status": "verified",
     "in_syllabus": true,
@@ -197,20 +190,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "Bina got 32 pine trees",
+      "Dipti got 56 mango trees",
+      "Chitra got 12 mango trees",
+      "Abha got 41 teak trees"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2020-s3-q50",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "A farmer had a rectangular land containing 205 trees. He distributed that land among his four daughters - Abha, Bina, Chitra and Dipti by dividing the land into twelve plots along three rows (X,Y,Z) and four Columns (1,2,3,4) as shown in the figure below:\n\n\n\nThe plots in rows X, Y, Z contained mango, teak and pine trees respectively. Each plot had trees in non-zero multiples of 3 or 4 and none of the plots had the same number of trees. Each daughter got an even number of plots. In the figure, the number mentioned in top left corner of a plot is the number of trees in that plot, while the letter in the bottom right corner is the first letter of the name of the daughter who got that plot (For example, Abha got the plot in row Y and column 1 containing 21 trees). Some information in the figure got erased, but the following is known:\n\n1. Abha got 20 trees more than Chitra but 6 trees less than Dipti.\n\n2. The largest number of trees in a plot was 32, but it was not with Abha.\n\n3. The number of teak trees in Column 3 was double of that in Column 2 but was half of that in Column 4.\n\n4. Both Abha and Bina got a higher number of plots than Dipti.\n\n5. Only Bina, Chitra and Dipti got corner plots.\n\n6. Dipti got two adjoining plots in the same row.\n\n7. Bina was the only one who got a plot in each row and each column.\n\n8. Chitra and Dipti did not get plots which were adjacent to each other (either in row / column / diagonal).\n\n9. The number of mango trees was double the number of teak trees.\n\nWhich column had the highest number of trees?",
-    "options": [
-      "2",
-      "4",
-      "3",
-      "Cannot be determined"
-    ],
-    "answer": 1,
     "explanation": "1 2 3 4 12 X C 21 Y A A Z 9 28 B C Actual CAT 2020 Slot III (Answer Keys) Given Total number of trees = 205 A – C = 20 and D – A = 6 (from condition 1) Let number of teak trees in column 2,3 and 4 is x, 2x and 4x respectively (from condition 3) From condition 6 and 8, only possible plots for D is Row 1, column 3 and 4 From condition 7, plots for Bina are Row 1 column 2, Row 3 column 4 and Row 2 column 3. So Bina got 4 plots. From condition 4 Abha and Dipti got 4 and 2 plots respectively. (as each daughter got an even number of plots) Using all conditions we get, number of plots as A = 4, B = 4, C = 2 and D = 2 1 2 3 4 12 X M(2a) C B D D 21 Y T(a) A A B A 9 28 Z P B C A B x 2x 4x Now as each plot had trees in non-zero multiples of 3 or 4 and none of the plots had the same number of trees. So we cannot take x as 3 or 6. If x = 4 then 2x = 8 and 4x = 16 1 2 3 4 12 X M(98) C B D D 21 4 8 16 Y T(49) A A B A 9 28 Z P B C A B x 2x 4x So we have A = 50 From condition 1, C = 30 and D = 56 Þ B = 69 So we have 1 2 3 4 12 30 X M(98) C B D D 21 4 8 16 Y T(49) A A B A 3 18 9 28 Z P B C A B Total trees in column 1 = 36 Total trees in column 2 = 52 As Dipti got 32 trees in one of her plots. We can see taking 32 trees in either column 3 or 4, number of trees in column 4 is always more than all other columns. So column 4 is the answer. Section : Quantitative Ability",
     "status": "verified",
     "in_syllabus": true,
@@ -237,20 +230,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "2",
+      "4",
+      "3",
+      "Cannot be determined"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2020-s3-q31",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The Hi-Lo game is a four-player game played in six rounds. In every round, each player chooses to bid Hi or Lo. The bids are made simultaneously. If all four bid Hi, then all four lose 1 point each. If three players bid Hi and one bids Lo, then the players bidding Hi gain 1 point each and the player bidding Lo loses 3 points. If two players bid Hi and two bid Lo, then the players bidding Hi gain 2 points each and the players bidding Lo lose 2 points each. If one player bids Hi and three bid Lo, then the player bidding Hi gains 3 points and the players bidding Lo lose 1 point each. If all four bid Lo, then all four gain 1 point each.\n\nFour players Arun, Bankim, Charu, and Dipak played the Hi-Lo game. The following facts are known about their game:\n\n1. At the end of three rounds, Arun had scored 6 points, Dipak had scored 2 points, Bankim and Charu had scored -2 points each.\n\n2. At the end of six rounds, Arun had scored 7 points, Bankim and Dipak had scored -1 point each, and Charu had scored -5 points.\n\n3. Dipak's score in the third round was less than his score in the first round but was more than his score in the second round.\n\n4. In exactly two out of the six rounds, Arun was the only player who bid Hi.\n\nWhat were the bids by Arun, Bankim, Charu and Dipak, respectively in the first round?",
-    "options": [
-      "Lo, Lo, Lo, Hi",
-      "Hi, Lo, Lo, Hi",
-      "Hi, Hi, Lo, Lo",
-      "Hi, Lo, Lo, Lo"
-    ],
-    "answer": 1,
     "explanation": "As per the given conditions the table of first three rounds is given below Table - I Arun Bankim Charu Dipak Round 1 Hi (+2) Lo (-2) Lo (-2) Hi (+2) Round 2 Hi (+3) Lo (-1) Lo (-1) Lo (-1) Round 3 Lo (+1) Lo (+1) Lo (+1) Lo (+1) Total 6 -2 -2 2 So, at the end of three rounds, Arun had scored 6 points, Dipak had scored 2 points, Bankim and Charu had scored -2 points Actual CAT 2020 Slot III (Answer Keys) each. Now with the further condition being given that at the end of six rounds, Arun had scored 7 points. Bankim and Dipak had scored 7 points, also with the condition that there has to be one more round after the first three rounds in which Arun was the only player who bid Hi, we can have the following combinations for Rounds 4, 5 & 6. Table - II Arun Bankim Charu Dipak Hi (+3) Lo (-1) Lo (-1) Lo (-1) Hi (-1) Hi (-1) Hi (-1) Hi (-1) Lo (-1) Hi (+1) Lo (-1) Lo (-1) Refer to table I.",
     "status": "verified",
     "in_syllabus": true,
@@ -275,20 +268,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "Lo, Lo, Lo, Hi",
+      "Hi, Lo, Lo, Hi",
+      "Hi, Hi, Lo, Lo",
+      "Hi, Lo, Lo, Lo"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2020-s3-q36",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The Hi-Lo game is a four-player game played in six rounds. In every round, each player chooses to bid Hi or Lo. The bids are made simultaneously. If all four bid Hi, then all four lose 1 point each. If three players bid Hi and one bids Lo, then the players bidding Hi gain 1 point each and the player bidding Lo loses 3 points. If two players bid Hi and two bid Lo, then the players bidding Hi gain 2 points each and the players bidding Lo lose 2 points each. If one player bids Hi and three bid Lo, then the player bidding Hi gains 3 points and the players bidding Lo lose 1 point each. If all four bid Lo, then all four gain 1 point each.\n\nFour players Arun, Bankim, Charu, and Dipak played the Hi-Lo game. The following facts are known about their game:\n\n1. At the end of three rounds, Arun had scored 6 points, Dipak had scored 2 points, Bankim and Charu had scored -2 points each.\n\n2. At the end of six rounds, Arun had scored 7 points, Bankim and Dipak had scored -1 point each, and Charu had scored -5 points.\n\n3. Dipak's score in the third round was less than his score in the first round but was more than his score in the second round.\n\n4. In exactly two out of the six rounds, Arun was the only player who bid Hi.\n\nIn which of the following rounds, was Arun DEFINITELY the only player to bid Hi?",
-    "options": [
-      "Second",
-      "Fourth",
-      "Third",
-      "First"
-    ],
-    "answer": 0,
     "explanation": "As per the given conditions the table of first three rounds is given below Table - I Arun Bankim Charu Dipak Round 1 Hi (+2) Lo (-2) Lo (-2) Hi (+2) Round 2 Hi (+3) Lo (-1) Lo (-1) Lo (-1) Round 3 Lo (+1) Lo (+1) Lo (+1) Lo (+1) Actual CAT 2020 Slot III (Answer Keys) Total 6 -2 -2 2 So, at the end of three rounds, Arun had scored 6 points, Dipak had scored 2 points, Bankim and Charu had scored -2 points each. Now with the further condition being given that at the end of six rounds, Arun had scored 7 points. Bankim and Dipak had scored 7 points, also with the condition that there has to be one more round after the first three rounds in which Arun was the only player who bid Hi, we can have the following combinations for Rounds 4, 5 & 6. Table - II Arun Bankim Charu Dipak Hi (+3) Lo (-1) Lo (-1) Lo (-1) Hi (-1) Hi (-1) Hi (-1) Hi (-1) Lo (-1) Hi (+1) Lo (-1) Lo (-1) The only round we are sure about Arun being the only player to bid Hi so answer is 1st option.",
     "status": "verified",
     "in_syllabus": true,
@@ -313,20 +306,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "Second",
+      "Fourth",
+      "Third",
+      "First"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2020-s3-q41",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "XYZ organization got into the business of delivering groceries to home at the beginning of the last month. They have a two-day delivery promise. However, their deliveries are unreliable. An order booked on a particular day may be delivered the next day or the day after. If the order is not delivered at the end of two days, then the order is declared as lost at the end of the second day. XYZ then does not deliver the order, but informs the customer, marks the order as lost, returns the payment and pays a penalty for non-delivery.\n\nThe following table provides details about the operations of XYZ for a week of the last month. The first column gives the date, the second gives the cumulative number of orders that were booked up to and including that day. The third column represents the number of orders delivered on that day. The last column gives the cumulative number of orders that were lost up to and including that day.\n\nIt is known that the numbers of orders that were booked on the 11th, 12th, and 13th of the last month that took two days to deliver were 4, 6, and 8 respectively.\n\nAmong the following days, the largest fraction of orders booked on which day was lost?",
-    "options": [
-      "13th",
-      "16th",
-      "15th",
-      "14th"
-    ],
-    "answer": 2,
     "explanation": "Firstly we will convert the cumulative values to normal frequency model. So the new table becomes Day Orders Booked Orders Delivered Orders Lost 13th 11 14th 30 27 1 15th 28 23 2 Actual CAT 2020 Slot III (Answer Keys) 16th 25 11 12 17th 25 21 12 18th 5 13 2 19th 5 14 9 As is given that number of orders that were booked on 11th, 12th and 13th of the last month that took 2 days to deliver were 4, 6 and 8 respectively, so we can say that on the 13th day, the breakup of 11 orders which were delivered will be 4 + 7. Hence the remaining 7 orders must have been booked on 12th day. Similarly, we can get the breakup of 27 orders which were delivered on 14th day will be 6 + 21. Hence the remaining 21 orders must have been booked on 13th day. Similarly, we can get the breakup of 23 orders which were delivered on 15th day will be 8 + 15. Hence the remaining 15 orders must have been booked on 14th day. But we can see that there are 2 orders which are lost on 15th day. These must have been booked on 13th day. As 12 orders on 16th day are lost, so they must have been booked on 14th day. So we can say that breakup of 11 orders on day 16 will be 3 + 8. Hence 3 orders delivered on 16th day must have been ordered on 14th day and remaining 8 orders must have been booked on 15th day. Moving in this pattern, we can find the breakup of 17th, 18th and 19th day and we can get the final table as follows:: Day Orders Booked Orders Delivered (Day wise) Orders Lost 13th 4 (11th day) + 7 (12th day) 14th 30 6 (12th day) + 21 (13th day) 1 15th 28 8 (13th day) + 15 (14th day) 2 (13th day) 16th 25 3 (14th day) + 8 (15th day) 12 (14th day) 17th 25 8 (15th day) + 13 (16th day) 12 (15th day) 18th 5 10 (16th day) + 3 (17th day) 2 (16th day) 19th 5 13 (17th day) + 1 (18th day) 9 (17th day) Now we can find the number of orders booked on 13th day = 21 + 8 + 2 = 31. Now we can find all the answers: Orders lost as a fraction of orders booked was maximum on 15th day which is equal to 12/28.",
     "status": "verified",
     "in_syllabus": true,
@@ -351,20 +344,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "13th",
+      "16th",
+      "15th",
+      "14th"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2020-s3-q42",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "XYZ organization got into the business of delivering groceries to home at the beginning of the last month. They have a two-day delivery promise. However, their deliveries are unreliable. An order booked on a particular day may be delivered the next day or the day after. If the order is not delivered at the end of two days, then the order is declared as lost at the end of the second day. XYZ then does not deliver the order, but informs the customer, marks the order as lost, returns the payment and pays a penalty for non-delivery.\n\nThe following table provides details about the operations of XYZ for a week of the last month. The first column gives the date, the second gives the cumulative number of orders that were booked up to and including that day. The third column represents the number of orders delivered on that day. The last column gives the cumulative number of orders that were lost up to and including that day.\n\nIt is known that the numbers of orders that were booked on the 11th, 12th, and 13th of the last month that took two days to deliver were 4, 6, and 8 respectively.\n\nOn which of the following days was the number of orders booked the highest?",
-    "options": [
-      "15th",
-      "13th",
-      "14th",
-      "12th"
-    ],
-    "answer": 1,
     "explanation": "Firstly we will convert the cumulative values to normal frequency model. So the new table becomes Day Orders Booked Orders Delivered Orders Lost 13th 11 14th 30 27 1 15th 28 23 2 16th 25 11 12 17th 25 21 12 18th 5 13 2 19th 5 14 9 As is given that number of orders that were booked on 11th, 12th and 13th of the last month that took 2 days to deliver were 4, 6 and 8 respectively, so we can say that on the 13th day, the breakup of 11 orders which were delivered will be 4 + 7. Hence the remaining 7 orders must have been booked on 12th day. Similarly, we can get the breakup of 27 orders which were delivered on 14th day will be 6 + 21. Hence the remaining 21 Actual CAT 2020 Slot III (Answer Keys) orders must have been booked on 13th day. Similarly, we can get the breakup of 23 orders which were delivered on 15th day will be 8 + 15. Hence the remaining 15 orders must have been booked on 14th day. But we can see that there are 2 orders which are lost on 15th day. These must have been booked on 13th day. As 12 orders on 16th day are lost, so they must have been booked on 14th day. So we can say that breakup of 11 orders on day 16 will be 3 + 8. Hence 3 orders delivered on 16th day must have been ordered on 14th day and remaining 8 orders must have been booked on 15th day. Moving in this pattern, we can find the breakup of 17th, 18th and 19th day and we can get the final table as follows:: Day Orders Booked Orders Delivered (Day wise) Orders Lost 13th 4 (11th day) + 7 (12th day) 14th 30 6 (12th day) + 21 (13th day) 1 15th 28 8 (13th day) + 15 (14th day) 2 (13th day) 16th 25 3 (14th day) + 8 (15th day) 12 (14th day) 17th 25 8 (15th day) + 13 (16th day) 12 (15th day) 18th 5 10 (16th day) + 3 (17th day) 2 (16th day) 19th 5 13 (17th day) + 1 (18th day) 9 (17th day) Now we can find the number of orders booked on 13th day = 21 + 8 + 2 = 31. Now we can find all the answers: We can see that highest number of orders were booked on 13th day i.e 31.",
     "status": "verified",
     "in_syllabus": true,
@@ -389,20 +382,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "15th",
+      "13th",
+      "14th",
+      "12th"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2020-s3-q43",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "XYZ organization got into the business of delivering groceries to home at the beginning of the last month. They have a two-day delivery promise. However, their deliveries are unreliable. An order booked on a particular day may be delivered the next day or the day after. If the order is not delivered at the end of two days, then the order is declared as lost at the end of the second day. XYZ then does not deliver the order, but informs the customer, marks the order as lost, returns the payment and pays a penalty for non-delivery.\n\nThe following table provides details about the operations of XYZ for a week of the last month. The first column gives the date, the second gives the cumulative number of orders that were booked up to and including that day. The third column represents the number of orders delivered on that day. The last column gives the cumulative number of orders that were lost up to and including that day.\n\nIt is known that the numbers of orders that were booked on the 11th, 12th, and 13th of the last month that took two days to deliver were 4, 6, and 8 respectively.\n\nThe delivery ratio for a given day is defined as the ratio of the number of orders booked on that day which are delivered on the next day to the number of orders booked on that day which are delivered on the second day after booking. On which of the following days, was the delivery ratio the highest?",
-    "options": [
-      "13th",
-      "15th",
-      "14th",
-      "16th"
-    ],
-    "answer": 2,
     "explanation": "Firstly we will convert the cumulative values to normal frequency model. So the new table becomes Day Orders Booked Orders Delivered Orders Lost 13th 11 14th 30 27 1 15th 28 23 2 16th 25 11 12 17th 25 21 12 18th 5 13 2 19th 5 14 9 As is given that number of orders that were booked on 11th, 12th and 13th of the last month that took 2 days to deliver were 4, 6 and 8 respectively, so we can say that on the 13th day, the breakup of 11 orders which were delivered will be 4 + 7. Hence the remaining 7 orders must have been booked on 12th day. Similarly, we can get the breakup of 27 orders which were delivered on 14th day will be 6 + 21. Hence the remaining 21 orders must have been booked on 13th day. Similarly, we can get the breakup of 23 orders which were delivered on 15th day will be 8 + 15. Hence the remaining 15 orders must have been booked on 14th day. But we can see that there are 2 orders which are lost on 15th day. These must have been booked on 13th day. As 12 orders on 16th day are lost, so they must have been booked on 14th day. So we can say that breakup of 11 orders on day 16 will be 3 + 8. Hence 3 orders delivered on 16th day must have been ordered on 14th day and remaining 8 orders must have been booked on 15th day. Actual CAT 2020 Slot III (Answer Keys) Moving in this pattern, we can find the breakup of 17th, 18th and 19th day and we can get the final table as follows:: Day Orders Booked Orders Delivered (Day wise) Orders Lost 13th 4 (11th day) + 7 (12th day) 14th 30 6 (12th day) + 21 (13th day) 1 15th 28 8 (13th day) + 15 (14th day) 2 (13th day) 16th 25 3 (14th day) + 8 (15th day) 12 (14th day) 17th 25 8 (15th day) + 13 (16th day) 12 (15th day) 18th 5 10 (16th day) + 3 (17th day) 2 (16th day) 19th 5 13 (17th day) + 1 (18th day) 9 (17th day) Now we can find the number of orders booked on 13th day = 21 + 8 + 2 = 31. Now we can find all the answers: Delivery Ratio is highest for 14th day which is equal to 15 : 3 Þ 5 : 1. Hence 3rd option.",
     "status": "verified",
     "in_syllabus": true,
@@ -427,20 +420,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "13th",
+      "15th",
+      "14th",
+      "16th"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2020-s3-q44",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "XYZ organization got into the business of delivering groceries to home at the beginning of the last month. They have a two-day delivery promise. However, their deliveries are unreliable. An order booked on a particular day may be delivered the next day or the day after. If the order is not delivered at the end of two days, then the order is declared as lost at the end of the second day. XYZ then does not deliver the order, but informs the customer, marks the order as lost, returns the payment and pays a penalty for non-delivery.\n\nThe following table provides details about the operations of XYZ for a week of the last month. The first column gives the date, the second gives the cumulative number of orders that were booked up to and including that day. The third column represents the number of orders delivered on that day. The last column gives the cumulative number of orders that were lost up to and including that day.\n\nIt is known that the numbers of orders that were booked on the 11th, 12th, and 13th of the last month that took two days to deliver were 4, 6, and 8 respectively.\n\nThe average time taken to deliver orders booked on a particular day is computed as follows. Let the number of orders delivered the next day be x and the number of orders delivered the day after be y. Then the average time to deliver order is (x+2y)/(x+y). On which of the following days was the average time taken to deliver orders booked the least?",
-    "options": [
-      "16th",
-      "15th",
-      "13th",
-      "14th"
-    ],
-    "answer": 3,
     "explanation": "Firstly we will convert the cumulative values to normal frequency model. So the new table becomes Day Orders Booked Orders Delivered Orders Lost 13th 11 14th 30 27 1 15th 28 23 2 16th 25 11 12 17th 25 21 12 18th 5 13 2 19th 5 14 9 As is given that number of orders that were booked on 11th, 12th and 13th of the last month that took 2 days to deliver were 4, 6 and 8 respectively, so we can say that on the 13th day, the breakup of 11 orders which were delivered will be 4 + 7. Hence the remaining 7 orders must have been booked on 12th day. Similarly, we can get the breakup of 27 orders which were delivered on 14th day will be 6 + 21. Hence the remaining 21 orders must have been booked on 13th day. Similarly, we can get the breakup of 23 orders which were delivered on 15th day will be 8 + 15. Hence the remaining 15 orders must have been booked on 14th day. But we can see that there are 2 orders which are lost on 15th day. These must have been booked on 13th day. As 12 orders on 16th day are lost, so they must have been booked on 14th day. So we can say that breakup of 11 orders on day 16 will be 3 + 8. Hence 3 orders delivered on 16th day must have been ordered on 14th day and remaining 8 orders must have been booked on 15th day. Moving in this pattern, we can find the breakup of 17th, 18th and 19th day and we can get the final table as follows:: Day Orders Booked Orders Delivered (Day wise) Orders Lost 13th 4 (11th day) + 7 (12th day) 14th 30 6 (12th day) + 21 (13th day) 1 15th 28 8 (13th day) + 15 (14th day) 2 (13th day) 16th 25 3 (14th day) + 8 (15th day) 12 (14th day) 17th 25 8 (15th day) + 13 (16th day) 12 (15th day) 18th 5 10 (16th day) + 3 (17th day) 2 (16th day) 19th 5 13 (17th day) + 1 (18th day) 9 (17th day) Actual CAT 2020 Slot III (Answer Keys) Now we can find the number of orders booked on 13th day = 21 + 8 + 2 = 31. Now we can find all the answers: Average time taken as given in the question is least for 14th day which is equal to",
     "status": "verified",
     "in_syllabus": true,
@@ -465,20 +458,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "16th",
+      "15th",
+      "13th",
+      "14th"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2020-s3-q37",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "A survey of 600 schools in India was conducted to gather information about their online teaching learning processes (OTLP).\n\nThe following four facilities were studied.\n\nF1: Own software for OTLP\n\nF2: Trained teachers for OTLP\n\nF3: Training materials for OTLP\n\nF4: All students having Laptops\n\nThe following observations were summarized from the survey.\n\n1. 80 schools did not have any of the four facilities - F1, F2, F3, F4.\n\n2. 40 schools had all four facilities.\n\n3. The number of schools with only F1, only F2, only F3, and only F4 was 25, 30, 26 and 20 respectively.\n\n4. The number of schools with exactly three of the facilities was the same irrespective of which three were considered.\n\n5. 313 schools had F2.\n\n6. 26 schools had only F2 and F3 (but neither F1 nor F4).\n\n7. Among the schools having F4, 24 had only F3, and 45 had only F2.\n\n8. 162 schools had both F1 and F2.\n\n9. The number of schools having F1 was the same as the number of schools having F4.\n\nWhat was the total number of schools having exactly three of the four facilities?",
-    "options": [
-      "200",
-      "50",
-      "64",
-      "80"
-    ],
-    "answer": 0,
     "explanation": "Number of schools who do not have any of these 4 facilities = 80 2a + 40 + b = 162……….(1) 162 + 30 + 26 + a + 45 = 313…….(2). So a = 50. Putting this value of a in equation (1), we get b = 22. As the number of schools having F1 was the same as the number of schools having F4, so 25 + c + a + d + b + a + 40 + a = a + 40 + a + 24 + d + a + 45 + 20 Þ25 + c + 22 + 40 = 129 Þ c = 42. Also 25 + c + a + d + 162 + 30 + 26 + a + 45 + 26 + 24 + 20 + 80 = 600 ⇒ 25 + 42 + 50 + d + 162 + 30 + 26 + 50 + 45 + 26 + 24 + 20 + 20 + 80 = 600 ⇒ d = 20 So we get the final diagram as follows: Number of schools having exactly three of the four facilities = 50 + 50 + 50 + 50 = 200",
     "status": "verified",
     "in_syllabus": true,
@@ -503,20 +496,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "200",
+      "50",
+      "64",
+      "80"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2020-s3-q38",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "A survey of 600 schools in India was conducted to gather information about their online teaching learning processes (OTLP).\n\nThe following four facilities were studied.\n\nF1: Own software for OTLP\n\nF2: Trained teachers for OTLP\n\nF3: Training materials for OTLP\n\nF4: All students having Laptops\n\nThe following observations were summarized from the survey.\n\n1. 80 schools did not have any of the four facilities - F1, F2, F3, F4.\n\n2. 40 schools had all four facilities.\n\n3. The number of schools with only F1, only F2, only F3, and only F4 was 25, 30, 26 and 20 respectively.\n\n4. The number of schools with exactly three of the facilities was the same irrespective of which three were considered.\n\n5. 313 schools had F2.\n\n6. 26 schools had only F2 and F3 (but neither F1 nor F4).\n\n7. Among the schools having F4, 24 had only F3, and 45 had only F2.\n\n8. 162 schools had both F1 and F2.\n\n9. The number of schools having F1 was the same as the number of schools having F4.\n\nWhat was the number of schools having facilities F2 and F4?",
-    "options": [
-      "85",
-      "95",
-      "45",
-      "185"
-    ],
-    "answer": 3,
     "explanation": "Actual CAT 2020 Slot III (Answer Keys) Explanation:- Number of schools who do not have any of these 4 facilities = 80 2a + 40 + b = 162……….(1) 162 + 30 + 26 + a + 45 = 313…….(2). So a = 50. Putting this value of a in equation (1), we get b = 22. As the number of schools having F1 was the same as the number of schools having F4, so 25 + c + a + d + b + a + 40 + a = a + 40 + a + 24 + d + a + 45 + 20 Þ25 + c + 22 + 40 = 129 Þ c = 42. Also 25 + c + a + d + 162 + 30 + 26 + a + 45 + 26 + 24 + 20 + 80 = 600 ⇒ 25 + 42 + 50 + d + 162 + 30 + 26 + 50 + 45 + 26 + 24 + 20 + 20 + 80 = 600 ⇒ d = 20 So we get the final diagram as follows: Number of schools having facilities F2 and F4 = 40 + 50 + 50 + 45 = 185",
     "status": "verified",
     "in_syllabus": true,
@@ -541,20 +534,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "85",
+      "95",
+      "45",
+      "185"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2020-s3-q27",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Sixteen patients in a hospital must undergo a blood test for a disease. It is known that exactly one of them has the disease. The hospital has only eight testing kits and has decided to pool blood samples of patients into eight vials for the tests. The patients are numbered 1 through 16, and the vials are labelled A, B, C, D, E, F, G, and H. The following table shows the vials into which each patient's blood sample is distributed.\n\n\n\nIf a patient has the disease, then each vial containing his/her blood sample will test positive. If a vial tests positive, one of the patients whose blood samples were mixed in the vial has the disease. If a vial tests negative, then none of the patients whose blood samples were mixed in the vial has the disease.\n\nSuppose vial C tests positive and vials A, E and H test negative. Which patient has the disease?",
-    "options": [
-      "Patient 2",
-      "Patient 6",
-      "Patient 14",
-      "Patient 8"
-    ],
-    "answer": 1,
     "explanation": "Since vial C tests positive so the patient who has the disease has to be one of the following:- 5, 6, 7, 8, 13, 14, 15, 16, but as vial E tests negative so patients 15, 16, 7 and 8 are ruled out, similarly as vial H tests negative so patients 5 and 13 are also ruled out. Also as vial A tests negative so patients 13, 14, 15,16 are ruled out. Hence we are only left with patient 6 who has the disease.",
     "status": "verified",
     "in_syllabus": true,
@@ -581,20 +574,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "Patient 2",
+      "Patient 6",
+      "Patient 14",
+      "Patient 8"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2020-s3-q28",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Sixteen patients in a hospital must undergo a blood test for a disease. It is known that exactly one of them has the disease. The hospital has only eight testing kits and has decided to pool blood samples of patients into eight vials for the tests. The patients are numbered 1 through 16, and the vials are labelled A, B, C, D, E, F, G, and H. The following table shows the vials into which each patient's blood sample is distributed.\n\n\n\nIf a patient has the disease, then each vial containing his/her blood sample will test positive. If a vial tests positive, one of the patients whose blood samples were mixed in the vial has the disease. If a vial tests negative, then none of the patients whose blood samples were mixed in the vial has the disease.\n\nSuppose vial A tests positive and vials D and G test negative. Which of the following vials should we test next to identify the patient with the disease?",
-    "options": [
-      "Vial C",
-      "Vial H",
-      "Vial B",
-      "Vial E"
-    ],
-    "answer": 3,
     "explanation": "Since vial A tests positive and vials D and G test negative so from the given table the only possible patients with the disease can be 13 or 15. To eliminate between 13 and 15 numbered patients vial E or F can be tested as they both have vials A, C and H, as common vials. So answer is 4th option",
     "status": "verified",
     "in_syllabus": true,
@@ -621,20 +614,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "Vial C",
+      "Vial H",
+      "Vial B",
+      "Vial E"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2020-s3-q29",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Sixteen patients in a hospital must undergo a blood test for a disease. It is known that exactly one of them has the disease. The hospital has only eight testing kits and has decided to pool blood samples of patients into eight vials for the tests. The patients are numbered 1 through 16, and the vials are labelled A, B, C, D, E, F, G, and H. The following table shows the vials into which each patient's blood sample is distributed.\n\n\n\nIf a patient has the disease, then each vial containing his/her blood sample will test positive. If a vial tests positive, one of the patients whose blood samples were mixed in the vial has the disease. If a vial tests negative, then none of the patients whose blood samples were mixed in the vial has the disease.\n\nWhich of the following combinations of test results is NOT possible?",
-    "options": [
-      "Vial B positive, vials C, F and H negative",
-      "Vials B and D positive, vials F and H negative",
-      "Vials A and E positive, vials C and D negative",
-      "Vials A and G positive, vials D and E negative"
-    ],
-    "answer": 2,
     "explanation": "Going by options, 1st option is possible and it will result into patient 4 being diseased. 2nd option is possible and it will result into patient 4, 8 or 12 being diseased 3rd option is not possible is not possible as it will result into making all the patients free from disease. 4th option is possible as it will result into patient 14 being diseased. So, 3rd option is the correct answer.",
     "status": "verified",
     "in_syllabus": true,
@@ -661,20 +654,20 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
-    }
+    },
+    "options": [
+      "Vial B positive, vials C, F and H negative",
+      "Vials B and D positive, vials F and H negative",
+      "Vials A and E positive, vials C and D negative",
+      "Vials A and G positive, vials D and E negative"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2020-s3-q30",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Sixteen patients in a hospital must undergo a blood test for a disease. It is known that exactly one of them has the disease. The hospital has only eight testing kits and has decided to pool blood samples of patients into eight vials for the tests. The patients are numbered 1 through 16, and the vials are labelled A, B, C, D, E, F, G, and H. The following table shows the vials into which each patient's blood sample is distributed.\n\n\n\nIf a patient has the disease, then each vial containing his/her blood sample will test positive. If a vial tests positive, one of the patients whose blood samples were mixed in the vial has the disease. If a vial tests negative, then none of the patients whose blood samples were mixed in the vial has the disease.\n\nSuppose one of the lab assistants accidentally mixed two patients' blood samples before they were distributed to the vials. Which of the following correctly represents the set of all possible numbers of positive test results out of the eight vials?",
-    "options": [
-      "{5,6,7,8}",
-      "{4,5}",
-      "{4,5,6,7,8}",
-      "{4,5,6,7}"
-    ],
-    "answer": 2,
     "explanation": "Since every patient’s blood sample is there in 4 vials so with a mixing of two non-diseased patient’s blood samples there will be 4 vials with positive test result. If the mixing of samples includes the sample of the patient suffering from disease then the number of vials testing positive can increase and become 5, 6, 7 or 8 depending upon the number of vials further testing positive because of the mix-up being 1, 2, 3 or 4 whish were earlier testing negative in case of no mix up. So the correct answer is 3rd option",
     "status": "verified",
     "in_syllabus": true,
@@ -701,6 +694,224 @@
       "verify": "two sources agree",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "{5,6,7,8}",
+      "{4,5}",
+      "{4,5,6,7,8}",
+      "{4,5,6,7}"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "cat-2020-s3-q32",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "In how many rounds did Arun bid Hi?",
+    "explanation": "Reviewer set. A review set of {Komal} alone (Q01, Q05) can only come from a Bimal-created question; {Amal} alone (Q10) only from a Komal-created question; {Amal, Bimal} (Q06, Q13) from an SME or a Komal-created question; {Bimal, Komal} (Q07, Q09, Q12) only from an Amar-created question; {Amal, Komal} (Q03, Q11) only from a Bimal-created question; {Amal, Bimal, Komal} (Q02, Q04, Q08) only from an SME. So the only question definitely created by Komal is Q10.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 3",
+      "year": 2020,
+      "version": "Slot 3",
+      "number": 32,
+      "file": "sources/cat/2020/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 32,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "a blind solve typed '1', the key says '4'; the key stands a blind solve typed '1', the key says '4'; the key stands a blind solve typed '1', the key says '4'; the key stands a blind solve typed '1', the key says '4'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1",
+      "solver_agrees": []
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "4"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s3-q33",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "In how many rounds did Bankim bid Lo?",
+    "explanation": "Reviewer set. A question reviewed by all three reviewers (Q02, Q04, Q08) cannot have been created by a reviewer (a creator never reviews their own question: Amar's are reviewed by Bimal first, Bimal's by Komal first, Komal's by Amal first), so they must be SME questions. Every other question is necessarily created by a reviewer, so exactly three questions were definitely created by SMEs.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 3",
+      "year": 2020,
+      "version": "Slot 3",
+      "number": 33,
+      "file": "sources/cat/2020/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 33,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "a blind solve typed '3', the key says '4'; the key stands a blind solve typed '3', the key says '4'; the key stands a blind solve typed '3', the key says '4'; the key stands a blind solve typed '3', the key says '4'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3",
+      "solver_agrees": []
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "4"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s3-q34",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "In how many rounds did all four players make identical bids?",
+    "explanation": "Same Hi-Lo enumeration: 'all four made identical bids' means a round where everybody bid Hi or everybody bid Lo (k = 4 or k = 0). In every consistent game this happens in exactly 2 rounds (in the sample game: round 3 with all Lo and round 6 with all Hi).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 3",
+      "year": 2020,
+      "version": "Slot 3",
+      "number": 34,
+      "file": "sources/cat/2020/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 34,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "2"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s3-q35",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "In how many rounds did Dipak gain exactly 1 point?",
+    "explanation": "Same Hi-Lo enumeration: Dipak's per-round score equals 1 in exactly one round of every consistent game (round 5 of the sample game, where only Bankim bid Hi and Dipak, being Lo, loses 1).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 3",
+      "year": 2020,
+      "version": "Slot 3",
+      "number": 35,
+      "file": "sources/cat/2020/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 35,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "1"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s3-q39",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What was the number of schools having only facilities F1 and F3?",
+    "explanation": "Schools/facilities set (600 schools). Let the 15 Venn cells be the only/pair/triple/quadruple counts; triples are all equal (= k) and all-four = 40. |F1 n F2| = 162 = p12 + 2k + 40, so p12 + 2k = 122. |F2| = 313 = only-F2 30 + p23 26 + p24 45 + p12 + 3k + 40, so p12 + 3k = 172. Hence k = 50 and p12 = 22. Total count: 80 + (25+30+26+20) + (p12+p13+p14+26+45+24) + 4k + 40 = 600, so p13 + p14 = 62. |F1| = 25 + 22 + (p13+p14) + 3(50) + 40 = 299; |F4| = 20 + p14 + 45 + 24 + 150 + 40 = 279 + p14; fact 9 gives |F1| = |F4| so p14 = 20 and p13 = 42. 'Only facilities F1 and F3' = p13 = 42.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 3",
+      "year": 2020,
+      "version": "Slot 3",
+      "number": 39,
+      "file": "sources/cat/2020/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 39,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "42",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "42"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
     }
   }
 ]

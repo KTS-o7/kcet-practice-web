@@ -4,13 +4,6 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Ten objects o1, o2, …, o10 were distributed among Amar, Barat, Charles, Disha, and Elise. Each item went to exactly one person. Each person got exactly two of the items, and this pair of objects is called her/his bundle.\n\nThe following table shows how each person values each object.\n\n\n\nThe value of any bundle by a person is the sum of that person's values of the objects in that bundle. A person X envies another person Y if X values Y's bundle more than X's own bundle.\n\nFor example, hypothetically suppose Amar's bundle consists of o1 and o2, and Barat's bundle consists of o3 and o4. Then Amar values his own bundle at 4 + 9 = 13 and Barat's bundle at 9 + 3 = 12. Hence Amar does not envy Barat. On the other hand, Barat values his own bundle at 7 + 5 = 12 and Amar's bundle at 5 + 9 = 14. Hence Barat envies Amar.\n\nThe following facts are known about the actual distribution of the objects among the five people.\n\n1. If someone's value for an object is 10, then she/he received that object.\n\n2. Objects o1, o2, and o3 were given to three different people.\n\n3. Objects o1 and o8 were given to different people.\n\n4. Three people value their own bundles at 16. No one values her/his own bundle at a number higher than 16.\n\n5. Disha values her own bundle at an odd number. All others value their own bundles at an even number.\n\n6. Some people who value their own bundles less than 16 envy some other people who value their own bundle at 16. No one else envies others.\n\nWhat BEST can be said about object o8?",
-    "options": [
-      "o8 was given to Amar, Charles, or Disha",
-      "o8 was given to Charles",
-      "o8 was given to Disha",
-      "o8 was given to Charles or Disha"
-    ],
-    "answer": 1,
     "explanation": "This set requires the 5x10 valuation table (each person's value for each of o1..o10), which appears only as an image and is not in the text. Only a few illustrative values from the hypothetical example are given, which is not enough to determine the distribution, envy relations, or the holders of o4, o5, o8, o1.",
     "status": "verified",
     "in_syllabus": true,
@@ -39,20 +32,20 @@
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "o8 was given to Amar, Charles, or Disha",
+      "o8 was given to Charles",
+      "o8 was given to Disha",
+      "o8 was given to Charles or Disha"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2021-s2-q40",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Ten objects o1, o2, …, o10 were distributed among Amar, Barat, Charles, Disha, and Elise. Each item went to exactly one person. Each person got exactly two of the items, and this pair of objects is called her/his bundle.\n\nThe following table shows how each person values each object.\n\n\n\nThe value of any bundle by a person is the sum of that person's values of the objects in that bundle. A person X envies another person Y if X values Y's bundle more than X's own bundle.\n\nFor example, hypothetically suppose Amar's bundle consists of o1 and o2, and Barat's bundle consists of o3 and o4. Then Amar values his own bundle at 4 + 9 = 13 and Barat's bundle at 9 + 3 = 12. Hence Amar does not envy Barat. On the other hand, Barat values his own bundle at 7 + 5 = 12 and Amar's bundle at 5 + 9 = 14. Hence Barat envies Amar.\n\nThe following facts are known about the actual distribution of the objects among the five people.\n\n1. If someone's value for an object is 10, then she/he received that object.\n\n2. Objects o1, o2, and o3 were given to three different people.\n\n3. Objects o1 and o8 were given to different people.\n\n4. Three people value their own bundles at 16. No one values her/his own bundle at a number higher than 16.\n\n5. Disha values her own bundle at an odd number. All others value their own bundles at an even number.\n\n6. Some people who value their own bundles less than 16 envy some other people who value their own bundle at 16. No one else envies others.\n\nWho among the following envies someone else?",
-    "options": [
-      "Barat",
-      "Elise",
-      "Charles",
-      "Amar"
-    ],
-    "answer": 3,
     "explanation": "This set requires the 5x10 valuation table (each person's value for each of o1..o10), which appears only as an image and is not in the text. Only a few illustrative values from the hypothetical example are given, which is not enough to determine the distribution, envy relations, or the holders of o4, o5, o8, o1.",
     "status": "verified",
     "in_syllabus": true,
@@ -81,20 +74,20 @@
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "Barat",
+      "Elise",
+      "Charles",
+      "Amar"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2021-s2-q42",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Ten objects o1, o2, …, o10 were distributed among Amar, Barat, Charles, Disha, and Elise. Each item went to exactly one person. Each person got exactly two of the items, and this pair of objects is called her/his bundle.\n\nThe following table shows how each person values each object.\n\n\n\nThe value of any bundle by a person is the sum of that person's values of the objects in that bundle. A person X envies another person Y if X values Y's bundle more than X's own bundle.\n\nFor example, hypothetically suppose Amar's bundle consists of o1 and o2, and Barat's bundle consists of o3 and o4. Then Amar values his own bundle at 4 + 9 = 13 and Barat's bundle at 9 + 3 = 12. Hence Amar does not envy Barat. On the other hand, Barat values his own bundle at 7 + 5 = 12 and Amar's bundle at 5 + 9 = 14. Hence Barat envies Amar.\n\nThe following facts are known about the actual distribution of the objects among the five people.\n\n1. If someone's value for an object is 10, then she/he received that object.\n\n2. Objects o1, o2, and o3 were given to three different people.\n\n3. Objects o1 and o8 were given to different people.\n\n4. Three people value their own bundles at 16. No one values her/his own bundle at a number higher than 16.\n\n5. Disha values her own bundle at an odd number. All others value their own bundles at an even number.\n\n6. Some people who value their own bundles less than 16 envy some other people who value their own bundle at 16. No one else envies others.\n\nObject o4 was given to",
-    "options": [
-      "Elise",
-      "Charles",
-      "Barat",
-      "Disha"
-    ],
-    "answer": 3,
     "explanation": "This set requires the 5x10 valuation table (each person's value for each of o1..o10), which appears only as an image and is not in the text. Only a few illustrative values from the hypothetical example are given, which is not enough to determine the distribution, envy relations, or the holders of o4, o5, o8, o1.",
     "status": "verified",
     "in_syllabus": true,
@@ -123,20 +116,20 @@
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "Elise",
+      "Charles",
+      "Barat",
+      "Disha"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2021-s2-q43",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Ten objects o1, o2, …, o10 were distributed among Amar, Barat, Charles, Disha, and Elise. Each item went to exactly one person. Each person got exactly two of the items, and this pair of objects is called her/his bundle.\n\nThe following table shows how each person values each object.\n\n\n\nThe value of any bundle by a person is the sum of that person's values of the objects in that bundle. A person X envies another person Y if X values Y's bundle more than X's own bundle.\n\nFor example, hypothetically suppose Amar's bundle consists of o1 and o2, and Barat's bundle consists of o3 and o4. Then Amar values his own bundle at 4 + 9 = 13 and Barat's bundle at 9 + 3 = 12. Hence Amar does not envy Barat. On the other hand, Barat values his own bundle at 7 + 5 = 12 and Amar's bundle at 5 + 9 = 14. Hence Barat envies Amar.\n\nThe following facts are known about the actual distribution of the objects among the five people.\n\n1. If someone's value for an object is 10, then she/he received that object.\n\n2. Objects o1, o2, and o3 were given to three different people.\n\n3. Objects o1 and o8 were given to different people.\n\n4. Three people value their own bundles at 16. No one values her/his own bundle at a number higher than 16.\n\n5. Disha values her own bundle at an odd number. All others value their own bundles at an even number.\n\n6. Some people who value their own bundles less than 16 envy some other people who value their own bundle at 16. No one else envies others.\n\nObject o5 was given to",
-    "options": [
-      "Disha",
-      "Elise",
-      "Charles",
-      "Amar"
-    ],
-    "answer": 1,
     "explanation": "This set requires the 5x10 valuation table (each person's value for each of o1..o10), which appears only as an image and is not in the text. Only a few illustrative values from the hypothetical example are given, which is not enough to determine the distribution, envy relations, or the holders of o4, o5, o8, o1.",
     "status": "verified",
     "in_syllabus": true,
@@ -165,20 +158,20 @@
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "Disha",
+      "Elise",
+      "Charles",
+      "Amar"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2021-s2-q44",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Ten objects o1, o2, …, o10 were distributed among Amar, Barat, Charles, Disha, and Elise. Each item went to exactly one person. Each person got exactly two of the items, and this pair of objects is called her/his bundle.\n\nThe following table shows how each person values each object.\n\n\n\nThe value of any bundle by a person is the sum of that person's values of the objects in that bundle. A person X envies another person Y if X values Y's bundle more than X's own bundle.\n\nFor example, hypothetically suppose Amar's bundle consists of o1 and o2, and Barat's bundle consists of o3 and o4. Then Amar values his own bundle at 4 + 9 = 13 and Barat's bundle at 9 + 3 = 12. Hence Amar does not envy Barat. On the other hand, Barat values his own bundle at 7 + 5 = 12 and Amar's bundle at 5 + 9 = 14. Hence Barat envies Amar.\n\nThe following facts are known about the actual distribution of the objects among the five people.\n\n1. If someone's value for an object is 10, then she/he received that object.\n\n2. Objects o1, o2, and o3 were given to three different people.\n\n3. Objects o1 and o8 were given to different people.\n\n4. Three people value their own bundles at 16. No one values her/his own bundle at a number higher than 16.\n\n5. Disha values her own bundle at an odd number. All others value their own bundles at an even number.\n\n6. Some people who value their own bundles less than 16 envy some other people who value their own bundle at 16. No one else envies others.\n\nWhat BEST can be said about the distribution of object o1?",
-    "options": [
-      "o1 was given to Charles",
-      "o1 was given to Charles or Disha",
-      "o1 was given to Disha",
-      "o1 was given to Charles, Disha, or Elise"
-    ],
-    "answer": 2,
     "explanation": "This set requires the 5x10 valuation table (each person's value for each of o1..o10), which appears only as an image and is not in the text. Only a few illustrative values from the hypothetical example are given, which is not enough to determine the distribution, envy relations, or the holders of o4, o5, o8, o1.",
     "status": "verified",
     "in_syllabus": true,
@@ -207,20 +200,20 @@
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "o1 was given to Charles",
+      "o1 was given to Charles or Disha",
+      "o1 was given to Disha",
+      "o1 was given to Charles, Disha, or Elise"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2021-s2-q27",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The different bars in the diagram above provide information about different orders in various categories (Art, Binders, ….) that were booked in the first two weeks of September of a store for one client. The colour and pattern of a bar denotes the ship mode (First Class / Second Class / Standard Class). The left end point of a bar indicates the booking day of the order, while the right end point indicates the dispatch day of the order. The difference between the dispatch day and the booking day (measured in terms of the number of days) is called the processing time of the order. For the same category, an order is considered for booking only after the previous order of the same category is dispatched. No two consecutive orders of the same category had identical ship mode during this period.\n\nFor example, there were only two orders in the furnishing category during this period. The first one was shipped in the Second Class. It was booked on Sep 1 and dispatched on Sep 5. The second order was shipped in the Standard class. It was booked on Sep 5 (although the order might have been placed before that) and dispatched on Sep 12. So the processing times were 4 and 7 days respectively for these orders.\n\nThe sequence of categories -- Art, Binders, Paper and Phones -- in decreasing order of average processing time of their orders\nin this period is:",
-    "options": [
-      "Paper, Binders, Art, Phones",
-      "Phones, Art, Binders, Paper",
-      "Art, Binders, Paper, Phones",
-      "Phones, Binders, Art, Paper"
-    ],
-    "answer": 1,
     "explanation": "The bar chart (booking/dispatch dates per category) that this question refers to is only available as an image and is not present in the text, so neither the average processing times nor the number of one-day orders can be computed.",
     "status": "verified",
     "in_syllabus": true,
@@ -249,20 +242,20 @@
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "Paper, Binders, Art, Phones",
+      "Phones, Art, Binders, Paper",
+      "Art, Binders, Paper, Phones",
+      "Phones, Binders, Art, Paper"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2021-s2-q28",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The different bars in the diagram above provide information about different orders in various categories (Art, Binders, ….) that were booked in the first two weeks of September of a store for one client. The colour and pattern of a bar denotes the ship mode (First Class / Second Class / Standard Class). The left end point of a bar indicates the booking day of the order, while the right end point indicates the dispatch day of the order. The difference between the dispatch day and the booking day (measured in terms of the number of days) is called the processing time of the order. For the same category, an order is considered for booking only after the previous order of the same category is dispatched. No two consecutive orders of the same category had identical ship mode during this period.\n\nFor example, there were only two orders in the furnishing category during this period. The first one was shipped in the Second Class. It was booked on Sep 1 and dispatched on Sep 5. The second order was shipped in the Standard class. It was booked on Sep 5 (although the order might have been placed before that) and dispatched on Sep 12. So the processing times were 4 and 7 days respectively for these orders.\n\nApproximately what percentage of orders had a processing time of one day during the period Sep 1 to Sep 22 (both dates\ninclusive)?",
-    "options": [
-      "16%",
-      "22%",
-      "20%",
-      "25%"
-    ],
-    "answer": 2,
     "explanation": "The bar chart (booking/dispatch dates per category) that this question refers to is only available as an image and is not present in the text, so neither the average processing times nor the number of one-day orders can be computed.",
     "status": "verified",
     "in_syllabus": true,
@@ -291,20 +284,20 @@
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": null,
       "solver_agrees": []
-    }
+    },
+    "options": [
+      "16%",
+      "22%",
+      "20%",
+      "25%"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2021-s2-q29",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The game of Chango is a game where two people play against each other; one of them wins and the other loses, i.e., there are no drawn Chango games. 12 players participated in a Chango championship. They were divided into four groups: Group A consisted of Aruna, Azul, and Arif; Group B consisted of Brinda, Brij, and Biju; Group C consisted of Chitra, Chetan, and Chhavi; and Group D consisted of Dipen, Donna, and Deb.\n\nPlayers within each group had a distinct rank going into the championship. The players have NOT been listed necessarily according to their ranks. In the group stage of the game, the second and third ranked players play against each other, and the winner of that game plays against the first ranked player of the group. The winner of this second game is considered as the winner of the group and enters a semi-final.\n\nThe winners from Groups A and B play against each other in one semi-final, while the winners from Groups C and D play against each other in the other semi-final. The winners of the two semi-finals play against each other in the final to decide the winner of the championship.\n\nIt is known that:\n\n1. Chitra did not win the championship.\n\n2. Aruna did not play against Arif. Brij did not play against Brinda.\n\n3. Aruna, Biju, Chitra, and Dipen played three games each, Azul and Chetan played two games each, and the remaining players played one game each.\n\nWho among the following was DEFINITELY NOT ranked first in his/her group?",
-    "options": [
-      "Brij",
-      "Aruna",
-      "Dipen",
-      "Chitra"
-    ],
-    "answer": 2,
     "explanation": "Working from the game counts (total games = 11): Aruna, Biju, Chitra and Dipen each played 3, Azul and Chetan 2, the rest 1. Aruna must be the group's top-ranked player (if she were 2nd/3rd she would necessarily face Arif), Azul wins game 1 and loses game 2, so Azul is group A's first rank; similarly Chitra must be first in group C. In group D, Dipen cannot be first-ranked, because then one of Donna/Deb would have to win game 1 and play game 2 (2 games) while both played only 1 game; so Dipen is 2nd or 3rd and is definitely not first in his group.",
     "status": "verified",
     "in_syllabus": true,
@@ -333,20 +326,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Brij",
+      "Aruna",
+      "Dipen",
+      "Chitra"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2021-s2-q30",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The game of Chango is a game where two people play against each other; one of them wins and the other loses, i.e., there are no drawn Chango games. 12 players participated in a Chango championship. They were divided into four groups: Group A consisted of Aruna, Azul, and Arif; Group B consisted of Brinda, Brij, and Biju; Group C consisted of Chitra, Chetan, and Chhavi; and Group D consisted of Dipen, Donna, and Deb.\n\nPlayers within each group had a distinct rank going into the championship. The players have NOT been listed necessarily according to their ranks. In the group stage of the game, the second and third ranked players play against each other, and the winner of that game plays against the first ranked player of the group. The winner of this second game is considered as the winner of the group and enters a semi-final.\n\nThe winners from Groups A and B play against each other in one semi-final, while the winners from Groups C and D play against each other in the other semi-final. The winners of the two semi-finals play against each other in the final to decide the winner of the championship.\n\nIt is known that:\n\n1. Chitra did not win the championship.\n\n2. Aruna did not play against Arif. Brij did not play against Brinda.\n\n3. Aruna, Biju, Chitra, and Dipen played three games each, Azul and Chetan played two games each, and the remaining players played one game each.\n\nWhich of the following pairs must have played against each other in the championship?",
-    "options": [
-      "Donna, Chetan",
-      "Azul, Biju",
-      "Deb, Donna",
-      "Chitra, Dipen"
-    ],
-    "answer": 3,
     "explanation": "Chitra must be first-ranked in group C (otherwise she cannot fit the '3 games' and 'Atal/Bihari-style' constraints); she then wins her group's second game, wins the C-vs-D semi-final and plays the final. The C-vs-D semi-final is played by the group C winner (Chitra) and the group D winner (Dipen), so Chitra and Dipen must have played each other.",
     "status": "verified",
     "in_syllabus": true,
@@ -375,20 +368,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Donna, Chetan",
+      "Azul, Biju",
+      "Deb, Donna",
+      "Chitra, Dipen"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2021-s2-q31",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The game of Chango is a game where two people play against each other; one of them wins and the other loses, i.e., there are no drawn Chango games. 12 players participated in a Chango championship. They were divided into four groups: Group A consisted of Aruna, Azul, and Arif; Group B consisted of Brinda, Brij, and Biju; Group C consisted of Chitra, Chetan, and Chhavi; and Group D consisted of Dipen, Donna, and Deb.\n\nPlayers within each group had a distinct rank going into the championship. The players have NOT been listed necessarily according to their ranks. In the group stage of the game, the second and third ranked players play against each other, and the winner of that game plays against the first ranked player of the group. The winner of this second game is considered as the winner of the group and enters a semi-final.\n\nThe winners from Groups A and B play against each other in one semi-final, while the winners from Groups C and D play against each other in the other semi-final. The winners of the two semi-finals play against each other in the final to decide the winner of the championship.\n\nIt is known that:\n\n1. Chitra did not win the championship.\n\n2. Aruna did not play against Arif. Brij did not play against Brinda.\n\n3. Aruna, Biju, Chitra, and Dipen played three games each, Azul and Chetan played two games each, and the remaining players played one game each.\n\nWho won the championship?",
-    "options": [
-      "Brij",
-      "Cannot be determined",
-      "Aruna",
-      "Chitra"
-    ],
-    "answer": 2,
     "explanation": "As worked out: Aruna is first-ranked in A and wins group A, Biju wins group B, so Aruna beats Biju in the A-vs-B semi-final. Chitra is first in C and wins the C-vs-D semi-final (D's winner is Dipen, who must then lose that semi to keep his 3 games), so the final is Aruna vs Chitra; since Chitra did not win the championship, Aruna won it.",
     "status": "verified",
     "in_syllabus": true,
@@ -417,20 +410,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Brij",
+      "Cannot be determined",
+      "Aruna",
+      "Chitra"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2021-s2-q32",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The game of Chango is a game where two people play against each other; one of them wins and the other loses, i.e., there are no drawn Chango games. 12 players participated in a Chango championship. They were divided into four groups: Group A consisted of Aruna, Azul, and Arif; Group B consisted of Brinda, Brij, and Biju; Group C consisted of Chitra, Chetan, and Chhavi; and Group D consisted of Dipen, Donna, and Deb.\n\nPlayers within each group had a distinct rank going into the championship. The players have NOT been listed necessarily according to their ranks. In the group stage of the game, the second and third ranked players play against each other, and the winner of that game plays against the first ranked player of the group. The winner of this second game is considered as the winner of the group and enters a semi-final.\n\nThe winners from Groups A and B play against each other in one semi-final, while the winners from Groups C and D play against each other in the other semi-final. The winners of the two semi-finals play against each other in the final to decide the winner of the championship.\n\nIt is known that:\n\n1. Chitra did not win the championship.\n\n2. Aruna did not play against Arif. Brij did not play against Brinda.\n\n3. Aruna, Biju, Chitra, and Dipen played three games each, Azul and Chetan played two games each, and the remaining players played one game each.\n\nWho among the following did NOT play against Chitra in the championship?",
-    "options": [
-      "Biju",
-      "Aruna",
-      "Dipen",
-      "Chetan"
-    ],
-    "answer": 0,
     "explanation": "Chitra's games were: her group's second game (vs Chetan or Chhavi), the C-vs-D semi-final (vs Dipen) and the final (vs Aruna). Biju lost the A-vs-B semi-final to Aruna and so never met Chitra.",
     "status": "verified",
     "in_syllabus": true,
@@ -459,20 +452,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Biju",
+      "Aruna",
+      "Dipen",
+      "Chetan"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2021-s2-q34",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Ravi works in an online food-delivery company. After each delivery, customers rate Ravi on each of four parameters - Behaviour, Packaging, Hygiene, and Timeliness, on a scale from 1 to 9. If the total of the four rating points is 25 or more, then Ravi gets a bonus of ₹20 for that delivery. Additionally, a customer may or may not give Ravi a tip. If the customer gives a tip, it is either ₹30 or ₹50.\n\nOne day, Ravi made four deliveries - one to each of Atal, Bihari, Chirag and Deepak, and received a total of ₹120 in bonus and tips. He did not get both a bonus and a tip from the same customer.\n\nThe following additional facts are also known.\n\n1. In Timeliness, Ravi received a total of 21 points, and three of the customers gave him the same rating points in this parameter. Atal gave higher rating points than Bihari and Chirag in this parameter.\n\n2. Ravi received distinct rating points in Packaging from the four customers adding up to 29 points. Similarly, Ravi received distinct rating points in Hygiene from the four customers adding up to 26 points.\n\n3. Chirag gave the same rating points for Packaging and Hygiene.\n\n4. Among the four customers, Bihari gave the highest rating points in Packaging, and Chirag gave the highest rating points in Hygiene.\n\n5. Everyone rated Ravi between 5 and 7 in Behaviour. Unique maximum and minimum ratings in this parameter were given by Atal and Deepak respectively.\n\n6. If the customers are ranked based on ratings given by them in individual parameters, then Atal's rank based on Packaging is the same as that based on Hygiene. This is also true for Deepak.\n\nThe COMPLETE list of customers who gave the maximum total rating points to Ravi is",
-    "options": [
-      "Atal and Bihari",
-      "Bihari",
-      "Atal",
-      "Bihari and Chirag"
-    ],
-    "answer": 3,
     "explanation": "Full reconstruction: Behaviour 7/6/6/5 (Atal/Bihari/Chirag/Deepak); Packaging 5/9/8/7 (sum 29, Bihari highest); Hygiene 5/7/8/6 (sum 26, Chirag highest, Chirag's Hygiene = his Packaging 8); Timeliness 6/5/5/5 (sum 21, three equal, Atal higher). Totals: Atal 23, Bihari 27, Chirag 27, Deepak 23, so the maximum total is shared by Bihari and Chirag.",
     "status": "verified",
     "in_syllabus": true,
@@ -501,20 +494,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Atal and Bihari",
+      "Bihari",
+      "Atal",
+      "Bihari and Chirag"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2021-s2-q36",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Ravi works in an online food-delivery company. After each delivery, customers rate Ravi on each of four parameters - Behaviour, Packaging, Hygiene, and Timeliness, on a scale from 1 to 9. If the total of the four rating points is 25 or more, then Ravi gets a bonus of ₹20 for that delivery. Additionally, a customer may or may not give Ravi a tip. If the customer gives a tip, it is either ₹30 or ₹50.\n\nOne day, Ravi made four deliveries - one to each of Atal, Bihari, Chirag and Deepak, and received a total of ₹120 in bonus and tips. He did not get both a bonus and a tip from the same customer.\n\nThe following additional facts are also known.\n\n1. In Timeliness, Ravi received a total of 21 points, and three of the customers gave him the same rating points in this parameter. Atal gave higher rating points than Bihari and Chirag in this parameter.\n\n2. Ravi received distinct rating points in Packaging from the four customers adding up to 29 points. Similarly, Ravi received distinct rating points in Hygiene from the four customers adding up to 26 points.\n\n3. Chirag gave the same rating points for Packaging and Hygiene.\n\n4. Among the four customers, Bihari gave the highest rating points in Packaging, and Chirag gave the highest rating points in Hygiene.\n\n5. Everyone rated Ravi between 5 and 7 in Behaviour. Unique maximum and minimum ratings in this parameter were given by Atal and Deepak respectively.\n\n6. If the customers are ranked based on ratings given by them in individual parameters, then Atal's rank based on Packaging is the same as that based on Hygiene. This is also true for Deepak.\n\nWhat BEST can be concluded about the tip amount given by Deepak?",
-    "options": [
-      "Either Rs. 0 or Rs. 30 or Rs. 50",
-      "Rs. 50",
-      "Either Rs. 30 or Rs. 50",
-      "Rs. 30"
-    ],
-    "answer": 2,
     "explanation": "With the reconstructed ratings, Bihari and Chirag (27 each) both get the Rs 20 bonus and no tip, while Atal and Deepak (23 each) get no bonus. Tips must total Rs 80 = 30 + 50, and it is not determined which of Atal/Deepak gives which, so Deepak's tip is either Rs 30 or Rs 50.",
     "status": "verified",
     "in_syllabus": true,
@@ -543,20 +536,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Either Rs. 0 or Rs. 30 or Rs. 50",
+      "Rs. 50",
+      "Either Rs. 30 or Rs. 50",
+      "Rs. 30"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2021-s2-q37",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Ravi works in an online food-delivery company. After each delivery, customers rate Ravi on each of four parameters - Behaviour, Packaging, Hygiene, and Timeliness, on a scale from 1 to 9. If the total of the four rating points is 25 or more, then Ravi gets a bonus of ₹20 for that delivery. Additionally, a customer may or may not give Ravi a tip. If the customer gives a tip, it is either ₹30 or ₹50.\n\nOne day, Ravi made four deliveries - one to each of Atal, Bihari, Chirag and Deepak, and received a total of ₹120 in bonus and tips. He did not get both a bonus and a tip from the same customer.\n\nThe following additional facts are also known.\n\n1. In Timeliness, Ravi received a total of 21 points, and three of the customers gave him the same rating points in this parameter. Atal gave higher rating points than Bihari and Chirag in this parameter.\n\n2. Ravi received distinct rating points in Packaging from the four customers adding up to 29 points. Similarly, Ravi received distinct rating points in Hygiene from the four customers adding up to 26 points.\n\n3. Chirag gave the same rating points for Packaging and Hygiene.\n\n4. Among the four customers, Bihari gave the highest rating points in Packaging, and Chirag gave the highest rating points in Hygiene.\n\n5. Everyone rated Ravi between 5 and 7 in Behaviour. Unique maximum and minimum ratings in this parameter were given by Atal and Deepak respectively.\n\n6. If the customers are ranked based on ratings given by them in individual parameters, then Atal's rank based on Packaging is the same as that based on Hygiene. This is also true for Deepak.\n\nIn which parameter did Atal give the maximum rating points to Ravi?",
-    "options": [
-      "Hygiene",
-      "Packaging",
-      "Timeliness",
-      "Behaviour"
-    ],
-    "answer": 3,
     "explanation": "Atal's ratings are Behaviour 7, Packaging 5, Hygiene 5, Timeliness 6, so his maximum is in Behaviour.",
     "status": "verified",
     "in_syllabus": true,
@@ -585,20 +578,20 @@
       "solver_agrees": [
         "blind-solve"
       ]
-    }
+    },
+    "options": [
+      "Hygiene",
+      "Packaging",
+      "Timeliness",
+      "Behaviour"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2021-s2-q38",
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Ravi works in an online food-delivery company. After each delivery, customers rate Ravi on each of four parameters - Behaviour, Packaging, Hygiene, and Timeliness, on a scale from 1 to 9. If the total of the four rating points is 25 or more, then Ravi gets a bonus of ₹20 for that delivery. Additionally, a customer may or may not give Ravi a tip. If the customer gives a tip, it is either ₹30 or ₹50.\n\nOne day, Ravi made four deliveries - one to each of Atal, Bihari, Chirag and Deepak, and received a total of ₹120 in bonus and tips. He did not get both a bonus and a tip from the same customer.\n\nThe following additional facts are also known.\n\n1. In Timeliness, Ravi received a total of 21 points, and three of the customers gave him the same rating points in this parameter. Atal gave higher rating points than Bihari and Chirag in this parameter.\n\n2. Ravi received distinct rating points in Packaging from the four customers adding up to 29 points. Similarly, Ravi received distinct rating points in Hygiene from the four customers adding up to 26 points.\n\n3. Chirag gave the same rating points for Packaging and Hygiene.\n\n4. Among the four customers, Bihari gave the highest rating points in Packaging, and Chirag gave the highest rating points in Hygiene.\n\n5. Everyone rated Ravi between 5 and 7 in Behaviour. Unique maximum and minimum ratings in this parameter were given by Atal and Deepak respectively.\n\n6. If the customers are ranked based on ratings given by them in individual parameters, then Atal's rank based on Packaging is the same as that based on Hygiene. This is also true for Deepak.\n\nWhat rating did Deepak give on Packaging?",
-    "options": [
-      "7",
-      "5",
-      "6",
-      "8"
-    ],
-    "answer": 0,
     "explanation": "The only consistent assignment of Packaging values is Atal 5, Bihari 9, Chirag 8, Deepak 7, so Deepak gave 7 on Packaging.",
     "status": "verified",
     "in_syllabus": true,
@@ -627,6 +620,183 @@
       "solver_agrees": [
         "blind-solve"
       ]
+    },
+    "options": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "cat-2021-s2-q41",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "What is Amar's value for his own bundle?",
+    "explanation": "Since, Bharat value o9 = 10 and Elsie value o10 = 10, they definitely receive so Also, three people value their bundle = 16 and no value could be greater than 16 (Except Disha as she values her bundle as odd, number) The other object of Bharat must be o7 = 6 to make it total = 16 (even) And the other object of Elsie must be either o1 or o5 Now if Amar value his bundle = 16, objects received o2 or o3 = 9 and o5 or o8 = 7 Let say combination is o2 and o5, in that case Elsie must get o1 Then Charles get either o3 or o8 along with o6, total value = 12, But Charles with those objects and score will not envy Amar as his bundle value is either equal or greater than Amar. Likewise, in other cases as well, Charles bundle value cannot be 12 So, Charles bundle value must be = 16 and Amar bundle value must be = 12 Rest of the information can be gathered as follows Amar Barat Charles Disha Elise o1 × × × o1 = 8 × o2 × × × o2/o3 = 9 o2/o3 = 8 o3 × × × o4 × × × o4 = 5 × o5 × × × × o5 = 6 o6 o6 = 3 × × × × o7 × o7 = 6 × × × o8 × × o8 = 8 × × o9 × o9 = 10 × × × o10 × × × × o10 = 10 Bundle Value 12 16 16 13 16 Now question can be answered using the above table Amar’s bundle value = 12 Actual CAT 2021 Slot II (Answer Keys)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2021-s2-756_489168_0_3064786_223333333333333.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 2",
+      "year": 2021,
+      "version": "Slot 2",
+      "number": 41,
+      "file": "sources/cat/2021/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 41,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "12"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2021-s2-q25",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How many days between Sep 1 and Sep 14 (both inclusive) had no booking from this client considering all the above categories?",
+    "explanation": "Booking/dispatch Gantt chart (15 categories, Sep 1-22, three ship modes). Reading each bar's left end (booking day) and right end (dispatch day): Art 1-3, 3-4, 4-6, 6-13, 13-21; Binders 1-2, 2-4, 4-5, 5-16; Paper 2-4, 4-7, 7-12; Phones 2-4, 4-5, 5-17; Appliances 2-4, 4-12; Bookcases 3-4, 4-6, 6-7; Fasteners 2-4, 4-6, 6-8; Furnishings 1-5, 5-12 (matches the example given in the paper); Labels 2-4, 4-12; Tables 2-4, 4-10; Chairs 2-3, 3-9; Accessories 1-19; Envelopes 3-7; Storage 2-7, 7-22. The booking days falling in Sep 1-14 are therefore 1, 2, 3, 4, 5, 6, 7 and 13, so the days with no booking are Sep 8, 9, 10, 11, 12 and 14 - six days.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2021-s2-756_489168_0_3064786_dirl_qp233.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 2",
+      "year": 2021,
+      "version": "Slot 2",
+      "number": 25,
+      "file": "sources/cat/2021/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 25,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "6",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "6"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2021-s2-q26",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What was the average processing time of all orders in the categories which had only one type of ship mode?",
+    "explanation": "Same chart. The categories whose orders used only one ship mode are Accessories (a single Standard-class order, booked Sep 1, dispatched Sep 19, processing time 18) and Envelopes (a single Standard-class order, booked Sep 3, dispatched Sep 7, processing time 4); every other category has at least two modes (e.g. Art S,B,F,B,S; Furnishings B,S; Storage B,S). The average processing time over the orders of those categories is (18 + 4)/2 = 11.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2021-s2-756_489168_0_3064786_dirl_qp233.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 2",
+      "year": 2021,
+      "version": "Slot 2",
+      "number": 26,
+      "file": "sources/cat/2021/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 26,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "11",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "11"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2021-s2-q35",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What rating did Atal give on Timeliness?",
+    "explanation": "The total tip received is Rs. 120 Now 120 = 20 + 20 + 30 + 50 or 20 + 50 + 50 + 0 or 30 + 30 + 30 + 30 It is given that in Timeliness, Ravi received a total of 21 points. As per point 1, let Atal gave x points then Bihari, Chirag and Deepak will give y each, s.t. x > y & x + 3y = 21 ⇒ (x, y) are (6, 5) or (9, 4) Total of Packaging is 29 with all distinct ratings ⇒ 29 = 9 + 8 + 7 + 5 Hygiene also has distinct ratings with a total of 26. Now 26 = 9 + 8 + 7 + 2 or 9 + 8 + 6 + 3 or 9 + 8 + 5 + 4 or 8 + 7 + 6 + 5 Point 4 says that Chirag gave highest rating to hygiene, and also rating of Chirag as per point 3 is same for packaging & hygiene. So Chirag cannot give rating 9 to packaging as Bihari is the one giving highest rating to packaging. ∴ Chirag will give highest rating of 8 to hygiene and therefore 26 = 8 + 7 + 6 + 5 Using the point 5, the partial table can be as follows: Behaviour Packaging Hygiene Timeliness Total Atal 7 x Bihari 6 9 y Chirag 6 8 8 y Deepak 5 y Actual CAT 2021 Slot II (Answer Keys) Total 9 26 21 Point 6 says that Atal’s Rank in Packaging & hygiene is same. So it can be rank 3 or 4 and the same is true for Deepak also. Two cases arise here: Case I:- If Atal’s rank is 3rd in packaging and hygiene. In this case Atal’s rating in packaging will be 7 and in hygiene will be 6 Deepak will be ranked 4 in these parameters with ratings 5 each. Also taking the possible values of timeliness, the table will look like as follows Behaviour Packaging Hygiene Timeliness Total Atal 7 7 6 6/9 26/29 Bihari 6 9 7 5/4 27/26 Chirag 6 8 8 5/4 27/26 Deepak 5 5 5 5/4 20/19 Total 29 26 21 In this case Ravi will get bonus of Rs 20 each from Atal, Bihari & Chirag. From Deepak he can get maximum Rs 50 as tip. So his total will not be Rs 120 therefore, this case is wrong. Case II:- If Atal’s rank is 4th in packaging and hygiene. In this case Atal’s ratings in these two parameters will be 5 each and Deepak’s rank will be third with ratings of 7 & 6 respectively in packaging and hygiene respect. We get the first table as follows: Behaviour Packaging Hygiene Timeliness Total Atal 7 5 5 9 26 Bihari 6 9 7 4 26 Chirag 6 8 8 4 26 Deepak 5 7 6 4 22 In this case again he will get Rs 20 bonus from Atal, Bihari & Chirag, so his total cannot be Rs 120. Hence this case is not valid. If we take the second case of timeliness, then the table will be Behaviour Packaging Hygiene Timeliness Total Atal 7 5 5 6 23 Bihari 6 9 7 5 27 Chirag 6 8 8 5 27 Deepak 5 7 6 5 23 Total 29 26 In this case Ravi can get tip from Atal & Deepak & will get bonus from Bihari & Chirag. Atal & Deepak can give tip of Rs 30 & Rs 50 in any order. So he will get 120 = 20 + 20 + 30 + 50. Atal gave rating of 6 on timeliness Actual CAT 2021 Slot II (Answer Keys)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 2",
+      "year": 2021,
+      "version": "Slot 2",
+      "number": 35,
+      "file": "sources/cat/2021/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 35,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "6"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
     }
   }
 ]
