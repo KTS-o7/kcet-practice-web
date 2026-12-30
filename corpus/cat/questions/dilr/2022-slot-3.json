@@ -1,0 +1,332 @@
+[
+  {
+    "id": "cat-2022-s3-q25",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "All the first-year students in the computer science (CS) department in a university take both the courses (i) AI and (ii) ML. Students from other departments (non-CS students) can also take one of these two courses, but not both. Students who fail in a course get an F grade; others pass and are awarded A or B or C grades depending on their performance. The following are some additional facts about the number of students who took these two courses this year and the grades they obtained.\n\n1. The numbers of non-CS students who took AI and ML were in the ratio 2 : 5.\n\n2. The number of non-CS students who took either AI or ML was equal to the number of CS students.\n\n3. The numbers of non-CS students who failed in the two courses were the same and their total is equal to the number of CS students who got a C grade in ML.\n\n4. In both the courses, 50% of the students who passed got a B grade. But, while the numbers of students who got A and C grades were the same for AI, they were in the ratio 3 : 2 for ML.\n\n5. No CS student failed in AI, while no non-CS student got an A grade in AI.\n\n6. The numbers of CS students who got A, B and C grades respectively in AI were in the ratio 3 : 5 : 2, while in ML the ratio was 4 : 5 : 2.\n\n7. The ratio of the total number of non-CS students failing in one of the two courses to the number of CS students failing in one of the two courses was 3 : 1.\n\n8. 30 students failed in ML.\n\nHow many students took AI?",
+    "options": [
+      "210",
+      "90",
+      "60",
+      "270"
+    ],
+    "answer": 3,
+    "explanation": "Let f = non-CS failures in each course (fact 3 says they are equal) and c = CS failures in ML (no CS student fails in AI, fact 5). Fact 7: non-CS failures (2f) : CS failures (c) = 3:1, so 2f = 3c. Fact 8: failures in ML = f + c = 30. Solving 2f = 3c with f + c = 30 gives f = 18 and c = 12. Fact 3: 2f = 36 = number of CS students who got a C in ML. Fact 6: CS grades in ML are A:B:C = 4:5:2, so one unit = 36/2 = 18, giving A = 72, B = 90, C = 36; adding the 12 who failed ML, CS students = 72 + 90 + 36 + 12 = 210. Fact 2: total non-CS students = 210; fact 1 gives non-CS AI : ML = 2:5, so non-CS AI = 60 and non-CS ML = 150. Students who took AI = CS (210) + non-CS AI (60) = 270.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 3",
+      "year": 2022,
+      "version": "Slot 3",
+      "number": 25,
+      "file": "sources/cat/2022/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 25,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "270",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2022-s3-q28",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "All the first-year students in the computer science (CS) department in a university take both the courses (i) AI and (ii) ML. Students from other departments (non-CS students) can also take one of these two courses, but not both. Students who fail in a course get an F grade; others pass and are awarded A or B or C grades depending on their performance. The following are some additional facts about the number of students who took these two courses this year and the grades they obtained.\n\n1. The numbers of non-CS students who took AI and ML were in the ratio 2 : 5.\n\n2. The number of non-CS students who took either AI or ML was equal to the number of CS students.\n\n3. The numbers of non-CS students who failed in the two courses were the same and their total is equal to the number of CS students who got a C grade in ML.\n\n4. In both the courses, 50% of the students who passed got a B grade. But, while the numbers of students who got A and C grades were the same for AI, they were in the ratio 3 : 2 for ML.\n\n5. No CS student failed in AI, while no non-CS student got an A grade in AI.\n\n6. The numbers of CS students who got A, B and C grades respectively in AI were in the ratio 3 : 5 : 2, while in ML the ratio was 4 : 5 : 2.\n\n7. The ratio of the total number of non-CS students failing in one of the two courses to the number of CS students failing in one of the two courses was 3 : 1.\n\n8. 30 students failed in ML.\n\nHow many students got A grade in AI?",
+    "options": [
+      "84",
+      "42",
+      "63",
+      "99"
+    ],
+    "answer": 2,
+    "explanation": "CS students number 210 (derived from CS ML grades A:B:C = 4:5:2 with C = 36, giving 72 + 90 + 36 = 198 passing plus 12 failing in ML). No CS student failed in AI (fact 5), so all 210 CS students are spread as A:B:C = 3:5:2 in AI - one unit = 21 - giving A = 63, B = 105, C = 42 (check 63 + 105 + 42 = 210). Fact 5 also says no non-CS student got an A in AI, so the total number of A grades in AI = 63.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 3",
+      "year": 2022,
+      "version": "Slot 3",
+      "number": 28,
+      "file": "sources/cat/2022/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 28,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "63",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2022-s3-q29",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "All the first-year students in the computer science (CS) department in a university take both the courses (i) AI and (ii) ML. Students from other departments (non-CS students) can also take one of these two courses, but not both. Students who fail in a course get an F grade; others pass and are awarded A or B or C grades depending on their performance. The following are some additional facts about the number of students who took these two courses this year and the grades they obtained.\n\n1. The numbers of non-CS students who took AI and ML were in the ratio 2 : 5.\n\n2. The number of non-CS students who took either AI or ML was equal to the number of CS students.\n\n3. The numbers of non-CS students who failed in the two courses were the same and their total is equal to the number of CS students who got a C grade in ML.\n\n4. In both the courses, 50% of the students who passed got a B grade. But, while the numbers of students who got A and C grades were the same for AI, they were in the ratio 3 : 2 for ML.\n\n5. No CS student failed in AI, while no non-CS student got an A grade in AI.\n\n6. The numbers of CS students who got A, B and C grades respectively in AI were in the ratio 3 : 5 : 2, while in ML the ratio was 4 : 5 : 2.\n\n7. The ratio of the total number of non-CS students failing in one of the two courses to the number of CS students failing in one of the two courses was 3 : 1.\n\n8. 30 students failed in ML.\n\nHow many non-CS students got B grade in ML?",
+    "options": [
+      "165",
+      "25",
+      "90",
+      "75"
+    ],
+    "answer": 3,
+    "explanation": "Non-CS students in ML = 150, of whom 18 failed (fact 8: 30 failures in ML = 18 non-CS + 12 CS), so 132 non-CS students passed ML. Total who passed ML = CS passed (198) + non-CS passed (132) = 330. Fact 4: 50% of those who passed got a B, so B in ML = 165. CS students with B in ML = 90 (A:B:C = 4:5:2 with unit 18). Hence non-CS students with B in ML = 165 - 90 = 75. Consistency check: ML A and C in the ratio 3:2 then forces non-CS A = 27 and non-CS C = 30, and 27 + 75 + 30 = 132 = non-CS students who passed ML.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 3",
+      "year": 2022,
+      "version": "Slot 3",
+      "number": 29,
+      "file": "sources/cat/2022/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 29,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "75",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2022-s3-q35",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "In the following, a year corresponds to 1st of January of that year.\n\nA study to determine the mortality rate for a disease began in 1980. The study chose 1000 males and 1000 females and followed them for forty years or until they died, whichever came first. The 1000 males chosen in 1980 consisted of 250 each of ages 10 to less than 20, 20 to less than 30, 30 to less than 40, and 40 to less than 50. The 1000 females chosen in 1980 also consisted of 250 each of ages 10 to less than 20, 20 to less than 30, 30 to less than 40, and 40 to less than 50.\n\nThe four figures below depict the age profile of those among the 2000 individuals who were still alive in 1990, 2000, 2010, and 2020. The blue bars in each figure represent the number of males in each age group at that point in time, while the pink bars represent the number of females in each age group at that point in time. The numbers next to the bars give the exact numbers being represented by the bars. For example, we know that 230 males among those tracked and who were alive in 1990 were aged between 20 and 30.\n\n\n\nWhat BEST can be concluded about the total number of new cases in the city on Day 2?",
+    "options": [
+      "Exactly 7",
+      "Either 6 or 7",
+      "Either 7 or 8",
+      "Exactly 8"
+    ],
+    "answer": 3,
+    "explanation": "Pesmisto's five daily figures sum to 5 with a maximum of 2 occurring only once, so its values are {2,1,1,1,0}; Kitmisto exceeds Pesmisto each day, and on Day 2 Kitmisto alone has 3 (so L and T are at most 2 on Day 2). Let the city totals be S1 < S2 < S3 < S4 < S5 with S3 = S2 + 1. Enumerating the feasible totals (each neighbourhood-day is 0-3, Day 1 all at least 1) with column totals 12 + 12 + 5 + 14 = 43 leaves only S1 = 5, S2 = 8, S3 = 9, S4 = 10, S5 = 11. On Day 1 all four have at least 1 and Kitmisto must exceed Pesmisto, so the only split of 5 is L = 1, T = 1, P = 1, K = 2. On Day 2, L2 + T2 + P2 = 8 - 3 = 5 with L2, T2 <= 2 (Kitmisto is the only place with 3 on Day 2), forcing L2 = 2, T2 = 2, P2 = 1, K2 = 3. So the city's Day 2 total = 2 + 2 + 1 + 3 = 8.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2022-s3-756_489168_0_1011660_dg_new_sol.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 3",
+      "year": 2022,
+      "version": "Slot 3",
+      "number": 35,
+      "file": "sources/cat/2022/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 35,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "Exactly 8",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2022-s3-q36",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "There are only four neighbourhoods in a city - Levmisto, Tyhrmisto, Pesmisto and Kitmisto. During the onset of a pandemic, the number of new cases of a disease in each of these neighbourhoods was recorded over a period of five days. On each day, the number of new cases recorded in any of the neighbourhoods was either 0, 1, 2 or 3.\n\nThe following facts are also known:\n\n1. There was at least one new case in every neighbourhood on Day 1.\n\n2. On each of the five days, there were more new cases in Kitmisto than in Pesmisto.\n\n3. The number of new cases in the city in a day kept increasing during the five-day period. The number of new cases on Day 3 was exactly one more than that on Day 2.\n\n4. The maximum number of new cases in a day in Pesmisto was 2, and this happened only once during the five-day period.\n\n5. Kitmisto is the only place to have 3 new cases on Day 2.\n\n6. The total numbers of new cases in Levmisto, Tyhrmisto, Pesmisto and Kitmisto over the five-day period were 12, 12, 5 and 14 respectively.\n\nWhat BEST can be concluded about the number of new cases in Levmisto on Day 3?",
+    "options": [
+      "Exactly 2",
+      "Exactly 3",
+      "Either 0 or 1",
+      "Either 2 or 3"
+    ],
+    "answer": 1,
+    "explanation": "Day 1 must be L1 = T1 = P1 = 1, K1 = 2 (total 5, with Kitmisto above Pesmisto). Kitmisto's total is 14 with K1 = 2 and K2 = 3, so K3 = K4 = K5 = 3. Levmisto totals 12 with L1 = 1 and at most 3 per day, so over Days 2-5 its values sum 11 = 2 + 3 + 3 + 3 - exactly one of those days has 2. On Day 2 the city total is 8 = L2 + T2 + P2 + 3 with L2, T2 <= 2, so L2 = T2 = 2 and P2 = 1; hence Levmisto's single 2 is on Day 2 and L3 = L4 = L5 = 3. Therefore Levmisto had exactly 3 new cases on Day 3.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 3",
+      "year": 2022,
+      "version": "Slot 3",
+      "number": 36,
+      "file": "sources/cat/2022/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 36,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "Exactly 3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2022-s3-q37",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "There are only four neighbourhoods in a city - Levmisto, Tyhrmisto, Pesmisto and Kitmisto. During the onset of a pandemic, the number of new cases of a disease in each of these neighbourhoods was recorded over a period of five days. On each day, the number of new cases recorded in any of the neighbourhoods was either 0, 1, 2 or 3.\n\nThe following facts are also known:\n\n1. There was at least one new case in every neighbourhood on Day 1.\n\n2. On each of the five days, there were more new cases in Kitmisto than in Pesmisto.\n\n3. The number of new cases in the city in a day kept increasing during the five-day period. The number of new cases on Day 3 was exactly one more than that on Day 2.\n\n4. The maximum number of new cases in a day in Pesmisto was 2, and this happened only once during the five-day period.\n\n5. Kitmisto is the only place to have 3 new cases on Day 2.\n\n6. The total numbers of new cases in Levmisto, Tyhrmisto, Pesmisto and Kitmisto over the five-day period were 12, 12, 5 and 14 respectively.\n\nOn which day(s) did Pesmisto not have any new case?",
+    "options": [
+      "Only Day 3",
+      "Both Day 2 and Day 3",
+      "Only Day 2",
+      "Both Day 2 and Day 4"
+    ],
+    "answer": 0,
+    "explanation": "Pesmisto's daily values are {2,1,1,1,0} - it has exactly one day with zero. Day 1 cannot be it (every neighbourhood had at least one new case on Day 1). Day 2 cannot be it: on Day 2 L2 = T2 = 2, P2 = 1, K2 = 3 (Day 2 total 8 with L2, T2 <= 2). With L3 = T3 = 3 and K3 = 3, the Day 3 city total of 9 gives P3 = 9 - 3 - 3 - 3 = 0. So Pesmisto had no new cases on Day 3 only (P1 = 1, P2 = 1, P4 = 1, P5 = 2).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 3",
+      "year": 2022,
+      "version": "Slot 3",
+      "number": 37,
+      "file": "sources/cat/2022/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 37,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "Only Day 3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2022-s3-q38",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "There are only four neighbourhoods in a city - Levmisto, Tyhrmisto, Pesmisto and Kitmisto. During the onset of a pandemic, the number of new cases of a disease in each of these neighbourhoods was recorded over a period of five days. On each day, the number of new cases recorded in any of the neighbourhoods was either 0, 1, 2 or 3.\n\nThe following facts are also known:\n\n1. There was at least one new case in every neighbourhood on Day 1.\n\n2. On each of the five days, there were more new cases in Kitmisto than in Pesmisto.\n\n3. The number of new cases in the city in a day kept increasing during the five-day period. The number of new cases on Day 3 was exactly one more than that on Day 2.\n\n4. The maximum number of new cases in a day in Pesmisto was 2, and this happened only once during the five-day period.\n\n5. Kitmisto is the only place to have 3 new cases on Day 2.\n\n6. The total numbers of new cases in Levmisto, Tyhrmisto, Pesmisto and Kitmisto over the five-day period were 12, 12, 5 and 14 respectively.\n\nWhich of the two statements below is/are necessarily false? Statement A: There were 2 new cases in Tyhrmisto on Day 3. Statement B: There were no new cases in Pesmisto on Day 2.",
+    "options": [
+      "Statement B only",
+      "Both Statement A and Statement B",
+      "Neither Statement A nor Statement B",
+      "Statement A only"
+    ],
+    "answer": 1,
+    "explanation": "The grid is forced (unique): Day 1: L = 1, T = 1, P = 1, K = 2; Day 2: 2, 2, 1, 3; Day 3: 3, 3, 0, 3; Day 4: 3, 3, 1, 3; Day 5: 3, 3, 2, 3. Statement A says Tyhrmisto had 2 new cases on Day 3, but T3 = 3, so A is false. Statement B says Pesmisto had no new cases on Day 2, but P2 = 1, so B is false. Hence both statements are necessarily false.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 3",
+      "year": 2022,
+      "version": "Slot 3",
+      "number": 38,
+      "file": "sources/cat/2022/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 38,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "Both Statement A and Statement B",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2022-s3-q39",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "There are only four neighbourhoods in a city - Levmisto, Tyhrmisto, Pesmisto and Kitmisto. During the onset of a pandemic, the number of new cases of a disease in each of these neighbourhoods was recorded over a period of five days. On each day, the number of new cases recorded in any of the neighbourhoods was either 0, 1, 2 or 3.\n\nThe following facts are also known:\n\n1. There was at least one new case in every neighbourhood on Day 1.\n\n2. On each of the five days, there were more new cases in Kitmisto than in Pesmisto.\n\n3. The number of new cases in the city in a day kept increasing during the five-day period. The number of new cases on Day 3 was exactly one more than that on Day 2.\n\n4. The maximum number of new cases in a day in Pesmisto was 2, and this happened only once during the five-day period.\n\n5. Kitmisto is the only place to have 3 new cases on Day 2.\n\n6. The total numbers of new cases in Levmisto, Tyhrmisto, Pesmisto and Kitmisto over the five-day period were 12, 12, 5 and 14 respectively.\n\nOn how many days did Levmisto and Tyhrmisto have the same number of new cases?",
+    "options": [
+      "2",
+      "5",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "Using the forced grid, Levmisto and Tyhrmisto have identical daily counts: Day 1 (1,1), Day 2 (2,2), Day 3 (3,3), Day 4 (3,3), Day 5 (3,3) - equal on all five days. Derivation: Pesmisto's values are {2,1,1,1,0} with one zero; Day 1 totals 5 forcing L1 = T1 = P1 = 1 and K1 = 2; Kitmisto, totalling 14 with K1 = 2 and K2 = 3, must be 3 on Days 3-5; Levmisto and Tyhrmisto, totalling 12 each and equal to 1 on Day 1, must be {2,3,3,3} over Days 2-5, and the Day 2 total of 8 with K2 = 3 and L2, T2 <= 2 forces L2 = T2 = 2, hence L and T coincide on every day.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 3",
+      "year": 2022,
+      "version": "Slot 3",
+      "number": 39,
+      "file": "sources/cat/2022/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 39,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "5",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  }
+]

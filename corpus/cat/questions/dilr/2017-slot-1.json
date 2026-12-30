@@ -1,0 +1,916 @@
+[
+  {
+    "id": "cat-2017-s1-q59",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If the underlying principle is to be satisfied in such a way that the journey between any two cities can be performed using only direct (non-stop) flights, then the minimum number of direct flights to be scheduled is:",
+    "options": [
+      "45",
+      "90",
+      "180",
+      "135"
+    ],
+    "answer": 2,
+    "explanation": "For any pair of cities, say A and B, to satisfy the underlying principle, there must be a morning flight from A to B, an evening flight from B to A and a morning flight from B to A and an evening flight from A to B. Only then can a person from A or B travel to B or A and return the same day. Hence, there must be four flights between any pair of cities. Number of ways of selecting two cities from ten cities Hence, the minimum number of flights that must be scheduled = 45 ×4 = 180.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 59,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 59,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q60",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Suppose three of the ten cities are to be developed as hubs. A hub is a city which is connected with every other city by direct flights each way, both in the morning as well as in the evening. The only direct flights which will be scheduled are originating and/or terminating in one of the hubs. Then the minimum number of direct flights that need to be scheduled so that the underlying principle of the airline to serve all the ten cities is met without visiting more than one hub during one trip is:",
+    "options": [
+      "54",
+      "120",
+      "96",
+      "60"
+    ],
+    "answer": 2,
+    "explanation": "Let the ten cities be represented by A through J. Among these ten cities, consider A, B and C to be hubs and the other seven cities to be non-hub cities. It is given that any direct flight should originate and/or terminate at a hub. Consider city D, which not a hub. D should be connected to each of A, B and C. Between D and each of A, B and C, there must be four flights (from the above solution). Hence, from D, there must be 4 × 3 = 12 flights to the three hubs, A, B and C. Similarly, for each of the other six non-hub cities, there must be 12 flights connecting each non-hub city with the three hubs. Hence, a total of 12 ×7 = 84 flights will connect a non-hub city with a hub. In addition to this, the three hubs must be connected amongst themselves. Since there must be four flights between any pair of cities, there must be a total of 4 × 3 = 12 flights connecting any pair of hubs. Hence, the total minimum number of flights that should be scheduled = 84 + 12 = 96.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2017-s1-airlines-2-1.png"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 60,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 60,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q64",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If all the cars follow the police order, what is the difference in travel time (in minutes) between a car which takes the route A-N- B and a car that takes the route A-M-B?",
+    "options": [
+      "1",
+      "0.1",
+      "0.2",
+      "0.9"
+    ],
+    "answer": 1,
+    "explanation": "Actual CAT 2017 Slot I (Answer Keys) Explanation:- According to the police order 2 cars each would pass through A – M – B and A – N – B. Then time taken through A – M – B = 29.9 and time taken through A – N – B = 30.0 ∴ Difference = 0.1",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 64,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 64,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q66",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If all the cars follow the police order, what is the minimum travel time (in minutes) from A to B? (Assume that the police department would never order all the cars to take the same route.)",
+    "options": [
+      "26",
+      "32",
+      "29.9",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "When all cars follow the police order the time taken would be A-M-B (1 car) = 12 + 20 = 32 minutes. A-M-N-B (2cars) = 12 + 8 + 12 = 32 minutes. A-N-B (1 car) = 20 + 12 =32 minutes. Section : Quantitative Ability",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 66,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 66,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q43",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What best can be concluded about the number of candidates sitting for the separate test for BIE who were at or above the 90th percentile overall in CET?",
+    "options": [
+      "3 or 10",
+      "10",
+      "5",
+      "7 or 10"
+    ],
+    "answer": 0,
+    "explanation": "It is given that 200 candidates scored above 90th percentile overall in CET. Let the following Venn diagram represent the number of persons who scored above 80 percentile in CET in each of the three sections: From 1, h = 0. From 2, d + e + f = 150 From 3, a = b = c Since there are a total of 200 candidates, 3a + g = 200 – 150 = 50 From 4, (2a + f) : (2a + e) : (2a + d) = 4 : 2 : 1 Therefore, 6a + (d + e + f) is divisible by 4 + 2 + 1 = 7. Since d + e + f = 150, 6a + 150 is divisible by 7, i.e., 6a + 3 is divisible by 7. Hence, a = 3, 10, 17, . . . Further, since 3a + g = 50, a must be less than 17. Therefore, only two cases are possible for the value of a, i.e., 3 or 10. We can calculate the values of the other variables for the two cases. a = 3 or 10 d = 18 or 10 e = 42 or 40 f = 90 or 100 g = 41 or 20 Among the candidates who are at or above 90th percentile, the candidates who are at or above 80th percentile in at least two sections are selected for AET. Hence, the candidates represented by d, e, f and g are selected for AET. BIE will consider the candidates who are appearing for AET and are at or above 80th percentile in P. Hence, BIE will consider the candidates represented by d, e and g, which can be 104 or 80. BIE will conduct a separate test for the other students who are at or above 80th percentile in P. Given that there are a total of 400 candidates at or above 80th percentile in P, and since there are 104 or 80 candidates at or above 80th percentile in P and are at or above 90th percentile overall, there must be 296 or 320 candidates at or above 80th percentile in P who scored less than 90th percentile overall. The number of candidates sitting for separate test for BIE who were at or above 90th percentile in CET (a) is either 3 or 10.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 43,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 43,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q46",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If the number of candidates who are at or above the 90th percentile overall and also are at or above the 80th percentile in P in CET, is more than 100, how many candidates had to sit for the separate test for BIE?",
+    "options": [
+      "299",
+      "310",
+      "321",
+      "330"
+    ],
+    "answer": 0,
+    "explanation": "It is given that 200 candidates scored above 90th percentile overall in CET. Let the following Venn diagram represent the number of persons who scored above 80 percentile in CET in each of the three sections: From 1, h = 0. From 2, d + e + f = 150 From 3, a = b = c Since there are a total of 200 candidates, 3a + g = 200 – 150 = 50 From 4, (2a + f) : (2a + e) : (2a + d) = 4 : 2 : 1 Therefore, 6a + (d + e + f) is divisible by 4 + 2 + 1 = 7. Since d + e + f = 150, 6a + 150 is divisible by 7, i.e., 6a + 3 is divisible by 7. Hence, a = 3, 10, 17, . . . Further, since 3a + g = 50, a must be less than 17. Therefore, only two cases are possible for the value of a, i.e., 3 or 10. We can calculate the values of the other variables for the two cases. a = 3 or 10 d = 18 or 10 e = 42 or 40 f = 90 or 100 g = 41 or 20 Among the candidates who are at or above 90th percentile, the candidates who are at or above 80th percentile in at least two sections are selected for AET. Hence, the candidates represented by d, e, f and g are selected for AET. BIE will consider the candidates who are appearing for AET and are at or above 80th percentile in P. Hence, BIE will consider the candidates represented by d, e and g, which can be 104 or 80. BIE will conduct a separate test for the other students who are at or above 80th percentile in P. Given that there are a total of 400 candidates at or above 80th percentile in P, and since there are 104 or 80 candidates at or above 80th percentile in P and are at or above 90th percentile overall, there must be 296 or 320 candidates at or above 80th percentile in P who scored less than 90th percentile overall. Actual CAT 2017 Slot I (Answer Keys) From the given condition, the number of candidates at or above 90th percentile overall and at or above 80th percentile in P in CET = 104. The number of candidates who have to sit for separate test = 296 + 3 = 299",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 46,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 46,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q35",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "At what time is the order placed by Client 1 completely served?",
+    "options": [
+      "10:17",
+      "10:10",
+      "10:15",
+      "10:20"
+    ],
+    "answer": 1,
+    "explanation": "As the item which take the maximum time is burger, client 1 will be completely served by 10.00 + 10 minutes = 10.10",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 35,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 35,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q36",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "At what time is the order placed by Client 3 completely served?",
+    "options": [
+      "10:35",
+      "10:22",
+      "10:25",
+      "10:17"
+    ],
+    "answer": 2,
+    "explanation": "The time taken for the different clients are Client 1 – 10.00 – 10.10 (burger) Client 2 – 10.10 – 10.15 (fries) Client 3 – 10.15 – 10.25 (burger)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 36,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 36,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q37",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "At what time is the order placed by Client 2 completely served?",
+    "options": [
+      "10:10",
+      "10:12",
+      "10:15",
+      "10:17"
+    ],
+    "answer": 0,
+    "explanation": "When they are allowed to process multiple orders, the time taken would be Client 1 – 10.00 – 10.10 (Anish) Client 2 – 10.05 – 10.10 (Bani) The second client can be served by 10.10",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 37,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 37,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q38",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Also assume that the fourth client came in only at 10:35. Between 10:00 and 10:30, for how many minutes is exactly one of the employees idle?",
+    "options": [
+      "7",
+      "10",
+      "15",
+      "23"
+    ],
+    "answer": 1,
+    "explanation": "The time for which exactly one employee would be free would be 10.02 – 10.05 – (Bani) – 3 Minutes. 10.10 – 10.17 (Anish/Bani) – 7 minutes (depending on who prepares the order for client 3. After 10.17 both of them would be free. ∴ One of them would be free for 3 + 7 = 10 minutes.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 38,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 38,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q39",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What percentage of kids from S were studying in P?",
+    "options": [
+      "37%",
+      "6%",
+      "79%",
+      "56%"
+    ],
+    "answer": 0,
+    "explanation": "With the table given for kids in different schools whose mothers had dropped out of school we will be adding another value for each value already present and the new value will represent the number of kids in different types of schools for kids whose mothers completed primary education. G P O Total Dropped Dropped Dropped Completed Completed Completed out out out NE 4200 1050 500 1150 300 300 7500 W 4200 1050 1900 3850 1200 300 12500 S 5100 900 300 3400 300 0 10000 Actual CAT 2017 Slot I (Answer Keys) Total 13,500 3000 2700 8400 1800 600 30000 300 + 3400 = 3700 students out of 10,000 from S were studying in P, i.e., 37%",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 39,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 39,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q40",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Among the kids in W whose mothers had completed primary education, how many were not in school?",
+    "options": [
+      "300",
+      "1200",
+      "1050",
+      "1500"
+    ],
+    "answer": 0,
+    "explanation": "With the table given for kids in different schools whose mothers had dropped out of school we will be adding another value for each value already present and the new value will represent the number of kids in different types of schools for kids whose mothers completed primary education. G P O Total Dropped Dropped Dropped Completed Completed Completed out out out NE 4200 1050 500 1150 300 300 7500 W 4200 1050 1900 3850 1200 300 12500 S 5100 900 300 3400 300 0 10000 Total 13,500 3000 2700 8400 1800 600 30000 In W, 300 kids whose mothers had completed primary education were not in school.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 40,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 40,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q41",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What number of the surveyed kids now were in G in W?",
+    "options": [
+      "6000",
+      "5250",
+      "6750",
+      "6300"
+    ],
+    "answer": 0,
+    "explanation": "With the table given for kids in different schools whose mothers had dropped out of school we will be adding another value for each value already present and the new value will represent the number of kids in different types of schools for kids whose mothers completed primary education. G P O Total Dropped Dropped Dropped Completed Completed Completed out out out NE 4200 1050 500 1150 300 300 7500 W 4200 1050 1900 3850 1200 300 12500 S 5100 900 300 3400 300 0 10000 Total 13,500 3000 2700 8400 1800 600 30000 As there were initially 2400 students who were not in school and now 1200 of them are in G, with the mentioned percentages the only possibility is 50% of students in W, 25% of students in NE and 100% of students in S who were not going to school shifted to G. ∴ 50% of W = 50% of 1500 = 750 25% of NE = 25% of 600 = 150 100% of S = 100% of 300 = 300 Total = 1200 ∴ now 4200 + 1050 + 750 = 6000 students were in G is W.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 41,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 41,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q42",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What percentage of the surveyed kids in S, whose mothers had dropped out before completing primary education, were in G now?",
+    "options": [
+      "94.7%",
+      "89.5%",
+      "93.4%",
+      "Cannot be determined from the given information"
+    ],
+    "answer": 0,
+    "explanation": "With the table given for kids in different schools whose mothers had dropped out of school we will be adding another value for each value already present and the new value will represent the number of kids in different types of schools for kids whose mothers completed primary education. G P O Total Dropped Dropped Dropped Completed Completed Completed out out out NE 4200 1050 500 1150 300 300 7500 W 4200 1050 1900 3850 1200 300 12500 S 5100 900 300 3400 300 0 10000 Total 13,500 3000 2700 8400 1800 600 30000 Actual CAT 2017 Slot I (Answer Keys) As explained in the previous question, all 300 in S who were not going to school, now shifted to G. Now of the 5700 students whose mothers had dropped out in S regions, 5400 are in G.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 42,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 42,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q49",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What is the maximum score they can have?",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "answer": 1,
+    "explanation": "The given data can be represented in a table as follows. Scores S F C 0 1 2 1 2 1 3 3 3 2 4 Actual CAT 2017 Slot I (Answer Keys) 4 3 1 1 5 2 3 6 1 1 7 1 1 Total 10 10 10 A and C had a total score of 7, with identical scores in all these parameters. So it can only be 1, 2 and 4 or 3, 3 and 1. As Zooma has a score of 17, and all three countries in the happy category had the highest score in exactly one parameter, he can only have a 7 in F, 6 in S and 4 in C as a score of 7 in S and 6 in C would be the scores of the other two countries and he cannot have a 7, 7 and 5 as there is no country which scored a 5 in C. In the table given, among the highest scores, a score of 7 in F, 6 in S and 4 in S were the score of Zoom. The best possible scores remaining for Benga and Dalma would be Benga Dalma S–5 S–7 C–6 C–3 F–5 F–5 16 15 As it is given that both had the some total score it can only be 15 for both , i.e. Benga’s score in S or F was one less than the maximum possible.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 49,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 49,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q50",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If Benga scores 16 and Delma scores 15, then what is the maximum number of countries with a score of 13?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 1,
+    "explanation": "The given data can be represented in a table as follows. Scores S F C 0 1 2 1 2 1 3 3 3 2 4 4 3 1 1 5 2 3 6 1 1 7 1 1 Total 10 10 10 A and C had a total score of 7, with identical scores in all these parameters. So it can only be 1, 2 and 4 or 3, 3 and 1. As Zooma has a score of 17, and all three countries in the happy category had the highest score in exactly one parameter, he can only have a 7 in F, 6 in S and 4 in C as a score of 7 in S and 6 in C would be the scores of the other two countries and he cannot have a 7, 7 and 5 as there is no country which scored a 5 in C. Considering the score of Zoom, Benga and Delma as 17, 16 and 15, we get S F C Total Zoom 6 7 4 17 Benga 5 5 6 16 Delma 7 5 3 15 If Benga score 16 and Dalma score 15 (as illustrated in the previous solution) the maximum possible values remaining are Score S F C 3 3 2 3 4 3 1 0 5 1 1 0",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 50,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 50,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q55",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How many individuals in this layout can be reached by just one individual?",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "Actual CAT 2017 Slot I (Answer Keys) Explanation:- The heights of the platforms given is as below 6 1 2 4 3 9 5 3 2 8 7 8 4 6 5 3 9 5 1 2 1 7 6 3 9 The number of persons who can be reached by just one individual is circled A total of 7 persons can be reached by just one individual.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 55,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 55,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q56",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Which of the following is true for any individual at a platform of height 1 m in this layout?",
+    "options": [
+      "They can be reached by all the individuals in their own row and column",
+      "They can be reached by at least 4 individuals",
+      "They can be reached by at least one individual",
+      "They cannot be reached by anyone"
+    ],
+    "answer": 3,
+    "explanation": "The heights of the platforms given is as below 6 1 2 4 3 9 5 3 2 8 7 8 4 6 5 3 9 5 1 2 1 7 6 3 9 For individual at a platform of height 1, they cannot be reached by anyone as condition (II) will be violated.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 56,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 56,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q57",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "We can find two individuals who cannot be reached by anyone in",
+    "options": [
+      "the last row",
+      "the fourth row",
+      "the fourth column",
+      "the middle column"
+    ],
+    "answer": 2,
+    "explanation": "The heights of the platforms given is as below 6 1 2 4 3 9 5 3 2 8 7 8 4 6 5 3 9 5 1 2 1 7 6 3 9 Only in the fourth column can we find two individuals who cannot be reached by anyone. In the fourth column the individual at height 2 and the individual at height 1 cannot be reached by anyone.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 57,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 57,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q58",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Which of the following statements is true about this layout?",
+    "options": [
+      "Each row has an individual who can be reached by 5 or more individuals",
+      "Each row has an individual who cannot be reached by anyone",
+      "Each row has at least two individuals who can be reached by an equal number of individuals",
+      "All individuals at the height of 9 m can be reached by at least 5 individuals"
+    ],
+    "answer": 2,
+    "explanation": "The heights of the platforms given is as below 6 1 2 4 3 9 5 3 2 8 7 8 4 6 5 3 9 5 1 2 1 7 6 3 9 Statement 1 is wrong as no individual in row 1 can be reached by 5 or more individuals. Statement 2 is wrong as row 3 has no individual who cannot be reached by anyone. Statement 4 is wrong as the individual at height 9 in column 1 can be reached by only 4 individuals. ∴ Only statement 3 is correct. Actual CAT 2017 Slot I (Answer Keys)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 58,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 58,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q51",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The number of times in which the composition of team T 2 and the number of times in which composition of team T 4 remained unchanged in two successive months are:",
+    "options": [
+      "(2, 1)",
+      "(1, 0)",
+      "(0, 0)",
+      "(1, 1)"
+    ],
+    "answer": 1,
+    "explanation": "Actual CAT 2017 Slot I (Answer Keys) Explanation:- Given that there are 10 SE and 11 RE. In the first month, since T1 has one more SE than T2, who in turn has one more SE than T3, … till T5, the number of SEs in T1, T2, T3, T4 and T5 must be 4, 3, 2, 1 and 0. Also, the team that is assigned the challenging project has one more employee than the rest. Hence, the team that is assigned the challenging project will have 5 employees, while the other teams will have 4 employees. Since T1 is assigned the Challenging project in the first month, T1 will have 5 employees, and the other teams will have 4 employees each. The following table provides the composition of the teams in the first month: Team SE RE Total T1 4 1 5 T2 3 1 4 T3 2 2 4 T4 1 3 4 T5 0 4 4 In the second month, T2 will be allotted the challenging project. From a, two SEs will be transferred from T1 to T2. One RE is transferred from T2 to T1. From b, one SE will be transferred from T1 to T5, one RE will be transferred from T5 to T1. Similar transfers will happen between T2 and T4. The following table provides the number of employees in each team in the second month: Team SE RE Total T1 1 3 4 T2 4 1 5 T3 2 2 4 T4 2 2 4 T5 1 3 4 In the third month, T3 will be allotted the challenging project. From a, two SEs will be transferred from T2 to T3. One RE is transferred from T3 to T2. From b, one SE will be transferred from T1 to T5, one RE will be transferred from T5 to T1. Also, one SE will be transferred from T2 to T4 and one RE will be transferred from T4 to T2. The following table provides the number of employees in each team in the third month: Team SE RE Total T1 0 4 4 T2 1 3 4 T3 4 1 5 T4 3 1 4 T5 2 2 4 In the fourth month, T4 will be allotted the challenging project. From a, two SEs will be transferred from T3 to T4. One RE is transferred from T4 to T3. Team SE RE Total T1 0 4 4 T2 1 3 4 T3 2 2 4 T4 5 0 5 T5 2 2 4 Actual CAT 2017 Slot I (Answer Keys) From b, one SE must be transferred from T1 to T5. However, since there are no SEs in T1, this will not happen. Also, one SE must be transferred from T2 to T4 and one RE must be transferred from T4 to T2. However, there are no REs in T4. Hence, this transfer will not happen. The following table provides the number of employees in each team in the fourth month: In the fifth month, T5 will be allotted the challenging project. From a, two SEs will be transferred from T4 to T5. One RE is transferred from T5 to T4. From b, one SE must be transferred from T1 to T5. However, since there are no SEs in T1, this will not happen. Also, one SE will be transferred from T2 to T4 and one RE will be transferred from T4 to T2. The following table provides the number of employees in each team in the fifth month: Team SE RE Total T1 0 4 4 T2 0 4 4 T3 2 2 4 T4 4 0 4 T5 4 1 5 The composition of T2 did not change once between the third and the fourth months. The composition of T4 changed between any two successive months. Hence, the answer is (1, 0).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 51,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 51,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q52",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The number of SE in T1 and T5 for the projects in the third month are, respectively:",
+    "options": [
+      "(0, 2)",
+      "(0, 3)",
+      "(1, 2)",
+      "(1, 3)"
+    ],
+    "answer": 0,
+    "explanation": "Given that there are 10 SE and 11 RE. In the first month, since T1 has one more SE than T2, who in turn has one more SE than T3, … till T5, the number of SEs in T1, T2, T3, T4 and T5 must be 4, 3, 2, 1 and 0. Also, the team that is assigned the challenging project has one more employee than the rest. Hence, the team that is assigned the challenging project will have 5 employees, while the other teams will have 4 employees. Since T1 is assigned the Challenging project in the first month, T1 will have 5 employees, and the other teams will have 4 employees each. The following table provides the composition of the teams in the first month: Team SE RE Total T1 4 1 5 T2 3 1 4 T3 2 2 4 T4 1 3 4 T5 0 4 4 In the second month, T2 will be allotted the challenging project. From a, two SEs will be transferred from T1 to T2. One RE is transferred from T2 to T1. From b, one SE will be transferred from T1 to T5, one RE will be transferred from T5 to T1. Similar transfers will happen between T2 and T4. The following table provides the number of employees in each team in the second month: Team SE RE Total T1 1 3 4 T2 4 1 5 T3 2 2 4 T4 2 2 4 T5 1 3 4 Actual CAT 2017 Slot I (Answer Keys) In the third month, T3 will be allotted the challenging project. From a, two SEs will be transferred from T2 to T3. One RE is transferred from T3 to T2. From b, one SE will be transferred from T1 to T5, one RE will be transferred from T5 to T1. Also, one SE will be transferred from T2 to T4 and one RE will be transferred from T4 to T2. The following table provides the number of employees in each team in the third month: Team SE RE Total T1 0 4 4 T2 1 3 4 T3 4 1 5 T4 3 1 4 T5 2 2 4 In the fourth month, T4 will be allotted the challenging project. From a, two SEs will be transferred from T3 to T4. One RE is transferred from T4 to T3. Team SE RE Total T1 0 4 4 T2 1 3 4 T3 2 2 4 T4 5 0 5 T5 2 2 4 From b, one SE must be transferred from T1 to T5. However, since there are no SEs in T1, this will not happen. Also, one SE must be transferred from T2 to T4 and one RE must be transferred from T4 to T2. However, there are no REs in T4. Hence, this transfer will not happen. The following table provides the number of employees in each team in the fourth month: In the fifth month, T5 will be allotted the challenging project. From a, two SEs will be transferred from T4 to T5. One RE is transferred from T5 to T4. From b, one SE must be transferred from T1 to T5. However, since there are no SEs in T1, this will not happen. Also, one SE will be transferred from T2 to T4 and one RE will be transferred from T4 to T2. The following table provides the number of employees in each team in the fifth month: Team SE RE Total T1 0 4 4 T2 0 4 4 T3 2 2 4 T4 4 0 4 T5 4 1 5 Number of SE in T1 in third month = 0 Number of SE in T5 in third month = 2. Hence, the answer is (0, 2)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 52,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 52,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q53",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Which of the following CANNOT be the total credit points earned by any employee from the projects?",
+    "options": [
+      "140",
+      "150",
+      "170",
+      "200"
+    ],
+    "answer": 1,
+    "explanation": "Given that there are 10 SE and 11 RE. In the first month, since T1 has one more SE than T2, who in turn has one more SE than T3, … till T5, the number of SEs in T1, T2, T3, T4 and T5 must be 4, 3, 2, 1 and 0. Also, the team that is assigned the challenging project has one more employee than the rest. Hence, the team that is assigned the challenging project will have 5 employees, while the other teams will have 4 employees. Since T1 is assigned the Challenging project in the first month, T1 will have 5 employees, and the other teams will have 4 Actual CAT 2017 Slot I (Answer Keys) employees each. The following table provides the composition of the teams in the first month: Team SE RE Total T1 4 1 5 T2 3 1 4 T3 2 2 4 T4 1 3 4 T5 0 4 4 In the second month, T2 will be allotted the challenging project. From a, two SEs will be transferred from T1 to T2. One RE is transferred from T2 to T1. From b, one SE will be transferred from T1 to T5, one RE will be transferred from T5 to T1. Similar transfers will happen between T2 and T4. The following table provides the number of employees in each team in the second month: Team SE RE Total T1 1 3 4 T2 4 1 5 T3 2 2 4 T4 2 2 4 T5 1 3 4 In the third month, T3 will be allotted the challenging project. From a, two SEs will be transferred from T2 to T3. One RE is transferred from T3 to T2. From b, one SE will be transferred from T1 to T5, one RE will be transferred from T5 to T1. Also, one SE will be transferred from T2 to T4 and one RE will be transferred from T4 to T2. The following table provides the number of employees in each team in the third month: Team SE RE Total T1 0 4 4 T2 1 3 4 T3 4 1 5 T4 3 1 4 T5 2 2 4 In the fourth month, T4 will be allotted the challenging project. From a, two SEs will be transferred from T3 to T4. One RE is transferred from T4 to T3. Team SE RE Total T1 0 4 4 T2 1 3 4 T3 2 2 4 T4 5 0 5 T5 2 2 4 From b, one SE must be transferred from T1 to T5. However, since there are no SEs in T1, this will not happen. Also, one SE must be transferred from T2 to T4 and one RE must be transferred from T4 to T2. However, there are no REs in T4. Hence, this transfer will not happen. The following table provides the number of employees in each team in the fourth month: In the fifth month, T5 will be allotted the challenging project. From a, two SEs will be transferred from T4 to T5. One RE is transferred from T5 to T4. Actual CAT 2017 Slot I (Answer Keys) From b, one SE must be transferred from T1 to T5. However, since there are no SEs in T1, this will not happen. Also, one SE will be transferred from T2 to T4 and one RE will be transferred from T4 to T2. The following table provides the number of employees in each team in the fifth month: Team SE RE Total T1 0 4 4 T2 0 4 4 T3 2 2 4 T4 4 0 4 T5 4 1 5 Given that challenging projects has 200 credits and standard projects have 100 credits. In each type of project, the credits are equally shared by the employees in the team. Hence, for a challenging project an employee earns 200/5 = 40 credits For a standard project, an employee earns 100/4 = 25 credits. For the five months, an employee can work in five challenging projects OR four challenging projects and one standard project OR three challenging projects and two standard projects OR two challenging projects and three challenging projects OR one challenging project and four standard projects OR five standard projects. In each case, an employee will earn 200 or 185 or 170 or 155 or 140 or 125 credits. Hence, it is not possible for an employee to earn 150 credits.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 53,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 53,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2017-s1-q54",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "One of the employees named Aneek scored 185 points. Which of the following CANNOT be true?",
+    "options": [
+      "Aneek worked only in teams T1, T2, T3, and T4",
+      "Aneek worked only in teams T1, T2, T4, and T5",
+      "Aneek worked only in teams T2, T3, T4, and T5",
+      "Aneek worked only in teams T1, T3, T4, and T5"
+    ],
+    "answer": 3,
+    "explanation": "Given that there are 10 SE and 11 RE. In the first month, since T1 has one more SE than T2, who in turn has one more SE than T3, … till T5, the number of SEs in T1, T2, T3, T4 and T5 must be 4, 3, 2, 1 and 0. Also, the team that is assigned the challenging project has one more employee than the rest. Hence, the team that is assigned the challenging project will have 5 employees, while the other teams will have 4 employees. Since T1 is assigned the Challenging project in the first month, T1 will have 5 employees, and the other teams will have 4 employees each. The following table provides the composition of the teams in the first month: Team SE RE Total T1 4 1 5 T2 3 1 4 T3 2 2 4 T4 1 3 4 T5 0 4 4 In the second month, T2 will be allotted the challenging project. From a, two SEs will be transferred from T1 to T2. One RE is transferred from T2 to T1. From b, one SE will be transferred from T1 to T5, one RE will be transferred from T5 to T1. Similar transfers will happen between T2 and T4. The following table provides the number of employees in each team in the second month: Team SE RE Total T1 1 3 4 T2 4 1 5 T3 2 2 4 T4 2 2 4 T5 1 3 4 In the third month, T3 will be allotted the challenging project. From a, two SEs will be transferred from T2 to T3. One RE is transferred from T3 to T2. Actual CAT 2017 Slot I (Answer Keys) From b, one SE will be transferred from T1 to T5, one RE will be transferred from T5 to T1. Also, one SE will be transferred from T2 to T4 and one RE will be transferred from T4 to T2. The following table provides the number of employees in each team in the third month: Team SE RE Total T1 0 4 4 T2 1 3 4 T3 4 1 5 T4 3 1 4 T5 2 2 4 In the fourth month, T4 will be allotted the challenging project. From a, two SEs will be transferred from T3 to T4. One RE is transferred from T4 to T3. Team SE RE Total T1 0 4 4 T2 1 3 4 T3 2 2 4 T4 5 0 5 T5 2 2 4 From b, one SE must be transferred from T1 to T5. However, since there are no SEs in T1, this will not happen. Also, one SE must be transferred from T2 to T4 and one RE must be transferred from T4 to T2. However, there are no REs in T4. Hence, this transfer will not happen. The following table provides the number of employees in each team in the fourth month: In the fifth month, T5 will be allotted the challenging project. From a, two SEs will be transferred from T4 to T5. One RE is transferred from T5 to T4. From b, one SE must be transferred from T1 to T5. However, since there are no SEs in T1, this will not happen. Also, one SE will be transferred from T2 to T4 and one RE will be transferred from T4 to T2. The following table provides the number of employees in each team in the fifth month: Team SE RE Total T1 0 4 4 T2 0 4 4 T3 2 2 4 T4 4 0 4 T5 4 1 5 Since Aneek secured 185 credits, he worked in four challenging projects and one standard project. Option A: Aneek could have worked in T1 in first month (in challenging project), T2 in second month (in challenging project), T3 in third month (in challenging project), T4 in fourth month (in challenging project) and fifth month (in standard project). Hence, this is possible. Option B: Aneek could have worked in T1 in first month (in challenging project), T2 in second month (in challenging project), T4 in third month (in standard project), T4 in fourth month (in challenging project) and T5 in fifth month (in challenging project). Hence, this is possible. Option C: Aneek could have worked in T2 in first month (in standard project), T2 in second month (in challenging project), T3 in third month (in challenging project), T4 in fourth month (in challenging project) and T5 in fifth month (in challenging project). Hence, this is possible. Option D: Aneek could have worked in T1 in first month (in challenging project). He can work in T1 or T5 in the second month. In either case, he cannot work in T3 without working in T2 first. If we assume, he worked in T3 in the first month, he could not have worked in four teams in the five months. Similarly, we can rule out the other possibilities for this option. Hence, this is the answer.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 54,
+      "file": "sources/cat/2017/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 54,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  }
+]

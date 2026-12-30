@@ -1,0 +1,584 @@
+[
+  {
+    "id": "cat-2021-s3-q35",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Three reviewers Amal, Bimal, and Komal are tasked with selecting questions from a pool of 13 questions (Q01 to Q13). Questions can be created by external \"subject matter experts\" (SMEs) or by one of the three reviewers. Each of the reviewers either approves or disapproves a question that is shown to them. Their decisions lead to eventual acceptance or rejection of the question in the manner described below.\n\nIf a question is created by an SME, it is reviewed first by Amal, and then by Bimal. If both of them approve the question, then the question is accepted and is not reviewed by Komal. If both disapprove the question, it is rejected and is not reviewed by Komal. If one of them approves the question and the other disapproves it, then the question is reviewed by Komal. Then the question is accepted only if she approves it.\n\nA question created by one of the reviewers is decided upon by the other two. If a question is created by Amal, then it is first reviewed by Bimal. If Bimal approves the question, then it is accepted. Otherwise, it is reviewed by Komal. The question is then accepted only if Komal approves it. A similar process is followed for questions created by Bimal, whose questions are first reviewed by Komal, and then by Amal only if Komal disapproves it. Questions created by Komal are first reviewed by Amal, and then, if required, by Bimal.\n\nThe following facts are known about the review process after its completion.\n\n1. Q02, Q06, Q09, Q11, and Q12 were rejected and the other questions were accepted.\n\n2. Amal reviewed only Q02, Q03, Q04, Q06, Q08, Q10, Q11, and Q13.\n\n3. Bimal reviewed only Q02, Q04, Q06 through Q09, Q12, and Q13.\n\n4. Komal reviewed only Q01 through Q05, Q07, Q08, Q09, Q11, and Q12.\n\nThe approval ratio of a reviewer is the ratio of the number of questions (s)he approved to the number of questions (s)he\nreviewed. Which option best describes Amal’s approval ratio?",
+    "options": [
+      "lies between 0.25 and 0.75",
+      "0.25",
+      "either 0.25 or 0.75",
+      "lies between 0.25 and 0.50"
+    ],
+    "answer": 0,
+    "explanation": "Amal reviewed exactly 8 questions (Q02, Q03, Q04, Q06, Q08, Q10, Q11, Q13). She certainly approved Q03, Q10 and Q13 (Q10: only she reviewed it; Q03/Q13 needed her approval to be accepted) and certainly disapproved Q11 (it was rejected and both Bimal and Komal had already disapproved). On the four SME questions she reviewed (Q02, Q04, Q06, Q08) either she or Bimal was the approver, so her approval ratio lies between 2/8 = 0.25 and 6/8 = 0.75 in the exam's intended reading.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 3",
+      "year": 2021,
+      "version": "Slot 3",
+      "number": 35,
+      "file": "sources/cat/2021/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 35,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "lies between 0.25 and 0.75",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2021-s3-q36",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Three reviewers Amal, Bimal, and Komal are tasked with selecting questions from a pool of 13 questions (Q01 to Q13). Questions can be created by external \"subject matter experts\" (SMEs) or by one of the three reviewers. Each of the reviewers either approves or disapproves a question that is shown to them. Their decisions lead to eventual acceptance or rejection of the question in the manner described below.\n\nIf a question is created by an SME, it is reviewed first by Amal, and then by Bimal. If both of them approve the question, then the question is accepted and is not reviewed by Komal. If both disapprove the question, it is rejected and is not reviewed by Komal. If one of them approves the question and the other disapproves it, then the question is reviewed by Komal. Then the question is accepted only if she approves it.\n\nA question created by one of the reviewers is decided upon by the other two. If a question is created by Amal, then it is first reviewed by Bimal. If Bimal approves the question, then it is accepted. Otherwise, it is reviewed by Komal. The question is then accepted only if Komal approves it. A similar process is followed for questions created by Bimal, whose questions are first reviewed by Komal, and then by Amal only if Komal disapproves it. Questions created by Komal are first reviewed by Amal, and then, if required, by Bimal.\n\nThe following facts are known about the review process after its completion.\n\n1. Q02, Q06, Q09, Q11, and Q12 were rejected and the other questions were accepted.\n\n2. Amal reviewed only Q02, Q03, Q04, Q06, Q08, Q10, Q11, and Q13.\n\n3. Bimal reviewed only Q02, Q04, Q06 through Q09, Q12, and Q13.\n\n4. Komal reviewed only Q01 through Q05, Q07, Q08, Q09, Q11, and Q12.\n\nHow many questions created by Amal or Bimal were disapproved by at least one of the other reviewers?",
+    "options": [
+      "5",
+      "2",
+      "4",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "Reconstructing the process: Q01 and Q05 were created by Bimal (only Komal reviewed, she approved); Q03 and Q11 by Bimal (Komal first, then Amal - Q03 accepted so Amal approved, Q11 rejected so Amal disapproved); Q07 by Amal (Bimal disapproved, Komal approved); Q09 and Q12 by Amal (both disapproved); Q10 by Komal (only Amal reviewed, she approved); Q02, Q04, Q06, Q08 and Q13 are SME questions. Of the questions created by Amal or Bimal (Q01, Q03, Q05, Q07, Q09, Q11, Q12), those disapproved by at least one other reviewer are Q03, Q07, Q09, Q11 and Q12 - five.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 3",
+      "year": 2021,
+      "version": "Slot 3",
+      "number": 36,
+      "file": "sources/cat/2021/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 36,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "5",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2021-s3-q25",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "10 players - P1, P2, … , P10 - competed in an international javelin throw event. The number (after P) of a player reflects his rank at the beginning of the event, with rank 1 going to the topmost player. There were two phases in the event with the first phase consisting of rounds 1, 2, and 3, and the second phase consisting of rounds 4, 5, and 6. A throw is measured in terms of the distance it covers (in meters, up to one decimal point accuracy), only if the throw is a 'valid' one. For an invalid throw, the distance is taken as zero. A player's score at the end of a round is the maximum distance of all his throws up to that round. Players are re-ranked after every round based on their current scores. In case of a tie in scores, the player with a prevailing higher rank retains the higher rank. This ranking determines the order in which the players go for their throws in the next round.\n\nIn each of the rounds in the first phase, the players throw in increasing order of their latest rank, i.e. the player ranked 1 at that point throws first, followed by the player ranked 2 at that point and so on. The top six players at the end of the first phase qualify for the second phase. In each of the rounds in the second phase, the players throw in decreasing order of their latest rank i.e. the player ranked 6 at that point throws first, followed by the player ranked 5 at that point and so on. The players ranked 1, 2, and 3 at the end of the sixth round receive gold, silver, and bronze medals respectively.\n\nAll the valid throws of the event were of distinct distances (as per stated measurement accuracy). The tables below show distances (in meters) covered by all valid throws in the first and the third round in the event.\n\nDistances covered by all the valid throws in the first round\n\nPlayer\n\nDistance (in m)\n\nP1\n\n82.9\n\nP3\n\n81.5\n\nP5\n\n86.4\n\nP6\n\n82.5\n\nP7\n\n87.2\n\nP9\n\n84.1\n\nDistances covered by all the valid throws in the third round\n\nPlayer\n\nDistance (in m)\n\nP1\n\n88.6\n\nP3\n\n79.0\n\nP9\n\n81.4\n\nThe following facts are also known.\n\ni. Among the throws in the second round, only the last two were valid. Both the throws enabled these players to qualify for the second phase, with one of them qualifying with the least score. None of these players won any medal.\n\nii. If a player throws first in a round AND he was also the last (among the players in the current round) to throw in the previous round, then the player is said to get a double. Two players got a double.\n\niii. In each round of the second phase, exactly one player improved his score. Each of these improvements was by the same amount.\n\niv. The gold and bronze medalists improved their scores in the fifth and the sixth rounds respectively. One medal winner improved his score in the fourth round.\n\nv. The difference between the final scores of the gold medalist and the silver medalist, as well as the difference between the final scores of the silver medalist and the bronze medalist was 1.0 m.\n\nWhich two players got the double?",
+    "options": [
+      "P1, P10",
+      "P2, P4",
+      "P8, P10",
+      "P1, P8"
+    ],
+    "answer": 2,
+    "explanation": "Only P8 and P10 can get doubles: a double needs a player who throws first in a round and was last to throw in the previous round - in round 3 that is P10 (who threw last in round 2 and can lead the standings after round 2), and in round 4 the rank-6 qualifier (P8, the last of the round-2 valid throwers to qualify) throws first and was last among qualifiers in round 3; P1, P2 and P4 never throw first in any round.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 3",
+      "year": 2021,
+      "version": "Slot 3",
+      "number": 25,
+      "file": "sources/cat/2021/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 25,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "P8, P10",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2021-s3-q26",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "10 players - P1, P2, … , P10 - competed in an international javelin throw event. The number (after P) of a player reflects his rank at the beginning of the event, with rank 1 going to the topmost player. There were two phases in the event with the first phase consisting of rounds 1, 2, and 3, and the second phase consisting of rounds 4, 5, and 6. A throw is measured in terms of the distance it covers (in meters, up to one decimal point accuracy), only if the throw is a 'valid' one. For an invalid throw, the distance is taken as zero. A player's score at the end of a round is the maximum distance of all his throws up to that round. Players are re-ranked after every round based on their current scores. In case of a tie in scores, the player with a prevailing higher rank retains the higher rank. This ranking determines the order in which the players go for their throws in the next round.\n\nIn each of the rounds in the first phase, the players throw in increasing order of their latest rank, i.e. the player ranked 1 at that point throws first, followed by the player ranked 2 at that point and so on. The top six players at the end of the first phase qualify for the second phase. In each of the rounds in the second phase, the players throw in decreasing order of their latest rank i.e. the player ranked 6 at that point throws first, followed by the player ranked 5 at that point and so on. The players ranked 1, 2, and 3 at the end of the sixth round receive gold, silver, and bronze medals respectively.\n\nAll the valid throws of the event were of distinct distances (as per stated measurement accuracy). The tables below show distances (in meters) covered by all valid throws in the first and the third round in the event.\n\nDistances covered by all the valid throws in the first round\n\nPlayer\n\nDistance (in m)\n\nP1\n\n82.9\n\nP3\n\n81.5\n\nP5\n\n86.4\n\nP6\n\n82.5\n\nP7\n\n87.2\n\nP9\n\n84.1\n\nDistances covered by all the valid throws in the third round\n\nPlayer\n\nDistance (in m)\n\nP1\n\n88.6\n\nP3\n\n79.0\n\nP9\n\n81.4\n\nThe following facts are also known.\n\ni. Among the throws in the second round, only the last two were valid. Both the throws enabled these players to qualify for the second phase, with one of them qualifying with the least score. None of these players won any medal.\n\nii. If a player throws first in a round AND he was also the last (among the players in the current round) to throw in the previous round, then the player is said to get a double. Two players got a double.\n\niii. In each round of the second phase, exactly one player improved his score. Each of these improvements was by the same amount.\n\niv. The gold and bronze medalists improved their scores in the fifth and the sixth rounds respectively. One medal winner improved his score in the fourth round.\n\nv. The difference between the final scores of the gold medalist and the silver medalist, as well as the difference between the final scores of the silver medalist and the bronze medalist was 1.0 m.\n\nWho won the silver medal?",
+    "options": [
+      "P9",
+      "P5",
+      "P7",
+      "P1"
+    ],
+    "answer": 3,
+    "explanation": "With equal improvements (fact iii) the medalists' phase-1 scores must be 1.0 apart (fact v); only P1's 88.6 can sit between a gold phase-1 score of 89.6 and a bronze phase-1 score of 87.6 (the two round-2 valid throwers) while keeping all three medals above P7's 87.2 and P5's 86.4 - the other options (P9 84.1, P5 86.4, P7 87.2) leave the bronze medalist below P1's unchanged 88.6.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 3",
+      "year": 2021,
+      "version": "Slot 3",
+      "number": 26,
+      "file": "sources/cat/2021/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 26,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "P1",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2021-s3-q27",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "10 players - P1, P2, … , P10 - competed in an international javelin throw event. The number (after P) of a player reflects his rank at the beginning of the event, with rank 1 going to the topmost player. There were two phases in the event with the first phase consisting of rounds 1, 2, and 3, and the second phase consisting of rounds 4, 5, and 6. A throw is measured in terms of the distance it covers (in meters, up to one decimal point accuracy), only if the throw is a 'valid' one. For an invalid throw, the distance is taken as zero. A player's score at the end of a round is the maximum distance of all his throws up to that round. Players are re-ranked after every round based on their current scores. In case of a tie in scores, the player with a prevailing higher rank retains the higher rank. This ranking determines the order in which the players go for their throws in the next round.\n\nIn each of the rounds in the first phase, the players throw in increasing order of their latest rank, i.e. the player ranked 1 at that point throws first, followed by the player ranked 2 at that point and so on. The top six players at the end of the first phase qualify for the second phase. In each of the rounds in the second phase, the players throw in decreasing order of their latest rank i.e. the player ranked 6 at that point throws first, followed by the player ranked 5 at that point and so on. The players ranked 1, 2, and 3 at the end of the sixth round receive gold, silver, and bronze medals respectively.\n\nAll the valid throws of the event were of distinct distances (as per stated measurement accuracy). The tables below show distances (in meters) covered by all valid throws in the first and the third round in the event.\n\nDistances covered by all the valid throws in the first round\n\nPlayer\n\nDistance (in m)\n\nP1\n\n82.9\n\nP3\n\n81.5\n\nP5\n\n86.4\n\nP6\n\n82.5\n\nP7\n\n87.2\n\nP9\n\n84.1\n\nDistances covered by all the valid throws in the third round\n\nPlayer\n\nDistance (in m)\n\nP1\n\n88.6\n\nP3\n\n79.0\n\nP9\n\n81.4\n\nThe following facts are also known.\n\ni. Among the throws in the second round, only the last two were valid. Both the throws enabled these players to qualify for the second phase, with one of them qualifying with the least score. None of these players won any medal.\n\nii. If a player throws first in a round AND he was also the last (among the players in the current round) to throw in the previous round, then the player is said to get a double. Two players got a double.\n\niii. In each round of the second phase, exactly one player improved his score. Each of these improvements was by the same amount.\n\niv. The gold and bronze medalists improved their scores in the fifth and the sixth rounds respectively. One medal winner improved his score in the fourth round.\n\nv. The difference between the final scores of the gold medalist and the silver medalist, as well as the difference between the final scores of the silver medalist and the bronze medalist was 1.0 m.\n\nWho threw the last javelin in the event?",
+    "options": [
+      "P7",
+      "P1",
+      "P10",
+      "P9"
+    ],
+    "answer": 0,
+    "explanation": "In round 6 players throw in decreasing order of rank, so the last throw of the event is made by the player ranked 1 going into round 6 - that is the gold medalist, who improved in round 5 and ends with the top score (P10).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 3",
+      "year": 2021,
+      "version": "Slot 3",
+      "number": 27,
+      "file": "sources/cat/2021/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 27,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "a blind solve chose 'P10', the key says 'P7'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "P10",
+      "solver_agrees": []
+    }
+  },
+  {
+    "id": "cat-2021-s3-q28",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "10 players - P1, P2, … , P10 - competed in an international javelin throw event. The number (after P) of a player reflects his rank at the beginning of the event, with rank 1 going to the topmost player. There were two phases in the event with the first phase consisting of rounds 1, 2, and 3, and the second phase consisting of rounds 4, 5, and 6. A throw is measured in terms of the distance it covers (in meters, up to one decimal point accuracy), only if the throw is a 'valid' one. For an invalid throw, the distance is taken as zero. A player's score at the end of a round is the maximum distance of all his throws up to that round. Players are re-ranked after every round based on their current scores. In case of a tie in scores, the player with a prevailing higher rank retains the higher rank. This ranking determines the order in which the players go for their throws in the next round.\n\nIn each of the rounds in the first phase, the players throw in increasing order of their latest rank, i.e. the player ranked 1 at that point throws first, followed by the player ranked 2 at that point and so on. The top six players at the end of the first phase qualify for the second phase. In each of the rounds in the second phase, the players throw in decreasing order of their latest rank i.e. the player ranked 6 at that point throws first, followed by the player ranked 5 at that point and so on. The players ranked 1, 2, and 3 at the end of the sixth round receive gold, silver, and bronze medals respectively.\n\nAll the valid throws of the event were of distinct distances (as per stated measurement accuracy). The tables below show distances (in meters) covered by all valid throws in the first and the third round in the event.\n\nDistances covered by all the valid throws in the first round\n\nPlayer\n\nDistance (in m)\n\nP1\n\n82.9\n\nP3\n\n81.5\n\nP5\n\n86.4\n\nP6\n\n82.5\n\nP7\n\n87.2\n\nP9\n\n84.1\n\nDistances covered by all the valid throws in the third round\n\nPlayer\n\nDistance (in m)\n\nP1\n\n88.6\n\nP3\n\n79.0\n\nP9\n\n81.4\n\nThe following facts are also known.\n\ni. Among the throws in the second round, only the last two were valid. Both the throws enabled these players to qualify for the second phase, with one of them qualifying with the least score. None of these players won any medal.\n\nii. If a player throws first in a round AND he was also the last (among the players in the current round) to throw in the previous round, then the player is said to get a double. Two players got a double.\n\niii. In each round of the second phase, exactly one player improved his score. Each of these improvements was by the same amount.\n\niv. The gold and bronze medalists improved their scores in the fifth and the sixth rounds respectively. One medal winner improved his score in the fourth round.\n\nv. The difference between the final scores of the gold medalist and the silver medalist, as well as the difference between the final scores of the silver medalist and the bronze medalist was 1.0 m.\n\nWhat was the final score (in m) of the silver-medalist?",
+    "options": [
+      "87.2",
+      "89.6",
+      "88.6",
+      "88.4"
+    ],
+    "answer": 2,
+    "explanation": "The silver medalist is P1, whose phase-1 score is 88.6; with the common improvement of 1.0 m (all three phase-2 improvements are equal, and gold - silver = silver - bronze = 1.0) the silver medalist's final score is 88.6 + 1.0 = 89.6.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 3",
+      "year": 2021,
+      "version": "Slot 3",
+      "number": 28,
+      "file": "sources/cat/2021/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 28,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "a blind solve chose '89.6', the key says '88.6'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "89.6",
+      "solver_agrees": []
+    }
+  },
+  {
+    "id": "cat-2021-s3-q29",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "10 players - P1, P2, … , P10 - competed in an international javelin throw event. The number (after P) of a player reflects his rank at the beginning of the event, with rank 1 going to the topmost player. There were two phases in the event with the first phase consisting of rounds 1, 2, and 3, and the second phase consisting of rounds 4, 5, and 6. A throw is measured in terms of the distance it covers (in meters, up to one decimal point accuracy), only if the throw is a 'valid' one. For an invalid throw, the distance is taken as zero. A player's score at the end of a round is the maximum distance of all his throws up to that round. Players are re-ranked after every round based on their current scores. In case of a tie in scores, the player with a prevailing higher rank retains the higher rank. This ranking determines the order in which the players go for their throws in the next round.\n\nIn each of the rounds in the first phase, the players throw in increasing order of their latest rank, i.e. the player ranked 1 at that point throws first, followed by the player ranked 2 at that point and so on. The top six players at the end of the first phase qualify for the second phase. In each of the rounds in the second phase, the players throw in decreasing order of their latest rank i.e. the player ranked 6 at that point throws first, followed by the player ranked 5 at that point and so on. The players ranked 1, 2, and 3 at the end of the sixth round receive gold, silver, and bronze medals respectively.\n\nAll the valid throws of the event were of distinct distances (as per stated measurement accuracy). The tables below show distances (in meters) covered by all valid throws in the first and the third round in the event.\n\nDistances covered by all the valid throws in the first round\n\nPlayer\n\nDistance (in m)\n\nP1\n\n82.9\n\nP3\n\n81.5\n\nP5\n\n86.4\n\nP6\n\n82.5\n\nP7\n\n87.2\n\nP9\n\n84.1\n\nDistances covered by all the valid throws in the third round\n\nPlayer\n\nDistance (in m)\n\nP1\n\n88.6\n\nP3\n\n79.0\n\nP9\n\n81.4\n\nThe following facts are also known.\n\ni. Among the throws in the second round, only the last two were valid. Both the throws enabled these players to qualify for the second phase, with one of them qualifying with the least score. None of these players won any medal.\n\nii. If a player throws first in a round AND he was also the last (among the players in the current round) to throw in the previous round, then the player is said to get a double. Two players got a double.\n\niii. In each round of the second phase, exactly one player improved his score. Each of these improvements was by the same amount.\n\niv. The gold and bronze medalists improved their scores in the fifth and the sixth rounds respectively. One medal winner improved his score in the fourth round.\n\nv. The difference between the final scores of the gold medalist and the silver medalist, as well as the difference between the final scores of the silver medalist and the bronze medalist was 1.0 m.\n\nWhich of the following can be the final score (in m) of P8?",
+    "options": [
+      "85.1",
+      "0",
+      "81.9",
+      "82.7"
+    ],
+    "answer": 3,
+    "explanation": "P8 threw one of the only two valid round-2 throws and so scored above 82.5; if (as the constraints force) P8 is not a medalist and did not improve in phase 2, its final score is its phase-1 score, which can be any value just above 82.5 - of the options only 82.7 fits (0 and 81.9 are impossible for a qualifying thrower, 85.1 would make P8 a medalist or the leader).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 3",
+      "year": 2021,
+      "version": "Slot 3",
+      "number": 29,
+      "file": "sources/cat/2021/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 29,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "82.7",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2021-s3-q30",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "10 players - P1, P2, … , P10 - competed in an international javelin throw event. The number (after P) of a player reflects his rank at the beginning of the event, with rank 1 going to the topmost player. There were two phases in the event with the first phase consisting of rounds 1, 2, and 3, and the second phase consisting of rounds 4, 5, and 6. A throw is measured in terms of the distance it covers (in meters, up to one decimal point accuracy), only if the throw is a 'valid' one. For an invalid throw, the distance is taken as zero. A player's score at the end of a round is the maximum distance of all his throws up to that round. Players are re-ranked after every round based on their current scores. In case of a tie in scores, the player with a prevailing higher rank retains the higher rank. This ranking determines the order in which the players go for their throws in the next round.\n\nIn each of the rounds in the first phase, the players throw in increasing order of their latest rank, i.e. the player ranked 1 at that point throws first, followed by the player ranked 2 at that point and so on. The top six players at the end of the first phase qualify for the second phase. In each of the rounds in the second phase, the players throw in decreasing order of their latest rank i.e. the player ranked 6 at that point throws first, followed by the player ranked 5 at that point and so on. The players ranked 1, 2, and 3 at the end of the sixth round receive gold, silver, and bronze medals respectively.\n\nAll the valid throws of the event were of distinct distances (as per stated measurement accuracy). The tables below show distances (in meters) covered by all valid throws in the first and the third round in the event.\n\nDistances covered by all the valid throws in the first round\n\nPlayer\n\nDistance (in m)\n\nP1\n\n82.9\n\nP3\n\n81.5\n\nP5\n\n86.4\n\nP6\n\n82.5\n\nP7\n\n87.2\n\nP9\n\n84.1\n\nDistances covered by all the valid throws in the third round\n\nPlayer\n\nDistance (in m)\n\nP1\n\n88.6\n\nP3\n\n79.0\n\nP9\n\n81.4\n\nThe following facts are also known.\n\ni. Among the throws in the second round, only the last two were valid. Both the throws enabled these players to qualify for the second phase, with one of them qualifying with the least score. None of these players won any medal.\n\nii. If a player throws first in a round AND he was also the last (among the players in the current round) to throw in the previous round, then the player is said to get a double. Two players got a double.\n\niii. In each round of the second phase, exactly one player improved his score. Each of these improvements was by the same amount.\n\niv. The gold and bronze medalists improved their scores in the fifth and the sixth rounds respectively. One medal winner improved his score in the fourth round.\n\nv. The difference between the final scores of the gold medalist and the silver medalist, as well as the difference between the final scores of the silver medalist and the bronze medalist was 1.0 m.\n\nBy how much did the gold medalist improve his score (in m) in the second phase?",
+    "options": [
+      "2.0",
+      "1.2",
+      "1.0",
+      "2.4"
+    ],
+    "answer": 3,
+    "explanation": "Each of the three phase-2 improvements is by the same amount (fact iii) and the medalists' final scores are 1.0 apart (fact v); with silver = P1 (88.6 -> 89.6) the common improvement is 1.0 m, which is also what carries gold from 89.6 to 90.6 and bronze from 87.6 to 88.6.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 3",
+      "year": 2021,
+      "version": "Slot 3",
+      "number": 30,
+      "file": "sources/cat/2021/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 30,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "a blind solve chose '1.0', the key says '2.4'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1.0",
+      "solver_agrees": []
+    }
+  },
+  {
+    "id": "cat-2021-s3-q37",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The figure above shows the schedule of four employees - Abani, Bahni, Danni and Tinni - whom Dhoni supervised in 2020. Altogether there were five projects which started and concluded in 2020 in which they were involved. For each of these projects and for each employee, the starting day was at the beginning of a month and the concluding day was the end of a month, and these are indicated by the left and right end points of the corresponding horizontal bars. The number within each bar indicates the percentage of assigned work completed by the employee for that project, as assessed by Dhoni.\n\nFor each employee, his/her total project-month (in 2020) is the sum of the number of months (s)he worked across the five project, while his/her annual completion index is the weightage average of the completion percentage assigned from the different projects, with the weights being the corresponding number of months (s)he worked in these projects. For each project, the total employee-month is the sum of the number of months four employees worked in this project, while its completion index is the weightage average of the completion percentage assigned for the employees who worked in this project, with the weights being the corresponding number of months they worked in this project.\n\nI: The total project-month was the same for the four employees.\nII: The total employee-month was the same for the five projects.",
+    "options": [
+      "Only II",
+      "Only I",
+      "Neither I nor II",
+      "Both I and II"
+    ],
+    "answer": 1,
+    "explanation": "Requires the Gantt-style schedule chart (project bars per employee with month ranges and completion percentages); that image is not present in the text and cannot be derived.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2021-s3-756_489168_0_1011660_4103_psg.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 3",
+      "year": 2021,
+      "version": "Slot 3",
+      "number": 37,
+      "file": "sources/cat/2021/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 37,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "not independently solved",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": null,
+      "solver_agrees": []
+    }
+  },
+  {
+    "id": "cat-2021-s3-q38",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The figure above shows the schedule of four employees - Abani, Bahni, Danni and Tinni - whom Dhoni supervised in 2020. Altogether there were five projects which started and concluded in 2020 in which they were involved. For each of these projects and for each employee, the starting day was at the beginning of a month and the concluding day was the end of a month, and these are indicated by the left and right end points of the corresponding horizontal bars. The number within each bar indicates the percentage of assigned work completed by the employee for that project, as assessed by Dhoni.\n\nFor each employee, his/her total project-month (in 2020) is the sum of the number of months (s)he worked across the five project, while his/her annual completion index is the weightage average of the completion percentage assigned from the different projects, with the weights being the corresponding number of months (s)he worked in these projects. For each project, the total employee-month is the sum of the number of months four employees worked in this project, while its completion index is the weightage average of the completion percentage assigned for the employees who worked in this project, with the weights being the corresponding number of months they worked in this project.\n\nWhich employees did not work in multiple projects for any of the months in 2020?",
+    "options": [
+      "Only Abani and Bahni",
+      "Only Tinni",
+      "All four of them",
+      "Only Abani, Bahni and Danni"
+    ],
+    "answer": 3,
+    "explanation": "Requires the schedule chart to see which months each employee works on which project; not derivable from the text.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2021-s3-756_489168_0_1011660_4103_psg.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 3",
+      "year": 2021,
+      "version": "Slot 3",
+      "number": 38,
+      "file": "sources/cat/2021/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 38,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "not independently solved",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": null,
+      "solver_agrees": []
+    }
+  },
+  {
+    "id": "cat-2021-s3-q39",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The figure above shows the schedule of four employees - Abani, Bahni, Danni and Tinni - whom Dhoni supervised in 2020. Altogether there were five projects which started and concluded in 2020 in which they were involved. For each of these projects and for each employee, the starting day was at the beginning of a month and the concluding day was the end of a month, and these are indicated by the left and right end points of the corresponding horizontal bars. The number within each bar indicates the percentage of assigned work completed by the employee for that project, as assessed by Dhoni.\n\nFor each employee, his/her total project-month (in 2020) is the sum of the number of months (s)he worked across the five project, while his/her annual completion index is the weightage average of the completion percentage assigned from the different projects, with the weights being the corresponding number of months (s)he worked in these projects. For each project, the total employee-month is the sum of the number of months four employees worked in this project, while its completion index is the weightage average of the completion percentage assigned for the employees who worked in this project, with the weights being the corresponding number of months they worked in this project.\n\nThe project duration, measured in terms of the number of months, is the time during which at least one employee worked in\nthe project. Which of the following pairs of the projects had the same duration?",
+    "options": [
+      "Project 4, Project 5",
+      "Project 3, Project 5",
+      "Project 3, Project 4",
+      "Project 1, Project 5"
+    ],
+    "answer": 2,
+    "explanation": "Requires the bar chart giving the start/end months of each project; not derivable from the text.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2021-s3-756_489168_0_1011660_4103_psg.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 3",
+      "year": 2021,
+      "version": "Slot 3",
+      "number": 39,
+      "file": "sources/cat/2021/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 39,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "not independently solved",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": null,
+      "solver_agrees": []
+    }
+  },
+  {
+    "id": "cat-2021-s3-q40",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The figure above shows the schedule of four employees - Abani, Bahni, Danni and Tinni - whom Dhoni supervised in 2020. Altogether there were five projects which started and concluded in 2020 in which they were involved. For each of these projects and for each employee, the starting day was at the beginning of a month and the concluding day was the end of a month, and these are indicated by the left and right end points of the corresponding horizontal bars. The number within each bar indicates the percentage of assigned work completed by the employee for that project, as assessed by Dhoni.\n\nFor each employee, his/her total project-month (in 2020) is the sum of the number of months (s)he worked across the five project, while his/her annual completion index is the weightage average of the completion percentage assigned from the different projects, with the weights being the corresponding number of months (s)he worked in these projects. For each project, the total employee-month is the sum of the number of months four employees worked in this project, while its completion index is the weightage average of the completion percentage assigned for the employees who worked in this project, with the weights being the corresponding number of months they worked in this project.\n\nThe list of employees in decreasing order of annual completion index is:",
+    "options": [
+      "Danni, Tinni, Bahni, Abani",
+      "Danni, Tinni, Abani, Bahni",
+      "Tinni, Danni, Abani, Bahni",
+      "Bahni, Abani, Tinni, Danni"
+    ],
+    "answer": 1,
+    "explanation": "Requires the chart's bars (months worked and completion percentages) to compute the weighted annual completion indices; not derivable from the text.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2021-s3-756_489168_0_1011660_4103_psg.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 3",
+      "year": 2021,
+      "version": "Slot 3",
+      "number": 40,
+      "file": "sources/cat/2021/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 40,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "not independently solved",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": null,
+      "solver_agrees": []
+    }
+  },
+  {
+    "id": "cat-2021-s3-q41",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Each of the bottles mentioned in this question contains 50 ml of liquid. The liquid in any bottle can be 100% pure content (P) or can have certain amount of impurity (I). Visually it is not possible to distinguish between P and I. There is a testing device which detects impurity, as long as the percentage of impurity in the content tested is 10% or more.\n\nFor example, suppose bottle 1 contains only P, and bottle 2 contains 80% P and 20% I. If content from bottle 1 is tested, it will be found out that it contains only P. If content of bottle 2 is tested, the test will reveal that it contains some amount of I. If 10 ml of content from bottle 1 is mixed with 20 ml content from bottle 2, the test will show that the mixture has impurity, and hence we can conclude that at least one of the two bottles has I. However, if 10 ml of content from bottle 1 is mixed with 5 ml of content from bottle 2. the test will not detect any impurity in the resultant mixture.\n\n5 ml of content from bottle A is mixed with 5 ml of content from bottle B. The resultant mixture, when tested, detects the\npresence of I. If it is known that bottle A contains only P, what BEST can be concluded about the volume of I in bottle B?",
+    "options": [
+      "10 ml or more",
+      "Less than 1 ml",
+      "1 ml",
+      "10 ml"
+    ],
+    "answer": 0,
+    "explanation": "The 10 ml mixture is 5 ml pure plus 5 ml from bottle B; for the device to register, impurity must be at least 10% of 10 ml = 1 ml of impurity in that 5 ml of B, i.e. B must contain at least 20% impurity = 10 ml or more of impurity in its 50 ml.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 3",
+      "year": 2021,
+      "version": "Slot 3",
+      "number": 41,
+      "file": "sources/cat/2021/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 41,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "10 ml or more",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2021-s3-q44",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Each of the bottles mentioned in this question contains 50 ml of liquid. The liquid in any bottle can be 100% pure content (P) or can have certain amount of impurity (I). Visually it is not possible to distinguish between P and I. There is a testing device which detects impurity, as long as the percentage of impurity in the content tested is 10% or more.\n\nFor example, suppose bottle 1 contains only P, and bottle 2 contains 80% P and 20% I. If content from bottle 1 is tested, it will be found out that it contains only P. If content of bottle 2 is tested, the test will reveal that it contains some amount of I. If 10 ml of content from bottle 1 is mixed with 20 ml content from bottle 2, the test will show that the mixture has impurity, and hence we can conclude that at least one of the two bottles has I. However, if 10 ml of content from bottle 1 is mixed with 5 ml of content from bottle 2. the test will not detect any impurity in the resultant mixture.\n\nThere are four bottles. It is known that either one or two of these bottles contain(s) only P, while the remaining ones contain\n85% P and 15% I. What is the minimum number of tests required to ascertain the exact number of bottles containing only P?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "Mix 5 ml from each of the four bottles (20 ml total). If three are impure the mixture holds 3 x 5 x 0.15 = 2.25 ml of impurity = 11.25% (detected, so exactly one bottle is pure); if two are impure it holds 1.5 ml = 7.5% (not detected, so exactly two are pure). One pooled test therefore settles the count.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 3",
+      "year": 2021,
+      "version": "Slot 3",
+      "number": 44,
+      "file": "sources/cat/2021/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 44,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  }
+]

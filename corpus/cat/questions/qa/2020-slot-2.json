@@ -1,0 +1,686 @@
+[
+  {
+    "id": "cat-2020-s2-q68",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "In a car race, car A beats car B by 45 km, car B beats car C by 50km, and car A beats C by 90 km. the distance (in km) over which the race has been conducted is",
+    "options": [
+      "550",
+      "500",
+      "475",
+      "450"
+    ],
+    "answer": 3,
+    "explanation": "Let A travels = x B travels = x – 45 C travels = x – 90 So, when B covers (x – 45) then C covers (x – 90) When B covers x = (x – 90)/(x – 45) × x = (x – 50) On solving, we get x = 450",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 68,
+      "file": "sources/cat/2020/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 68,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2020-s2-q69",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "From an interior point of an equilateral triangle, perpendiculars are drawn on all three sides. The sum of the lengths of the three perpendiculars is s. Then the area of triangle is",
+    "options": [
+      "2s^2/√3",
+      "s^2/(2√3)",
+      "(√3 s^2)/2",
+      "s^2/√3"
+    ],
+    "answer": 3,
+    "explanation": "Let the side of equilateral triangle = ‘a’ As we know area of equilateral triangle ∆ABC = √3/4 (Side)2 = √3/4 (a)2 ________ (1) Also, we have PO + OQ + OR = s (Given) Area of ∆OAB = ½ × AB × OP = ½ × a × OP Area of ∆OBC = ½ × BC × OQ = ½ × a × OQ Area of ∆ OAC = ½ × AC × OR = ½ × a × OR Area of ∆ABC = Area of ∆OAB + Area of ∆OBC + Area of ∆ OAC = ½ × a × OP + ½ × a × OQ + ½ × a × OR = ½ × a × (OP + OQ + OR) = ½ × a × s _______ (2) Equating (1) and (2), we have √3/4 a2 = ½ × a × s a = 2s/√3 Substituting, value of ‘a’ in equation (1), we have Actual CAT 2020 Slot II (Answer Keys) Area of equilateral ∆ABC = s2/√3",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 69,
+      "file": "sources/cat/2020/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 69,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2020-s2-q65",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "In a group of 10 students, the mean of the lowest 9 scores is 42 while the mean of the highest 9 scores is 47. For the entire group of 10 students, the maximum possible mean exceeds the minimum possible mean by",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "Difference between highest number – Lowest number = 9 × 47 – 9 × 42 = 45 Maximum possible value of highest number = 42 + 45 = 87 Minimum possible value of lowest number = 47 – 45 = 2 So, Maximum possible mean = [42 × 9 + 87]/10 = 46.5 Minimum possible mean = [47 × 9 + 2]/10 = 42.5 Required difference = 46.5 – 42.5 = 4",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 65,
+      "file": "sources/cat/2020/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 65,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2020-s2-q74",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "The value of log(a/b) + log(b/a), for 1 < a ≤ b cannot be equal to",
+    "options": [
+      "-0.5",
+      "1",
+      "0",
+      "-1"
+    ],
+    "answer": 1,
+    "explanation": "Let A = loga (a/b) + logb (b/a) A = logaa – logab + logbb - logba A = 2 – [logab + logba] Actual CAT 2020 Slot II (Answer Keys) A = 2 – [logab + 1/logab] Now, [logab + 1/logab] has minimum value 2. Therefore, maximum value of A = 2 – 2 = 0 ⇒ A cannot take value as 1.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 74,
+      "file": "sources/cat/2020/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 74,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2020-s2-q66",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Let the m-th and n-th terms of a geometric progression be 3/4 and 12, respectively, where m < n. If the common ratio of the progression is an integer r, then the smallest possible value of r + n - m is",
+    "options": [
+      "-2",
+      "6",
+      "2",
+      "-4"
+    ],
+    "answer": 0,
+    "explanation": "Let ‘a’, ‘r’ be the first term and common ratio respectively. Given that mth term = ¾ a rm-1 = ¾ ________ (1) Also, nth term = 12 a rn-1 = 12 ________(2) Dividing (2) by (1), we have a rn-1/ a rm-1 = 12/(3/4) rn – m = 16 Now, for minimum value of r + n – m, we have r = - 4 and n – m = 2 Smallest possible value of r + n – m = - 4 + 2 = - 2",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 66,
+      "file": "sources/cat/2020/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 66,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2020-s2-q76",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "Let C be a circle of radius 5 meters having center at O. Let PQ be a chord of C that passes through points A and B where A is located 4 meters north of O and B is located3 meters east of O. Then, the length of PQ, in meters, is nearest to",
+    "options": [
+      "8.8",
+      "7.2",
+      "7.8",
+      "6.6"
+    ],
+    "answer": 0,
+    "explanation": "Here OD perpendicular to PQ OA = 4, OB = 3 ⇒ AB = 5 Now in ∆OAB 1/3 × 3 × 4 = ½ × OD × 5 OD = 12/5 = 2.4 Now, join OP, ∆ODP is right angled triangle & OP = 5 PD = √(OP)2 – (OD)2 = √25 – (2.4)2 = √19.24 = 4.4 PD = 4.4 PB = 4.4 × 2 = 8.8 m Actual CAT 2020 Slot III (Answer Keys) Section : Verbal Ability",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 76,
+      "file": "sources/cat/2020/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 76,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2020-s2-q72",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "For real x, the maximum possible value of x/√(1 + x^4) is",
+    "options": [
+      "1/√2",
+      "1/2",
+      "1/√5",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "As we know the minimum value of x + 1/x = 2. So, the answer will be 1/√2.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 72,
+      "file": "sources/cat/2020/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 72,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2020-s2-q71",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Anil buys 12 toys and labels each with the same selling price. He sells 8 toys initially at 20% discount on the labeled price. Then he sells the remaining 4 toys at an additional 25% discount on the discounted price. Thus, he gets a total of Rs 2112, and makes a 10% profit. With no discounts, his percentage of profit would have been",
+    "options": [
+      "60",
+      "54",
+      "55",
+      "50"
+    ],
+    "answer": 3,
+    "explanation": "Let x be the total purchase price of all articles and y be the marked price of one article. So, according to the question: 8 × 0.8 × y + 4 × 0.75 × 0.8 × y = 2112 On solving, we get y = 240 Given, 2112 = 1.10x x = 1920 If no discount is given, then 12 × 240 = 2880 Required % = 2880 – 1920/1920 = 50%",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 71,
+      "file": "sources/cat/2020/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 71,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2020-s2-q70",
+    "subject": "qa",
+    "chapter": "counting",
+    "stem": "Students in a college have to choose at least two subjects from Chemistry, Mathematics and Physics. The number of students choosing all three subjects is 18, choosing Mathematics as one of their subjects is 23 and choosing Physics as one of their subjects is 25. The smallest possible number of students who could choose Chemistry as one of their subjects is",
+    "options": [
+      "19",
+      "22",
+      "20",
+      "21"
+    ],
+    "answer": 2,
+    "explanation": "As the number of students who have Chemistry needs to be minimum, so let 5 students have both Maths and Physics only. So, 2 students with Physics will have Chemistry also. Therefore, minimum students with Chemistry = 18 + 2 = 20",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 70,
+      "file": "sources/cat/2020/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 70,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2020-s2-q61",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Let f (x) = x2 + ax + b and g(x) = f(x + 1) - f(x-1). If f (x) ≥ 0 for all real x, and g(20) = 72, then the smallest possible value of b is",
+    "options": [
+      "4",
+      "1",
+      "16",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "f(x) = x2 + ax + b and g(x) = f(x + 1) – f(x – 1) g(x) = (x + 1)2 + a (x + 1) + b – [(x – 1)2 + a(x – 1) + b] g(x) = x2 + 2x + 1 + ax + a + b – [x2 – 2x + 1 + ax – a + b] g(x) = x2 + 2x + 1 + ax + a + b – x2 + 2x - 1 - ax + a – b g(x) = 4x + 2a Now, g(20) = 72 ⇒ 4(20) + 2a = 72 ⇒ 2a = - 8 Actual CAT 2020 Slot II (Answer Keys) ⇒ a = -4 ∴ f(x) = x2 – 4x + b As f(x) ≥ 0 ⇒ D ≤ 0 16 – 4b ≤ 0 ⇒b≥4 Therefore smallest value of b is 4.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 61,
+      "file": "sources/cat/2020/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 61,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2020-s2-q64",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "The distance from B to C is thrice that from A to B. Two trains travel from A to C via B. The speed of train 2 is double that of train 1 while traveling from A to B and their speeds are interchanged while traveling from B to C. The ratio of the time taken by train 1 to that taken by train 2 in travelling from A to C is",
+    "options": [
+      "7:5",
+      "1:4",
+      "5:7",
+      "4:1"
+    ],
+    "answer": 2,
+    "explanation": "Let the distance between AB = x and BC = 3x Let speed of train 1 be ‘y’ and speed of train 2 be ‘2y’ As we know, Time = Distance/Speed For A to B: For Train 1 time = x/y and For Train 2 time = 3x/2y For B to C: For Train 1 time = x/2y and For Train 2 time = 3x/y So, total time = [x/y + 3x/2y]/[x/2y + 3x/y] = 5x/7x So, time taken by train1 to that taken by train 2 in travelling from A to C is 5:7 Actual CAT 2020 Slot II (Answer Keys)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 64,
+      "file": "sources/cat/2020/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 64,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2020-s2-q63",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "The sum of the perimeters of an equlateral triangle and a rectangle is 90 cm the area, T, of the triangle and the area, R, of the rectangle, both in sq cm, satisfy the relationship R = T2. If the sides of the rectangle are in the ratio 1:3, then the length, in cm, of the longer side of the rectangle, is",
+    "options": [
+      "21",
+      "18",
+      "24",
+      "27"
+    ],
+    "answer": 3,
+    "explanation": "Let the ratio be x. So, the dimensions of rectangle is x and 3x and let the side of equilateral triangle be ‘a’ Perimeter of rectangle = 2 (x + 3x) = 8x Perimeter of equilateral triangle = 3a According to the question: 3a + 8x = 90 _______ (1) Also, given that relation R = T2, where R is area of rectangle and T is area of equilateral triangle So, we have 3x2 = (√3/4 a2)2 x = a2/4 Substituting x in eq”(1), we have 2a2 + 3a – 90 = 0 On solving, we get a = 6 Hence, x = 9 So, longer side of rectangle = 3x = 3 × 9 = 27",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 63,
+      "file": "sources/cat/2020/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 63,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2020-s2-q53",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "The number of integers that satisfy the equality (x2 - 5x + 7)x + 1 = 1 is",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "(x2 – 5x + 7)x+1 = 1 For R.H.S to be 1, we must have x2 – 5x = - 6 x2 – 5x + 6 = 0 On solving, we get x = 2, 3 (2 values) Also, we must have a0 = 1 So, x + 1 = 0 i.e. x = -1 (1 value) also satisfies. Hence answer is 3.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 53,
+      "file": "sources/cat/2020/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 53,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2020-s2-q59",
+    "subject": "qa",
+    "chapter": "counting",
+    "stem": "In how many ways can a pair of integers (x, a) be chosen such that x2 - 2 | x | + | a - 2 | = 0?",
+    "options": [
+      "5",
+      "4",
+      "7",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "x2 – 2 │x│ + │a – 2│= 0 _______(1) Case I: x ≥ 0 & a ≥ 2 x2 – 2x + a – 2 = 0 For D ≥ 0 ⇒ 4 – 4(a – 2) ≥ 0 ⇒1 – (a – 2) ≥ 0 ⇒1–a+2 ≥0⇒a≤3 Therefore a = 2, 3 If a = 2, eq’’(1) becomes Actual CAT 2020 Slot II (Answer Keys) x2 – 2x = 0 ⇒ x = 0, 2 Therefore, (0, 2), (2, 0) are possible pairs. If a = 3, eq’’(1) becomes x2 – 2x + 1 = 0 ⇒ x = 1 So (1, 3) is possible pair. Case II: x ≥ 0, a < 2 x2 – 2x – (a – 2) = 0 For D ≥ 0 ⇒ 4 + 4(a – 2) ≥ 0 ⇒1+a–2≥0 ⇒a–1≥0⇒a≥1 ⇒a=1 When a = 1, eq”(1) becomes x2 – 2x + 1 = 0 ⇒ x = 1 Therefore (1,1) is possible pair. Case III: If x < 0, a ≥ 2 x2 + 2x + a – 2 = 0 For D ≥ 0 ⇒ 4 – 4 (a – 2) ≥ 0 1–a+2≥0⇒a≤3 ⇒ a = 2, 3 If a = 2, eq”(1) becomes x2 + 2x = 0 ⇒ x = 0, -2 Therefore (0, 2) and (-2, 2) is pair If a = 3, eq”(1) becomes x2 + 2x + 1 = 0 ⇒ (x + 1)2 = 0 ⇒ x = -1 Therefore (-1, 3) is possible pair. Case IV: If x < 0, a < 2 x2 + 2x – (a – 2) = 0 For D ≥ 0 ⇒ 4 + 4 (a – 2) ≥ 0 1+a–2≥0⇒a≥1 Therefore, a = 1 Eq”(1) becomes x2 + 2x + 1 = 0 ⇒ x = -1 Therefore (-1, 1) is possible pair. There are 7 such pairs of integers as follows (0, 2) (2, 2) (1, 3) (1, 1) (-2, 2) (-1, 3) (-1, 1)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 59,
+      "file": "sources/cat/2020/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 59,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2020-s2-q60",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Two circular tracks T1 and T2 of radii 100 m and 20 m, respectively touch at a point A. Starting from A at the same time, Ram and Rahim are walking on track T1 and track T2at speeds 15 km/hr and 5 km/hr respectively. The number of full rounds that Ram will make to meet Rahim again for the first time is",
+    "options": [
+      "2",
+      "5",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "Ratio of time taken by Ram and Rahim in covering one full round = 2 π × 100 × 18/15 × 5 : 2 π × 20 × 18/5 × 5 = 5:3 So, minimum number of rounds to be taken by Ram and Rahim to meet are 3 & 5 respectively. So, the number of full rounds that Ram will make to meet Rahim again for the first time is 3.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 60,
+      "file": "sources/cat/2020/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 60,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2020-s2-q67",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A and B are two points on a straight line. Ram runs from A to B while Rahim runs from B to A. After crossing each other, Ram and Rahim reach their destinations in one minute and four minutes, respectively. If they start at the same time, then the ratio of Ram's speed to Rahim's speed is",
+    "options": [
+      "2√2",
+      "2",
+      "1/2",
+      "√2"
+    ],
+    "answer": 1,
+    "explanation": "As we know that if two objects P and Q start at the same time in opposite direction from point A and B respectively. After passing each other, P reaches B in x seconds and Q reaches A in y seconds then, Speed of P: Speed of Q = √b : √a So, Ram’s speed : Rahim’s speed = √4 : √1 = 2 : 1",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 67,
+      "file": "sources/cat/2020/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 67,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2020-s2-q56",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "In May, John bought the same amount of rice and the same amount of wheat as he had bought in April, but spent Rs. 150 more due to price increase of rice and wheat by 20%and 12%, respectively. If John had spent Rs. 450 on rice in April, then how much did he spend on wheat in May?",
+    "options": [
+      "Rs. 560",
+      "Rs. 570",
+      "Rs. 580",
+      "Rs. 590"
+    ],
+    "answer": 0,
+    "explanation": "Given that John had spent Rs.450 in April and it is being given that in May price of rice is increased by 20%. So, price of rice is increased by 90 (20% of 450). And it is given that in May he had Rs.150 more out of which 90 is for rice. So, for wheat he had spend Rs.60 more (150 – 90). 12% of original price in April = 60 100% of original price in April = 500. So, he spend on wheat in may = 500 + 12% of 500 = 560",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 56,
+      "file": "sources/cat/2020/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 56,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2020-s2-q55",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Aron bought some pencils and sharpeners. Spending the same amount of money as Aron, Aditya bought twice as many pencils and 10 less sharpeners. If the cost of one sharpener is Rs. 2 more than the cost of a pencil, then the minimum possible number of pencils bought by Aron and Aditya together is",
+    "options": [
+      "36",
+      "33",
+      "30",
+      "27"
+    ],
+    "answer": 1,
+    "explanation": "Let the cost of pencil is Rs. x and of sharpener is Rs.(x+2) Let Aron bought ‘a’ pencils & ‘b’ sharpeners. Aditya bought ‘2a’ pencils & ‘b – 10’ sharpeners. Now, ax + b(x + 2) = 2ax + (b – 10)(x + 2) ax + bx + 2b = 2ax + bx + 2b – 10x – 20 ax – 10x = 20 a – 10 = 20/x a = 20/x + 10 Now ‘a’ is minimum when ‘x’ is maximum i.e. x = 20 Minimum ‘a’ = 20/20 + 10 = 11 Total pencils = 3a = 3 × 11 = 33",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 55,
+      "file": "sources/cat/2020/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 55,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  }
+]

@@ -1,0 +1,458 @@
+[
+  {
+    "id": "cat-2025-s1-q62",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "If a - 6b + 6c = 4 and 6a + 3b - 3c = 50, where a, b and c are real numbers, the value of 2a + 3b - 3c is",
+    "options": [
+      "18",
+      "15",
+      "20",
+      "14"
+    ],
+    "answer": 0,
+    "explanation": "Equations are: a – 6b + 6c =4 ….(1) and 6a + 3b – 3c = 50 ….(2) From (2), 3b - 3c = 50 – 6a Now, 2a + 3b - 3c = 2a + 50 – 6a = 50 - 4a Multiplying eq (2) by 2, 12a + 6b – 6c = 100 ….(3) Now adding (1) and (3) we have, a – 6b + 6c + 12a + 6b – 6c = 104  13a =104  a =8 Now, 2a + 3b - 3c = 50- 4a 2a + 3b - 3c = 50-32 = 18",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 1",
+      "year": 2025,
+      "version": "Slot 1",
+      "number": 62,
+      "file": "sources/cat/2025/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 62,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2025-s1-q56",
+    "subject": "qa",
+    "chapter": "counting",
+    "stem": "A cafeteria offers 5 types of sandwiches. Moreover, for each type of sandwich, a customer can choose one of 4 breads and opt for either small or large sized sandwich. Optionally, the customer may also add up to 2 out of 6 available sauces. The number of different ways in which an order can be placed for a sandwich, is",
+    "options": [
+      "840",
+      "800",
+      "880",
+      "600"
+    ],
+    "answer": 2,
+    "explanation": "The customer can add up to 2 out of 6 available sauces, meaning they can choose 0, 1, or 2 sauces. Now, to choose ‘0’ sauces there is 1way. To choose ‘1’ sauces there are 6 ways. To choose ‘2’ sauces there is 6C2 = 15 ways. So, total number of ways = 1 + 6 + 15 = 22 ways Total Ways = Sandwich Types × Breads types × Sizes × Sauce = 5 × 4 × 2 × 22 = 880 ways",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 1",
+      "year": 2025,
+      "version": "Slot 1",
+      "number": 56,
+      "file": "sources/cat/2025/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 56,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2025-s1-q65",
+    "subject": "qa",
+    "chapter": "numbers",
+    "stem": "In the set of consecutive odd numbers {1, 3, 5, ….., 57}, there is a number of k such that the sum of all the elements less than k is equal to the sum of all the elements greater than k. Then, k equals.",
+    "options": [
+      "43",
+      "37",
+      "39",
+      "41"
+    ],
+    "answer": 3,
+    "explanation": "The sequence is 1,3,5,……,57 Number of terms n = (57−1)/2 + 1 = 29. Sum of first n odd numbers = 292 = 841 Let k be the mth term. Sum of terms before k is (m−1)2. Sum of terms after k also (m − 1)2. Total sum is 841 = 2(m − 1)2 + (m - 1)  (m − 21)(m + 20) = 0 So, m = 21. Then, k = 2m−1 = 41",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 1",
+      "year": 2025,
+      "version": "Slot 1",
+      "number": 65,
+      "file": "sources/cat/2025/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 65,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2025-s1-q55",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "At a certain simple rate of interest, a given sum amounts to Rs.13920 in 3 years, and to Rs 18960 in 6 years and 6 months. If the same given sum had been invested for 2 years at the same rate as before but with interest compounded every 6 months, then the total interest earned, in rupees, would have been nearest to",
+    "options": [
+      "3221",
+      "3180",
+      "3150",
+      "3096"
+    ],
+    "answer": 0,
+    "explanation": "Let the Principal be P, the Simple Rate of Interest be R% (per annum), and the Time be T. P R 3 Amount A1 = Rs13920 when T1 = 3years.  13920 = P  100 Amount A2 = Rs 18960 when T2 = 6years and 6 months = 6.5 years",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 1",
+      "year": 2025,
+      "version": "Slot 1",
+      "number": 55,
+      "file": "sources/cat/2025/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 55,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2025-s1-q50",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "A container holds 200 litres of a solution of acid and water, having 30% acid by volume. Atul replaces 20% of this solution with water, then replaces 10% of the resulting solution with acid, and finally replaces 15% of the solution thus obtained, with water. The percentage of acid by volume in the final solution obtained after these three replacements, is nearest to",
+    "options": [
+      "27",
+      "25",
+      "29",
+      "23"
+    ],
+    "answer": 0,
+    "explanation": "The initial volume of the solution is 200 litres, and it is 30% acid by volume. So. acid volume is 60lt and volume of water is 200 - 60 = 140lt. Atul replaces 20% of the 200lt solution with water. Vol removed is 40lt. The removed solution has the same concentration as the initial solution (30% acid). Acid removed= 30% of 40 = 12 lt. Now after removal acid is 60-12 = 48lt 40 lt of pure water is added back. Since pure water is added, the amount of acid does not change in this step. Acid vol. after step I = 48 lt. The total volume is back to 200 lt. The concentration of acid is now 48/200 = 24% Atul replaces 10% of the current 200 lt solution with pure acid. So, vol. removed is 20lt. The removed solution has a concentration of 24% acid (from Step 1). So, acid removed is 24% of 20 = 4.8 lt. Acid remaining after removal = 48 - 4.8 = 43.2lt. Acid volume after Step 2 = 43.2 + 20 = 63.2 lt. The concentration of acid is now 63.2/200 Atul replaces 15% of the current 200 lt solution with pure water. Volume removed = 15% of 200 = 30lt. Acid concentration = 63.2/200 = 31.6% Acid removed = 31.6% of 30lt = 9.48 lt. Acid remaining after removal = 63.2 - 9.48 = 53.72 lt The final volume of the solution is 200 litres, and the final volume of acid is 53.72 litres. 53.72 The final percentage of acid by volume =              100 = 26.86% which is nearest to 27%. 200",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 1",
+      "year": 2025,
+      "version": "Slot 1",
+      "number": 50,
+      "file": "sources/cat/2025/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 50,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2025-s1-q51",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Shruti travels a distance of 224 km in four parts for a total travel time of 3 hours. Her speeds in these four parts follow an arithmetic progression, and the corresponding time taken to cover these four parts follow another arithmetic progression. If she travels at a speed of 960 meters per minute for 30 minutes to cover the first part, then the distance, in meters, she travels in the fourth part is",
+    "options": [
+      "76800",
+      "112000",
+      "86400",
+      "96000"
+    ],
+    "answer": 2,
+    "explanation": "Total Distance = 224km = 224000m. Total Time = 3h = 180min. speed in first part S1 = 960 m/min. Time taken in first part t1 = 30min. First part Distance D1 = = 960 × 30 = 28800 m Let the times be t1, t2, t3, t4 with first term t1 = 30 and common difference d. The sum of the four terms is the total time = 180 minutes. Also Sn = 2t1  (n  1d) n 2 Actual CAT 2025               31 Slot - I",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 1",
+      "year": 2025,
+      "version": "Slot 1",
+      "number": 51,
+      "file": "sources/cat/2025/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 51,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2025-s1-q47",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "The ratio of the number of students in the morning shift and afternoon shift of a school was 13 : 9. After 21 students moved from the morning shift to the afternoon shift, this ratio became 19 : 14. Next, some new students joined the morning and afternoon shifts in the ratio 3 : 8 and then the ratio of the number of students in the morning shift and the afternoon shift became 5 : 4. The number of new students who joined is",
+    "options": [
+      "110",
+      "121",
+      "88",
+      "99"
+    ],
+    "answer": 3,
+    "explanation": "Let the initial number of students in the morning shift be M1 and the initial number of students in the afternoon shift be A1 ATQ: M1/A1 = 13/9 So, M1 = 13x, A1 = 9x 21 students moved from the morning shift to the afternoon shift. The new number of students in the morning shift, M2, is: M2 = M1 - 21 = 13x – 21 The new number of students in the afternoon shift, A2, is: A2 = A1 + 21 = 9x + 21 The new ratio is given as 19 : 14, 13 x  21 19 M2/A2 = 19/14                 = 9 x  21 14  14(13x - 21) = 19(9x + 21) 182x - 294 = 171x + 399 182x - 171x = 399 + 294  x = 63 So, M2 = 798 and A2 = 588 Let NM be the number of new students who joined the morning shift, and NA be the number of new students who joined the afternoon shift. AT Q NM/ NA = 3/8  NM = 3y and NA = 8y The total number of new students is 3y + 8y = 11y The final number of students in the morning shift, $M_3$, is: M3 = M2 + NM = 798 + 3y, The final number of students in the afternoon shift, A3, is: A3 = A2 + NA = 588 + 8y. As final ratio is 5 : 4  M3/A3 = 5/4 798  3y 5   y =9 588  8y 4 The number of new students who joined = 11y = 11 × 9 = 99",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 1",
+      "year": 2025,
+      "version": "Slot 1",
+      "number": 47,
+      "file": "sources/cat/2025/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 47,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2025-s1-q49",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "In a circle with center C and radius 6 2 cm, PQ and SR are two parallel chords separated by one of the diameters. If PQC = 45, and the ratio of the perpendicular distance of PQ and SR from C is 3:2, then the area, in sq. cm, of the quadrilateral PQRS is ",
+    "options": [
+      "20 3  14                    ",
+      "4 3  14   ",
+      "4 3 2  7                    ",
+      "20 3 2  7   "
+    ],
+    "answer": 0,
+    "explanation": "Since radius = 6√2 cm PQ and SR are parallel and separated by a diameter. This means they lie on opposite sides of the center C. Also  PQC = 45° and ratio of perpendicular distance of PQ and SR from C is 3:2. Let M be the midpoint of PQ, and N be the midpoint of SR, then CM  PQ and CN  SR. Consider Δ PQC. Since CP and CQ are both radii, CP = CQ = R = 6√2. Thus, ΔPQC is an isosceles triangle. In Δ PQC, the sum of angles is 180°  PCQ +  CPQ +  PQC = 180°. Since CP = CQ,  CPQ =  PQC = 45°  PCQ + 45° + 45° = 180°   PCQ = 180° – 90° = 90°",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 1",
+      "year": 2025,
+      "version": "Slot 1",
+      "number": 49,
+      "file": "sources/cat/2025/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 49,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2025-s1-q59",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "The (x, y) coordinates of vertices P, Q and R of a parallelogram PQRS are (-3, -2), (1, -5) and (9, 1), respectively. If the diagonal SQ intersects the x-axis at (a, 0), then the value of a is 10 29 13 27",
+    "options": [
+      "$\\frac{13}{4}$",
+      "$\\frac{29}{9}$",
+      "$\\frac{10}{3}$",
+      "$\\frac{27}{7}$"
+    ],
+    "answer": 1,
+    "explanation": "  3  9  2 1  Let M be the bisecting point of PR and SQ. M               ,        = (3, -1/2)  2          2  S (x, y)                                   R (9, 1)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 1",
+      "year": 2025,
+      "version": "Slot 1",
+      "number": 59,
+      "file": "sources/cat/2025/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 59,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "option order rebuilt from the source page: the booklet prints this question's options as unreadable glyphs",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2025-s1-q57",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Arun, Varun and Tarun, if working alone, can complete a task in 24, 21, and 15 days, respectively. They charge Rs 2160, Rs 2400, and Rs 2160 per day, respectively, even if they are employed for a partial day. On any given day, any of the workers may or may not be employed to work. If the task needs to be completed in 10 days or less, then the minimum possible amount, in rupees, required to be paid for the entire task is",
+    "options": [
+      "47040",
+      "38880",
+      "34400",
+      "38400"
+    ],
+    "answer": 3,
+    "explanation": "Arun, Varun and Tarun, if working alone, can complete a task in 24, 21, and 15 days, respectively. Arun’s cost for per unit work =24 × 2160 = 51840 Vrun’s cost for per unit work =21 × 2400 = 50400 Tarun’s cost for per unit work =15 × 2160 = 32400 To minimize the total cost, we must prioritize employing the worker(s) who have the lowest cost per unit of work. The task must be completed in 10 days or less. We should employ the cheapest worker first until the 10- day limit is reached or the work is done. Tarun is the cheapest worker. We must employ him every day for the maximum possible work until the 10-days limit. Work done by Tarun in 10 days = 10 × 1/15 = 2/3 Cost = 10 × 2160 = Rs 21600, Remaining work = 1/3 Days needed for Varun to complete 1/3 of the task = 1/3 × 21 = 7 days Cost for Varun= 7 × 2400 = 16800 Total Minimum Cost = Cost (Tarun) + Cost (Varun) = 21600 + 16800 = 38400",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 1",
+      "year": 2025,
+      "version": "Slot 1",
+      "number": 57,
+      "file": "sources/cat/2025/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 57,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2025-s1-q68",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "For any natural number k, let ak = 3k. The smallest natural number m for which {(a1)1  (a2)2  …. (a20)20} < {a21  a22  ….. a (20 + m)}, is",
+    "options": [
+      "57",
+      "56",
+      "59",
+      "58"
+    ],
+    "answer": 3,
+    "explanation": "Given ak = 3k (ak)k = (3k)k (a1)1 (a2)2 …. (a20)20 = 31  32 ....... 320  31  2 ...., 20 2     2         2     2   2       2",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 1",
+      "year": 2025,
+      "version": "Slot 1",
+      "number": 68,
+      "file": "sources/cat/2025/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 68,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2025-s1-q53",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Let 3  x  6 and [x2] = [x]2, where [x] is the greatest integer not exceeding x. If set S represents all feasible values of x, then a possible subset of S is  ",
+    "options": [
+      "4, 18  [5, 27 )  {6}                                           ",
+      "3, 10  [4, 17 )  {6}",
+      "3, 10  [5, 26 )  {6}",
+      "[3, 10 ]  [5, 26 ]"
+    ],
+    "answer": 2,
+    "explanation": "Given, 3 ≤ x ≤ 6, [x2] = [x]2 Since [x] is constant on each interval between consecutive integers, we split [3, 6] into [3, 4), [5, 6), {6} Case 1: 3 ≤ x < 4, Here, [x] = 3, so[x]2 = 9 ⟹ 9 ≤ x2 < 10, 3 ≤ x < √10. This lies inside [3, 4) since √10 ≈ 3.16. So solutions in this case [3, √10). Case 2: 4 ≤ x < 5, Here, [x] = 4, so [x]2 = 16 ⟹16 ≤ x2 < 17 ⟹ 4 ≤ x < √17. So, solution is [4, √17) Case 3: 5 ≤ x 6, Here, [x] = 5, so [x]2 = 25 ⇒ 25 ≤ x2 < 26, 5 ≤ x < √26, solution is [5, √26) Case 4: x = 6, [x] = 6, [x]2 = 36, x2 = 36 ⇒ [x2] = 36, so the equality holds and x = 6 is a solution. Option (A): (3, √10) is contained in [3, √10); [5, √26) matches exactly a part of S; {6} is ins S. Hence (A) ⊆ S; valid",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 1",
+      "year": 2025,
+      "version": "Slot 1",
+      "number": 53,
+      "file": "sources/cat/2025/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 53,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  }
+]

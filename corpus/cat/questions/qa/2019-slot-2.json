@@ -1,0 +1,838 @@
+[
+  {
+    "id": "cat-2019-s2-q74",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "The average of 30 integers is 5. Among these 30 integers, there are exactly 20 which do not exceed 5. What is the highest possible value of the average of these 20 integers?",
+    "options": [
+      "5",
+      "3.5",
+      "4.5",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "The sum of integers is 30 x 5 = 150. According to the question, exactly 20 integers do not exceed 5. Since the question is asking about the maximum value of the average of 20 integers, so we will find the minimum value of the remaining 10 integers which have to be greater than 5. So the sum of 10 integers each of them having value 6 is = 10 x 6 = 60. So remaining sum = 150 - 60 = 90. Hence the maximum value of the average of the remaining 20 integers is 90/20 = 4.5",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 74,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 74,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2019-s2-q91",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Let a, b, x, y be real number such that a2 + b2 = 25, x2 + y2 = 169, and ax + by = 65. If k = ay – bx, then",
+    "options": [
+      "k = 0",
+      "k = 5/13",
+      "0 < k <= 5/13",
+      "k > 5/13"
+    ],
+    "answer": 0,
+    "explanation": "Hit and trial approach: Take a = 5 then b = 0, x = 13 and y = 0. So, k = ay-bx = 0 The only option that works here is 1st option. Technical approach: ax + by = 65 and –bx + ay = k , solving these two equations for x and y , we get , x = (65a – kb ) / 25 and y = ( 65b + ak ) / 25 By substituting these values in x2 + y2 = 169, we get k = 0.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 91,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 91,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2019-s2-q80",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "In a triangle ABC, medians AD and BE are perpendicular to each other, and have lengths 12 cm and 9 cm, respectively. Then, the area of triangle ABC, in sq cm, is",
+    "options": [
+      "80",
+      "72",
+      "78",
+      "68"
+    ],
+    "answer": 1,
+    "explanation": "BF = 6 cm, FE = 3cm, AF = 8cm, FD = 4 cm Area of triangle ABE = So area of triangle ABC = 72 cm2",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 80,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 80,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2019-s2-q76",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Let a1, a2, ….. be integers such that a1 – a2 + a3 – a4 + … + (-1)^(n-1) a_n = n, for all n ≥ 1. Then a51 + a52 + …+ a1023 equals",
+    "options": [
+      "-1",
+      "1",
+      "0",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "a1 = 1 a1 – a2 = 2 ⇒ a2 = -1 a1 – a2 + a3 = 3 ⇒ a3 = 1 a1 – a2 + a3 – a4 = 4 ⇒ a4 = -1 Similarly, a5 =1, a6= -1, a7= 1,…….. a odd = 1, a even = -1 a51+a52+________+ a1023 1 – 1 + 1 – 1 _________+ 1 =1",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 76,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 76,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2019-s2-q85",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "Two circles, each of radius 4 cm, touch externally. Each of these two circles is touched externally by a third circle. If these three circles have a common tangent, then the radius of the third circle, in cm, is",
+    "options": [
+      "π/3",
+      "1",
+      "1/√2",
+      "√2"
+    ],
+    "answer": 1,
+    "explanation": "Considers ∆ APB having right angle at B AP = 4 + r BP = 4 – r AB = 4 Applying Pythagoras theorem (4+r)2 = ( 4 –r)2 + 42 ⇒ (4+r)2 – (4-r)2=16 ⇒ 16r=16 ⇒ r= 1 cm",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 85,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 85,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2019-s2-q71",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "What is the largest positive integer such that (n^2 + 7n + 12)/(n^2 - n - 12) is also a positive integer?",
+    "options": [
+      "6",
+      "16",
+      "12",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "Taking the largest option 16, we get which in not an integer. Next, we can try n = 12 which gives = 2 which in an integer. So 3rd option.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 71,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 71,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2019-s2-q93",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "In 2010, a library contained a total of 11500 books in two categories - fiction and non- fiction. In 2015, the library contained a total of 12760 books in these two categories. During this period, there was 10% increase in the fiction category while there was 12% increase in the non-fiction category. How many fiction books were in the library in 2015?",
+    "options": [
+      "6600",
+      "6160",
+      "5500",
+      "6000"
+    ],
+    "answer": 0,
+    "explanation": "Let the number of Fiction books = x and the number of Non-fiction books = y Given that, x+y = 11500 1.1x+1.12y = 12760 Solving the above two equations by multiplying the first one by 1.1 and then subtracting from the second equation: we get .02 y = 110 So y = 5500 and x = 6000 So, 1.1 x = 6000 × 1.1= 6600",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 93,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 93,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2019-s2-q78",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A cyclist leaves A at 10 am and reaches B at 11 am. Starting from 10:01 am, every minute a motor cycle leaves A and moves towards B. Forty-five such motor cycles reach B by 11 am. All motor cycles have the same speed. If the cyclist had doubled his speed, how many motor cycles would have reached B by the time the cyclist reached B?",
+    "options": [
+      "20",
+      "23",
+      "15",
+      "22"
+    ],
+    "answer": 2,
+    "explanation": "Since cyclist takes one hour to reach from A to B and 45 motor cycles starting from 10:01,10:02,----------,10:45 am leave from A to reach B by 11 am, So the last motorcycle takes 15 min to reach from A to B. Hence every motorcycle takes 15 min to reach from A to B. If the cyclist doubles his speed then he will reach B at 10:30 am and hence the last motorcyclist who will reach B at 10:30 am has to leave from A at 10:15. Therefore 15 motorcycles will reach B in the given time. Answer= 15",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 78,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 78,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2019-s2-q72",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Let A be a real number. Then the roots of the equation x^2 - 4x - log₂A = 0 are real and distinct if and only if",
+    "options": [
+      "A < 1/16",
+      "A < 1/8",
+      "A > 1/16",
+      "A > 1/8"
+    ],
+    "answer": 2,
+    "explanation": "X2-4x-log2 A = 0 For real and distinct roots the quadratic ax2+bx+c = 0 must have, b2-4a c > 0 ⇒ 16 + 4 log2 A > 0 ⇒ log2 A > - 4 ⇒ A > 2-4 Actual CAT 2019 Slot II (Answer Keys) (3rd option)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 72,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 72,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2019-s2-q98",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Anil alone can do a job in 20 days while Sunil alone can do it in 40 days. Anil starts the job, and after 3 days, Sunil joins him. Again, after a few more days, Bimal joins them and they together finish the job. If Bimal has done 10% of the job, then in how many days was the job done?",
+    "options": [
+      "15",
+      "12",
+      "13",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "Let the job was done in x days then given that, 90 % of the job was done by Anil and Sunil, so the work done by them is 0.9 x = 13 So the answer is 13 days",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 98,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 98,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2019-s2-q77",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "In an examination, Rama's score was one-twelfth of the sum of the scores of Mohan and Anjali. After a review, the score of each of them increased by 6. The revised scores of Anjali, Mohan, and Rama were in the ratio 11:10:3. Then Anjali's score exceeded Rama's score by",
+    "options": [
+      "32",
+      "35",
+      "24",
+      "26"
+    ],
+    "answer": 0,
+    "explanation": "Let the scores of Rama, Mohan and Anjali are R,M and A respectively. R= (M+A) After the score of each of them increased by 6, the ratio of their scores are 11:10:3 fo Anjali, Mohan & Rama respectively. Let their scores are 11x, 10x, 3x. Their original scores before the increase were 11x-6, 10x-6, 3x-6 respectively Actual CAT 2019 Slot II (Answer Keys) So 3x-6 = (11x-6 + 10x -6) 3x – 6 = (21x -12) ⇒x=4 Anjali’s score exceeded Rama’s score by (11x-6)-(3x-6)=8x=32",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 77,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 77,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2019-s2-q70",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "The base of a regular pyramid is a square and each of the other four sides is an equilateral triangle, length of each side being 20 cm. The vertical height of the pyramid, in cm, is",
+    "options": [
+      "12",
+      "10√2",
+      "8√3",
+      "5√5"
+    ],
+    "answer": 1,
+    "explanation": "The equilateral triangle has side 20 cm so its height = cm. Let the height of the pyramid = x cm then, 10 cm, x cm and are Pythagoras triplets with hypotenuse = ⇒ x2 + 100 = 300 ⇒x= (2nd Option)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 70,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 70,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2019-s2-q83",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "If x is a real number, then √(log_e((4x - x^2)/3)) is a real number if and only if",
+    "options": [
+      "-3 <= x <= 3",
+      "1 <= x <= 2",
+      "-1 <= x <= 3",
+      "1 <= x <= 3"
+    ],
+    "answer": 3,
+    "explanation": "4x - x2 ≥ 3 ⇒ x2-4x+3 ≤ 0 ⇒ (x-3)(x-1) ≤ 0 Which is true for 1 ≤ x ≤ 3",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 83,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 83,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2019-s2-q79",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "Let ABC be a right-angled triangle with hypotenuse BC of length 20 cm. If AP is perpendicular on BC, then the maximum possible length of AP, in cm, is",
+    "options": [
+      "10",
+      "6√2",
+      "5",
+      "8√2"
+    ],
+    "answer": 0,
+    "explanation": "For the maximum possible value of AP, x =y= ⇒ maximum (in cm) AP =",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 79,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 79,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2019-s2-q69",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "Two ants A and B start from a point P on a circle at the same time, with A moving clock-wise and B moving anti-clockwise. They meet for the first time at 10:00 am when A has covered 60% of the track. If A returns to P at 10:12 am, then B returns to P at",
+    "options": [
+      "10:25 am",
+      "10:18 am",
+      "10:27 am",
+      "10:45 am"
+    ],
+    "answer": 2,
+    "explanation": "Let the circumference = 100m. Let the meeting point is X. The Distance P to X clockwise is 60 m and distance P to X anti-clockwise is 40 m. A Travelled 40 m in 12 min, so he can cover 60 m in Speeds of A and B are in the ratio 6:4 (Because A and B covered 60 m & 40 m respectively in the same time so their speeds are in the ratio 6:4) So the time taken by B to cover 60 m = min., So 10:27 am is the answer.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 69,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 69,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2019-s2-q95",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "The salaries of Ramesh, Ganesh and Rajesh were in the ratio 6:5:7 in 2010, and in the ratio 3:4:3 in 2015. If Ramesh's salary increased by 25% during 2010-2015, then the percentage increase in Rajesh's salary during this period is closest to:",
+    "options": [
+      "9",
+      "7",
+      "8",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "Let the salaries of Ramesh , Ganesh and Rajesh were 6x,5x,7x respectively in 2010. Let the salaries of Ramesh , Ganesh and Rajesh were 3y,4y,3y respectively in 2015. Salary of Ramesh in 2010 = 6x Salary of Ramesh in 2015 = 3y = 6x × 1.25 = 7.5x So y = 2.5 x Salary of Rajesh in 2010 = 7x and that in 2015 = 3y = 7.5 x Actual CAT 2019 Slot II (Answer Keys) ≈ 7%",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 95,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 95,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2019-s2-q87",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "A man makes complete use of 405 cc of iron, 783 cc of aluminium, and 351 cc of copper to make a number of solid right circular cylinders of each type of metal. These cylinders have the same volume and each of these has radius 3 cm. If the total number of cylinders is to be kept at a minimum, then the total surface area of all these cylinders, in sq cm, is",
+    "options": [
+      "1044(4 + π)",
+      "1026(1 + π)",
+      "8464π",
+      "928π"
+    ],
+    "answer": 1,
+    "explanation": "radius = 3 cm Let height = h cm HCF of 405,783,351=27 So each cylinder has used 27 cc of material which is equal to the volume of each cylinder. 27 cc = π r2h So total surface area of all the cylinders = 57( 2 π rh + 2 π r2) cm2 = 1026 (π +1) cm2",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 87,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 87,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2019-s2-q68",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "The quadratic equation x^2 + bx + c = 0 has two roots 4a and 3a, where a is an integer. Which of the following is a possible value of b^2 + c?",
+    "options": [
+      "3721",
+      "549",
+      "361",
+      "427"
+    ],
+    "answer": 1,
+    "explanation": "Actual CAT 2019 Slot II (Answer Keys) Explanation:- 7a = - b ⇒ b2 = 49a2 12a2 = c So, b2 + c = 61 a2 So, option ÷ 61 has to be a perfect square . Trying options (iii) Not a multiple of 61 (So option B is Correct)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 68,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 68,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2019-s2-q73",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Mukesh purchased 10 bicycles in 2017, all at the same price. He sold six of these at a profit of 25% and the remaining four at a loss of 25%. If he made a total profit of Rs. 2000, then his purchase price of a bicycle, in Rupees, was",
+    "options": [
+      "4000",
+      "6000",
+      "8000",
+      "2000"
+    ],
+    "answer": 0,
+    "explanation": "Profit from six of the bicycles = 6 × 25 % of x (where x is the purchase price of a bicycle) Loss from four of the bicycles = 4 × 25% of x Total net profit = 2000 = 6 × 25% of x – 4 × 25 % of x ⇒ 1.5 x – x = 2000 ⇒ x = 4000",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 73,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 73,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2019-s2-q92",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "The number of common terms in the two sequences: 15, 19, 23, 27,……., 415 and 14, 19, 24, 29,……..,464 is",
+    "options": [
+      "19",
+      "20",
+      "21",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "15,19,23,27,--------415 A.P. with common difference = 4 14,19,24,29,----------- 464 A.P. with common difference = 5 LCM of 4 & 5 = 20 which has to be the common difference in the sequence of common terms. So, Common terms are : 19 , 39, 59 ----- 415 19 + 20(n-1) ≤ 415 20(n-1) ≤ 396 n ≤ 20.8 So, n = 20",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 92,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 92,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2019-s2-q67",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "The strength of a salt solution is p% if 100 ml of the solution contains p grams of salt. Each of three vessels A, B, C contains 500 ml of salt solution of strengths 10%, 22%, and 32%, respectively. Now, 100 ml of the solution in vessel A is transferred to vessel B. Then, 100 ml of the solution in vessel B is transferred to vessel C. Finally, 100 ml of the solution in vessel C is transferred to vessel A. The strength, in percentage, of the resulting solution in vessel A is",
+    "options": [
+      "15",
+      "13",
+      "14",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "Vessel A Contains 50 gm of salt and 450 ml water vessel B contains 110 gm of salt and 390 ml water vessel C contains 160 gm of salt & 340 ml water After the transfer of 100 ml from A to B A will contain 360 ml water & 40 gm salt and B will contain 120 gm of salt and 480 ml water which makes B having 20% salt strength. After the transfer of 100 ml from B to C, C will Contain 180 gm of salt & 420 ml of water making it have salt strength = 30% After the final transfer of 100 ml from C to A, A will contain 70 gm of salt and 430 ml water making the salt strength in A = 14% Alternate method:- Answer = 14%",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 67,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 67,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  },
+  {
+    "id": "cat-2019-s2-q100",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A shopkeeper sells two tables, each procured at cost price p, to Amal and Asim at a profit of 20% and at a loss of 20%, respectively. Amal sells his table to Bimal at a profit of 30%, while Asim sells his table to Barun at a loss of 30%. If the amounts paid by Bimal and Barun are x and y, respectively, then (x −y) / p equals",
+    "options": [
+      "0.7",
+      "1",
+      "0.50",
+      "1.2"
+    ],
+    "answer": 1,
+    "explanation": "The amount paid by Bimal = x = p × 1.2 × 1.3 = 1.56 p The amount paid by Barun = y = p × 0.8 × 0.7 = .56p",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 100,
+      "file": "sources/cat/2019/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 100,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    }
+  }
+]

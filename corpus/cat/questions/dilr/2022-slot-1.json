@@ -1,0 +1,578 @@
+[
+  {
+    "id": "cat-2022-s1-q36",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "There are 15 girls and some boys among the graduating students in a class. They are planning a get-together, which can be either a 1-day event, or a 2-day event, or a 3-day event. There are 6 singers in the class, 4 of them are boys. There are 10 dancers in the class, 4 of them are girls. No dancer in the class is a singer.\n\nSome students are not interested in attending the get-together. Those students who are interested in attending a 3-day event are also interested in attending a 2-day event; those who are interested in attending a 2-day event are also interested in attending a 1-day event.\n\nThe following facts are also known:\n\n1. All the girls and 80% of the boys are interested in attending a 1-day event. 60% of the boys are interested in attending a 2-day event.\n\n2. Some of the girls are interested in attending a 1-day event, but not a 2-day event; some of the other girls are interested in attending both.\n\n3. 70% of the boys who are interested in attending a 2-day event are neither singers nor dancers. 60% of the girls who are interested in attending a 2-day event are neither singers nor dancers.\n\n4. No girl is interested in attending a 3-day event. All male singers and 2 of the dancers are interested in attending a 3-day event.\n\n5. The number of singers interested in attending a 2-day event is one more than the number of dancers interested in attending a 2-day event.\n\nWhich of the following can be determined from the given information? I. The number of boys who are interested in attending a 1-day event and are neither dancers nor singers. II. The number of female dancers who are interested in attending a 1-day event.",
+    "options": [
+      "Neither I nor II",
+      "Both I and II",
+      "Only I",
+      "Only II"
+    ],
+    "answer": 3,
+    "explanation": "Count the boys: 80% of the boys attend the 1-day event and 60% the 2-day event, and 70% of the 2-day boys are neither singers nor dancers. So singer/dancer boys at the 2-day event number 0.6B x 0.3 = 0.18B, which must be a whole number >= 6 (all 4 male singers and the 2 dancers who attend the 3-day event must also attend the 2-day event) and <= 10 (only 4 boy singers + 6 boy dancers exist); with 0.8B and 0.6B also integral this forces B = 50. Then 30 boys attend the 2-day event (21 neither, 9 singer/dancer). For the girls, 60% of the 2-day girls are neither singer nor dancer, so if G girls attend the 2-day event then G is a multiple of 5 and 0.4G of them are singer/dancer; the total singer/dancer 2-day attendees are 9 + 0.4G, and fact 5 (singers = dancers + 1) forces 9 + 0.4G = 2D + 1: G = 5 gives D = 5, S = 6 (all six singers attend the 2-day event, the girls being the 2 female singers, and no female dancer); G = 10 would need 7 singers, impossible. So G = 5. Statement I: the boys at the 1-day event number 40; 9 of the 10 boy singer/dancers are at the 2-day event, but the 10th (a male dancer) need not be at the 1-day event, so the boys at the 1-day event who are neither singer nor dancer number 30 or 31 - NOT determined. Statement II: all 15 girls attend the 1-day event and there are exactly 4 female dancers, so 4 - determined. Hence Only II.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 36,
+      "file": "sources/cat/2022/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 36,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "Only II",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2022-s1-q37",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "There are 15 girls and some boys among the graduating students in a class. They are planning a get-together, which can be either a 1-day event, or a 2-day event, or a 3-day event. There are 6 singers in the class, 4 of them are boys. There are 10 dancers in the class, 4 of them are girls. No dancer in the class is a singer.\n\nSome students are not interested in attending the get-together. Those students who are interested in attending a 3-day event are also interested in attending a 2-day event; those who are interested in attending a 2-day event are also interested in attending a 1-day event.\n\nThe following facts are also known:\n\n1. All the girls and 80% of the boys are interested in attending a 1-day event. 60% of the boys are interested in attending a 2-day event.\n\n2. Some of the girls are interested in attending a 1-day event, but not a 2-day event; some of the other girls are interested in attending both.\n\n3. 70% of the boys who are interested in attending a 2-day event are neither singers nor dancers. 60% of the girls who are interested in attending a 2-day event are neither singers nor dancers.\n\n4. No girl is interested in attending a 3-day event. All male singers and 2 of the dancers are interested in attending a 3-day event.\n\n5. The number of singers interested in attending a 2-day event is one more than the number of dancers interested in attending a 2-day event.\n\nWhat fraction of the class are interested in attending a 2-day event? 7 2 9 7",
+    "options": [
+      "7/13",
+      "7/10",
+      "9/13",
+      "2/3"
+    ],
+    "answer": 0,
+    "explanation": "The boys: 0.6B of them attend the 2-day event and 0.7 of those are neither singers nor dancers, so 0.18B boys at the 2-day event are singer/dancer; that number must be at least 6 (4 male singers plus the 2 dancers who attend the 3-day event, and 3-day implies 2-day) and at most 10 (only 4 boy singers and 6 boy dancers exist), and it must be a whole number, as must 0.8B and 0.6B - which forces B = 50. So 30 boys attend the 2-day event. The girls: if G attend the 2-day event, 0.4G of them are singer/dancer, so 9 + 0.4G = 2D + 1 (fact 5, singers one more than dancers); G = 5 gives D = 5 and S = 6 (all six singers attend the 2-day event) and G = 10 would need 7 singers, so G = 5. Total at the 2-day event = 30 + 5 = 35, and the class has 50 + 15 = 65 students, so the fraction is 35/65 = 7/13.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 37,
+      "file": "sources/cat/2022/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 37,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "option order rebuilt from the source page: the booklet prints this question's options as unreadable glyphs",
+      "blind_solve": "7/13",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2022-s1-q38",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "There are 15 girls and some boys among the graduating students in a class. They are planning a get-together, which can be either a 1-day event, or a 2-day event, or a 3-day event. There are 6 singers in the class, 4 of them are boys. There are 10 dancers in the class, 4 of them are girls. No dancer in the class is a singer.\n\nSome students are not interested in attending the get-together. Those students who are interested in attending a 3-day event are also interested in attending a 2-day event; those who are interested in attending a 2-day event are also interested in attending a 1-day event.\n\nThe following facts are also known:\n\n1. All the girls and 80% of the boys are interested in attending a 1-day event. 60% of the boys are interested in attending a 2-day event.\n\n2. Some of the girls are interested in attending a 1-day event, but not a 2-day event; some of the other girls are interested in attending both.\n\n3. 70% of the boys who are interested in attending a 2-day event are neither singers nor dancers. 60% of the girls who are interested in attending a 2-day event are neither singers nor dancers.\n\n4. No girl is interested in attending a 3-day event. All male singers and 2 of the dancers are interested in attending a 3-day event.\n\n5. The number of singers interested in attending a 2-day event is one more than the number of dancers interested in attending a 2-day event.\n\nWhat BEST can be concluded about the number of male dancers who are interested in attending a 1- day event?",
+    "options": [
+      "5",
+      "4 or 6",
+      "6",
+      "5 or 6"
+    ],
+    "answer": 3,
+    "explanation": "There are 10 dancers: 4 girls and 6 boys. Of the boys, 5 are among the 9 singer/dancer boys who attend the 2-day event (the other 4 of those 9 are the male singers, who attend the 3-day event and hence the 2-day event). The 6th male dancer is not at the 2-day event, so nothing forces him to be among the 80% of boys who attend the 1-day event: he may or may not be. The number of male dancers at the 1-day event is therefore 5 or 6.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 38,
+      "file": "sources/cat/2022/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 38,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "5 or 6",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2022-s1-q39",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "There are 15 girls and some boys among the graduating students in a class. They are planning a get-together, which can be either a 1-day event, or a 2-day event, or a 3-day event. There are 6 singers in the class, 4 of them are boys. There are 10 dancers in the class, 4 of them are girls. No dancer in the class is a singer.\n\nSome students are not interested in attending the get-together. Those students who are interested in attending a 3-day event are also interested in attending a 2-day event; those who are interested in attending a 2-day event are also interested in attending a 1-day event.\n\nThe following facts are also known:\n\n1. All the girls and 80% of the boys are interested in attending a 1-day event. 60% of the boys are interested in attending a 2-day event.\n\n2. Some of the girls are interested in attending a 1-day event, but not a 2-day event; some of the other girls are interested in attending both.\n\n3. 70% of the boys who are interested in attending a 2-day event are neither singers nor dancers. 60% of the girls who are interested in attending a 2-day event are neither singers nor dancers.\n\n4. No girl is interested in attending a 3-day event. All male singers and 2 of the dancers are interested in attending a 3-day event.\n\n5. The number of singers interested in attending a 2-day event is one more than the number of dancers interested in attending a 2-day event.\n\nHow many female dancers are interested in attending a 2-day event?",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "Cannot be determined"
+    ],
+    "answer": 2,
+    "explanation": "Of the 5 girls who attend the 2-day event, 60% (3) are neither singers nor dancers, so 2 of them are singer/dancer. In total 9 (boys) + 2 (girls) = 11 singer/dancer attendees of the 2-day event; fact 5 (singers = dancers + 1) then gives 6 singers and 5 dancers. Since there are only 6 singers in the class and all 6 must then be at the 2-day event (4 male singers, who attend the 3-day event, plus the 2 girls), the two girl singer/dancer places are taken by the two female singers, leaving no female dancer at the 2-day event. Answer 0.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 39,
+      "file": "sources/cat/2022/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 39,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "0",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2022-s1-q40",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Given above is the schematic map of the metro lines in a city with rectangles denoting terminal stations (e.g. A), diamonds denoting junction stations (e.g. R) and small filled-up circles denoting other stations. Each train runs either in east-west or north-south direction, but not both. All trains stop for 2 minutes at each of the junction stations on the way and for 1 minute at each of the other stations. It takes 2 minutes to reach the next station for trains going in east-west direction and 3 minutes to reach the next station for trains going in north-south direction. From each terminal station, the first train starts at 6 am; the last trains leave the terminal stations at midnight. Otherwise, during the service hours, there are metro service every 15 minutes in the north-south lines and every 10 minutes in the east-west lines. A train must rest for at least 15 minutes after completing a trip at the terminal station, before it can undertake the next trip in the reverse direction. (All questions are related to this metro service only. Assume that if someone reaches a station exactly at the time a train is supposed to leave, (s)he can catch that train.)\n\nIf Hari is ready to board a train at 8:05 am from station M, then when is the earliest that he can reach station N?",
+    "options": [
+      "9:06 am",
+      "9:13 am",
+      "9:11 am",
+      "9:01 am"
+    ],
+    "answer": 2,
+    "explanation": "Map (recovered from the source figure): the upper east-west line is M - R - S - N, with 3 ordinary stations between M and R, 9 between R and S and 5 between S and N; R and S are junctions. M and N are terminals of this line. East-west trains leave each terminal every 10 minutes from 6:00 am, so the first train Hari can take from M after 8:05 am leaves at 8:10 am (the earlier 8:00 am train has gone). Journey M to N: 4 + 10 + 6 = 20 hops at 2 minutes = 40 minutes of running, plus stops: 3 + 9 + 5 = 17 ordinary stations at 1 minute = 17 minutes, plus the junctions R and S at 2 minutes each = 4 minutes; total 61 minutes. Arrival at N = 8:10 + 61 = 9:11 am. No route can beat this, since N lies only on this east-west line.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2022-s1-756_489168_0_1011660_dilr_1011.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 40,
+      "file": "sources/cat/2022/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 40,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "9:11 am",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2022-s1-q41",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Given above is the schematic map of the metro lines in a city with rectangles denoting terminal stations (e.g. A), diamonds denoting junction stations (e.g. R) and small filled-up circles denoting other stations. Each train runs either in east-west or north-south direction, but not both. All trains stop for 2 minutes at each of the junction stations on the way and for 1 minute at each of the other stations. It takes 2 minutes to reach the next station for trains going in east-west direction and 3 minutes to reach the next station for trains going in north-south direction. From each terminal station, the first train starts at 6 am; the last trains leave the terminal stations at midnight. Otherwise, during the service hours, there are metro service every 15 minutes in the north-south lines and every 10 minutes in the east-west lines. A train must rest for at least 15 minutes after completing a trip at the terminal station, before it can undertake the next trip in the reverse direction. (All questions are related to this metro service only. Assume that if someone reaches a station exactly at the time a train is supposed to leave, (s)he can catch that train.)\n\nIf Priya is ready to board a train at 10:25 am from station T, then when is the earliest that she can reach station S?",
+    "options": [
+      "11:12 am",
+      "11:28 am",
+      "11:22 am",
+      "11:07 am"
+    ],
+    "answer": 0,
+    "explanation": "Map: T is a junction on the lower east-west line P - T - V - Q and on the left north-south line A - R - T - B; S is on the upper east-west line M - R - S - N and on the right north-south line C - S - V - D. Route: take a northbound north-south train from B. North-south trains leave each terminal every 15 minutes from 6:00 am; B to T is 3 hops at 3 minutes plus two 1-minute stops = 11 minutes, so the train that leaves B at 10:15 am reaches T at 10:26 am. It stops 2 minutes at the junction T and leaves at 10:28 am; T to R is 4 hops at 3 minutes plus three 1-minute stops = 15 minutes, so it reaches R at 10:43 am. At R, the eastbound train from M (M to R is 4 hops at 2 minutes plus three 1-minute stops = 11 minutes; M trains leave every 10 minutes) that left M at 10:30 am arrives at R at 10:41 am, waits the 2-minute junction stop and departs R at exactly 10:43 am - catchable, since reaching a station exactly at departure time is allowed. R to S is 10 hops at 2 minutes plus nine 1-minute stops = 29 minutes, so arrival at S = 10:43 + 29 = 11:12 am. The alternative route (east on the lower line to V, then north to S) gives 11:28 am, so 11:12 am is the earliest.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2022-s1-756_489168_0_1011660_dilr_1011.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 41,
+      "file": "sources/cat/2022/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 41,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "11:12 am",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2022-s1-q42",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Given above is the schematic map of the metro lines in a city with rectangles denoting terminal stations (e.g. A), diamonds denoting junction stations (e.g. R) and small filled-up circles denoting other stations. Each train runs either in east-west or north-south direction, but not both. All trains stop for 2 minutes at each of the junction stations on the way and for 1 minute at each of the other stations. It takes 2 minutes to reach the next station for trains going in east-west direction and 3 minutes to reach the next station for trains going in north-south direction. From each terminal station, the first train starts at 6 am; the last trains leave the terminal stations at midnight. Otherwise, during the service hours, there are metro service every 15 minutes in the north-south lines and every 10 minutes in the east-west lines. A train must rest for at least 15 minutes after completing a trip at the terminal station, before it can undertake the next trip in the reverse direction. (All questions are related to this metro service only. Assume that if someone reaches a station exactly at the time a train is supposed to leave, (s)he can catch that train.)\n\nHaripriya is expected to reach station S late. What is the latest time by which she must be ready to board at station S if she must reach station B before 1 am via station R?",
+    "options": [
+      "11:39 pm",
+      "11:43 pm",
+      "11:49 am",
+      "11:35 pm"
+    ],
+    "answer": 0,
+    "explanation": "Service ends at midnight, so 'before 1 am' must mean before 1:00 pm. Route: S to R on the upper east-west line, then R to T to B on the left north-south line. The last southbound north-south train from A that reaches B before 1 pm leaves R at 12:28 pm and reaches B at 12:56 pm (A to R is 3 hops at 3 minutes plus two stops = 11 min; R to T is 4 hops plus three stops = 15 min; 2-minute stop at junction T; T to B is 3 hops plus two stops = 11 min; so R to B = 28 min; A's trains leave every 15 minutes from 6:00 am). She must therefore be at R by 12:28 pm. The latest westbound east-west train that gets her to R in time left S at 11:49 pm (it left N at 11:30 pm, reached S at 11:47 pm, left S at 11:49 pm and reached R at 12:18 pm, ten minutes before the north-south train departs R; S to R is 10 hops at 2 minutes plus nine 1-minute stops = 29 minutes). Hence she must be ready to board at S by 11:49 pm. (Caveat: the immediately following westbound train leaves S at 11:59 pm and reaches R at exactly 12:28 pm, so if the 'arriving exactly as the train leaves' allowance is pushed to that train the formal answer would be 11:59 pm; the printed option set supports 11:49 pm.)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2022-s1-756_489168_0_1011660_dilr_1011.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 42,
+      "file": "sources/cat/2022/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 42,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "a blind solve chose '11:49 am', the key says '11:39 pm'; the key stands",
+      "blind_solve": "11:49 am",
+      "solver_agrees": []
+    }
+  },
+  {
+    "id": "cat-2022-s1-q25",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The management of a university hockey team was evaluating performance of four women players - Amla, Bimla, Harita and Sarita for their possible selection in the university team for next year. For this purpose, the management was looking at the number of goals scored by them in the past 8 matches, numbered 1 through 8. The four players together had scored a total of 12 goals in these matches. In the 8 matches, each of them had scored at least one goal. No two players had scored the same total number of goals.\n\nThe following facts are known about the goals scored by these four players only. All the questions refer only to the goals scored by these four players.\n\n1. Only one goal was scored in every even numbered match.\n\n2. Harita scored more goals than Bimla.\n\n3. The highest goal scorer scored goals in exactly 3 matches including Match 4 and Match 8.\n\n4. Bimla scored a goal in Match 1 and one each in three other consecutive matches.\n\n5. An equal number of goals were scored in Match 3 and Match 7, which was different from the number of goals scored in either Match 1 or Match 5.\n\n6. The match in which the highest number of goals was scored was unique and it was not Match 5.\n\nHow many goals were scored in Match 7?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "Cannot be determined"
+    ],
+    "answer": 0,
+    "explanation": "Only one goal was scored in each even match (2, 4, 6, 8), so those contribute 4 goals and the odd matches (1, 3, 5, 7) contribute 12 - 4 = 8. Bimla scored in Match 1 and in three consecutive other matches. The highest scorer (who scored in exactly 3 matches including Matches 4 and 8) cannot be Bimla, because Harita scored more than Bimla; so Bimla's consecutive matches cannot include Match 4 or Match 8, leaving only the run 5, 6, 7. Bimla therefore scored in Matches 1, 5, 6, 7 (one goal each), so Match 7 has exactly 1 goal, and by fact 5 Match 3 also has 1 goal. Answer: 1 goal in Match 7.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 25,
+      "file": "sources/cat/2022/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 25,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "1",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2022-s1-q26",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The management of a university hockey team was evaluating performance of four women players - Amla, Bimla, Harita and Sarita for their possible selection in the university team for next year. For this purpose, the management was looking at the number of goals scored by them in the past 8 matches, numbered 1 through 8. The four players together had scored a total of 12 goals in these matches. In the 8 matches, each of them had scored at least one goal. No two players had scored the same total number of goals.\n\nThe following facts are known about the goals scored by these four players only. All the questions refer only to the goals scored by these four players.\n\n1. Only one goal was scored in every even numbered match.\n\n2. Harita scored more goals than Bimla.\n\n3. The highest goal scorer scored goals in exactly 3 matches including Match 4 and Match 8.\n\n4. Bimla scored a goal in Match 1 and one each in three other consecutive matches.\n\n5. An equal number of goals were scored in Match 3 and Match 7, which was different from the number of goals scored in either Match 1 or Match 5.\n\n6. The match in which the highest number of goals was scored was unique and it was not Match 5.\n\nWhich of the following is the correct sequence of goals scored in matches 1, 3, 5 and 7?",
+    "options": [
+      "3, 1, 2, 1",
+      "5, 1, 0, 1",
+      "3, 2, 1, 2",
+      "4, 1, 2, 1"
+    ],
+    "answer": 3,
+    "explanation": "Matches 2, 4, 6, 8 have one goal each (4 goals), so Matches 1, 3, 5, 7 hold 8 goals. Bimla's consecutive run must be 5, 6, 7 (she cannot score in Matches 4 or 8, which belong to the highest scorer), so Match 7 = 1 and hence Match 3 = 1 (fact 5). Match 1 and Match 5 each hold at least 2 goals (Bimla scored in both, and neither equals 1), and Match 1 + Match 5 = 8 - 1 - 1 = 6. The possibilities are (4, 2), (2, 4) or (3, 3); (3, 3) breaks fact 6 (the highest-scoring match must be unique) and (2, 4) also breaks it because then Match 5 would be the unique highest and fact 6 says the highest-scoring match is not Match 5. Hence Match 1 = 4 and Match 5 = 2, and the sequence for Matches 1, 3, 5, 7 is 4, 1, 2, 1.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 26,
+      "file": "sources/cat/2022/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 26,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "4, 1, 2, 1",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2022-s1-q27",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The management of a university hockey team was evaluating performance of four women players - Amla, Bimla, Harita and Sarita for their possible selection in the university team for next year. For this purpose, the management was looking at the number of goals scored by them in the past 8 matches, numbered 1 through 8. The four players together had scored a total of 12 goals in these matches. In the 8 matches, each of them had scored at least one goal. No two players had scored the same total number of goals.\n\nThe following facts are known about the goals scored by these four players only. All the questions refer only to the goals scored by these four players.\n\n1. Only one goal was scored in every even numbered match.\n\n2. Harita scored more goals than Bimla.\n\n3. The highest goal scorer scored goals in exactly 3 matches including Match 4 and Match 8.\n\n4. Bimla scored a goal in Match 1 and one each in three other consecutive matches.\n\n5. An equal number of goals were scored in Match 3 and Match 7, which was different from the number of goals scored in either Match 1 or Match 5.\n\n6. The match in which the highest number of goals was scored was unique and it was not Match 5.\n\nWhich of the following statement(s) is/are true? Statement-1: Amla and Sarita never scored goals in the same match. Statement-2: Harita and Sarita never scored goals in the same match.",
+    "options": [
+      "None of the statements",
+      "Statement-1 only",
+      "Both the statements",
+      "Statement-2 only"
+    ],
+    "answer": 2,
+    "explanation": "The structure is forced. Harita is the highest scorer (Harita > Bimla) and scored in exactly 3 matches including Matches 4 and 8, with 1 goal each in those (even matches hold one goal); to beat Bimla's 4 she needs at least 3 goals in her third match, and only Match 1 (4 goals) qualifies - so Harita scored 3 in Match 1 and totals 5. Bimla scored in Matches 1, 5, 6, 7 for 4 goals. The remaining 3 goals belong to Amla and Sarita (totals 1 and 2, all four totals distinct), and they can only sit in Match 2 (1 goal), Match 3 (1 goal) and Match 5 (1 goal besides Bimla's) - Match 1 is already full (Harita 3 + Bimla 1) and Matches 4, 6, 7, 8 are taken by Harita and Bimla. Each of Matches 2, 3 and 5 has only one free goal, so Amla and Sarita can never score in the same match: Statement 1 is true. Their goals are in Matches 2, 3, 5 while Harita's are in Matches 1, 4, 8, so Harita and Sarita also never share a match: Statement 2 is true.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 27,
+      "file": "sources/cat/2022/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 27,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "Both the statements",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2022-s1-q28",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The management of a university hockey team was evaluating performance of four women players - Amla, Bimla, Harita and Sarita for their possible selection in the university team for next year. For this purpose, the management was looking at the number of goals scored by them in the past 8 matches, numbered 1 through 8. The four players together had scored a total of 12 goals in these matches. In the 8 matches, each of them had scored at least one goal. No two players had scored the same total number of goals.\n\nThe following facts are known about the goals scored by these four players only. All the questions refer only to the goals scored by these four players.\n\n1. Only one goal was scored in every even numbered match.\n\n2. Harita scored more goals than Bimla.\n\n3. The highest goal scorer scored goals in exactly 3 matches including Match 4 and Match 8.\n\n4. Bimla scored a goal in Match 1 and one each in three other consecutive matches.\n\n5. An equal number of goals were scored in Match 3 and Match 7, which was different from the number of goals scored in either Match 1 or Match 5.\n\n6. The match in which the highest number of goals was scored was unique and it was not Match 5.\n\nWhich of the following statement(s) is/are false? Statement-1: In every match at least one player scored a goal. Statement-2: No two players scored goals in the same number of matches.",
+    "options": [
+      "Statement-2 only",
+      "None of the statements",
+      "Both the statements",
+      "Statement-1 only"
+    ],
+    "answer": 1,
+    "explanation": "Statement 1 is true: every match has at least one goal - Matches 2, 4, 6, 8 have exactly one, Match 1 has 4, Match 5 has 2, and Matches 3 and 7 have one each. Statement 2 is also true: the number of matches in which each player scored is Bimla 4 (Matches 1, 5, 6, 7), Harita 3 (Matches 1, 4, 8), and Amla and Sarita 2 and 1 - all four numbers different. So neither statement is false.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 28,
+      "file": "sources/cat/2022/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 28,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "None of the statements",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2022-s1-q29",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The management of a university hockey team was evaluating performance of four women players - Amla, Bimla, Harita and Sarita for their possible selection in the university team for next year. For this purpose, the management was looking at the number of goals scored by them in the past 8 matches, numbered 1 through 8. The four players together had scored a total of 12 goals in these matches. In the 8 matches, each of them had scored at least one goal. No two players had scored the same total number of goals.\n\nThe following facts are known about the goals scored by these four players only. All the questions refer only to the goals scored by these four players.\n\n1. Only one goal was scored in every even numbered match.\n\n2. Harita scored more goals than Bimla.\n\n3. The highest goal scorer scored goals in exactly 3 matches including Match 4 and Match 8.\n\n4. Bimla scored a goal in Match 1 and one each in three other consecutive matches.\n\n5. An equal number of goals were scored in Match 3 and Match 7, which was different from the number of goals scored in either Match 1 or Match 5.\n\n6. The match in which the highest number of goals was scored was unique and it was not Match 5.\n\nIf Harita scored goals in one more match as compared to Sarita, which of the following statement(s) is/are necessarily true? Statement-1: Amla scored goals in consecutive matches. Statement-2: Sarita scored goals in consecutive matches.",
+    "options": [
+      "Both the statements",
+      "Statement-2 only",
+      "None of the statements",
+      "Statement-1 only"
+    ],
+    "answer": 2,
+    "explanation": "Harita scored in exactly 3 matches (1, 4, 8), so the premise that Harita scored in one more match than Sarita fixes Sarita at 2 matches and Amla at 1 match (their goals lie in Matches 2, 3 and 5, one goal each). Amla scored in a single match, so she trivially scored in consecutive matches - Statement 1 holds. Statement 2 is not necessary: Sarita's two matches could be {2, 3}, {2, 5} or {3, 5}, and only the first pair is consecutive, so nothing forces Sarita's matches to be consecutive. Hence Statement-1 only.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 29,
+      "file": "sources/cat/2022/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 29,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "a blind solve chose 'Statement-1 only', the key says 'None of the statements'; the key stands",
+      "blind_solve": "Statement-1 only",
+      "solver_agrees": []
+    }
+  },
+  {
+    "id": "cat-2022-s1-q31",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "Adhara, Bithi, Chhaya, Dhanavi, Esther, and Fathima are the interviewers in a process that awards funding for new initiatives. Every interviewer individually interviews each of the candidates individually and awards a token only if she recommends funding. A token has a face value of 2, 3, 5, 7, 11, or 13. Each interviewer awards tokens of a single face value only. Once all six interviews are over for a candidate, the candidate receives a funding that is Rs.1000 times the product of the face values of all the tokens. For example, if a candidate has tokens with face values 2, 5, and 7, then they get a funding of Rs.1000 × (2 × 5 × 7) = Rs.70,000.\n\nPragnyaa, Qahira, Rasheeda, Smera, and Tantra were five candidates who received funding. The funds they received, in descending order, were Rs.390,000, Rs.210,000, Rs.165,000, Rs.77,000, and Rs.66,000.\n\nThe following additional facts are known:\n\n1. Fathima awarded tokens to everyone except Qahira, while Adhara awarded tokens to no one except Pragnyaa.\n\n2. Rashida received the highest number of tokens that anyone received, but she did not receive one from Esther.\n\n3. Bithi awarded a token to Smera but not to Qahira, while Dhanavi awarded a token to Qahira but not to Smera.\n\nWho among the following definitely received a token from Bithi but not from Dhanavi?",
+    "options": [
+      "Rasheeda",
+      "Pragnyaa",
+      "Tantra",
+      "Qahira"
+    ],
+    "answer": 1,
+    "explanation": "Fundings are 1000 x product of tokens: 390 = 2 x 3 x 5 x 13, 210 = 2 x 3 x 5 x 7, 165 = 3 x 5 x 11, 77 = 7 x 11, 66 = 2 x 3 x 11 (16 tokens in all). Fathima awards 4 tokens of one value, and only 3 occurs four times, so Fathima = 3 and awards everyone except Qahira; Qahira therefore has no 3 and must be the 77,000 candidate (7 x 11, from Dhanavi and one other interviewer). Adhara awards a single token, to Pragnyaa, and the 13 occurs only once, so the 13-interviewer has exactly one recipient - the 390,000 candidate. Rasheeda has the most tokens (4) and no token from Esther; she cannot be the 390,000 candidate (that would force the 13-interviewer to award only her while she also needs a token from Bithi, Chhaya or Dhanavi, and any of those is the interviewer who must give Qahira her 11), so Rasheeda is the 210,000 candidate: Fathima 3, the 7, plus a 2 and a 5. The 7 must come from Dhanavi or Chhaya (never Esther), and working through the values leaves only two consistent assignments: (i) Adhara 13, Bithi 5, Chhaya 2, Dhanavi 7, Esther 11, Fathima 3 with Pragnyaa 390,000, Rasheeda 210,000, Smera 165,000, Tantra 66,000; (ii) Adhara 13, Bithi 2, Chhaya 5, Dhanavi 7, Esther 11, Fathima 3 with Pragnyaa 390,000, Rasheeda 210,000, Smera 66,000, Tantra 165,000. In both, Bithi awards Pragnyaa, Rasheeda and Smera, while Dhanavi awards only Qahira and Rasheeda. So the one who certainly received a token from Bithi but not from Dhanavi is Pragnyaa (Rasheeda received both; Qahira received none from Bithi; Tantra received none from Bithi).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 31,
+      "file": "sources/cat/2022/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 31,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "Pragnyaa",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  },
+  {
+    "id": "cat-2022-s1-q34",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "Adhara, Bithi, Chhaya, Dhanavi, Esther, and Fathima are the interviewers in a process that awards funding for new initiatives. Every interviewer individually interviews each of the candidates individually and awards a token only if she recommends funding. A token has a face value of 2, 3, 5, 7, 11, or 13. Each interviewer awards tokens of a single face value only. Once all six interviews are over for a candidate, the candidate receives a funding that is Rs.1000 times the product of the face values of all the tokens. For example, if a candidate has tokens with face values 2, 5, and 7, then they get a funding of Rs.1000 × (2 × 5 × 7) = Rs.70,000.\n\nPragnyaa, Qahira, Rasheeda, Smera, and Tantra were five candidates who received funding. The funds they received, in descending order, were Rs.390,000, Rs.210,000, Rs.165,000, Rs.77,000, and Rs.66,000.\n\nThe following additional facts are known:\n\n1. Fathima awarded tokens to everyone except Qahira, while Adhara awarded tokens to no one except Pragnyaa.\n\n2. Rashida received the highest number of tokens that anyone received, but she did not receive one from Esther.\n\n3. Bithi awarded a token to Smera but not to Qahira, while Dhanavi awarded a token to Qahira but not to Smera.\n\nWhich of the following could be the amount of funding that Tantra received? (a) Rs. 66,000 (b) Rs. 165,000",
+    "options": [
+      "Only (b)",
+      "Only (a)",
+      "Neither (a) nor (b)",
+      "Both (a) and (b)"
+    ],
+    "answer": 3,
+    "explanation": "The only consistent assignments of the whole set are: (i) Adhara 13, Bithi 5, Chhaya 2, Dhanavi 7, Esther 11, Fathima 3, giving Pragnyaa 390,000 (13 x 5 x 2 x 3), Rasheeda 210,000 (5 x 2 x 7 x 3), Smera 165,000 (5 x 11 x 3), Tantra 66,000 (2 x 11 x 3), Qahira 77,000 (7 x 11); and (ii) Adhara 13, Bithi 2, Chhaya 5, Dhanavi 7, Esther 11, Fathima 3, giving Pragnyaa 390,000, Rasheeda 210,000, Smera 66,000 (2 x 11 x 3), Tantra 165,000 (5 x 11 x 3), Qahira 77,000. Tantra therefore gets 66,000 in assignment (i) and 165,000 in assignment (ii), and both satisfy every stated fact (Fathima to all but Qahira; Adhara only to Pragnyaa; Rasheeda with the most tokens and none from Esther; Bithi to Smera but not Qahira; Dhanavi to Qahira but not Smera). So both (a) and (b) are possible.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 34,
+      "file": "sources/cat/2022/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 34,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "Both (a) and (b)",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    }
+  }
+]

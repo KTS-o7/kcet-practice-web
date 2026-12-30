@@ -2,9 +2,13 @@
   "id": "cat",
   "name": "CAT",
   "full_label": "Full CAT (MCQ)",
-  "practice_note": "One original mock based on the 2025 section pattern. All questions are multiple choice. The actual CAT also includes typed answers. Retakes reuse this question bank.",
+  "practice_note": "One original mock based on the 2025 section pattern, plus the real CAT papers from 2017 to 2025 (24 papers), multiple choice only — the typed-answer questions of the printed papers are not in the app. Paper question numbers follow the printed booklet, so they match the official CAT answer key.",
+  "paper_label": "(MCQs only)",
+  "paper_by_version": true,
   "resources": [
     { "label": "Past papers by slot · 2IIM", "url": "https://online.2iim.com/CAT-question-paper/" },
+    { "label": "CAT 2025 Slot 1 paper & key · Hitbullseye (PDF)", "url": "https://mba.hitbullseye.com/pdf/Actual-CAT_2025.pdf" },
+    { "label": "CAT 2025 answer key & explanations · Hitbullseye", "url": "https://mba.hitbullseye.com/cat/cat-2025-answer-key.php" },
     { "label": "2025 Slot 1 solutions · Career Launcher (PDF)", "url": "https://www.careerlauncher.com/blogs/wp-content/uploads/2025/11/CAT-Actual-Paper-2025-Slot-1-Q-Sol.pdf" }
   ],
   "sections": [
