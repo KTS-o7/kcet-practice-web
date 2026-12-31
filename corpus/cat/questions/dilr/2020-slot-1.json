@@ -446,7 +446,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve chose 'Foni', the key says 'Carl'; the key stands",
+      "notes": "a blind solve chose 'Foni', the key says 'Carl'; the key stands a blind solve chose 'Foni', the key says 'Carl'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "Foni",
       "solver_agrees": []
@@ -486,7 +486,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve chose 'Cannot be determined', the key says 'Esha and Foni'; the key stands",
+      "notes": "a blind solve chose 'Cannot be determined', the key says 'Esha and Foni'; the key stands a blind solve chose 'Cannot be determined', the key says 'Esha and Foni'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "Cannot be determined",
       "solver_agrees": []
@@ -526,7 +526,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve chose 'Two among Alva, Deep and Esha', the key says 'Alva and Deep'; the key stands",
+      "notes": "a blind solve chose 'Two among Alva, Deep and Esha', the key says 'Alva and Deep'; the key stands a blind solve chose 'Two among Alva, Deep and Esha', the key says 'Alva and Deep'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "Two among Alva, Deep and Esha",
       "solver_agrees": []
@@ -854,7 +854,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve typed '1', the key says '340'; the key stands",
+      "notes": "a blind solve typed '1', the key says '340'; the key stands a blind solve typed '1', the key says '340'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "1",
       "solver_agrees": []
@@ -959,7 +959,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "1000 patients currently suffering from a disease were selected to study the effectiveness of treatment of four types of medicines - A, B, C and D. These patients were first randomly assigned into two groups of equal size, called treatment group and control group. The patients in the control group were not treated with any of these medicines; instead they were given a dummy medicine, called placebo, containing only sugar and starch. The following information is known about the patients in the treatment group.\n\na. A total of 250 patients were treated with type A medicine and a total of 210 patients were treated with type C medicine.\n\nb. 25 patients were treated with type A medicine only. 20 patients were treated with type C medicine only. 10 patients were treated with type D medicine only.\n\nc. 35 patients were treated with type A and type D medicines only. 20 patients were treated with type A and type B medicines only. 30 patients were treated with type A and type C medicines only. 20 patients were treated with type C and type D medicines only.\n\nd. 100 patients were treated with exactly three types of medicines.\n\ne. 40 patients were treated with medicines of types A, B and C, but not with medicines of type D. 20 patients were treated with medicines of types A, C and D, but not with medicines of type B.\n\nf. 50 patients were given all the four types of medicines. 75 patients were treated with exactly one type of medicine.\n\nThe number of patients who were treated with medicine type D was:?",
-    "explanation": "From instruction we can say that these are 500 patients in treatment group and 500 patients in control group. 20 + 50 + 10 + 20 + 35 + 30 + 150 + 10 = 325",
+    "explanation": "Let x = patients given exactly A,B,D and y = exactly B,C,D. The facts say 40 patients got exactly A,B,C and 20 got exactly A,C,D, and 100 patients got exactly three medicines in all, so x + y = 100 - 40 - 20 = 40.\nPatients who got medicine D: D only (10) + A&D only (35) + C&D only (20) + A,C,D (20) + A,B,D (x) + B,C,D (y) + all four (50) = 135 + (x+y) = 135 + 40 = 175.\nCross-check: |A| = 250 = 25+20+30+35+40+20+x+50 = 220+x gives x = 30, and then y = 10 (also consistent), so |D| = 135 + 30 + 10 = 175.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -980,9 +980,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "the printed options and the key agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve typed '175', the key says '325'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "175",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [

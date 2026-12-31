@@ -606,7 +606,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve typed '380', the key says '272'; the key stands a blind solve typed '380', the key says '272'; the key stands",
+      "notes": "a blind solve typed '380', the key says '272'; the key stands a blind solve typed '380', the key says '272'; the key stands a blind solve typed '380', the key says '272'; the key stands a blind solve typed '380', the key says '272'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "380",
       "solver_agrees": []
@@ -754,7 +754,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nSeven children, Aarav, Bina, Chirag, Diya, Eshan, Farhan, and Gaurav, are sitting in a circle facing inside (not\nnecessarily in the same order) and playing a game of 'Passing the Buck'.\nThe game is played over 10 rounds. In each round, the child holding the Buck must pass it directly to a child\nsitting in one of the following positions:\n• Immediately to the left;\n• Immediate to the right;\n• Second to the left; or\n• Second to the right.\nThe game starts with Bina passing the Buck and ends with Chirag receiving the Buck. The table below\nprovides some information about the pass types and the child receiving the Buck. Some information is missing\nand labelled as '?'.\nRound Pass Type Received by\n1 Immediately to the left Aarav\n2 Second to the right ?\n3 Immediately to the right Diya\n4 ? ?\n5 ? Aarav\n6 Second to the left ?\n7 Immediately to the left Gaurav\n8 Immediately to the left ?\n9 ? Farhan\n10 ? Chirag\n\nLet p, q and r be three natural numbers such that their sum is 900, and r is a perfect square whose value lies between 150 and 500. If p is not less than 0.3q and not more than 0.7q, then the sum of the maximum and minimum possible values of p is",
-    "explanation": "Given, sum of p, q & r = 900 Actual CAT 2025 32 Slot - III",
+    "explanation": "p + q + r = 900 with r a perfect square between 150 and 500, so r is one of {169, 196, 225, 256, 289, 324, 361, 400, 441, 484}. With S = 900 - r = p + q and 0.3q <= p <= 0.7q, substituting q = S - p gives 0.2308 S <= p <= 0.4118 S.\nThe largest possible p is 301 (r = 169, S = 731, q = 430, and 0.7 x 430 = 301) and the smallest is 96 (r = 484, S = 416, q = 320, and 0.3 x 320 = 96).\nSum of the maximum and minimum = 301 + 96 = 397.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -775,9 +775,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "the printed options and the key agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve typed '397', the key says '205'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "397",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -793,7 +795,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nSeven children, Aarav, Bina, Chirag, Diya, Eshan, Farhan, and Gaurav, are sitting in a circle facing inside (not\nnecessarily in the same order) and playing a game of 'Passing the Buck'.\nThe game is played over 10 rounds. In each round, the child holding the Buck must pass it directly to a child\nsitting in one of the following positions:\n• Immediately to the left;\n• Immediate to the right;\n• Second to the left; or\n• Second to the right.\nThe game starts with Bina passing the Buck and ends with Chirag receiving the Buck. The table below\nprovides some information about the pass types and the child receiving the Buck. Some information is missing\nand labelled as '?'.\nRound Pass Type Received by\n1 Immediately to the left Aarav\n2 Second to the right ?\n3 Immediately to the right Diya\n4 ? ?\n5 ? Aarav\n6 Second to the left ?\n7 Immediately to the left Gaurav\n8 Immediately to the left ?\n9 ? Farhan\n10 ? Chirag\n\nIf 1212x × 424x +12 × 52y = 84z × 2012x × 2433x-6, where x, y and z are natural numbers, then x + y + z equals",
-    "explanation": "Given, 1212x × 424x+12 × 52y = 84z × 2012x × 2433x-6 (3×4)12x × (22)24x+12 × 52y = (23)4z × (5×4)12x × (35)3x-6 312x×(22)12x × 248x+24 × 52y = (23)4z × 512x ×(22)12x × (35)3x-6 312x×(224x × 248x+24) × 52y = (212z × 224x) × 512x × (35)3x-6 312x × 272x+24 × 52y = 212z +24X × 512x × 315x-30 On comparing the indices: 312x = 315x-30 12x = 15x – 30 3x = 30 x = 10 ……(1) 272x+24 = 212z +24X 72x + 24 = 12z + 24x 12(6x + 2) = 12(z + 2x) 6x + 2 = z + 2x 4x = z – 2 Since x = 10 z = 40 + 2 = 42 ……(2) 52y = 512x 2y = 12x y = 6x y = 60 ……..(3) So, x + y + z = 10 + 42 + 60 = 112",
+    "explanation": "The equation is 12^(12x) x 4^(24x+12) x 5^(2y) = 8^(4z) x 20^(12x) x 243^(3x-6).\nLHS = 2^(24x) 3^(12x) x 2^(48x+24) x 5^(2y) = 2^(72x+24) 3^(12x) 5^(2y); RHS = 2^(12z) x 2^(24x) 5^(12x) x 3^(15x-30) = 2^(12z+24x) 5^(12x) 3^(15x-30).\nEquating the powers of 3: 12x = 15x - 30 gives x = 10; of 5: 2y = 12x = 120 gives y = 60; of 2: 72x + 24 = 12z + 24x gives 12z = 48x + 24 = 504, so z = 42.\nx + y + z = 10 + 60 + 42 = 112.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -814,9 +816,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "the printed options and the key agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "112",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

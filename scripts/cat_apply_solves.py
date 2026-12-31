@@ -34,6 +34,8 @@ def main() -> None:
             continue
         if name.startswith("new-"):        # the questions that are new since the last release
             name = name[4:]
+        if name.startswith("todo-"):       # the questions a later round picked up
+            name = name[5:]
         year, _, slot = name.partition("-slot-")
         solve = json.load(open(path))
         if isinstance(solve, list):          # a solver wrote a bare list

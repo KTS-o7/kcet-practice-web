@@ -228,7 +228,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve chose 'Either 2 or 3', the key says 'Exactly 3'; the key stands",
+      "notes": "a blind solve chose 'Either 2 or 3', the key says 'Exactly 3'; the key stands a blind solve chose 'Either 2 or 3', the key says 'Exactly 3'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "Either 2 or 3",
       "solver_agrees": []
@@ -430,7 +430,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve chose 'Only Statement B', the key says 'Only Statement A'; the key stands",
+      "notes": "a blind solve chose 'Only Statement B', the key says 'Only Statement A'; the key stands a blind solve chose 'Only Statement B', the key says 'Only Statement A'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "Only Statement B",
       "solver_agrees": []
@@ -718,7 +718,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "DIRECTION for the question 37 to 37: Read the information given below and answer the question that\nfollows\nOut of 10 countries -- Country 1 through Country 10 -- Country 9 has the highest gross domestic product\n(GDP), and Country 10 has the highest GDP per capita. GDP per capita is the GDP of a country divided by its\npopulation. The table below provides the following data about Country 1 through Country 8 for the year 2024.\n• Column 1 gives the country's identity.\n• Column 2 gives the country's GDP as a fraction of the GDP of Country 9.\n• Column 3 gives the country's GDP per capita as a fraction of the GDP per capita of Country10.\n• Column 4 gives the country's annual GDP growth rate.\n• Column 5 gives the country's annual population growth rate.\nCountry GDP GDP per capita GDF growth rate Population growth rage\nCountry 1 0.15 0.41 0.2% -0.12%\nCountry 2 0.14 0.25 0.9% -0.41%\nCountry 3 0.13 0.02 6.5% 0.70%\nCountry 4 0.12 0.38 0.5% 0.49%\nCountry 5 0.10 0.36 0.7% 0.31%\nCountry 6 0.08 0.08 3.2% 0.61%\nCountry 7 0.08 0.30 0.7% -0.11%\nCountry 8 0.07 0.41 1.2% 0.71%\nAssume that the GDP growth rates and population growth rates of the countries will remain constant for the\nnext three years.\n\nWhat was the maximum difference between temperature outside and inside temperature, in degree Celsius, between 11:01 pm and 1:59 am?",
-    "explanation": "The inside-temperature graph (11 pm to 2 am) and the outside temperature line are missing from the text, so the maximum difference between outside and inside temperature over 11:01 pm - 1:59 am cannot be computed.",
+    "explanation": "NOTE: the stem in the sheet for this item wrongly carries the GDP table; the actual CAT 2024 Slot 3 Q42 belongs to the air-conditioner set (questions 38-42).\nInside-temperature graph (23:00 to 02:00): 38, 32, 26, 31, 26, 30, 28. In REGULAR mode the AC cools to the set temperature in 1 hour, in POWER mode in 30 minutes; when switched off the inside temperature rises at a constant rate so as to reach the outside temperature (at the moment of switching off) in 1 hour; the outside temperature has been falling at a constant rate from 7 pm until 3 am.\nReconstruction: AC on 23:00-00:00 in POWER mode (38 to 32 by 23:30, set temperature lowered to 26 at 23:30, so 26 by 00:00); off at 00:00, so it rises 26 to 31 by 00:30, i.e. 10 degrees per hour, giving outside temperature 36 at 00:00; on again in POWER mode 00:30-01:00 (31 to 26); off at 01:00, rising 26 to 30 by 01:30, i.e. 8 degrees per hour, giving outside temperature 34 at 01:00; on in REGULAR mode from 01:30 (30 to 28, 4 degrees per hour towards the set temperature 26). This also makes POWER mode the longer-used mode, as the facts require.\nSo the outside temperature falls 2 degrees per hour: 38 at 23:00, 36 at 00:00, 34 at 01:00, 32 at 02:00.\nOutside minus inside at the turning points: 23:00 = 0, 23:30 = 5, 00:00 = 10, 00:30 = 4, 01:00 = 8, 01:30 = 3, 02:00 = 4. The difference is linear on each segment, so the maximum between 11:01 pm and 1:59 am is 10 degrees (at midnight).",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -741,10 +741,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "agreed",
       "notes": "",
-      "blind_solve": null,
-      "solver_agrees": []
+      "blind_solve": "10",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -874,7 +876,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve typed '0', the key says '3'; the key stands a blind solve typed '0', the key says '3'; the key stands",
+      "notes": "a blind solve typed '0', the key says '3'; the key stands a blind solve typed '0', the key says '3'; the key stands a blind solve typed '0', the key says '3'; the key stands a blind solve typed '0', the key says '3'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "0",
       "solver_agrees": []

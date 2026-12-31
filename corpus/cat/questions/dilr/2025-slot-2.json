@@ -422,7 +422,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "DIRECTIONS for questions 34-38: Read the information given below and answer the question that follows.\nThe two most populous cities and the non-urban region (NUR) of each of three states, Whimshire, Fogglia,\nand Humbleset, are assigned Pollution Measures (PMs). These nine PMs are all distinct multiples of 10,\nranging from 10 to 90. The six cities in increasing order of their PMs are: Blusterburg, Noodleton,\nSplutterville, Quackford, Mumpypore, Zingaloo.\nThe Pollution Index (PI) of a state is a weighted average of the PMs of its NUR and cities, with a weight of\n50% for the NUR, and 25% each for its two cities.\nThere is only one pair of an NUR and a city (considering all cities and all NURs) where the PM of the NUR\nis greater than that of the city. That NUR and the city both belong to Humbleset.\nThe PIs of all three states are distinct integers, with Humbleset and Fogglia having the highest and the lowest\nPI respectively.\n\nWhat is the PI of Whimshire?",
-    "explanation": "The table listing the cities (Whimshire) and their attributes is not present in the text.",
+    "explanation": "Nine distinct PMs (10 to 90) cover six cities and three NURs. Exactly one (NUR, city) pair has NUR above city and both belong to Humbleset, so the NURs of Whimshire and Fogglia are below every city and Humbleset's NUR sits above exactly one city (Humbleset's own).\nHence the two lowest PMs (10, 20) are the NURs of Whimshire and Fogglia, Blusterburg is 30, Humbleset's NUR is 40 (only 30 lies below it), and the cities are Blusterburg 30, Noodleton 50, Splutterville 60, Quackford 70, Mumpypore 80, Zingaloo 90.\nPI = 50% NUR + 25% each of the two cities, and the three PIs must be distinct integers with Humbleset highest and Fogglia lowest. Humbleset's cities must be {30, x} with (2*4 + 3 + x)/4 an integer, so x = 50, 70 or 90.\nx = 50 forces both remaining states to PI 40 (a duplicate, and Fogglia not lowest); x = 70 forces a duplicate 45; only x = 90 works: Humbleset = {30, 90} with PI = (8+3+9)/4 = 50, and the cities {50,70} and {60,80} split between Fogglia (NUR 10) and Whimshire (NUR 20), giving PIs 2.5*(2+12) = 35 and 2.5*(4+14) = 45.\nSo Fogglia PI = 35, Whimshire PI = 45, Humbleset PI = 50, and the answer for Whimshire is 45.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -443,10 +443,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "agreed",
       "notes": "",
-      "blind_solve": null,
-      "solver_agrees": []
+      "blind_solve": "45",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -462,7 +464,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "DIRECTIONS for questions 34-38: Read the information given below and answer the question that follows.\nThe two most populous cities and the non-urban region (NUR) of each of three states, Whimshire, Fogglia,\nand Humbleset, are assigned Pollution Measures (PMs). These nine PMs are all distinct multiples of 10,\nranging from 10 to 90. The six cities in increasing order of their PMs are: Blusterburg, Noodleton,\nSplutterville, Quackford, Mumpypore, Zingaloo.\nThe Pollution Index (PI) of a state is a weighted average of the PMs of its NUR and cities, with a weight of\n50% for the NUR, and 25% each for its two cities.\nThere is only one pair of an NUR and a city (considering all cities and all NURs) where the PM of the NUR\nis greater than that of the city. That NUR and the city both belong to Humbleset.\nThe PIs of all three states are distinct integers, with Humbleset and Fogglia having the highest and the lowest\nPI respectively.\n\nWhat is the PI of Fogglia?",
-    "explanation": "The table listing the cities (Foggia) and their attributes is not present in the text.",
+    "explanation": "Same reconstruction as Q34: PMs - NURs 10 (Fogglia), 20 (Whimshire), 40 (Humbleset); cities Blusterburg 30, Noodleton 50, Splutterville 60, Quackford 70, Mumpypore 80, Zingaloo 90.\nHumbleset holds Blusterburg and Zingaloo with NUR 40, PI = 0.5*40 + 0.25*(30+90) = 50 (the highest). The cities {50,70} and {60,80} go to Fogglia (NUR 10) and Whimshire (NUR 20): Fogglia PI = 0.5*10 + 0.25*(50+70) = 35 and Whimshire PI = 0.5*20 + 0.25*(60+80) = 45.\nFogglia has the lowest PI, so Fogglia = 35.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -483,10 +485,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "agreed",
       "notes": "",
-      "blind_solve": null,
-      "solver_agrees": []
+      "blind_solve": "35",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -502,7 +506,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "DIRECTIONS for questions 34-38: Read the information given below and answer the question that follows.\nThe two most populous cities and the non-urban region (NUR) of each of three states, Whimshire, Fogglia,\nand Humbleset, are assigned Pollution Measures (PMs). These nine PMs are all distinct multiples of 10,\nranging from 10 to 90. The six cities in increasing order of their PMs are: Blusterburg, Noodleton,\nSplutterville, Quackford, Mumpypore, Zingaloo.\nThe Pollution Index (PI) of a state is a weighted average of the PMs of its NUR and cities, with a weight of\n50% for the NUR, and 25% each for its two cities.\nThere is only one pair of an NUR and a city (considering all cities and all NURs) where the PM of the NUR\nis greater than that of the city. That NUR and the city both belong to Humbleset.\nThe PIs of all three states are distinct integers, with Humbleset and Fogglia having the highest and the lowest\nPI respectively.\n\nWhat is the PI of Humbleset?",
-    "explanation": "The table listing the cities (Humbleset) and their attributes is not present in the text.",
+    "explanation": "Humbleset has NUR 40 and cities Blusterburg (30) and Zingaloo (90), so PI = 0.5*40 + 0.25*(30+90) = 20 + 30 = 50, which is indeed the highest of the three (Fogglia 35, Whimshire 45).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -523,10 +527,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "agreed",
       "notes": "",
-      "blind_solve": null,
-      "solver_agrees": []
+      "blind_solve": "50",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -542,7 +548,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "DIRECTIONS for questions 34-38: Read the information given below and answer the question that follows.\nThe two most populous cities and the non-urban region (NUR) of each of three states, Whimshire, Fogglia,\nand Humbleset, are assigned Pollution Measures (PMs). These nine PMs are all distinct multiples of 10,\nranging from 10 to 90. The six cities in increasing order of their PMs are: Blusterburg, Noodleton,\nSplutterville, Quackford, Mumpypore, Zingaloo.\nThe Pollution Index (PI) of a state is a weighted average of the PMs of its NUR and cities, with a weight of\n50% for the NUR, and 25% each for its two cities.\nThere is only one pair of an NUR and a city (considering all cities and all NURs) where the PM of the NUR\nis greater than that of the city. That NUR and the city both belong to Humbleset.\nThe PIs of all three states are distinct integers, with Humbleset and Fogglia having the highest and the lowest\nPI respectively.\n\nFor how many of the cities and NURs is it possible to identify their PM and the state they belong to?",
-    "explanation": "The table of cities and NURs (with PM and state) is not present in the text, so the number of identifiable entries cannot be counted.",
+    "explanation": "Every entity is pinned down: the six cities are Blusterburg 30, Noodleton 50, Splutterville 60, Quackford 70, Mumpypore 80, Zingaloo 90 (fixed by the increasing order of city PMs and the NUR/city analysis), and the three NURs are 10 (Fogglia), 20 (Whimshire) and 40 (Humbleset).\nHumbleset holds Blusterburg and Zingaloo with NUR 40; Fogglia holds Noodleton and Quackford with NUR 10; Whimshire holds Splutterville and Mumpypore with NUR 20.\nSo the PM and the state can be identified for all 9 entities (6 cities + 3 NURs).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -563,10 +569,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "agreed",
       "notes": "",
-      "blind_solve": null,
-      "solver_agrees": []
+      "blind_solve": "9",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -667,7 +675,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "DIRECTIONS for questions 30-33: Read the information given below and answer the question that follows.\nThe Sustainability Index (SI) of a country at a point in time is an integer between 1 and 100. This question is\nrelated to SI of six countries - A, B, C, D, E, and F - at three different points in time - 2016, 2020, and 2024.\nThe plot represents the exact changes in their SI, with X-coordinate representing % increase in 2020 from\n2016, i.e., (SI in 2020 minus SI in 2016) / (SI in 2016), and Y-coordinate representing % increase in 2024\n12\nfrom 2020. At any point in time, the country with highest SI is ranked 1, while the country with the lowest SI\nis ranked 6. The following additional facts are known.\n1. In 2016, B, C, E, and A had ranks 1, 2, 3, and 4 respectively.\n2. F had lower SI than any other country in 2016, 2020, and 2024.\n3. In 2024, E was the only country with SI of 90.\n4. The range of SI of the six countries was 60 in 2016 as well as in 2024.\n60%\n% increase in index in 2024 from 2020\n50% A\nC 40%\n30%\n20% E D\n10%\n0%\n-40% -20% 0% 20% 40% 60% 80% 100%\n-10%\n-20%\nB\nF\n-30%\n% increase in index in 2020 from 2015\n\nWhat was the SI of E in 2016?",
-    "explanation": "The table of cities/NURs (from which SI of E in 2016 must be read) is not present in the text.",
+    "explanation": "From the plot (x = % change 2016 to 2020, y = % change 2020 to 2024): A (25, 50), B (-25, -25), C (-20, 40), D (100, 20), E (25, 20), F (100, -25).\nE therefore has SI(2024) = 1.25 x 1.2 x SI(2016) = 1.5 x SI(2016); since E is the only country with SI 90 in 2024, SI(2016) = 90/1.5 = 60 (check: SI 2020 = 75, SI 2024 = 90).",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -690,10 +698,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "agreed",
       "notes": "",
-      "blind_solve": null,
-      "solver_agrees": []
+      "blind_solve": "60",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -709,7 +719,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "DIRECTIONS for questions 30-33: Read the information given below and answer the question that follows.\nThe Sustainability Index (SI) of a country at a point in time is an integer between 1 and 100. This question is\nrelated to SI of six countries - A, B, C, D, E, and F - at three different points in time - 2016, 2020, and 2024.\nThe plot represents the exact changes in their SI, with X-coordinate representing % increase in 2020 from\n2016, i.e., (SI in 2020 minus SI in 2016) / (SI in 2016), and Y-coordinate representing % increase in 2024\n12\nfrom 2020. At any point in time, the country with highest SI is ranked 1, while the country with the lowest SI\nis ranked 6. The following additional facts are known.\n1. In 2016, B, C, E, and A had ranks 1, 2, 3, and 4 respectively.\n2. F had lower SI than any other country in 2016, 2020, and 2024.\n3. In 2024, E was the only country with SI of 90.\n4. The range of SI of the six countries was 60 in 2016 as well as in 2024.\n60%\n% increase in index in 2024 from 2020\n50% A\nC 40%\n30%\n20% E D\n10%\n0%\n-40% -20% 0% 20% 40% 60% 80% 100%\n-10%\n-20%\nB\nF\n-30%\n% increase in index in 2020 from 2015\n\nWhat was the SI of F in 2020?",
-    "explanation": "The table of cities/NURs is not present in the text.",
+    "explanation": "F is at (100, -25): SI(2020) = 2 x SI(2016) and SI(2024) = 0.75 x SI(2020) = 1.5 x SI(2016).\nIn 2016 the ranking is B, C, E, A, D, F and the range is 60. B's factor is 0.75 x 0.75 = 0.5625, so B's SI(2016) is a multiple of 16 and must exceed E's 60, hence 80 (64 would leave F at 4 and 96 would push F's 2024 value above 100).\nThen F(2016) = 80 - 60 = 20 and SI(2020) = 2 x 20 = 40.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -732,10 +742,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "agreed",
       "notes": "",
-      "blind_solve": null,
-      "solver_agrees": []
+      "blind_solve": "40",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -751,7 +763,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "DIRECTIONS for questions 30-33: Read the information given below and answer the question that follows.\nThe Sustainability Index (SI) of a country at a point in time is an integer between 1 and 100. This question is\nrelated to SI of six countries - A, B, C, D, E, and F - at three different points in time - 2016, 2020, and 2024.\nThe plot represents the exact changes in their SI, with X-coordinate representing % increase in 2020 from\n2016, i.e., (SI in 2020 minus SI in 2016) / (SI in 2016), and Y-coordinate representing % increase in 2024\n12\nfrom 2020. At any point in time, the country with highest SI is ranked 1, while the country with the lowest SI\nis ranked 6. The following additional facts are known.\n1. In 2016, B, C, E, and A had ranks 1, 2, 3, and 4 respectively.\n2. F had lower SI than any other country in 2016, 2020, and 2024.\n3. In 2024, E was the only country with SI of 90.\n4. The range of SI of the six countries was 60 in 2016 as well as in 2024.\n60%\n% increase in index in 2024 from 2020\n50% A\nC 40%\n30%\n20% E D\n10%\n0%\n-40% -20% 0% 20% 40% 60% 80% 100%\n-10%\n-20%\nB\nF\n-30%\n% increase in index in 2020 from 2015\n\nWhat was the SI of C in 2024?",
-    "explanation": "The table of cities/NURs is not present in the text.",
+    "explanation": "C is at (-20, 40): SI(2024) = 0.8 x 1.4 x SI(2016) = 1.12 x SI(2016). In 2016 C ranks second, above E (60), so C's SI(2016) is a multiple of 25 exceeding 60, i.e. 75 (SI 2020 = 60, SI 2024 = 84).",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -774,10 +786,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "agreed",
       "notes": "",
-      "blind_solve": null,
-      "solver_agrees": []
+      "blind_solve": "84",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -817,7 +831,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve typed '0', the key says '4'; the key stands a blind solve typed '0', the key says '4'; the key stands",
+      "notes": "a blind solve typed '0', the key says '4'; the key stands a blind solve typed '0', the key says '4'; the key stands a blind solve typed '0', the key says '4'; the key stands a blind solve typed '0', the key says '4'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "0",
       "solver_agrees": []

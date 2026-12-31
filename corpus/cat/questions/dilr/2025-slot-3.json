@@ -675,7 +675,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve typed '28', the key says '2'; the key stands a blind solve typed '28', the key says '2'; the key stands",
+      "notes": "a blind solve typed '28', the key says '2'; the key stands a blind solve typed '28', the key says '2'; the key stands a blind solve typed '28', the key says '2'; the key stands a blind solve typed '28', the key says '2'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "28",
       "solver_agrees": []
@@ -718,7 +718,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve typed '7', the key says '6'; the key stands a blind solve typed '7', the key says '6'; the key stands",
+      "notes": "a blind solve typed '7', the key says '6'; the key stands a blind solve typed '7', the key says '6'; the key stands a blind solve typed '7', the key says '6'; the key stands a blind solve typed '7', the key says '6'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "7",
       "solver_agrees": []
@@ -866,7 +866,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "DIRECTIONS for questions 25-29: Read the information given below and answer the question that follows.\nAnu, Bijay, Chetan, Deepak, Eshan, and Faruq are six friends. Each of them uses a mobile number from\nexactly one of the two mobile operators - Xitel and Yocel. During the last month, the six friends made several\ncalls to each other. Each call was made by one of these six friends to another. The table below summarizes the\nnumber of minutes of calls that each of the six made to (outgoing minutes) and received from (incoming\nminutes) these friends, grouped by the operators. Some of the entries are missing.\nOutgoing minutes to Incoming minutes from\nFriend Operator\nOperator Xitel Operator Yocel Operator Xitel Operator Yocel\nAnu Xitel 100 50 225\nBijay Xitel 200 125\nChetan Yocel 50 175 250 150\nDeepak Yocel 100 150 275 100\nEshan Yocel 100 100 375\nFaruq Yocel 0 100 150\nIt is known that the duration of calls from Faruq to Eshan was 200 minutes. Also, there were no calls from:\ni. Bijay to Eshan,\nii. Chetan to Anu and Chetan to Deepak,\niii. Deepak to Bijay and Deepak to Faruq,\niv. Eshan to Chetan and Eshan to Deepak.\n\nWhat was the total duration of calls (in minutes) made by Faruq to friends having mobile numbers from Operator Yocel?",
-    "explanation": "The calls table for Anu, Bijay, Chetan, Deepak, Eshan and Faruq is OCR-damaged: reading the printed numbers in the stated column order (Out-Xitel, Out-Yocel, In-Xitel, In-Yocel) makes the incoming minutes far exceed the outgoing minutes (e.g. Anu cannot receive 225 minutes of calls from the only other Xitel user, Bijay, who has only 200 minutes of outgoing calls in total), so the cell alignment cannot be reconstructed reliably and Faruq's Yocel outgoing total cannot be pinned down.",
+    "explanation": "The minutes of calls made TO Yocel users BY Yocel users must equal the minutes received BY Yocel users FROM Yocel users.\nReceived from Yocel by Yocel users: Chetan 150 + Deepak 100 + Eshan 375 + Faruq 150 = 775.\nMade by Yocel users to Yocel users: Chetan 175 + Deepak 150 + Eshan 100 + Faruq x = 425 + x.\nHence x = 350, i.e. Faruq made 350 minutes of calls to Yocel friends.\nConsistency check with the other facts: Eshan (a Yocel user) can call no Yocel user except Faruq, so Eshan to Faruq = 100, and Faruq to Eshan = 200 (given); the \"no calls\" facts then give Faruq to Deepak = 100 and Faruq to Chetan = 50, so 50 + 100 + 200 = 350.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -887,11 +887,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "agreed",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": null,
-      "solver_agrees": []
+      "blind_solve": "350",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

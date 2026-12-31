@@ -459,7 +459,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve typed '28', the key says '36'; the key stands a blind solve typed '28', the key says '36'; the key stands",
+      "notes": "a blind solve typed '28', the key says '36'; the key stands a blind solve typed '28', the key says '36'; the key stands a blind solve typed '28', the key says '36'; the key stands a blind solve typed '28', the key says '36'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "28",
       "solver_agrees": []
@@ -543,7 +543,7 @@
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve typed '2', the key says '5'; the key stands",
+      "notes": "a blind solve typed '2', the key says '5'; the key stands a blind solve typed '2', the key says '5'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "2",
       "solver_agrees": []
@@ -605,7 +605,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Suppose f(x, y) ;is a real valued function such that f(3x + 2y, 2x- 5y) = 19x, for all real numbers x and y. The value of x for which f(x, 2x) = 27, is (in numerical value)",
-    "explanation": "Given that f(3x+2y, 2x – 5y) = 19x. Multiplying 1st function by 5 and 2nd function by 2, we get 15x + 10y and 4x – 10y. Now on adding these 2 functions, we get 15x + 10y + 4x – 10y = 19x. Using the same operation for f(x,2x), we get 5x + 2(2x) = 27 ⇒ 9x = 27 ⇒ x = 3",
+    "explanation": "Let u = 3x + 2y and v = 2x - 5y. Then 5u + 2v = 15x + 10y + 4x - 10y = 19x, so x = (5u + 2v)/19 and the given relation f(3x+2y, 2x-5y) = 19x says f(u,v) = 19x = 5u + 2v for all u, v; hence f(x,y) = 5x + 2y.\nThen f(x, 2x) = 5x + 4x = 9x = 27 gives x = 3.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -626,9 +626,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "the printed options and the key agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

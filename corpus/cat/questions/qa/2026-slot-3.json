@@ -130,7 +130,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Two solutions, labeled A and B, are prepared by mixing alcohol and water in the ratio 7 : 5 and 5 : 1, respectively. Thereafter, a 720 litres solution C is prepared by mixing some amount of solution A with some amount of solution B, so that the resulting solution has 60% alcohol. The amount of solution B, in litres, required to prepare the solution C, is",
-    "explanation": "Alcohol fractions: A = , B = , C = . By alligation, A : B = = 14 : 1. Solution B = 720 × = 48 litres.",
+    "explanation": "Solution A (7:5) is 7/12 = 58.33% alcohol; solution B (5:1) is 5/6 = 83.33% alcohol. Let x litres of A and 720 - x litres of B give 60% alcohol: (7/12)x + (5/6)(720 - x) = 432.\nSo (7/12 - 10/12)x = 432 - 600 = -168, giving x = 672 litres of A and therefore 720 - 672 = 48 litres of B.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -151,9 +151,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "48",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "80",
@@ -336,7 +340,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The sum of the solutions of the equation ${4}^{{\\log }_{9} x}+{4}^{-{\\log }_{9} x}=\\frac{5}{2}$ is",
-    "explanation": "Let t = 4 raised to the power log₉ × (so t > 0); then 4 raised to −log₉ x equals 1/t. Then t + = → 2t2 − 5t + 2 = 0 → t = 2 or . So log₉ x = or , giving x = = 3 or x = . Sum of solutions = 3 + .",
+    "explanation": "With u = 4^(log_9 x), the equation u + 1/u = 5/2 gives 2u^2 - 5u + 2 = 0, so u = 2 or u = 1/2.\n4^(log_9 x) = 2 gives log_9 x = log_4 2 = 1/2, hence x = 9^(1/2) = 3; 4^(log_9 x) = 1/2 gives log_9 x = -1/2, hence x = 9^(-1/2) = 1/3.\nSum of the solutions = 3 + 1/3 = 10/3.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -357,9 +361,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "option order rebuilt from the source page: the booklet prints this question's options as unreadable glyphs",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "$\\frac{10}{3}$",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "$\\frac{82}{9}$",
@@ -374,7 +382,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The value of the expression $\\frac{1}{\\sqrt{49}-\\sqrt{48}}-\\frac{1}{\\sqrt{48}-\\sqrt{47}}+\\frac{1}{\\sqrt{47}-\\sqrt{46}}-...+\\frac{1}{\\sqrt{5}-\\sqrt{4}}$, is",
-    "explanation": "Rationalising, . The expression becomes There are 45 terms with alternating signs, the last positive, so every intermediate root cancels and the sum =",
+    "explanation": "Write a_n = 1/(sqrt n - sqrt(n-1)) = (sqrt n + sqrt(n-1))/((n) - (n-1)) = sqrt n + sqrt(n-1).\nThe expression is a_49 - a_48 + a_47 - a_46 + ... + a_5, alternating signs with a plus for odd n. Expanding, every sqrt k with 5 <= k <= 48 appears once with a plus sign (from the term with n = k) and once with a minus sign (from the term with n = k+1), so all interior terms cancel.\nWhat remains is sqrt 49 (from a_49) plus sqrt 4 (from a_5) = 7 + 2 = 9.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -395,9 +403,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "9",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "36",
@@ -796,7 +808,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "If x is an integer such that and , then the sum of all possible values of x is",
-    "explanation": "→ 7x − 7 < 15 → x < , so x ≤ 3. → 25 < 7x + 28 → x > , so x ≥ 0. needs x ≥ 1. Check x = 1, 2, 3 in ≥ |x − 3|: x = 1: 0 ≥ 2 ✗; x = 2: 1 ≥ 1 ✓; x = 3: ≥ 0 ✓. Sum = 2 + 3 = 5.",
+    "explanation": "Conditions: (x-1)/3 < 5/7 gives 7x - 7 < 15, i.e. x < 22/7, so x <= 3 for integers; 5/7 < (x+4)/5 gives 25 < 7x + 28, i.e. x > -3/7, so x >= 0; and sqrt(x-1) >= |x-3| requires x >= 1.\nCandidates: x = 1, 2, 3. Check x = 1: sqrt 0 = 0 is not >= |-2| = 2 - rejected. x = 2: sqrt 1 = 1 >= |-1| = 1 - accepted. x = 3: sqrt 2 is about 1.414 >= 0 - accepted.\nSum of all possible values = 2 + 3 = 5.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -817,9 +829,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
-      "verify": "the printed options and the key agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "5",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

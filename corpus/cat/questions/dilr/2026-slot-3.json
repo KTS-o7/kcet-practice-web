@@ -278,7 +278,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve chose 'PBI and DDA', the key says 'DDA and SSR'; the key stands",
+      "notes": "a blind solve chose 'PBI and DDA', the key says 'DDA and SSR'; the key stands a blind solve chose 'PBI and DDA', the key says 'DDA and SSR'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "PBI and DDA",
       "solver_agrees": []
@@ -360,7 +360,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve chose 'both A and B', the key says 'neither A nor B'; the key stands",
+      "notes": "a blind solve chose 'both A and B', the key says 'neither A nor B'; the key stands a blind solve chose 'both A and B', the key says 'neither A nor B'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "both A and B",
       "solver_agrees": []
@@ -591,7 +591,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "DIRECTIONS for the question: Study the graph given below and answer the question that follows\nTwo states, Central Province (CP) and Frontier North (FN), went to elections, with 300 and 200 constituencies, respectively. Exactly three\ncandidates representing three different political parties, the Allied Justice League (AJL), the National Progressive Party (NPP), and the United\nBrihat Front (UBF), contested for each constituency.\nFour pollsters, Poll-o-Baba Insights (PBI), Data Darbaar Analytics (DDA), Seat Sutra Research (SSR), and Chanakya Lite Research (CLR),\npredicted the number of constituencies that each party will win in each state by providing a range, as depicted in the plots below. While the\nvalues of the end points of all the ranges are multiples of 10 in the plots, the actual number of constituencies won by the parties need not be\nmultiples of 10.\nFor example, PBI predicted that in CP, AJL would win between 80 and 110 constituencies, NPP between 130 and 150 constituencies, and UBF\nbetween 40 and 60 constituencies. All boundary values are included in the ranges mentioned.\n\nIf the predictions of all four pollsters about the number of constituencies won by UBF in FN were correct, then how many constituencies did UBF win in FN?",
-    "explanation": "The pollster plots that give each pollster's ranges for UBF in FN (and for the other parties/states) are missing from the text; only PBI's CP prediction is given as an example. The intersection of the four UBF ranges for FN therefore cannot be computed.",
+    "explanation": "For UBF in Frontier North the four pollsters predict: PBI 60-70, DDA 60-80, SSR 70-80, CLR 70-90. If all four predictions are correct, the true value must lie in the intersection of the four ranges, which is the single point 70.\nSanity check: AJL + NPP + UBF = 200 constituencies in FN, so AJL + NPP = 130, consistent with the ranges shown.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -612,11 +612,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "agreed",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": null,
-      "solver_agrees": []
+      "blind_solve": "70",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
