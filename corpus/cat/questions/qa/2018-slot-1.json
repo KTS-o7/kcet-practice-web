@@ -1192,7 +1192,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Let f(x) = min{2x^2, 52-5x}, where x is any positive real number. Then the maximum possible value of f(x) is",
-    "explanation": "The maximum value of f(x) will occur when 2𝑥 2 = 52 - 5x i.e. when 2𝑥 2+5𝑥−52=0 i.e. when 2 𝑥 2+13𝑥−8𝑥−52=0 ⇒ (2x + 13)(x – 4)=0 ⇒ x = -13/2 or 4. But x is any positive real number. So, x = 4. Maximum value of f (x) = 2(42) = 32",
+    "explanation": "f(x) = min{2x^2, 5^2 - 5x}. For small x, 2x^2 is the smaller term and it increases; for large x, 25 - 5x decreases, so the maximum of the min is at the intersection: 2x^2 = 25 - 5x, i.e. 2x^2 + 5x - 25 = 0, giving x = (-5 + 15)/4 = 2.5 and f = 2(2.5)^2 = 12.5 (also 25 - 12.5 = 12.5).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1213,9 +1213,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "the printed options and the key agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve typed '12.5', the key says '32'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "12.5",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -1231,7 +1233,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "John borrowed Rs.2,10,000 from a bank at an interest rate of 10% per annum, compounded annually. The loan was repaid in two equal installments, the first after one year and the second after another year. The first installment was interest of one year plus part of the principal amount, while the second was the rest of the principal amount plus due interest thereon. Then each installment, in Rs., is",
-    "explanation": "Let each instalment be Rs. x. Equating the present value of both the instalments to the money borrowed, x = 121000",
+    "explanation": "After one year the loan is worth 210000 x 1.1 = 231000. If each installment is X, the first pays 21000 interest plus part of the principal, leaving 231000 - X of principal; the second pays that plus a year's interest at 10%: X = 1.1(231000 - X) => 2.1X = 254100 => X = 121000. Check: first installment 21000 + 100000 principal, second 110000 + 11000 interest = 121000.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1252,9 +1254,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "the printed options and the key agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "121000",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

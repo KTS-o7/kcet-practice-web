@@ -1152,7 +1152,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "How many pairs (m, n) of positive integers satisfy the equation m2 + 105 = n2 ? (type in box)",
-    "explanation": "105 = n2 – m2 = (n-m) (n+m) 31×71×51 = (n-m) (n+m) Number of factors of 105 = (1+1) (1+1) (1+1) = 8 So possible pairs for (n-m) & (n+m) are four (Answer = 4.)",
+    "explanation": "n^2 - m^2 = 105, so (n - m)(n + m) = 105. Both factors must be odd; the factor pairs with n > m > 0 are (1,105), (3,35), (5,21), (7,15), giving (m,n) = (52,53), (16,19), (8,13), (4,11). That is 4 pairs.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1173,9 +1173,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "the printed options and the key agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1191,7 +1195,7 @@
     "subject": "qa",
     "chapter": "numbers",
     "stem": "How many factors of 2^4 x 3^5 x 10^4 are perfect squares which are greater than 1? (type in box)",
-    "explanation": "24 × 35 × 104 = 28 × 3 5 × 5 4 Which has (8+1) (5+1) (4+1) factors i.e. 270 factors out of which perfect squares greater than 1 will be made by combinations of ( 20,22,24,26,28) × (30,32,34) ×(50,52,54) excluding the combination 20 × 30 × 50 So, possible combinations are = (5 × 3 × 3) – 1 = 44 Alternate method 28 × 35 × 54 = (24×32×52)2×3 Total factors which are perfect squares= (4+1)(2+1)(2+1)=45 Required factors = 45-1=44",
+    "explanation": "2^4 x 3^5 x 10^4 = 2^8 x 3^5 x 5^4. A perfect-square divisor must have even exponents: for 2 the exponent can be 0, 2, 4, 6, 8 (5 ways), for 3: 0, 2, 4 (3 ways), for 5: 0, 2, 4 (3 ways). Total perfect-square divisors = 5 x 3 x 3 = 45, of which one is 1, leaving 44 greater than 1.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1212,9 +1216,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "the printed options and the key agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "44",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1230,7 +1238,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "If (2n + 1) + (2n + 3) + (2n + 5) + …. + (2n + 47) = 5280, then what is the value of 1 + 2 + 3 + …+ n? (type in box)",
-    "explanation": "The given series has 24 terms and hence can be written as: 48 n + [ 1+3+5+--------47] = 5280 48 n + 576 = 5280 So, n = 98",
+    "explanation": "The sum runs from 2n + 1 to 2n + 47 in steps of 2, i.e. 24 terms, so 24 x ((2n+1) + (2n+47))/2 = 5280 => 12(4n + 48) = 5280 => 48n = 4704 => n = 98. Therefore 1 + 2 + ... + n = 98 x 99/2 = 4851.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1251,9 +1259,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "the printed options and the key agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4851",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

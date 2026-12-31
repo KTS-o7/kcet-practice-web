@@ -1074,7 +1074,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A water tank has inlets of two types A and B. All inlets of type A when open, bring in water at the same rate. All inlets of type B, when open, bring in water at the same rate. The empty tank is completely filled in 30 minutes if 10 inlets of type A and 45 inlets of type B are open, and in 1 hour if 8 inlets of type A and 18 inlets of type B are open. In how many minutes will the empty tank get completely filled if 7 inlets of type A and 27 inlets of type B are open?",
-    "explanation": "Let the rate at which each inlet of type A brings water be 'x' and from B be 'y' Then, work done can be equated 1/2 × (10x + 45y) = 1(8x + 18y) 6x = 9y ⇒ x : y = 3:2; Total capacity of tank =8x+18y= 8 × 3 + 18 × 2 = 60 litre Now 7 inlets of type A and 27 inlets of type B will fill 7x + 27y = 7 × 3 + 27 × 2 = 75 litre in one hour Time taken to fill 60 litre = 60/75 hrs = 60/75 × 60 = 48 minutes",
+    "explanation": "Let a and b be the fill rates of one type-A and one type-B inlet (tank per minute). 10a + 45b = 1/30 and 8a + 18b = 1/60. Multiplying the second by 5 and subtracting the first: 30a + 45b = 1/20, i.e. 2a + 3b = 1/300. Then 10a + 15b = 1/60 and 30b = 1/60, so b = 1/1800 and a = 1/1200. With 7 type-A and 27 type-B inlets the rate is 7/1200 + 27/1800 = 1/48, so the tank fills in 48 minutes.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1095,9 +1095,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "the printed options and the key agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "48",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1113,7 +1117,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Gopal borrows Rs. X from Ankit at 8% annual interest. He then adds Rs. Y of his own money and lends Rs. X+Y to Ishan at 10% annual interest. At the end of the year, after returning Ankit's dues, the net interest retained by Gopal is the same as that accrued to Ankit. On the other hand, had Gopal lent Rs. X+2Y to Ishan at 10%, then the net interest retained by him would have increased by Rs. 150. If all interests are compounded annually, then find the value of X + Y.",
-    "explanation": "Interest to be repaid to Ankit at the end of the year = 0.08X Interest that Gopal would receive from Ishan in two cases are as given. Case I: if he lends X + Y Interest received = (X + Y) × 0.1 = 0.1X + 0.1Y Interest retained by Gopal after paying to Ankit = (0.1X + 0.1Y) – (0.08X) = 0.02X + 0.1Y Given that Interest retained by Gopal is same as that accrued by Ankit ⇒ (0.02X + 0.1Y) = 0.08X ⇒ Y = 0.6X Case II: if he lends X + 2Y Interest received = (X + 2Y) × 0.1 = 0.1X + 0.2Y Interest retained by Gopal after paying to Ankit = (0.1X + 0.2Y) – (0.08X) = 0.02X + 0.2Y Given that interest retained by Gopal would increase by 150 ⇒ (0.02X + 0.2Y) – (0.02X + 0.1Y) = 150 0.1Y = 150 ⇒ Y = 1500 and X = 1500/0.6= 2500 Hence X + Y = 2500 + 1500 = 4000",
+    "explanation": "Gopal pays Ankit 0.08X interest and earns 0.10(X+Y) from Ishan, so the net interest retained equals Ankit's interest: 0.10X + 0.10Y - 0.08X = 0.08X, i.e. 0.10Y = 0.06X. If he lends X + 2Y instead, the net becomes 0.02X + 0.20Y, an increase of 0.10Y = 150, so Y = 1500 and X = Y/0.6 = 2500. Hence X + Y = 4000.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1134,9 +1138,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "the printed options and the key agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4000",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1152,7 +1160,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Points A and B are 150 km apart. Cars 1 and 2 travel from A to B, but car 2 starts from A when car 1 is already 20 km away from A. Each car travels at a speed of 100 kmph for the first 50 km, at 50 kmph for the next 50 km, and at 25 kmph for the last 50 km. The distance, in km, between car 2 and B when car 1 reaches B is",
-    "explanation": "Both the cars 1 and 2 travel first 50 km at 100 kmph, next 50 km at 50 kmph, last 50 km at 25 kmph. By the time car 2 started, car 1 travelled 20 km. Hence car 1 started 12 minutes before car 2. The speeds with which car 1 and car 2 travelled certain distances are same. So the time difference between car 1 and car 2 will also be same. When car 1 reached B, car 2 will be 12 minutes behind A. Therefore the distance between car 2 and B when car 1 reached at B =",
+    "explanation": "Car 1's journey: 50 km at 100 kmph (0.5 h) + 50 km at 50 kmph (1 h) + 50 km at 25 kmph (2 h) = 3.5 h to reach B. Car 2 starts 0.2 h later (car 1 has covered 20 km at 100 kmph), so at the moment car 1 reaches B, car 2 has been travelling 3.3 h: 50 km (0.5 h) + 50 km (1 h) = 100 km in 1.5 h, then 1.8 h at 25 kmph = 45 km, i.e. 145 km done, so it is 150 - 145 = 5 km from B.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1173,9 +1181,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "the printed options and the key agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "5",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1191,7 +1203,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Let f(x)=max{5x, 52-2x^2}, where x is any positive real number. Then the minimum possible value of f(x) is",
-    "explanation": "f(x) will be minimized when 5x = 52 - 2x2 . This will happen when x=4. Therefore, minimum value of f(x) = 20.",
+    "explanation": "f(x) = max{5x, 5^2 - 2x^2} = max{5x, 25 - 2x^2}. For small x the second term is bigger and falls as x grows; for large x the first term is bigger and rises, so the minimum of the max is where they cross: 5x = 25 - 2x^2 => 2x^2 + 5x - 25 = 0 => x = (-5 + 15)/4 = 2.5, giving f = 12.5.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1212,9 +1224,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "the printed options and the key agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve typed '12.5', the key says '20'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "12.5",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -1230,7 +1244,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Let t1, t2, ... be real numbers such that t1 + t2 + ... + tn = 2n^2 + 9n + 13, for every positive integer n >= 2. If t_k = 103, then k equals",
-    "explanation": "For n=2 we get, t1+t2 = 39……… (1) For n=3 t1+t2+t3 = 58…….. (2) Using (1) we get t3 = 19 For n=4 t1+t2+t3+t4 = 81…… (3) Using (2) we get t4= 23 For n=5 t1+t2+t3+t4+t5 = 108……. (4) Using (3) we get t5 = 27 Proceeding in the same manner, we get tn are in an AP with common difference of 4. Therefore, t24 = 103 Therefore k=24",
+    "explanation": "S(n) = 2n^2 + 9n + 13, so t_k = S(k) - S(k-1) = 2(k^2 - (k-1)^2) + 9 = 4k + 7. Setting 4k + 7 = 103 gives k = 24.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1251,9 +1265,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "the printed options and the key agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "24",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1269,7 +1287,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "On a triangle ABC, a circle with diameter BC is drawn, intersecting AB and AC at points P and Q, respectively. If the lengths of AB, AC, and CP are 30 cm, 25 cm, and 20 cm respectively, then the length of BQ, in cm, is",
-    "explanation": "Since BC is the diameter the circle, PC ⊥ AB and BQ ⊥ AC (angle in a semicircle) BQ = 24 cm",
+    "explanation": "Since BC is the diameter, angle BPC = 90 degrees, so angle APC = 90 degrees too and AP = sqrt(25^2 - 20^2) = 15, hence BP = 30 - 15 = 15 and BC = sqrt(15^2 + 20^2) = 25. By power of a point from A: AP x AB = AQ x AC, so 15 x 30 = AQ x 25, giving AQ = 18 and CQ = 7. In the right triangle BQC, BQ = sqrt(25^2 - 7^2) = sqrt(576) = 24 (check: 18^2 + 24^2 = 900 = 30^2).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1290,9 +1308,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "the printed options and the key agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "24",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

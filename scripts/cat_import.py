@@ -468,6 +468,20 @@ def section_counts(year: int, slot: int) -> dict:
     return counts
 
 
+def case_before(printed_stem: str, wording: str) -> str:
+    """The case the booklet prints above a question's own wording."""
+    if not printed_stem or not wording:
+        return ""
+    stem = re.sub(r"\s+", " ", printed_stem).strip()
+    needle = re.sub(r"\s+", " ", wording).strip()[:60]
+    if len(needle) < 20:
+        return ""
+    pos = stem.lower().find(needle.lower())
+    if pos < 0:
+        return ""
+    return stem[:pos].strip()
+
+
 def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
     out_dir = os.path.join(ROOT, "sources", "cat", str(year))
     letter = SLOT_LETTER[slot]
@@ -666,6 +680,8 @@ def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
                 "images": q.get("images", []),
                 "group": q.get("group", ""),
                 "note": rebuilt_note,
+                "printed_stem": printed_stem,
+                "wording": q.get("question") or q.get("stem", ""),
             })
     taken = {row["number"] for row in rows}
     for section, num, value, stem, q in typed_candidates:
@@ -766,6 +782,28 @@ def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
             if len(text) > 200 and text[:100] not in row["stem"]:
                 row["group"] = text
                 row["stem"] = text + "\n\n" + row["stem"]
+
+    # Some booklets print the case of a set with the first question of the set, so the
+    # questions that follow it have no case of their own. The wording of the question
+    # says where the case ends, and every question of the set needs it.
+    by_number = {row["number"]: row for row in rows}
+    cases: dict[str, str] = {}
+    for num in sorted(by_number):
+        row = by_number[num]
+        key = (passages.get(num) or "").strip()[:80]
+        if key not in cases:
+            own = (row.get("group") or "").strip()
+            # the booklet's own reading of the question holds the case; the hand-read
+            # files hold only the question
+            stem = (blocks.get(num, {}) or {}).get("stem", "") or row.get("printed_stem") or ""
+            cases[key] = (own if len(own) > 150 else
+                          case_before(stem, row.get("wording") or ""))
+        if (row.get("group") or "").strip():
+            continue
+        case = cases[key]
+        if len(case) > 150 and case[:100] not in row["stem"]:
+            row["group"] = case
+            row["stem"] = case + "\n\n" + row["stem"]
 
     report["sections"] = {}
     for section in ("VARC", "DILR", "QA"):

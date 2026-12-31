@@ -79,6 +79,15 @@ def fetch_image(year: int, slot: int, section: str, src: str) -> str | None:
     return name
 
 
+def key_file(year: int, slot: int) -> str:
+    """The answer key file of one slot, as it is in the repository."""
+    folder = os.path.join(ROOT, "sources", "cat", str(year))
+    for name in (f"key-slot-{SLOT_LETTER[slot]}.pdf", "key-hitbullseye.pdf"):
+        if os.path.exists(os.path.join(folder, name)):
+            return f"sources/cat/{year}/{name}"
+    return f"sources/cat/{year}/key-hitbullseye.pdf"
+
+
 def build(year: int, slot: int, dry_run: bool = False) -> dict:
     r = import_slot(year, slot)
     section_file = {"VARC": "VARC", "DILR": "DILR", "QA": "Quant"}
@@ -138,15 +147,11 @@ def build(year: int, slot: int, dry_run: bool = False) -> dict:
                 "number": row["number"],
                 "file": source_file,
                 "page": 0,
-                "key_file": (f"sources/cat/{year}/key-slot-{slot}.pdf"
-                             if os.path.exists(os.path.join(ROOT, "sources", "cat", str(year), f"key-slot-{slot}.pdf"))
-                             else f"sources/cat/{year}/key-hitbullseye.pdf"),
+                "key_file": key_file(year, slot),
             },
             "checks": {
                 "key_official": True,
-                "key_source": ("sources/cat/%d/key-slot-%d.pdf" % (year, slot)) if os.path.exists(
-                    os.path.join(ROOT, "sources", "cat", str(year), f"key-slot-{slot}.pdf")) else
-                    ("sources/cat/%d/key-hitbullseye.pdf" % year),
+                "key_source": key_file(year, slot),
                 "printed_number": row["number"],
                 "printed_option_order": "hitbullseye booklet, Actual CAT %d" % year,
                 "answer_source": answer_source,
