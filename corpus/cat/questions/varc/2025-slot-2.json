@@ -4,7 +4,7 @@
     "subject": "varc",
     "chapter": "verbal-ability",
     "stem": "Sentence: While taste is related to judgment, with thinkers at the time often writing, for example, about \"judgments of taste\" or using the two terms interchangeably, taste retains a vital link to pleasure, embodiment, and personal specificity that is too often elided in post-Kantian ideas about judgment-a link that Arendt herself was working to restore. Paragraph: ____(1) ____. Denneny focused on taste rather than judgment in order to highlight what he believed was a crucial but neglected historical change. ____(2) ____. Over the course of the seventeenth century and early eighteenth century, across Western Europe, the word taste took on a new extension of meaning, no longer referring specifically to gustatory sensation and the delights of the palate but becoming, for a time, one of the central categories for aesthetic-and ethical-thinking. ____(3) ____. Tracing the history of taste in Spanish, French, and British aesthetic theory, as Denneny did, also provides a means to recover the compelling and relevant writing of a set of thinkers who have been largely neglected by professional philosophy. ____(4) ____.",
-    "explanation": "4 37. 3 59. 49 (TITA)",
+    "explanation": "The inserted sentence must have an antecedent for 'at the time' (the seventeenth and early eighteenth century) and must lead into the final sentence about tracing the history of taste in Spanish, French and British aesthetic theory; both hold only if the sentence sits in slot 3.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -25,9 +25,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Option 3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "Option 4",
@@ -42,7 +46,7 @@
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "This book takes the position that setting in literature is more than just backdrop, that important insight into literary texts can be made by paying close attention to how authors craft place, as well as to how place functions in a narrative. The authors included in this reference work engage deeply with either real or imagined geographies. They care about how human decisions have shaped landscapes and how landscapes have shaped human practices and values. Some of the best writing is highly vivid, employing the language of the senses because this is the primary means through which humans know physical space.\n\nLiterature can offer valuable perspectives on physical and cultural geography. Unlike scientific reports, a literary narrative can provide the emotional component missing from the scientific record. In human experience, geographical places have a spiritual or emotional component in addition to and as part of a physical layout and topography. This emotional component, although subjective, is no less \"real\" than a surveyor's map. Human consciousness of place is experienced in a multi-modal manner. Histories of places live on in many forms, one of which is the human memory or imagination.\n\nBoth real and imaginary landscapes provide insight into the human experience of place. The pursuit of such a topic speaks to the valuable knowledge produced from bridging disciplines and combining material from both the arts and the sciences to better understand the human condition. The perspectives that most concern cultural geographers are often those regarding movement and migration, cultivation of natural resources, and organization of space. The latter two reflect concerns of the built environment, a topic shared with the field of architectural study. Many of these concerns are also reflected in work sociologists do. Scholars from literary studies can contribute an aesthetic dimension to what might otherwise be a purely ideological approach.\n\nLiterature can bring together material that spans different branches of science. For example, a literary description of place may involve not only the environment and geography but the noises and quality of light, or how people from different races or classes can experience the same place in different ways linked to those racial or class disparities. Literary texts can also account for the way in which absence-of other people, animals, and so on-affects a human observer or inhabitant. Both literary and scientific approaches to place are necessary, working in unison, to achieve a complete record of an environment. It is important to note that the interdisciplinary nature of this work teaches us that landscapes are not static, that they are not unchanged by human culture. At least part of their identity derives from the people who inhabit them and from the way space can alter and inspire human perspective. The intersection of scientific and literary expression that happens in the study of literary geography is of prime importance due to the complexity of the personal and political ways that humans experience place.\n\nAll of the following statements, if false, would contradict the arguments in the passage, EXCEPT that:",
-    "explanation": "The question asks which statement, if false, would not contradict the passage. If statement 1 is false, it means humans do interact with places in subjective, emotional ways. This aligns with the passage’s argument that places have emotional/spiritual components and are not merely physical topography. Thus, its falsehood does not contradict the passage. The other options, if false, would contradict the passage: Option 2: If false, literature does not provide insights into movement/migration’s effects on geography— contradicts the passage’s claim that literature offers valuable perspectives on cultural geography. Option 3: If false, descriptions do need satellite imagery to give a “real” sense of place—contradicts the passage’s argument that literary descriptions (using sensory language) can convey a real experience of place. Option 4: If false, vivid sensory writing cannot capture the multi-modal human experience of place— directly contradicts the passage’s emphasis on sensory language as primary for knowing physical space. Hence, only option 1, when false, does not conflict with the passage’s arguments.",
+    "explanation": "The passage never claims literature shows how movement and migration affect physical geography; the other three statements rest on claims the passage does make (subjective/emotional component of place, sensory language as primary means of knowing space, multi-modal experience).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -63,9 +67,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve chose 'literature provides us with deep insights into the ways in w', the key says 'humans do not interact with places in subjective, emotional '; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "literature provides us with deep insights into the ways in which movement and migration affect physical geography.",
+      "solver_agrees": []
     },
     "options": [
       "humans do not interact with places in subjective, emotional ways because places are only physical topography.",
@@ -80,7 +86,7 @@
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "This book takes the position that setting in literature is more than just backdrop, that important insight into literary texts can be made by paying close attention to how authors craft place, as well as to how place functions in a narrative. The authors included in this reference work engage deeply with either real or imagined geographies. They care about how human decisions have shaped landscapes and how landscapes have shaped human practices and values. Some of the best writing is highly vivid, employing the language of the senses because this is the primary means through which humans know physical space.\n\nLiterature can offer valuable perspectives on physical and cultural geography. Unlike scientific reports, a literary narrative can provide the emotional component missing from the scientific record. In human experience, geographical places have a spiritual or emotional component in addition to and as part of a physical layout and topography. This emotional component, although subjective, is no less \"real\" than a surveyor's map. Human consciousness of place is experienced in a multi-modal manner. Histories of places live on in many forms, one of which is the human memory or imagination.\n\nBoth real and imaginary landscapes provide insight into the human experience of place. The pursuit of such a topic speaks to the valuable knowledge produced from bridging disciplines and combining material from both the arts and the sciences to better understand the human condition. The perspectives that most concern cultural geographers are often those regarding movement and migration, cultivation of natural resources, and organization of space. The latter two reflect concerns of the built environment, a topic shared with the field of architectural study. Many of these concerns are also reflected in work sociologists do. Scholars from literary studies can contribute an aesthetic dimension to what might otherwise be a purely ideological approach.\n\nLiterature can bring together material that spans different branches of science. For example, a literary description of place may involve not only the environment and geography but the noises and quality of light, or how people from different races or classes can experience the same place in different ways linked to those racial or class disparities. Literary texts can also account for the way in which absence-of other people, animals, and so on-affects a human observer or inhabitant. Both literary and scientific approaches to place are necessary, working in unison, to achieve a complete record of an environment. It is important to note that the interdisciplinary nature of this work teaches us that landscapes are not static, that they are not unchanged by human culture. At least part of their identity derives from the people who inhabit them and from the way space can alter and inspire human perspective. The intersection of scientific and literary expression that happens in the study of literary geography is of prime importance due to the complexity of the personal and political ways that humans experience place.\n\nWhich one of the following is a valid conclusion to draw from the author's statement that, \"The pursuit of such a topic speaks to the valuable knowledge produced from bridging disciplines and combining material from both the arts and the sciences to better understand the human condition.\"?",
-    "explanation": "The quoted statement explicitly argues that bridging arts and sciences produces “valuable knowledge” leading to a better understanding of the human condition. A direct and valid conclusion is that such interdisciplinary combination yields the most comprehensive understanding. Option 1 is vague and does not mention the arts–sciences bridge. Option 2 only mentions literary descriptions contributing to arts and sciences, reversing the direction of contribution. Option 3 inverts the logic, suggesting that studying the human condition helps us understand the arts and sciences, which is not what the statement says. Thus, option 4 correctly captures the intended conclusion: combining arts and sciences offers the best path to a full understanding of the human condition.",
+    "explanation": "The quoted sentence says bridging arts and sciences produces knowledge to better understand the human condition, so the valid conclusion is that a comprehensive understanding of the human condition is best achieved by combining arts and sciences.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -101,9 +107,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "A comprehensive understanding of the human condition can best be achieved by combining the findings of disciplines from the arts and the sciences.",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "A comprehensive bridging of the human condition can best be achieved by a disciplined pursuit of human understanding.",
@@ -118,7 +128,7 @@
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "This book takes the position that setting in literature is more than just backdrop, that important insight into literary texts can be made by paying close attention to how authors craft place, as well as to how place functions in a narrative. The authors included in this reference work engage deeply with either real or imagined geographies. They care about how human decisions have shaped landscapes and how landscapes have shaped human practices and values. Some of the best writing is highly vivid, employing the language of the senses because this is the primary means through which humans know physical space.\n\nLiterature can offer valuable perspectives on physical and cultural geography. Unlike scientific reports, a literary narrative can provide the emotional component missing from the scientific record. In human experience, geographical places have a spiritual or emotional component in addition to and as part of a physical layout and topography. This emotional component, although subjective, is no less \"real\" than a surveyor's map. Human consciousness of place is experienced in a multi-modal manner. Histories of places live on in many forms, one of which is the human memory or imagination.\n\nBoth real and imaginary landscapes provide insight into the human experience of place. The pursuit of such a topic speaks to the valuable knowledge produced from bridging disciplines and combining material from both the arts and the sciences to better understand the human condition. The perspectives that most concern cultural geographers are often those regarding movement and migration, cultivation of natural resources, and organization of space. The latter two reflect concerns of the built environment, a topic shared with the field of architectural study. Many of these concerns are also reflected in work sociologists do. Scholars from literary studies can contribute an aesthetic dimension to what might otherwise be a purely ideological approach.\n\nLiterature can bring together material that spans different branches of science. For example, a literary description of place may involve not only the environment and geography but the noises and quality of light, or how people from different races or classes can experience the same place in different ways linked to those racial or class disparities. Literary texts can also account for the way in which absence-of other people, animals, and so on-affects a human observer or inhabitant. Both literary and scientific approaches to place are necessary, working in unison, to achieve a complete record of an environment. It is important to note that the interdisciplinary nature of this work teaches us that landscapes are not static, that they are not unchanged by human culture. At least part of their identity derives from the people who inhabit them and from the way space can alter and inspire human perspective. The intersection of scientific and literary expression that happens in the study of literary geography is of prime importance due to the complexity of the personal and political ways that humans experience place.\n\nWhich one of the following is not true of the argument in the second paragraph?",
-    "explanation": "The second paragraph argues that the emotional or spiritual component of a place is no less real than a surveyor’s map, but it does not suggest that the emotional experience can replace the map. The passage consistently emphasizes that literary and scientific approaches are complementary and both are necessary for a complete understanding. Therefore, the claim that one can replace the other contradicts the paragraph’s argument. The other options are supported by the paragraph: Option 1 reflects the statement that the emotional component is “no less ‘real’ than a surveyor’s map.” Option 3 aligns with the idea that literature provides the emotional component missing from scientific records. Option 4 corresponds to the sentence that “Histories of places live on in many forms, one of which is the human memory or imagination.”",
+    "explanation": "The passage says the emotional component is 'no less real than a surveyor's map', i.e. it complements rather than replaces the map, so this is the statement that is not true.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -139,9 +149,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "The emotional and spiritual experience of a place can replace a surveyor’s map",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "The spiritual experience of a place may be considered as real as the physical experience of it.",
@@ -156,7 +170,7 @@
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "This book takes the position that setting in literature is more than just backdrop, that important insight into literary texts can be made by paying close attention to how authors craft place, as well as to how place functions in a narrative. The authors included in this reference work engage deeply with either real or imagined geographies. They care about how human decisions have shaped landscapes and how landscapes have shaped human practices and values. Some of the best writing is highly vivid, employing the language of the senses because this is the primary means through which humans know physical space.\n\nLiterature can offer valuable perspectives on physical and cultural geography. Unlike scientific reports, a literary narrative can provide the emotional component missing from the scientific record. In human experience, geographical places have a spiritual or emotional component in addition to and as part of a physical layout and topography. This emotional component, although subjective, is no less \"real\" than a surveyor's map. Human consciousness of place is experienced in a multi-modal manner. Histories of places live on in many forms, one of which is the human memory or imagination.\n\nBoth real and imaginary landscapes provide insight into the human experience of place. The pursuit of such a topic speaks to the valuable knowledge produced from bridging disciplines and combining material from both the arts and the sciences to better understand the human condition. The perspectives that most concern cultural geographers are often those regarding movement and migration, cultivation of natural resources, and organization of space. The latter two reflect concerns of the built environment, a topic shared with the field of architectural study. Many of these concerns are also reflected in work sociologists do. Scholars from literary studies can contribute an aesthetic dimension to what might otherwise be a purely ideological approach.\n\nLiterature can bring together material that spans different branches of science. For example, a literary description of place may involve not only the environment and geography but the noises and quality of light, or how people from different races or classes can experience the same place in different ways linked to those racial or class disparities. Literary texts can also account for the way in which absence-of other people, animals, and so on-affects a human observer or inhabitant. Both literary and scientific approaches to place are necessary, working in unison, to achieve a complete record of an environment. It is important to note that the interdisciplinary nature of this work teaches us that landscapes are not static, that they are not unchanged by human culture. At least part of their identity derives from the people who inhabit them and from the way space can alter and inspire human perspective. The intersection of scientific and literary expression that happens in the study of literary geography is of prime importance due to the complexity of the personal and political ways that humans experience place.\n\nThe author uses the example of the literary description of place to illustrate that:",
-    "explanation": "In the fourth paragraph, the author gives the example of a literary description of place that includes “how people from different races or classes can experience the same place in different ways linked to those racial or class disparities.” This directly illustrates literature’s capacity to capture varied, subjective human experiences of a single location—highlighting its role in conveying social and perceptual diversity. Option 1 is incorrect; the passage does not mention architects calibrating noises and lights. Option 2, while true, is a separate example provided later in the same paragraph, not the primary illustration being asked about. Option 3 contradicts the passage’s argument that literary and scientific approaches are both necessary and complementary. Thus, the author uses the example to show that literature can represent how different people experience the same place differently.",
+    "explanation": "The passage's example of a literary description mentions how people of different races or classes can experience the same place in different ways.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -177,9 +191,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "literature can convey how different people experience the same place differently.",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "architects use diverse methods to calibrate the noises and lights of a given place.",
@@ -194,7 +212,7 @@
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Time and again, whenever a population [of Mexican tetra fish] was swept into a cave and survived long enough for natural selection to have its way, the eyes disappeared. \"But it's not that everything has been lost in cavefish . . . Many enhancements have also happened.\" . . . Studies have found that cave-dwelling fish can detect lower levels of amino acids than surface fish can. They also have more tastebuds and a higher density of sensitive cells alongside their bodies that let them sense water pressure and flow. . . .\n\nKilling the processes that support the formation of the eye is quite literally what happens. Just like non-cave-dwelling members of the species, all cavefish embryos start making eyes. But after a few hours, cells in the developing eye start dying, until the entire structure has disappeared. [Developmental biologist Misty] Riddle thinks this apparent inefficiency may be unavoidable. \"The early development of the brain and the eye are completely intertwined-they happen together,\" she says. That means the least disruptive way for eyelessness to evolve may be to start making an eye and then get rid of it. . . .\n\nIt's easy to see why cavefish would be at a disadvantage if they were to maintain expensive tissues they aren't using. Since relatively little lives or grows in their caves, the fish are likely surviving on a meager diet of mostly bat feces and organic waste that washes in during the rainy season. Researchers keeping cavefish in labs have discovered that, genetically, the creatures are exquisitely adapted to absorbing and storing nutrients. . . .\n\nFats can be toxic for tissues, [evolutionary physiologist Nicolas] Rohner explains, so they are stored in fat cells. \"But when these cells get too big, they can burst, which is why we often see chronic inflammation in humans and other animals that have stored a lot of fat in their tissues.\" Yet a 2020 study by Rohner, Krishnan and their colleagues revealed that even very well-fed cavefish had fewer signs of inflammation in their fat tissues than surface fish do. Even in their sparse cave conditions, wild cavefish can sometimes get very fat, says Riddle. This is presumably because, whenever food ends up in the cave, the fish eat as much of it as possible, since there may be nothing else for a long time to come. Intriguingly, Riddle says, their fat is usually bright yellow, because of high levels of carotenoids, the substance in the carrots that your grandmother used to tell you were good for your…eyes.\n\n\"The first thing that came to our mind, of course, was that they were accumulating these because they don't have eyes,\" says Riddle. In this species, such ideas can be tested: Scientists can cross surface fish (with eyes) and cavefish (without eyes) and look at what their offspring are like. When that's done, Riddle says, researchers see no link between eye presence or size and the accumulation of carotenoids. Some eyeless cavefish had fat that was practically white, indicating lower carotenoid levels. Instead, Riddle thinks these carotenoids may be another adaptation to suppress inflammation, which might be important in the wild, as cavefish are likely overeating whenever food arrives.\n\nAll of the following statements from the passage describe adaptation in Mexican tetra cavefish EXCEPT:",
-    "explanation": "",
+    "explanation": "The bursting of fat cells and the resulting inflammation is a general physiological risk in humans and other animals (the cavefish adaptation is suppressing inflammation via carotenoids); the other three quotes describe the cavefish's own condition, tissue economy or fat-storing capacity.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -215,8 +233,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "“‘But when these cells get too big, they can burst, which is why we often see chronic inflammation in humans and other animals that have stored a lot of fat in their tissues.’”",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "“Since relatively little lives or grows in their caves, the fish are likely surviving on a meager diet of mostly bat feces and organic waste that washes in during the rainy season.”",
@@ -231,7 +253,7 @@
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Time and again, whenever a population [of Mexican tetra fish] was swept into a cave and survived long enough for natural selection to have its way, the eyes disappeared. \"But it's not that everything has been lost in cavefish . . . Many enhancements have also happened.\" . . . Studies have found that cave-dwelling fish can detect lower levels of amino acids than surface fish can. They also have more tastebuds and a higher density of sensitive cells alongside their bodies that let them sense water pressure and flow. . . .\n\nKilling the processes that support the formation of the eye is quite literally what happens. Just like non-cave-dwelling members of the species, all cavefish embryos start making eyes. But after a few hours, cells in the developing eye start dying, until the entire structure has disappeared. [Developmental biologist Misty] Riddle thinks this apparent inefficiency may be unavoidable. \"The early development of the brain and the eye are completely intertwined-they happen together,\" she says. That means the least disruptive way for eyelessness to evolve may be to start making an eye and then get rid of it. . . .\n\nIt's easy to see why cavefish would be at a disadvantage if they were to maintain expensive tissues they aren't using. Since relatively little lives or grows in their caves, the fish are likely surviving on a meager diet of mostly bat feces and organic waste that washes in during the rainy season. Researchers keeping cavefish in labs have discovered that, genetically, the creatures are exquisitely adapted to absorbing and storing nutrients. . . .\n\nFats can be toxic for tissues, [evolutionary physiologist Nicolas] Rohner explains, so they are stored in fat cells. \"But when these cells get too big, they can burst, which is why we often see chronic inflammation in humans and other animals that have stored a lot of fat in their tissues.\" Yet a 2020 study by Rohner, Krishnan and their colleagues revealed that even very well-fed cavefish had fewer signs of inflammation in their fat tissues than surface fish do. Even in their sparse cave conditions, wild cavefish can sometimes get very fat, says Riddle. This is presumably because, whenever food ends up in the cave, the fish eat as much of it as possible, since there may be nothing else for a long time to come. Intriguingly, Riddle says, their fat is usually bright yellow, because of high levels of carotenoids, the substance in the carrots that your grandmother used to tell you were good for your…eyes.\n\n\"The first thing that came to our mind, of course, was that they were accumulating these because they don't have eyes,\" says Riddle. In this species, such ideas can be tested: Scientists can cross surface fish (with eyes) and cavefish (without eyes) and look at what their offspring are like. When that's done, Riddle says, researchers see no link between eye presence or size and the accumulation of carotenoids. Some eyeless cavefish had fat that was practically white, indicating lower carotenoid levels. Instead, Riddle thinks these carotenoids may be another adaptation to suppress inflammation, which might be important in the wild, as cavefish are likely overeating whenever food arrives.\n\nWhich one of the following best explains why the \"apparent inefficiency\" is \"unavoidable\"?",
-    "explanation": "",
+    "explanation": "Riddle says eye and brain development are intertwined, so the least disruptive route to eyelessness is to start making an eye and then lose it; this only makes sense if the embryos resemble surface-dwelling fish early on.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -252,8 +274,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "Mexican tetra cavefish are similar to non-cave-dwelling variants in their early stages of development.",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "The lack of light in the caves kills the eye cells in the developing Mexican tetra cavefish embryo.",
@@ -268,7 +294,7 @@
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Time and again, whenever a population [of Mexican tetra fish] was swept into a cave and survived long enough for natural selection to have its way, the eyes disappeared. \"But it's not that everything has been lost in cavefish . . . Many enhancements have also happened.\" . . . Studies have found that cave-dwelling fish can detect lower levels of amino acids than surface fish can. They also have more tastebuds and a higher density of sensitive cells alongside their bodies that let them sense water pressure and flow. . . .\n\nKilling the processes that support the formation of the eye is quite literally what happens. Just like non-cave-dwelling members of the species, all cavefish embryos start making eyes. But after a few hours, cells in the developing eye start dying, until the entire structure has disappeared. [Developmental biologist Misty] Riddle thinks this apparent inefficiency may be unavoidable. \"The early development of the brain and the eye are completely intertwined-they happen together,\" she says. That means the least disruptive way for eyelessness to evolve may be to start making an eye and then get rid of it. . . .\n\nIt's easy to see why cavefish would be at a disadvantage if they were to maintain expensive tissues they aren't using. Since relatively little lives or grows in their caves, the fish are likely surviving on a meager diet of mostly bat feces and organic waste that washes in during the rainy season. Researchers keeping cavefish in labs have discovered that, genetically, the creatures are exquisitely adapted to absorbing and storing nutrients. . . .\n\nFats can be toxic for tissues, [evolutionary physiologist Nicolas] Rohner explains, so they are stored in fat cells. \"But when these cells get too big, they can burst, which is why we often see chronic inflammation in humans and other animals that have stored a lot of fat in their tissues.\" Yet a 2020 study by Rohner, Krishnan and their colleagues revealed that even very well-fed cavefish had fewer signs of inflammation in their fat tissues than surface fish do. Even in their sparse cave conditions, wild cavefish can sometimes get very fat, says Riddle. This is presumably because, whenever food ends up in the cave, the fish eat as much of it as possible, since there may be nothing else for a long time to come. Intriguingly, Riddle says, their fat is usually bright yellow, because of high levels of carotenoids, the substance in the carrots that your grandmother used to tell you were good for your…eyes.\n\n\"The first thing that came to our mind, of course, was that they were accumulating these because they don't have eyes,\" says Riddle. In this species, such ideas can be tested: Scientists can cross surface fish (with eyes) and cavefish (without eyes) and look at what their offspring are like. When that's done, Riddle says, researchers see no link between eye presence or size and the accumulation of carotenoids. Some eyeless cavefish had fat that was practically white, indicating lower carotenoid levels. Instead, Riddle thinks these carotenoids may be another adaptation to suppress inflammation, which might be important in the wild, as cavefish are likely overeating whenever food arrives.\n\nWhich one of the following results for the cross between surface fish (with eyes) and cavefish (without eyes) would invalidate Riddle's inference from the experiment?",
-    "explanation": "",
+    "explanation": "Riddle's inference from the cross is that carotenoid accumulation is unrelated to eye presence; a result in which ONLY eyeless offspring had yellow fat would show a link, invalidating it.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -289,8 +315,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "Only eyeless offspring had yellow fat.",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "Some offspring with eyes had white fat.",
@@ -305,7 +335,7 @@
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Time and again, whenever a population [of Mexican tetra fish] was swept into a cave and survived long enough for natural selection to have its way, the eyes disappeared. \"But it's not that everything has been lost in cavefish . . . Many enhancements have also happened.\" . . . Studies have found that cave-dwelling fish can detect lower levels of amino acids than surface fish can. They also have more tastebuds and a higher density of sensitive cells alongside their bodies that let them sense water pressure and flow. . . .\n\nKilling the processes that support the formation of the eye is quite literally what happens. Just like non-cave-dwelling members of the species, all cavefish embryos start making eyes. But after a few hours, cells in the developing eye start dying, until the entire structure has disappeared. [Developmental biologist Misty] Riddle thinks this apparent inefficiency may be unavoidable. \"The early development of the brain and the eye are completely intertwined-they happen together,\" she says. That means the least disruptive way for eyelessness to evolve may be to start making an eye and then get rid of it. . . .\n\nIt's easy to see why cavefish would be at a disadvantage if they were to maintain expensive tissues they aren't using. Since relatively little lives or grows in their caves, the fish are likely surviving on a meager diet of mostly bat feces and organic waste that washes in during the rainy season. Researchers keeping cavefish in labs have discovered that, genetically, the creatures are exquisitely adapted to absorbing and storing nutrients. . . .\n\nFats can be toxic for tissues, [evolutionary physiologist Nicolas] Rohner explains, so they are stored in fat cells. \"But when these cells get too big, they can burst, which is why we often see chronic inflammation in humans and other animals that have stored a lot of fat in their tissues.\" Yet a 2020 study by Rohner, Krishnan and their colleagues revealed that even very well-fed cavefish had fewer signs of inflammation in their fat tissues than surface fish do. Even in their sparse cave conditions, wild cavefish can sometimes get very fat, says Riddle. This is presumably because, whenever food ends up in the cave, the fish eat as much of it as possible, since there may be nothing else for a long time to come. Intriguingly, Riddle says, their fat is usually bright yellow, because of high levels of carotenoids, the substance in the carrots that your grandmother used to tell you were good for your…eyes.\n\n\"The first thing that came to our mind, of course, was that they were accumulating these because they don't have eyes,\" says Riddle. In this species, such ideas can be tested: Scientists can cross surface fish (with eyes) and cavefish (without eyes) and look at what their offspring are like. When that's done, Riddle says, researchers see no link between eye presence or size and the accumulation of carotenoids. Some eyeless cavefish had fat that was practically white, indicating lower carotenoid levels. Instead, Riddle thinks these carotenoids may be another adaptation to suppress inflammation, which might be important in the wild, as cavefish are likely overeating whenever food arrives.\n\nOn the basis of the information in the passage, what is the most likely function of carotenoids in Mexican tetra cavefish?",
-    "explanation": "",
+    "explanation": "The passage says carotenoids may be an adaptation to suppress inflammation, and fat cells bursting is what causes inflammation.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -326,8 +356,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "To control inflammation from the bursting of fat cells.",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "To render bright yellow colour to the cavefish.",
@@ -342,7 +376,7 @@
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Time and again, whenever a population [of Mexican tetra fish] was swept into a cave and survived long enough for natural selection to have its way, the eyes disappeared. \"But it's not that everything has been lost in cavefish . . . Many enhancements have also happened.\" . . . Studies have found that cave-dwelling fish can detect lower levels of amino acids than surface fish can. They also have more tastebuds and a higher density of sensitive cells alongside their bodies that let them sense water pressure and flow. . . .\n\nKilling the processes that support the formation of the eye is quite literally what happens. Just like non-cave-dwelling members of the species, all cavefish embryos start making eyes. But after a few hours, cells in the developing eye start dying, until the entire structure has disappeared. [Developmental biologist Misty] Riddle thinks this apparent inefficiency may be unavoidable. \"The early development of the brain and the eye are completely intertwined-they happen together,\" she says. That means the least disruptive way for eyelessness to evolve may be to start making an eye and then get rid of it. . . .\n\nIt's easy to see why cavefish would be at a disadvantage if they were to maintain expensive tissues they aren't using. Since relatively little lives or grows in their caves, the fish are likely surviving on a meager diet of mostly bat feces and organic waste that washes in during the rainy season. Researchers keeping cavefish in labs have discovered that, genetically, the creatures are exquisitely adapted to absorbing and storing nutrients. . . .\n\nFats can be toxic for tissues, [evolutionary physiologist Nicolas] Rohner explains, so they are stored in fat cells. \"But when these cells get too big, they can burst, which is why we often see chronic inflammation in humans and other animals that have stored a lot of fat in their tissues.\" Yet a 2020 study by Rohner, Krishnan and their colleagues revealed that even very well-fed cavefish had fewer signs of inflammation in their fat tissues than surface fish do. Even in their sparse cave conditions, wild cavefish can sometimes get very fat, says Riddle. This is presumably because, whenever food ends up in the cave, the fish eat as much of it as possible, since there may be nothing else for a long time to come. Intriguingly, Riddle says, their fat is usually bright yellow, because of high levels of carotenoids, the substance in the carrots that your grandmother used to tell you were good for your…eyes.\n\n\"The first thing that came to our mind, of course, was that they were accumulating these because they don't have eyes,\" says Riddle. In this species, such ideas can be tested: Scientists can cross surface fish (with eyes) and cavefish (without eyes) and look at what their offspring are like. When that's done, Riddle says, researchers see no link between eye presence or size and the accumulation of carotenoids. Some eyeless cavefish had fat that was practically white, indicating lower carotenoid levels. Instead, Riddle thinks these carotenoids may be another adaptation to suppress inflammation, which might be important in the wild, as cavefish are likely overeating whenever food arrives.\n\nSentence: The region's Western customers found it hard to believe that Dhaka muslin could possibly have been made by human hands - there were rumour that it was woven by mermaids, fairies and even ghosts. Paragraph: Once upon the silty banks of the Meghna River, a miracle was spun - a fabric so light it was called \"baft-hawa\", or woven air. This was Dhaka Muslin - the world's most coveted cloth. ____(1)____. Handspun from a rare cotton called Phuti Karpas, found nowhere else on Earth, and woven with a 16-step sacred ritual - beginning with cleaning the cotton using the teeth of a river catfish! ____(2)____. Every spring, the maple-like leaves pushed up through the grey, silty soil to produce a single daffodilyellow flower twice a year, which gave way to a snowy floret of cotton fibres. ____(3)____. Spun at dawn on boats by sharp-eyed young women, its threads were so fine the elderly could barely see them. Motifs of wildflowers, river breeze, and soul were etched into each piece - some so light, a 91-metre bolt could pass through a ring, or a 60' length fit inside a snuffbox. It draped Greek goddesses, Roman nobles, Mughal emperors, and European aristocrats. Marie Antoinette, Empress Joséphine - even Jane Austen adored its floating grace. ____(4)____.",
-    "explanation": "The missing sentence describes Western customers' disbelief in the human origin of Dhaka muslin, attributing it to mythical weavers like mermaids or fairies. This fits best at position 1, immediately after the opening description of the fabric as a \"miracle\" and \"woven air.\" Placing it here logically extends the sense of wonder and introduces the rumor before the paragraph details the actual, intricate human process involved in creating the muslin. Inserting it later would disrupt the flow of the technical and historical details that follow.",
+    "explanation": "The sentence to place is about the Western market's disbelief that Dhaka muslin could be woven by human hands. The paragraph opens by introducing the cloth ('a miracle was spun ... This was Dhaka Muslin - the world's most coveted cloth'), and the natural next move is to give the famous mystique of the fabric (mermaids, fairies, ghosts) before describing how it was made ('Handspun from a rare cotton called Phuti Karpas ...'). Gaps 2 and 3 interrupt the description of the cotton plant and the spinning, and gap 4 comes after the passage has already catalogued the Western admirers of the cloth (Greek goddesses, Marie Antoinette, Jane Austen). Hence the sentence fits gap (1), i.e. Option 1.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -363,9 +397,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve chose 'Option 3', the key says 'Option 1'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Option 3",
+      "solver_agrees": []
     },
     "options": [
       "Option 1",
@@ -380,7 +416,7 @@
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Time and again, whenever a population [of Mexican tetra fish] was swept into a cave and survived long enough for natural selection to have its way, the eyes disappeared. \"But it's not that everything has been lost in cavefish . . . Many enhancements have also happened.\" . . . Studies have found that cave-dwelling fish can detect lower levels of amino acids than surface fish can. They also have more tastebuds and a higher density of sensitive cells alongside their bodies that let them sense water pressure and flow. . . .\n\nKilling the processes that support the formation of the eye is quite literally what happens. Just like non-cave-dwelling members of the species, all cavefish embryos start making eyes. But after a few hours, cells in the developing eye start dying, until the entire structure has disappeared. [Developmental biologist Misty] Riddle thinks this apparent inefficiency may be unavoidable. \"The early development of the brain and the eye are completely intertwined-they happen together,\" she says. That means the least disruptive way for eyelessness to evolve may be to start making an eye and then get rid of it. . . .\n\nIt's easy to see why cavefish would be at a disadvantage if they were to maintain expensive tissues they aren't using. Since relatively little lives or grows in their caves, the fish are likely surviving on a meager diet of mostly bat feces and organic waste that washes in during the rainy season. Researchers keeping cavefish in labs have discovered that, genetically, the creatures are exquisitely adapted to absorbing and storing nutrients. . . .\n\nFats can be toxic for tissues, [evolutionary physiologist Nicolas] Rohner explains, so they are stored in fat cells. \"But when these cells get too big, they can burst, which is why we often see chronic inflammation in humans and other animals that have stored a lot of fat in their tissues.\" Yet a 2020 study by Rohner, Krishnan and their colleagues revealed that even very well-fed cavefish had fewer signs of inflammation in their fat tissues than surface fish do. Even in their sparse cave conditions, wild cavefish can sometimes get very fat, says Riddle. This is presumably because, whenever food ends up in the cave, the fish eat as much of it as possible, since there may be nothing else for a long time to come. Intriguingly, Riddle says, their fat is usually bright yellow, because of high levels of carotenoids, the substance in the carrots that your grandmother used to tell you were good for your…eyes.\n\n\"The first thing that came to our mind, of course, was that they were accumulating these because they don't have eyes,\" says Riddle. In this species, such ideas can be tested: Scientists can cross surface fish (with eyes) and cavefish (without eyes) and look at what their offspring are like. When that's done, Riddle says, researchers see no link between eye presence or size and the accumulation of carotenoids. Some eyeless cavefish had fat that was practically white, indicating lower carotenoid levels. Instead, Riddle thinks these carotenoids may be another adaptation to suppress inflammation, which might be important in the wild, as cavefish are likely overeating whenever food arrives.\n\nFor millennia, in the process of opening up land for agriculture, gardens, grazing and hunting, humans have created ecological \"mosaics\", or \"patchworks\": landscapes holding a mixture of habitats, like meadows, gardens and forests. These were not designed as nature reserves, but often catered to hugely diverse animal life. Research indicates that European hay meadows cultivated for animal feed were actually more successful at preserving a vast array of species than meadows explicitly cultivated for biodiversity. Studying the early Holocene, researchers have found that human presence was about as likely to increase biodiversity as reduce it. Of course, not all humancreated landscapes have the same value. A paved subdivision with astroturfed lawns is very different to a village with diverse vegetable and flower gardens. But scientists continue to find evidence that the old idea of humans as antithetical to nature is also wrong-headed, and that rosy visions of thriving, human-free environments are more imaginary than real.",
-    "explanation": "",
+    "explanation": "The passage's core point is that human-created mosaics often support more species than purpose-built reserves, so humans are not necessarily antithetical to nature; option C states this contrast with the 'old idea' of humans as nature's enemy.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -401,8 +437,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "Contrary to the idea that humans always hurt nature and that it thrives in their absence, a lot of human action across history has been equally likely to increase biodiversity than reduce it, often creating varied ecological landscapes that support a vast array of species.",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "In our attempts to shape the world around us to our needs, humans have often created landscapes like meadows, gardens, and forests, which support hugely diverse species, and are more successful at preserving them, than parks created specifically for this.",
@@ -417,7 +457,7 @@
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Time and again, whenever a population [of Mexican tetra fish] was swept into a cave and survived long enough for natural selection to have its way, the eyes disappeared. \"But it's not that everything has been lost in cavefish . . . Many enhancements have also happened.\" . . . Studies have found that cave-dwelling fish can detect lower levels of amino acids than surface fish can. They also have more tastebuds and a higher density of sensitive cells alongside their bodies that let them sense water pressure and flow. . . .\n\nKilling the processes that support the formation of the eye is quite literally what happens. Just like non-cave-dwelling members of the species, all cavefish embryos start making eyes. But after a few hours, cells in the developing eye start dying, until the entire structure has disappeared. [Developmental biologist Misty] Riddle thinks this apparent inefficiency may be unavoidable. \"The early development of the brain and the eye are completely intertwined-they happen together,\" she says. That means the least disruptive way for eyelessness to evolve may be to start making an eye and then get rid of it. . . .\n\nIt's easy to see why cavefish would be at a disadvantage if they were to maintain expensive tissues they aren't using. Since relatively little lives or grows in their caves, the fish are likely surviving on a meager diet of mostly bat feces and organic waste that washes in during the rainy season. Researchers keeping cavefish in labs have discovered that, genetically, the creatures are exquisitely adapted to absorbing and storing nutrients. . . .\n\nFats can be toxic for tissues, [evolutionary physiologist Nicolas] Rohner explains, so they are stored in fat cells. \"But when these cells get too big, they can burst, which is why we often see chronic inflammation in humans and other animals that have stored a lot of fat in their tissues.\" Yet a 2020 study by Rohner, Krishnan and their colleagues revealed that even very well-fed cavefish had fewer signs of inflammation in their fat tissues than surface fish do. Even in their sparse cave conditions, wild cavefish can sometimes get very fat, says Riddle. This is presumably because, whenever food ends up in the cave, the fish eat as much of it as possible, since there may be nothing else for a long time to come. Intriguingly, Riddle says, their fat is usually bright yellow, because of high levels of carotenoids, the substance in the carrots that your grandmother used to tell you were good for your…eyes.\n\n\"The first thing that came to our mind, of course, was that they were accumulating these because they don't have eyes,\" says Riddle. In this species, such ideas can be tested: Scientists can cross surface fish (with eyes) and cavefish (without eyes) and look at what their offspring are like. When that's done, Riddle says, researchers see no link between eye presence or size and the accumulation of carotenoids. Some eyeless cavefish had fat that was practically white, indicating lower carotenoid levels. Instead, Riddle thinks these carotenoids may be another adaptation to suppress inflammation, which might be important in the wild, as cavefish are likely overeating whenever food arrives.\n\nIn 1903, left-wing feminist Elizabeth Magie invented The Landlord's Game, the original version of what became Monopoly. It was designed as a powerful teaching tool to illustrate the dangers of monopolies and how wealth could concentrate in the hands of a few. The game featured a circular path, properties, and a \"Go to Jail\" space. Magie created two rule sets: one \"monopolist\" version where players crushed opponents through accumulation, and another, more radical \"Prosperity\" version, where everyone shared in the wealth, promoting fairness and equity. Years later, unemployed Charles Darrow sold a simplified version to Parker Brothers. They paid Magie only $500 for her patent-without royalties-and credited Darrow as the sole inventor. For decades, his tale of inventing the game in his basement remained the official story, while Magie's name and her original, anti-capitalist message were left in the shadows.",
-    "explanation": "4 39. 4 (TITA) 61. 12 (TITA)",
+    "explanation": "The passage says Darrow sold a simplified version of Magie's game to Parker Brothers, that Magie received only $500 without royalties, and that credit went to Darrow; option A captures exactly this.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -438,9 +478,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve chose 'Parker Brothers’ capitalist intent led to them acquiring fro', the key says 'It is ironical that a left-wing feminist lost credit for the'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Parker Brothers’ capitalist intent led to them acquiring from Charles Darrow a simplified version of Elizabeth Magie’s original game, transforming it into a widespread commercial success while providing her only minimal financial compensation and granting scant public recognition.",
+      "solver_agrees": []
     },
     "options": [
       "Parker Brothers’ capitalist intent led to them acquiring from Charles Darrow a simplified version of Elizabeth Magie’s original game, transforming it into a widespread commercial success while providing her only minimal financial compensation and granting scant public recognition.",
@@ -455,7 +497,7 @@
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "In [my book \"Searches\"], I chronicle how big technology companies have exploited human language for their gain. We let this happen, I argue, because we also benefit somewhat from using the products. It's a dynamic that makes us complicit in big tech's accumulation of wealth and power: we're both victims and beneficiaries. I describe this complicity, but I also enact it, through my own internet archives: my Google searches, my Amazon product reviews and, yes, my ChatGPT dialogues. . . .\n\nPeople often describe chatbots' textual output as \"bland\" or \"generic\" - the linguistic equivalent of a beige office building. OpenAI's products are built to \"sound like a colleague\", as OpenAI puts it, using language that, coming from a person, would sound \"polite\", \"empathetic\", \"kind\", \"rationally optimistic\" and \"engaging\", among other qualities. OpenAI describes these strategies as helping its products seem \"professional\" and \"approachable\". This appears to be bound up with making us feel safe . . .\n\nTrust is a challenge for artificial intelligence (AI) companies, partly because their products regularly produce falsehoods and reify sexist, racist, US-centric cultural norms. While the companies are working on these problems, they persist: OpenAI found that its latest systems generate errors at a higher rate than its previous system. In the book, I wrote about the inaccuracies and biases and also demonstrated them with the products. When I prompted Microsoft's Bing Image Creator to produce a picture of engineers and space explorers, it gave me an entirely male cast of characters; when my father asked ChatGPT to edit his writing, it transmuted his perfectly correct Indian English into American English. Those weren't flukes. Research suggests that both tendencies are widespread.\n\nIn my own ChatGPT dialogues, I wanted to enact how the product's veneer of collegial neutrality could lull us into absorbing false or biased responses without much critical engagement. Over time, ChatGPT seemed to be guiding me to write a more positive book about big tech - including editing my description of OpenAI's CEO, Sam Altman, to call him \"a visionary and a pragmatist\". I'm not aware of research on whether ChatGPT tends to favor big tech, OpenAI or Altman, and I can only guess why it seemed that way in our conversation. OpenAI explicitly states that its products shouldn't attempt to influence users' thinking. When I asked ChatGPT about some of the issues, it blamed biases in its training data - though I suspect my arguably leading questions played a role too. When I queried ChatGPT about its rhetoric, it responded: \"The way I communicate is designed to foster trust and confidence in my responses, which can be both helpful and potentially misleading.\". . .\n\nOpenAI has its own goals, of course. Among them, it emphasizes wanting to build AI that \"benefits all of humanity\". But while the company is controlled by a non-profit with that mission, its funders still seek a return on their investment. That will presumably require getting people using products such as ChatGPT even more than they already are - a goal that is easier to accomplish if people see those products as trustworthy collaborators.\n\nAll of the following statements from the passage affirm the disjunct between the claims about AI made by tech companies and what AI actually does EXCEPT:",
-    "explanation": "",
+    "explanation": "The passage's disjunct is between tech companies' claims (safe, professional, neutral, beneficial to all) and what AI actually does; the complicity of users is a separate point about the author's own position.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -476,8 +518,10 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "flagged",
+      "notes": "a blind solve chose '“It’s a dynamic that makes us complicit in big tech’s accumu', the key says '“I’m not aware of research on whether ChatGPT tends to favor'; the key stands",
+      "blind_solve": "“It’s a dynamic that makes us complicit in big tech’s accumulation of wealth and power: we’re both victims and beneficiaries.”",
+      "solver_agrees": []
     },
     "options": [
       "“In my own ChatGPT dialogues, I wanted to enact how the product’s veneer of collegial neutrality could lull us into absorbing false or biased responses without much critical engagement.”",
@@ -492,7 +536,7 @@
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "In [my book \"Searches\"], I chronicle how big technology companies have exploited human language for their gain. We let this happen, I argue, because we also benefit somewhat from using the products. It's a dynamic that makes us complicit in big tech's accumulation of wealth and power: we're both victims and beneficiaries. I describe this complicity, but I also enact it, through my own internet archives: my Google searches, my Amazon product reviews and, yes, my ChatGPT dialogues. . . .\n\nPeople often describe chatbots' textual output as \"bland\" or \"generic\" - the linguistic equivalent of a beige office building. OpenAI's products are built to \"sound like a colleague\", as OpenAI puts it, using language that, coming from a person, would sound \"polite\", \"empathetic\", \"kind\", \"rationally optimistic\" and \"engaging\", among other qualities. OpenAI describes these strategies as helping its products seem \"professional\" and \"approachable\". This appears to be bound up with making us feel safe . . .\n\nTrust is a challenge for artificial intelligence (AI) companies, partly because their products regularly produce falsehoods and reify sexist, racist, US-centric cultural norms. While the companies are working on these problems, they persist: OpenAI found that its latest systems generate errors at a higher rate than its previous system. In the book, I wrote about the inaccuracies and biases and also demonstrated them with the products. When I prompted Microsoft's Bing Image Creator to produce a picture of engineers and space explorers, it gave me an entirely male cast of characters; when my father asked ChatGPT to edit his writing, it transmuted his perfectly correct Indian English into American English. Those weren't flukes. Research suggests that both tendencies are widespread.\n\nIn my own ChatGPT dialogues, I wanted to enact how the product's veneer of collegial neutrality could lull us into absorbing false or biased responses without much critical engagement. Over time, ChatGPT seemed to be guiding me to write a more positive book about big tech - including editing my description of OpenAI's CEO, Sam Altman, to call him \"a visionary and a pragmatist\". I'm not aware of research on whether ChatGPT tends to favor big tech, OpenAI or Altman, and I can only guess why it seemed that way in our conversation. OpenAI explicitly states that its products shouldn't attempt to influence users' thinking. When I asked ChatGPT about some of the issues, it blamed biases in its training data - though I suspect my arguably leading questions played a role too. When I queried ChatGPT about its rhetoric, it responded: \"The way I communicate is designed to foster trust and confidence in my responses, which can be both helpful and potentially misleading.\". . .\n\nOpenAI has its own goals, of course. Among them, it emphasizes wanting to build AI that \"benefits all of humanity\". But while the company is controlled by a non-profit with that mission, its funders still seek a return on their investment. That will presumably require getting people using products such as ChatGPT even more than they already are - a goal that is easier to accomplish if people see those products as trustworthy collaborators.\n\nThe author compares AI-generated texts with \"a beige office building\" for all of the following reasons EXCEPT:",
-    "explanation": "The author compares AI-generated texts to “a beige office building” to illustrate that they are bland, generic, safe, and inoffensive—qualities that help foster trust and appear professional. This comparison is directly linked to the AI’s tone (polite, collegial) and its generic, non-specific output, which correspond to options 1, 3, and 4. However, option 2 describes how AI responds when criticized for biases—a defensive explanation that is separate from the characteristics of its everyday textual output. While the passage mentions that ChatGPT blames training data for biases, this is not a reason for the “beige office building” comparison; it is a separate observation about accountability. Therefore, option 2 is not a reason for the simile.",
+    "explanation": "The beige-office-building image covers blandness, generic tone and the veneer of safety/trust; blaming training data when questioned is a separate behaviour, not a reason for the blandness comparison.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -513,9 +557,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "AI tends to blame its training data when scrutinised for its biases.",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "AI aims to foster a feeling of trust and credibility among its users.",
@@ -530,7 +578,7 @@
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "In [my book \"Searches\"], I chronicle how big technology companies have exploited human language for their gain. We let this happen, I argue, because we also benefit somewhat from using the products. It's a dynamic that makes us complicit in big tech's accumulation of wealth and power: we're both victims and beneficiaries. I describe this complicity, but I also enact it, through my own internet archives: my Google searches, my Amazon product reviews and, yes, my ChatGPT dialogues. . . .\n\nPeople often describe chatbots' textual output as \"bland\" or \"generic\" - the linguistic equivalent of a beige office building. OpenAI's products are built to \"sound like a colleague\", as OpenAI puts it, using language that, coming from a person, would sound \"polite\", \"empathetic\", \"kind\", \"rationally optimistic\" and \"engaging\", among other qualities. OpenAI describes these strategies as helping its products seem \"professional\" and \"approachable\". This appears to be bound up with making us feel safe . . .\n\nTrust is a challenge for artificial intelligence (AI) companies, partly because their products regularly produce falsehoods and reify sexist, racist, US-centric cultural norms. While the companies are working on these problems, they persist: OpenAI found that its latest systems generate errors at a higher rate than its previous system. In the book, I wrote about the inaccuracies and biases and also demonstrated them with the products. When I prompted Microsoft's Bing Image Creator to produce a picture of engineers and space explorers, it gave me an entirely male cast of characters; when my father asked ChatGPT to edit his writing, it transmuted his perfectly correct Indian English into American English. Those weren't flukes. Research suggests that both tendencies are widespread.\n\nIn my own ChatGPT dialogues, I wanted to enact how the product's veneer of collegial neutrality could lull us into absorbing false or biased responses without much critical engagement. Over time, ChatGPT seemed to be guiding me to write a more positive book about big tech - including editing my description of OpenAI's CEO, Sam Altman, to call him \"a visionary and a pragmatist\". I'm not aware of research on whether ChatGPT tends to favor big tech, OpenAI or Altman, and I can only guess why it seemed that way in our conversation. OpenAI explicitly states that its products shouldn't attempt to influence users' thinking. When I asked ChatGPT about some of the issues, it blamed biases in its training data - though I suspect my arguably leading questions played a role too. When I queried ChatGPT about its rhetoric, it responded: \"The way I communicate is designed to foster trust and confidence in my responses, which can be both helpful and potentially misleading.\". . .\n\nOpenAI has its own goals, of course. Among them, it emphasizes wanting to build AI that \"benefits all of humanity\". But while the company is controlled by a non-profit with that mission, its funders still seek a return on their investment. That will presumably require getting people using products such as ChatGPT even more than they already are - a goal that is easier to accomplish if people see those products as trustworthy collaborators.\n\nOn the basis of the purpose of the examples in the passage, pick the odd one out from the following AI-generated responses mentioned in the passage:",
-    "explanation": "The other examples (options 2, 3, and 4) are all specific instances where AI outputs demonstrate bias or inaccuracy: Option 2: ChatGPT edits the author’s text to be more favorable toward big tech. Option 3: Bing Image Creator produces a gender-biased image (all-male engineers/explorers). Option 4: ChatGPT replaces Indian English with American English, showing cultural bias. These are concrete illustrations of the problems the passage highlights—AI reinforcing stereotypes, cultural norms, or influencing users. Actual CAT 2025 24          Slot - II",
+    "explanation": "The rhetorical self-description of ChatGPT (designed to foster trust) is an example of the AI's veneer of collegial neutrality; the other three are instances of AI output actually exhibiting bias (male-only cast, Americanised English, steering the book towards big tech).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -551,9 +599,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "“When I queried ChatGPT about its rhetoric, it responded: ‘The way I communicate is designed to foster trust and confidence in my responses, which can be both helpful and potentially misleading'.”",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "“When I queried ChatGPT about its rhetoric, it responded: ‘The way I communicate is designed to foster trust and confidence in my responses, which can be both helpful and potentially misleading'.”",
@@ -568,7 +620,7 @@
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "In [my book \"Searches\"], I chronicle how big technology companies have exploited human language for their gain. We let this happen, I argue, because we also benefit somewhat from using the products. It's a dynamic that makes us complicit in big tech's accumulation of wealth and power: we're both victims and beneficiaries. I describe this complicity, but I also enact it, through my own internet archives: my Google searches, my Amazon product reviews and, yes, my ChatGPT dialogues. . . .\n\nPeople often describe chatbots' textual output as \"bland\" or \"generic\" - the linguistic equivalent of a beige office building. OpenAI's products are built to \"sound like a colleague\", as OpenAI puts it, using language that, coming from a person, would sound \"polite\", \"empathetic\", \"kind\", \"rationally optimistic\" and \"engaging\", among other qualities. OpenAI describes these strategies as helping its products seem \"professional\" and \"approachable\". This appears to be bound up with making us feel safe . . .\n\nTrust is a challenge for artificial intelligence (AI) companies, partly because their products regularly produce falsehoods and reify sexist, racist, US-centric cultural norms. While the companies are working on these problems, they persist: OpenAI found that its latest systems generate errors at a higher rate than its previous system. In the book, I wrote about the inaccuracies and biases and also demonstrated them with the products. When I prompted Microsoft's Bing Image Creator to produce a picture of engineers and space explorers, it gave me an entirely male cast of characters; when my father asked ChatGPT to edit his writing, it transmuted his perfectly correct Indian English into American English. Those weren't flukes. Research suggests that both tendencies are widespread.\n\nIn my own ChatGPT dialogues, I wanted to enact how the product's veneer of collegial neutrality could lull us into absorbing false or biased responses without much critical engagement. Over time, ChatGPT seemed to be guiding me to write a more positive book about big tech - including editing my description of OpenAI's CEO, Sam Altman, to call him \"a visionary and a pragmatist\". I'm not aware of research on whether ChatGPT tends to favor big tech, OpenAI or Altman, and I can only guess why it seemed that way in our conversation. OpenAI explicitly states that its products shouldn't attempt to influence users' thinking. When I asked ChatGPT about some of the issues, it blamed biases in its training data - though I suspect my arguably leading questions played a role too. When I queried ChatGPT about its rhetoric, it responded: \"The way I communicate is designed to foster trust and confidence in my responses, which can be both helpful and potentially misleading.\". . .\n\nOpenAI has its own goals, of course. Among them, it emphasizes wanting to build AI that \"benefits all of humanity\". But while the company is controlled by a non-profit with that mission, its funders still seek a return on their investment. That will presumably require getting people using products such as ChatGPT even more than they already are - a goal that is easier to accomplish if people see those products as trustworthy collaborators.\n\nThe author of the passage is least likely to agree with which one of the following claims?",
-    "explanation": "2 Actual CAT 2025 20            Slot - II",
+    "explanation": "The author says the veneer of collegial neutrality lulls users into accepting false or biased responses 'without much critical engagement', so she would reject the claim that AI's neutrality is conducive to critical thinking.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -589,9 +641,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "The neutrality of AI is conducive to critical thinking.",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "When we use AI, we become accomplices to the exploitative practices of big tech companies.",
@@ -606,7 +662,7 @@
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Different sciences exhibit different science cultures and practices. For example, in astronomy, observation - until what is today called the new astronomy - had always been limited to what could be seen within the limits of optical light. Indeed, until early modernity the limits to optical light were also limits of what humans could themselves see within their limited and relative perceptual spectrum of human vision. With early modernity and the invention of lensed optical instruments - telescopes - astronomers could begin to observe phenomena never seen before. Magnification and resolution began to allow what was previously imperceptible to be perceived - but within the familiar limits of optical vision. Galileo, having learned of the Dutch invention of a telescope by Hans Lippershey, went on to build some hundred of his own, improving from the Dutch 3x to nearly 30x telescopes - which turn out to be the limit of magnificational power without chromatic distortion. And it was with his own telescopes that he made the observations launching early modern astronomy (phases of Venus, satellites of Jupiter, etc.). Isaac Newton's later improvement with reflecting telescopes expanded upon the magnificational-resolution capacity of optical observation; and, from Newton to the twentieth century, improvement continued on to the later very large array of light telescopes today - following the usual technological trajectory of \"more-is-better\" but still remaining within the limits of the light spectrum. Today's astronomy has now had the benefit of some four centuries of optical telescopy. The \"new astronomy,\" however, opens the full known electromagnetic spectrum to observation, beginning with the accidental discovery of radio astronomy early in the twentieth century, and leading today to the diverse variety of EMS telescopes which can explore the range from gamma to radio waves. Thus, astronomy, now outfitted with new instruments, \"smart\" adaptive optics, very large arrays, etc., illustrates one style of instrumentally embodied science - a technoscience. Of course astronomy, with the very recent exceptions of probes to solar system bodies (Moon, Mars, Venus, asteroids), remains largely a \"receptive\" science, dependent upon instrumentation which can detect and receive emissions.\n\nContemporary biology displays a quite different instrument array and, according to Evelyn Fox-Keller, also a different scientific culture. She cites her own experience, coming from mathematical physics into microbiology, and takes account of the distinctive instrumental culture in her Making Sense of Life (2002). Here, particularly with the development of biotechnology, instrumentation is far more interventional than in the astronomy case. Microscopic instrumentation can be and often is interventional in style: \"gene-splicing\" and other techniques of biotechnology, while still in their infancy, are clearly part of the interventional trajectory of biological instrumentation. Yet, in both disciplines, the sciences involved are today highly instrumentalized and could not progress successfully without constant improvements upon the respective instrumental trajectories. So, minimalistically, one may conclude that the sciences are technologically, instrumentally embodied. But the styles of embodiment differ, and perhaps the last of the scientific disciplines to move into such technical embodiment is mathematics, which only contemporarily has come to rely more and more upon the computational machinery now in common use.\n\nNone of the following statements, if true, contradicts the arguments in the passage EXCEPT:",
-    "explanation": "At first glance, this might appear to contradict the passage, since mathematics is an ancient discipline with a long intellectual tradition. However, a closer reading shows that the passage’s concept of “scientific culture” is closely tied to instrumental embodiment. The passage argues that different sciences have different “cultures and practices” shaped by their instruments—astronomy’s receptive culture and biology’s interventional culture. It then notes that mathematics “perhaps the last of the scientific disciplines to move into such technical embodiment” and that it “only contemporarily has come to rely more and more upon the computational machinery now in common use.” Actual CAT 2025 22         Slot - II",
+    "explanation": "The passage itself says mathematics is the last discipline to enter technical embodiment and only recently came to rely on computational machinery, so this statement is compatible; the other three conflict with the passage's claims (receptive/interventional styles differ, biology is interventional and unlike telescopy, and science is instrumentally embodied).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -627,9 +683,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "because of the relatively recent entry of computational machinery in mathematics, the field is only now beginning to develop a scientific culture.",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "because of the relatively recent entry of computational machinery in mathematics, the field is only now beginning to develop a scientific culture.",
@@ -644,7 +704,7 @@
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Different sciences exhibit different science cultures and practices. For example, in astronomy, observation - until what is today called the new astronomy - had always been limited to what could be seen within the limits of optical light. Indeed, until early modernity the limits to optical light were also limits of what humans could themselves see within their limited and relative perceptual spectrum of human vision. With early modernity and the invention of lensed optical instruments - telescopes - astronomers could begin to observe phenomena never seen before. Magnification and resolution began to allow what was previously imperceptible to be perceived - but within the familiar limits of optical vision. Galileo, having learned of the Dutch invention of a telescope by Hans Lippershey, went on to build some hundred of his own, improving from the Dutch 3x to nearly 30x telescopes - which turn out to be the limit of magnificational power without chromatic distortion. And it was with his own telescopes that he made the observations launching early modern astronomy (phases of Venus, satellites of Jupiter, etc.). Isaac Newton's later improvement with reflecting telescopes expanded upon the magnificational-resolution capacity of optical observation; and, from Newton to the twentieth century, improvement continued on to the later very large array of light telescopes today - following the usual technological trajectory of \"more-is-better\" but still remaining within the limits of the light spectrum. Today's astronomy has now had the benefit of some four centuries of optical telescopy. The \"new astronomy,\" however, opens the full known electromagnetic spectrum to observation, beginning with the accidental discovery of radio astronomy early in the twentieth century, and leading today to the diverse variety of EMS telescopes which can explore the range from gamma to radio waves. Thus, astronomy, now outfitted with new instruments, \"smart\" adaptive optics, very large arrays, etc., illustrates one style of instrumentally embodied science - a technoscience. Of course astronomy, with the very recent exceptions of probes to solar system bodies (Moon, Mars, Venus, asteroids), remains largely a \"receptive\" science, dependent upon instrumentation which can detect and receive emissions.\n\nContemporary biology displays a quite different instrument array and, according to Evelyn Fox-Keller, also a different scientific culture. She cites her own experience, coming from mathematical physics into microbiology, and takes account of the distinctive instrumental culture in her Making Sense of Life (2002). Here, particularly with the development of biotechnology, instrumentation is far more interventional than in the astronomy case. Microscopic instrumentation can be and often is interventional in style: \"gene-splicing\" and other techniques of biotechnology, while still in their infancy, are clearly part of the interventional trajectory of biological instrumentation. Yet, in both disciplines, the sciences involved are today highly instrumentalized and could not progress successfully without constant improvements upon the respective instrumental trajectories. So, minimalistically, one may conclude that the sciences are technologically, instrumentally embodied. But the styles of embodiment differ, and perhaps the last of the scientific disciplines to move into such technical embodiment is mathematics, which only contemporarily has come to rely more and more upon the computational machinery now in common use.\n\nAll of the following statements may be rejected as valid inferences from the passage EXCEPT:",
-    "explanation": "The passage explicitly contrasts astronomy as a “receptive” science, dependent on detecting emissions, with biology’s “interventional” instrumentation, such as gene-splicing. This direct comparison makes option 4 a valid inference from the text. Option 1 is incorrect because the passage attributes the observations of Venus’s phases and Jupiter’s satellites to Galileo, not to Newton’s later improvements. Option 2 is incorrect because the “new astronomy” refers to observations beyond the optical spectrum (e.g., radio astronomy), which postdate Newton’s reflecting telescopes. Option 3 is invalid because the passage does not contrast “interventionist instruments” and “embodied instruments” as separate categories; it presents instrumentation as embodying science, with varying styles (receptive vs. interventional).",
+    "explanation": "The passage explicitly contrasts astronomy (receptive) with biology (interventional), so this inference is valid and cannot be rejected; the other three misread the passage (Galileo made the Venus/Jupiter observations; Newton's optical telescopes are not the 'new astronomy'; interventionist instruments are still instrumentally embodied).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -665,9 +725,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "the author distinguishes between the receptive and interventionist uses of instruments in the sciences by comparing astronomy and biology, respectively. Actual CAT 2025",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "the advances in telescopy made by Newton with reflecting telescopes allowed early modern astronomers to observe the phases of Venus and the satellites of Jupiter.",
@@ -682,7 +746,7 @@
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Different sciences exhibit different science cultures and practices. For example, in astronomy, observation - until what is today called the new astronomy - had always been limited to what could be seen within the limits of optical light. Indeed, until early modernity the limits to optical light were also limits of what humans could themselves see within their limited and relative perceptual spectrum of human vision. With early modernity and the invention of lensed optical instruments - telescopes - astronomers could begin to observe phenomena never seen before. Magnification and resolution began to allow what was previously imperceptible to be perceived - but within the familiar limits of optical vision. Galileo, having learned of the Dutch invention of a telescope by Hans Lippershey, went on to build some hundred of his own, improving from the Dutch 3x to nearly 30x telescopes - which turn out to be the limit of magnificational power without chromatic distortion. And it was with his own telescopes that he made the observations launching early modern astronomy (phases of Venus, satellites of Jupiter, etc.). Isaac Newton's later improvement with reflecting telescopes expanded upon the magnificational-resolution capacity of optical observation; and, from Newton to the twentieth century, improvement continued on to the later very large array of light telescopes today - following the usual technological trajectory of \"more-is-better\" but still remaining within the limits of the light spectrum. Today's astronomy has now had the benefit of some four centuries of optical telescopy. The \"new astronomy,\" however, opens the full known electromagnetic spectrum to observation, beginning with the accidental discovery of radio astronomy early in the twentieth century, and leading today to the diverse variety of EMS telescopes which can explore the range from gamma to radio waves. Thus, astronomy, now outfitted with new instruments, \"smart\" adaptive optics, very large arrays, etc., illustrates one style of instrumentally embodied science - a technoscience. Of course astronomy, with the very recent exceptions of probes to solar system bodies (Moon, Mars, Venus, asteroids), remains largely a \"receptive\" science, dependent upon instrumentation which can detect and receive emissions.\n\nContemporary biology displays a quite different instrument array and, according to Evelyn Fox-Keller, also a different scientific culture. She cites her own experience, coming from mathematical physics into microbiology, and takes account of the distinctive instrumental culture in her Making Sense of Life (2002). Here, particularly with the development of biotechnology, instrumentation is far more interventional than in the astronomy case. Microscopic instrumentation can be and often is interventional in style: \"gene-splicing\" and other techniques of biotechnology, while still in their infancy, are clearly part of the interventional trajectory of biological instrumentation. Yet, in both disciplines, the sciences involved are today highly instrumentalized and could not progress successfully without constant improvements upon the respective instrumental trajectories. So, minimalistically, one may conclude that the sciences are technologically, instrumentally embodied. But the styles of embodiment differ, and perhaps the last of the scientific disciplines to move into such technical embodiment is mathematics, which only contemporarily has come to rely more and more upon the computational machinery now in common use.\n\nWhich one of the following observations is a valid conclusion to draw from the statement that \"the sciences involved are today highly instrumentalised and could not progress successfully without constant improvements upon the respective instrumental trajectories\"?",
-    "explanation": "The quoted statement emphasizes that modern sciences are “highly instrumentalized” and that progress depends on “constant improvements upon the respective instrumental trajectories.” This directly leads to the conclusion that advances in these fields result from better instruments. The passage illustrates this with astronomy (from Galileo’s telescopes to modern electromagnetic-spectrum telescopes) and biology (from microscopes to interventional biotechnologies), making option 2 a valid inference. Option 1 distorts the idea: the passage speaks of science being “instrumentally embodied,” not of progress being “embodied in trajectories of improvement.” Option 3 introduces “scientific constants,” which are not discussed in the passage and are unrelated to instrument improvement. Option 4 injects a normative notion (“must be respected”) that goes beyond the descriptive claim that progress requires instrument improvement. Thus, only option 2 is a valid conclusion drawn from the given statement.",
+    "explanation": "The statement says the sciences could not progress without constant improvements to their instrumental trajectories, so in both astronomy and microbiology progress depends on better instruments.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -703,9 +767,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "In both astronomy and microbiology, progress has been the consequence of improvements in the instruments they use.",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "The growth of scientific technologies has led to the embodiment of progress in the trajectories of improvement.",
@@ -720,7 +788,7 @@
     "subject": "varc",
     "chapter": "reading-comprehension",
     "stem": "Different sciences exhibit different science cultures and practices. For example, in astronomy, observation - until what is today called the new astronomy - had always been limited to what could be seen within the limits of optical light. Indeed, until early modernity the limits to optical light were also limits of what humans could themselves see within their limited and relative perceptual spectrum of human vision. With early modernity and the invention of lensed optical instruments - telescopes - astronomers could begin to observe phenomena never seen before. Magnification and resolution began to allow what was previously imperceptible to be perceived - but within the familiar limits of optical vision. Galileo, having learned of the Dutch invention of a telescope by Hans Lippershey, went on to build some hundred of his own, improving from the Dutch 3x to nearly 30x telescopes - which turn out to be the limit of magnificational power without chromatic distortion. And it was with his own telescopes that he made the observations launching early modern astronomy (phases of Venus, satellites of Jupiter, etc.). Isaac Newton's later improvement with reflecting telescopes expanded upon the magnificational-resolution capacity of optical observation; and, from Newton to the twentieth century, improvement continued on to the later very large array of light telescopes today - following the usual technological trajectory of \"more-is-better\" but still remaining within the limits of the light spectrum. Today's astronomy has now had the benefit of some four centuries of optical telescopy. The \"new astronomy,\" however, opens the full known electromagnetic spectrum to observation, beginning with the accidental discovery of radio astronomy early in the twentieth century, and leading today to the diverse variety of EMS telescopes which can explore the range from gamma to radio waves. Thus, astronomy, now outfitted with new instruments, \"smart\" adaptive optics, very large arrays, etc., illustrates one style of instrumentally embodied science - a technoscience. Of course astronomy, with the very recent exceptions of probes to solar system bodies (Moon, Mars, Venus, asteroids), remains largely a \"receptive\" science, dependent upon instrumentation which can detect and receive emissions.\n\nContemporary biology displays a quite different instrument array and, according to Evelyn Fox-Keller, also a different scientific culture. She cites her own experience, coming from mathematical physics into microbiology, and takes account of the distinctive instrumental culture in her Making Sense of Life (2002). Here, particularly with the development of biotechnology, instrumentation is far more interventional than in the astronomy case. Microscopic instrumentation can be and often is interventional in style: \"gene-splicing\" and other techniques of biotechnology, while still in their infancy, are clearly part of the interventional trajectory of biological instrumentation. Yet, in both disciplines, the sciences involved are today highly instrumentalized and could not progress successfully without constant improvements upon the respective instrumental trajectories. So, minimalistically, one may conclude that the sciences are technologically, instrumentally embodied. But the styles of embodiment differ, and perhaps the last of the scientific disciplines to move into such technical embodiment is mathematics, which only contemporarily has come to rely more and more upon the computational machinery now in common use.\n\nTo which one of the following instruments would the characterisations of instruments in the passage be least applicable?",
-    "explanation": "The passage characterizes scientific instruments as either receptive (detecting/receiving emissions, like telescopes) or interventional (actively manipulating subjects, like gene-splicing tools). Both types are integral to scientific progress. A kitchen oven can be seen as an interventional instrument in food science or chemistry (applying heat to transform materials). A scalpel is a clear example of an interventional instrument in biology or medicine. A saxophone, while primarily a musical instrument, could be used receptively in acoustics research or interveningly in sound-wave experiments. A milestone, however, is neither receptive nor interventional in a scientific sense. It is a marker of distance or achievement, not a tool for observation or manipulation in any scientific discipline. Thus, the passage’s characterizations of instruments are least applicable to a milestone.",
+    "explanation": "The passage's instrument characterisations (receptive/interventional, instrumentally embodied, part of a trajectory of scientific improvement) fit laboratory and technical instruments such as a kitchen oven, a scalpel and a milestone-style measuring target; a saxophone has no place in any scientific-instrument trajectory.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -741,9 +809,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve chose 'Saxophone', the key says 'Milestone'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Saxophone",
+      "solver_agrees": []
     },
     "options": [
       "Kitchen oven",
@@ -752,5 +822,83 @@
       "Saxophone"
     ],
     "answer": 2
+  },
+  {
+    "id": "cat-2025-s2-q06",
+    "subject": "varc",
+    "chapter": "verbal-ability",
+    "stem": "DIRECTIONS for the question 6: The four sentences (labelled 1, 2, 3, and 4) given below, when properly\nsequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences\nand key in the sequence of the four numbers as your answer.\n\nA. As books age, the cellulose and lignin in the paper begin to break down, releasing a mix of volatile organic compounds into the air.\nB. Old books carry a scent that many people instantly recognize—and even love.\nC. These compounds are benzaldehyde, which gives off an almond-like scent, vanillin, which smells like vanilla, ethyl hexanol (floral scent), toluene (sweet), and furfural (which has a slightly bready scent).\nD. This familiar aroma isn't just dust or mildew; it's actually a result of slow chemical changes",
+    "explanation": "We need a logical flow. Probably start with introducing the scent of old books (sentence 2). Then sentence 4 can follow, clarifying that it's not dust but chemical changes. Then sentence 1 explains the chemical changes: breakdown of cellulose and lignin releasing compounds. Then sentence 3 lists the specific compounds. So order: 2, 4, 1, 3.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 2",
+      "year": 2025,
+      "version": "Slot 2",
+      "number": 6,
+      "file": "sources/cat/2025/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 6,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "2413"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2025-s2-q16",
+    "subject": "varc",
+    "chapter": "verbal-ability",
+    "stem": "DIRECTIONS for the question 16: The four sentences (labelled 1, 2, 3, and 4) given below, when properly\nsequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences\nand key in the sequence of the four numbers as your answer.\n\nA. ‘Literature on screen’ suggests something more capacious and defining than citation: the possibility that literary adaptations are at once cinema and literature\nB. Even though a growing number of films eligible for Academy Awards for Best Screenplay Based on Material from Another Medium borrow that material from print journalism, franchise characters, television series, comic books, video games and toys, academic studies of adaptation remain stubbornly attached to literature as cinema’s natural progenitor.\nC. It is as if adaptation studies, by borrowing the cultural cachet of literature, sought to claim its institutional respectability and gravitas even while insuring adaptation’s enduring aesthetic and methodological subordination to literature proper.\nD. Beneath this contradictory notion of film adaptations as not merely hybrid texts but texts holding",
+    "explanation": "1423 (TITA) 40. 3 62. 4",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 2",
+      "year": 2025,
+      "version": "Slot 2",
+      "number": 16,
+      "file": "sources/cat/2025/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "printed_number": 16,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "1423"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
   }
 ]

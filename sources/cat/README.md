@@ -23,8 +23,12 @@ PDFs next to them.
 - The **2IIM pages** carry the wording and the maths as LaTeX, and name the right option by its
   text, which is how the two sources are checked against each other.
 
-A question is published only when the key's option and 2IIM's answer name the same answer. See
-`scripts/cat_import.py` (reads the sources, matches the three) and `scripts/cat_write_corpus.py`
-(writes the corpus).
+A question is published only when the key's option and 2IIM's answer name the same answer. Where
+2IIM does not carry a question at all — CAT 2026 has no verbal pages for the second and third
+slots — the booklet's own wording and options are published, and the key's letter picks the answer
+out of them; those questions say so in their `checks`. See `scripts/cat_import.py` (reads the
+sources, matches them), `scripts/cat_write_corpus.py` (writes the corpus), `scripts/cat_check.py`
+(checks what a student would notice) and `scripts/cat_apply_solves.py` (folds in the blind
+solves).
 
 `PERMISSION.md` records the permission to reproduce these files.

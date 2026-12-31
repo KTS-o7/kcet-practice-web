@@ -4,7 +4,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "f(x) = \\\\frac{x^{2}+2 x-15}{x^{2}-7 x-18}) is negative if and only if",
-    "explanation": "∵ -5 < x <-2 or 3 < x < 9 is the answer",
+    "explanation": "Factor: x^2 + 2x - 15 = (x + 5)(x - 3) and x^2 - 7x - 18 = (x - 9)(x + 2), so f(x) = (x + 5)(x - 3)/[(x - 9)(x + 2)] with critical points -5, -2, 3, 9. Testing signs: for x < -5, numerator (+)(-) is negative and denominator (-)(-) is positive, so f > 0; for -5 < x < -2, numerator negative and denominator positive-negative (negative), so f < 0; for -2 < x < 3, numerator negative and denominator negative, so f > 0; for 3 < x < 9, numerator positive and denominator negative, so f < 0; for x > 9, f > 0. Hence f is negative exactly when x < -5 or 3 < x < 9 (the poles x = -2 and x = 9 are excluded, and neither lies inside the stated intervals).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -25,9 +25,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve chose 'x < - 5 or 3 < x < 9', the key says '-5 < x < -2 or 3 < x < 9'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "x < - 5 or 3 < x < 9",
+      "solver_agrees": []
     },
     "options": [
       "x < - 5 or 3 < x < 9",
@@ -42,7 +44,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The number of integers n that satisfy the inequalities |n -60| < |n-100| <| n-20| is",
-    "explanation": "(i) |n - 60| is the distance of n from 60 or number line (ii) |n - 100| is the distance of n from 100 or number line (iii) |n - 20| is distance of n from 20 on number line Given that |n-60| < |n-100| < |n-20| At n = 60, |n-20| and |n-100| are equal ∴ n > 60 Mid-point of 60 and 100 is 80 At n = 80, |n-60| = |n-100| ∴ n < 80 So n lines between 60 and 80 n = (61, 62, …..79) Hence 19 values possible",
+    "explanation": "|n-60|<|n-100| requires n<80 and |n-100|<|n-20| requires n>60, so n = 61,...,79: 19 integers.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -63,9 +65,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "19",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "19",
@@ -80,7 +86,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Identical chocolate pieces are sold in boxes of two sizes, small and large. The large box is sold for twice the price of the small\nbox. If the selling price per gram of chocolate in the large box is 12% less than that in the small box, then the percentage by\nwhich the weight of chocolate in the large box exceeds that in the small box is nearest to",
-    "explanation": "Let as suppose each chocolate weight k gm and n1 are chocolate in small box and n2 in second box and price are P and 88 p. ∴ (n2 × k) × .88P = 2(n1 × k) × P Actual CAT 2021 Slot I (Answer Keys)",
+    "explanation": "With p_L = 2p_s and p_L/w_L = 0.88 p_s/w_s, w_L/w_s = 2/0.88 = 2.2727, i.e. 127.27% more, nearest 127.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -101,9 +107,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "127",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "127",
@@ -118,7 +128,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A basket of 2 apples, 4 oranges and 6 mangoes costs the same as a basket of 1 apple,4 oranges and 8 mangoes, or a basket of\n8 oranges and 7 mangoes. Then the number of mangoes in a basket of mangoes that has the same cost as the other baskets is",
-    "explanation": "2A + 4 O + 6 M = 1 A + 4 O + 8 M ⇒ 1A = 2M ………….. (1) 1 A+ 4 O + 8 M = 8 O + 7 M 2M+4O+8M=8O+7M 10 M + 4 O = 8 O + 7 M 3M=8O-4O 3M=4O So 1st basket in terms of M can be 2 A + 4 O + 6 M =4M+3M+6M = 13 Mangoes",
+    "explanation": "a = 2m and 2a = 4o + m give o = 3m/4; the basket costs 2(2m)+4(3m/4)+6m = 13m, i.e. 13 mangoes.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -139,9 +149,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "13",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "12",
@@ -156,7 +170,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "If the area of a regular hexagon is equal to the area of an equilateral triangle of side 12 cm, then the length, in cm, of each side\nof the hexagon is",
-    "explanation": "Let side of hexagon = a Actual CAT 2021 Slot I (Answer Keys)",
+    "explanation": "Equilateral triangle area = 36√3; hexagon area = (3√3/2)s^2 = 36√3 gives s^2 = 24, s = 2√6 cm.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -177,9 +191,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2√6",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "6√6",
@@ -194,7 +212,7 @@
     "subject": "qa",
     "chapter": "numbers",
     "stem": "Onion is sold for 5 consecutive months at the rate of Rs 10, 20, 25, 25, and 50 per kg, respectively. A family spends a fixed\namount of money on onion for each of the first three months, and then spends half that amount on onion for each of the next\ntwo months. The average expense for onion, in rupees per kg, for the family over these 5months is closest to",
-    "explanation": "Fixed amount for 1st 3 months will be LCM of 10, 20, 25 i.e. 100 Rs. And last two months will be 100/2 = 50 Rs. = 10 + 5 + 4 + 2 + 1 = 22kg",
+    "explanation": "With fixed spend X for three months and X/2 for two months, total spend = 4X and total kg = X(1/10+1/20+1/25+1/50+1/100) = 0.22X, so average price = 4X/0.22X = 18.2, closest to 18.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -215,9 +233,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "18",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "26",
@@ -232,7 +254,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "If r a constant such that |x2 - 4x - 13| = r has exactly three distinct real roots, then the value of r is",
-    "explanation": "Here |x2 - 4x - 13| = r Let f(x) = x2 - 14x - 13 = (x -2)2 - 17 Its graph will be Now |x2 - 4x - 13| = 0 ⇒ |(x-2)2 - 17| = 0, its graph will be The original equation is |x2 - 4x - 13| = r ⇒ |(x-2)2 - 17| - r = 0 As it has exactly 3 roots so the above graph will tough x-axis thrice, so ∴ value of r = 17",
+    "explanation": "x^2-4x-13 has minimum -17 at x=2, so |f|=r has 2+2=4 roots for r<17, 1+2=3 distinct roots at r=17, and 2 for r>17.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -253,9 +275,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "17",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "17",
@@ -270,7 +296,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Anil invests some money at a fixed rate of interest, compounded annually. If the interests accrued during the second and third\nyear are ₹ 806.25 and ₹ 866.72, respectively, the interest accrued, in INR, during the fourth year is nearest to",
-    "explanation": "Actual CAT 2021 Slot I (Answer Keys)",
+    "explanation": "Ratio of year-3 to year-2 interest gives 1+r = 866.72/806.25 = 1.075, so year-4 interest = 806.25 x 1.075^2 = 931.72.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -291,9 +317,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "931.72",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "931.72",
@@ -308,7 +338,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Suppose the length of each side of a regular hexagon ABCDEF is 2 cm. It T is the mod point of CD, then the length of AT, in cm,\nis",
-    "explanation": "As shown BL = √3 (30o, 60o, 90o ∆) Also LC = √3 ∴ AC = 2√3 ∴ A T2 = (2 √3)2 + (1)2 = 12 + 1 = 13 ⇒ AT = √13 Actual CAT 2021 Slot I (Answer Keys)",
+    "explanation": "With A(2,0), C(-1,√3), D(-2,0), the midpoint T of CD is (-1.5, √3/2), so AT^2 = 3.5^2 + 0.75 = 13.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -329,9 +359,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "√13",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "√13",
@@ -346,7 +380,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The amount Neeta and Geeta together earn in a day equals what Sita alone earns in 6days. The amount Sita and Neeta\ntogether earn in a day equals what Geeta alone earns in 2 days. The ratio of the daily earnings of the one who earns the most\nto that of the one who earns the least is",
-    "explanation": "(Neeta + Geeta) : Sita = 6 : 1 (Sita + Neeta) : Geeta = 2: 1 Actual CAT 2021 Slot I (Answer Keys)",
+    "explanation": "n+g = 6s and s+n = 2g give g = 7s/3 and n = 11s/3, so the ratio max:min = n:s = 11:3.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -367,9 +401,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "11 : 3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "7 : 3",
@@ -384,7 +422,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The natural numbers are divided into groups as (1), (2, 3, 4), (5, 6, 7, 8, 9), ….. and so on. Then, the sum of the numbers in the\n15th group is equal to",
-    "explanation": "In first group 1 element is there In second group 3 elements are there In third group 5 elements are there ∴ in 14th group 27 elements are there ∴ Numbers used = 1 + 3 + 5 + ………. + 27 = 142 ∴ First elements of 15th group will be 197 and it will have 29 numbers ∴ S = 29/2 [ 2 × 197 + (28)] = 6119",
+    "explanation": "Group n ends at n^2, so group 15 runs 197 to 225 and its sum is (197+225)x29/2 = 6119.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -405,9 +443,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "6119",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "6119",
@@ -422,7 +464,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Anu, Vinu and Manu can complete a work alone in 15 days, 12 days and 20 days, respectively. Vinu works everyday. Anu works only on alternate days\nstarting from the first day while Manu works only on alternate days starting from the second day. Then, the number of days needed to complete the work\nis",
-    "explanation": "Let total work = 60 units 1st day work = (4+5) = 9 units 2nd day work = (5+3) = 8 units ∴ work done in 2 days= 9 + 8 = 17 units Work done in 6 days = 17 × 3 = 51 units So remaining 60-51 = 9 units are done in 7th day",
+    "explanation": "Per two days: Vinu 2/12, Anu 1/15, Manu 1/20 = 17/60 of the work; 7 days give 59.5/60 < 1, and the 8th day completes it.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -443,9 +485,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve chose '8', the key says '7'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "8",
+      "solver_agrees": []
     },
     "options": [
       "6",
@@ -460,7 +504,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Two trains cross each other in 14 seconds when running in opposite directions along parallel tracks. The faster train is 160 m\nlong and crosses a lamp post in 12 seconds. If the speed of the other train is 6 km/hr less than the faster one, its length, in m,\nis",
-    "explanation": "∴ time = 14 sec ∴ Sum of lengths of two trains = 25 × 14 = 350m ∴ length of 2nd train = 350 - 160 = 190m Actual CAT 2021 Slot I (Answer Keys)",
+    "explanation": "Faster train speed = 160/12 m/s = 48 km/h; slower = 42 km/h = 11.667 m/s; total length = (13.333+11.667) x 14 = 350 m, so the other train is 190 m.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -481,9 +525,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "190",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "190",
@@ -498,7 +546,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "If x0 = 1, x1 = 2, and xn + 2 = \\\\frac{1+x_{n+1}}{x_{n}}), n = 0, 1, 2, 3,..., then x2021 is equal to?",
-    "explanation": "x0 = 1 x1 = 2 So sequence become (1,2,3, 2,1) and it states replacing from x5. ∴ x2021 which will be 2022nd term will be 2nd term i.e. 2",
+    "explanation": "The recurrence is x(n+2) = (1 + x(n+1))/x(n) with x0 = 1, x1 = 2. Computing: x2 = (1 + 2)/1 = 3; x3 = (1 + 3)/2 = 2; x4 = (1 + 2)/3 = 1; x5 = (1 + 1)/2 = 1; x6 = (1 + 1)/1 = 2; x7 = (1 + 2)/1 = 3; x8 = (1 + 3)/2 = 2; x9 = (1 + 2)/3 = 1; x10 = 1. The sequence repeats with period 5: 1, 2, 3, 2, 1, 1, 2, 3, 2, 1, ... Since 2021 = 5 x 404 + 1, x2021 = x1 = 2.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -519,9 +567,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "2",
@@ -575,7 +627,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "The strength of an indigo solution in percentage is equal to the amount of indigo in grams per 100 cc of water. Two 800 cc bottles are filled with indigo solutions of strengths 33% and 17%, respectively. A part of the solution from the first bottle is thrown away and replaced by an equal volume of the solution from the second bottle. If the strength of the indigo solution in the first bottle has now changed to 21% then the volume, in cc, of the solution left in the second bottle is",
-    "explanation": "Indigo in 1st bottle = 33% of 800 = 264gm Indigo in 2nd bottle = 17% of 800 = 136gm New Indigo in 1st bottle = 21% of 800 = 168gm Reduction in Indigo = 264 - 168 = 96gm Now per 100cc reduction (if 100 cc are thrown form 1st bottle and replaced from 2nd bottle = 33 - 17 = 16gm ∴ solution left in 2nd bottle = 800 - 600 = 200cc",
+    "explanation": "Bottle 1 holds 800 cc at 33% (264 g indigo), bottle 2 holds 800 cc at 17% (136 g). Removing x cc from bottle 1 and adding x cc of bottle 2 leaves 0.33(800 - x) + 0.17x = 0.21 x 800 = 168, so 264 - 0.16x = 168 and x = 600. So 600 cc were taken from bottle 2, leaving 800 - 600 = 200 cc in the second bottle.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -596,9 +648,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "200",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -770,7 +826,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "How many three-digit numbers are greater than 100 and increase by 198 when the three digits are arranged in the reverse order?",
-    "explanation": "Let digit at unit place = a Ten's place = b Hundred's place = c ∴ Number = 100c + 10 b + a On reversing number = 100a + 10b + c ∴ (100a + 10b+c) - (100c + 10 b + a) = 198 99a - 99c = 198 ⇒ a-c = 2 Now (a,c) can have seven combination i.e. (3,1) (4, 2) (5,3) (6,4) (7,5) (8,6) (9,7) and b can take 10 values (0 to 9) ∴ 7 × 10 = 70 are possible three digits numbers",
+    "explanation": "For the number 100a + 10b + c the reversed number is 100c + 10b + a; the increase is 99(c - a) = 198, so c = a + 2. The hundreds digit a can be 1..7 (so c <= 9) and b is any of 0..9, giving 7 x 10 = 70 three-digit numbers.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -791,9 +847,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "70",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

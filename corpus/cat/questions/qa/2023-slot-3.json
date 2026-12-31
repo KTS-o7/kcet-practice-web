@@ -308,7 +308,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The sum of the first two natural numbers, each having 15 factors (including 1 and the number itself), is",
-    "explanation": "Number of factors in number N = ap × bq × cr……. where a, b and c are prime numbers. As numbers have 15 factors ⇒ a2 × b4 form is possible only. ⇒ 32 × 24 = 144 and 22 × 34 = 324 are the two numbers. Hence their sum = 144 + 324 = 468.",
+    "explanation": "Numbers with exactly 15 factors are of the form p^14, p^4 q^2 or p^2 q^4; the two smallest are 2^4*3^2 = 144 and 2^2*3^4 = 324. Sum = 468.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -329,9 +329,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "468",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -347,7 +351,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A fruit seller has a stock of mangoes, bananas and apples with at least one fruit of each type. At the beginning of a day, the number of mangoes make up 40% of his stock. That day, he sells half of the mangoes, 96 bananas and 40% of the apples. At the end of the day, he ends up selling 50% of the fruits. The smallest possible total number of fruits in the stock at the beginning of the day is",
-    "explanation": "Let M be the number of mangoes, B be the number of bananas and A be the number of apples. So as per the question, M = 0.4 (M + B + A) ⇒ 5M = 2M + 2B + 2A ⇒ 3M = 2B + 2A…..(1). ⇒ 5B + 10B – 960 + 6A = 5M + 5B + 5A ⇒ A +5B = 960………(2). Now we need to minimise M + B + A, so we should maximise B which should be 189. Hence we get A = 15. Putting these values in equation (1), we get the value of M as 136. Hence min imum total of M, B and A is 136 + 189 + 15 = 340.",
+    "explanation": "Mangoes 0.4T; sold 0.2T + 96 + 0.4A = 0.5T -> A = 0.75T - 240, bananas = 240 - 0.15T >= 96. With T a multiple of 20 (integrality) and A a multiple of 5, the smallest feasible T is 340 (A = 15, bananas = 189).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -368,9 +372,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "340",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -386,7 +394,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The number of coins collected per week by two coin-collectors A and B are in the ratio 3 : 4. If the total number of coins collected by A in 5 weeks is a multiple of 7, and the total number of coins collected by B in 3 weeks is a multiple of 24, then the minimum possible number of coins collected by A in one week is",
-    "explanation": "A : B = 3 : 4. Let us take collection/week of A as 3x and B as 4x ⇒ In 5 weeks, A collected 3x × 5 = 15x which is a multiple of 7. In 3 weeks, B collected 4x × 3 = 12x which is a multiple of 24 ⇒ x is an even multiple of 7 ⇒ Lowest possible value of x is 14. So number of coins collections by A in one week is 3x = 3 × 14 = 42.",
+    "explanation": "A = 3k per week, B = 4k. 15k multiple of 7 -> k multiple of 7; 12k multiple of 24 -> k even; smallest k = 14 -> A collects 42 per week.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -407,9 +415,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "42",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -425,7 +437,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Gautam and Suhani, working together, can finish a job in 20 days. If Gautam does only 60% of his usual work on a day, Suhani must do 150% of her usual work on that day to exactly make up for it. Then, the number of days required by the faster worker to complete the job working alone is",
-    "explanation": "Let us assume the efficiency of Gautam as G and efficiency of Suhani as S. Hence we get the equation as (G + S)20 = (0.6G + 1.5S)20 ⇒ 4G = 5S ⇒ G : S = 5 : 4. So ratio of time taken by G and S will be in the ratio 4 : 5. Actual CAT 2023 Slot III (Answer Keys) Lets assume Gautam takes 4x days and Suhani takes 5x days to complete the work Hence faster worker takes 36 days to complete the work.",
+    "explanation": "0.6g = 1.5s -> g = 2.5s; together 1/20 -> s = 1/70, g = 1/28, so the faster worker (Gautam) needs 28 days alone.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -446,9 +458,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve typed '28', the key says '36'; the key stands a blind solve typed '28', the key says '36'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "28",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -464,7 +478,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "In a regular polygon, any interior angle exceeds the exterior angle by 120 degrees. Then, the number of diagonals of this polygon is",
-    "explanation": "Let number of sides be n. Number of diagonals = nC2 – n. Putting n = 12, we get 12C2 – 12 = 66 – 12 = 54",
+    "explanation": "Interior - exterior = 120 with interior + exterior = 180 -> exterior 30 -> n = 12 -> diagonals = 12*9/2 = 54.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -485,9 +499,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "54",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -570,6 +588,45 @@
     "selection": "typed",
     "accepted_text": [
       "9"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2023-s3-q66",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Suppose f(x, y) ;is a real valued function such that f(3x + 2y, 2x- 5y) = 19x, for all real numbers x and y. The value of x for which f(x, 2x) = 27, is (in numerical value)",
+    "explanation": "Given that f(3x+2y, 2x – 5y) = 19x. Multiplying 1st function by 5 and 2nd function by 2, we get 15x + 10y and 4x – 10y. Now on adding these 2 functions, we get 15x + 10y + 4x – 10y = 19x. Using the same operation for f(x,2x), we get 5x + 2(2x) = 27 ⇒ 9x = 27 ⇒ x = 3",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 3",
+      "year": 2023,
+      "version": "Slot 3",
+      "number": 66,
+      "file": "sources/cat/2023/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 66,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "3"
     ],
     "scoring": {
       "correct": 3,

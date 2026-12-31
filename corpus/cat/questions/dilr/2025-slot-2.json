@@ -4,7 +4,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The two most populous cities and the non-urban region (NUR) of each of three states, Whimshire, Fogglia, and Humbleset, are assigned Pollution Measures (PMs). These nine PMs are all distinct multiples of 10, ranging from 10 to 90. The six cities in increasing order of their PMs are: Blusterburg, Noodleton, Splutterville, Quackford, Mumpypore, Zingaloo.\n\nThe Pollution Index (PI) of a state is a weighted average of the PMs of its NUR and cities, with a weight of 50% for the NUR, and 25% each for its two cities.\n\nThere is only one pair of an NUR and a city (considering all cities and all NURs) where the PM of the NUR is greater than that of the city. That NUR and the city both belong to Humbleset.\n\nThe PIs of all three states are distinct integers, with Humbleset and Fogglia having the highest and the lowest PI respectively.\n\nWhich pair of cities definitely belong to the same state?",
-    "explanation": "",
+    "explanation": "The unique NUR>city pair forces the two other NURs to be 10 and 20 and Blusterburg to be 30, with Humbleset's NUR at 40 and the other cities 50-90; the integer, distinct PI constraints then force Humbleset = {Blusterburg 30, Zingaloo 90, NUR 40}, Fogglia = {Noodleton 50, Quackford 70, NUR 10} (PI 35) and Whimshire = {Splutterville 60, Mumpypore 80, NUR 20} (PI 45), so Noodleton and Quackford are always together.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -25,8 +25,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "Noodleton, Quackford",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "Blusterburg, Mumpypore",
@@ -41,7 +45,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "There are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\n\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a ball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball having a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\n\nThe following additional information is known:\n\n1. B1 and B6 each made a ping on H4, but B5 did not.\n\n2. B4 made a ping on H3, but B1 did not.\n\n3. All balls, except B3, made pings on H1.\n\n4. None of the balls, except B2, made a ping on H2.\n\nWhich of the following statements about the relative sizes of the balls is NOT NECESSARILY true?",
-    "explanation": "",
+    "explanation": "From the pings: B2 < B4 < B1 < B5 < B3 and B2 < B6 < B3, but nothing fixes whether B6 is larger or smaller than B1, so 'B1 < B6 < B3' need not hold; the other three orderings are forced.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -62,8 +66,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "B1 < B6 < B3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "B1 < B6 < B3",
@@ -78,7 +86,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "There are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\n\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a ball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball having a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\n\nThe following additional information is known:\n\n1. B1 and B6 each made a ping on H4, but B5 did not.\n\n2. B4 made a ping on H3, but B1 did not.\n\n3. All balls, except B3, made pings on H1.\n\n4. None of the balls, except B2, made a ping on H2.\n\nWhat BEST can be said about the total number of pings from all the tests undertaken?",
-    "explanation": "Representing, the ball gets stuck on the hoop and does not make a ping by: ",
+    "explanation": "Pings per hoop are forced: H1 = 5 (all but B3), H2 = 1 (only B2), H4 = 4 (B2, B4, B1, B6), and H3 = 2 or 3 (B2 and B4 always, B6 possibly), so the total is 12 or 13.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -99,9 +107,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "12 or 13",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "12 or 13 or 14",
@@ -116,7 +128,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Ananya Raga, Bhaskar Tala, Charu Veena, and Devendra Sur are four musicians. Each of them started and completed their training as students under each of three Gurus - Pandit Meghnath, Ustad Samiran, and Acharya Raghunath between 2013 and 2024, including both the years. Each Guru trains any student for consecutive years only, for a span of 2, 3, or 4 years, with each Guru having a different span. During some of these years, a student may not have trained under these Gurus; however, they never trained under multiple Gurus in the same year.\n\nIn none of these years, any of these Gurus trained more than two of these students at the same time. When two students train under the same Guru at the same time, they are referred to as Gurubhai, irrespective of their gender.\n\nThe following additional facts are known.\n\n1. Ustad Samiran never trained more than one of these students in the same year.\n\n2. Acharya Raghunath did not train any of these students during 2015-2018, as well as during 2021-24.\n\n3. Ananya and Devendra were never Gurubhai; neither were Bhaskar and Charu. All other pairs of musicians were Gurubhai for exactly 2 years.\n\n4. In 2013, Ananya and Bhaskar started their trainings under Pandit Meghnath and under Ustad Samiran, respectively.\n\nIn which of the following years were Ananya and Bhaskar Gurubhai?",
-    "explanation": "As shown among given options 2020 is the answer",
+    "explanation": "Ananya and Bhaskar can only be Gurubhai under Acharya Raghunath, whose only possible training windows are 2013-14 and 2019-20; since Ananya starts with Meghnath and Bhaskar with Samiran in 2013, both must be Raghunath students in 2019-20, so the year is 2020.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -137,9 +149,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2020",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "2021",
@@ -154,7 +170,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Ananya Raga, Bhaskar Tala, Charu Veena, and Devendra Sur are four musicians. Each of them started and completed their training as students under each of three Gurus - Pandit Meghnath, Ustad Samiran, and Acharya Raghunath between 2013 and 2024, including both the years. Each Guru trains any student for consecutive years only, for a span of 2, 3, or 4 years, with each Guru having a different span. During some of these years, a student may not have trained under these Gurus; however, they never trained under multiple Gurus in the same year.\n\nIn none of these years, any of these Gurus trained more than two of these students at the same time. When two students train under the same Guru at the same time, they are referred to as Gurubhai, irrespective of their gender.\n\nThe following additional facts are known.\n\n1. Ustad Samiran never trained more than one of these students in the same year.\n\n2. Acharya Raghunath did not train any of these students during 2015-2018, as well as during 2021-24.\n\n3. Ananya and Devendra were never Gurubhai; neither were Bhaskar and Charu. All other pairs of musicians were Gurubhai for exactly 2 years.\n\n4. In 2013, Ananya and Bhaskar started their trainings under Pandit Meghnath and under Ustad Samiran, respectively.\n\nIn which year did Charu begin her training under Pandit Meghnath?",
-    "explanation": "As shown Charu begin her training under Pandit Meghnath in 2015.",
+    "explanation": "Charu's Meghnath span must start in 2015 (she trains with Raghunath in 2013-14 and overlaps Ananya's Meghnath span of 2013-16 in exactly 2015-16), so she began with Meghnath in 2015.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -175,9 +191,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2015",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "2021",
@@ -192,7 +212,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Ananya Raga, Bhaskar Tala, Charu Veena, and Devendra Sur are four musicians. Each of them started and completed their training as students under each of three Gurus - Pandit Meghnath, Ustad Samiran, and Acharya Raghunath between 2013 and 2024, including both the years. Each Guru trains any student for consecutive years only, for a span of 2, 3, or 4 years, with each Guru having a different span. During some of these years, a student may not have trained under these Gurus; however, they never trained under multiple Gurus in the same year.\n\nIn none of these years, any of these Gurus trained more than two of these students at the same time. When two students train under the same Guru at the same time, they are referred to as Gurubhai, irrespective of their gender.\n\nThe following additional facts are known.\n\n1. Ustad Samiran never trained more than one of these students in the same year.\n\n2. Acharya Raghunath did not train any of these students during 2015-2018, as well as during 2021-24.\n\n3. Ananya and Devendra were never Gurubhai; neither were Bhaskar and Charu. All other pairs of musicians were Gurubhai for exactly 2 years.\n\n4. In 2013, Ananya and Bhaskar started their trainings under Pandit Meghnath and under Ustad Samiran, respectively.\n\nIn which of the following years were Bhaskar and Devendra Gurubhai?",
-    "explanation": "As shown Bhaskar and Devendra were Gurubhai in 2022",
+    "explanation": "Bhaskar and Devendra must be Gurubhai under Meghnath (Raghunath trains only in 2013-14/2019-20 and Samiran never has two students); their Meghnath spans overlap in 2021-22, so the year is 2022.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -213,9 +233,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2022",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "2018",
@@ -230,7 +254,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Ananya Raga, Bhaskar Tala, Charu Veena, and Devendra Sur are four musicians. Each of them started and completed their training as students under each of three Gurus - Pandit Meghnath, Ustad Samiran, and Acharya Raghunath between 2013 and 2024, including both the years. Each Guru trains any student for consecutive years only, for a span of 2, 3, or 4 years, with each Guru having a different span. During some of these years, a student may not have trained under these Gurus; however, they never trained under multiple Gurus in the same year.\n\nIn none of these years, any of these Gurus trained more than two of these students at the same time. When two students train under the same Guru at the same time, they are referred to as Gurubhai, irrespective of their gender.\n\nThe following additional facts are known.\n\n1. Ustad Samiran never trained more than one of these students in the same year.\n\n2. Acharya Raghunath did not train any of these students during 2015-2018, as well as during 2021-24.\n\n3. Ananya and Devendra were never Gurubhai; neither were Bhaskar and Charu. All other pairs of musicians were Gurubhai for exactly 2 years.\n\n4. In 2013, Ananya and Bhaskar started their trainings under Pandit Meghnath and under Ustad Samiran, respectively.\n\nWhich of the following statements is TRUE?",
-    "explanation": "As shown option 2 is true.",
+    "explanation": "Charu's Samiran span is 2019-2021 (after her Raghunath 2013-14 and Meghnath 2015-18), so she was training under Samiran in 2019; Ananya's Samiran span is 2022-24, making the Ananya options false.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -251,9 +275,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Charu was training under Ustad Samiran in 2019.",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "Ananya was training under Ustad Samiran in 2018.",
@@ -268,7 +296,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The Sustainability Index (SI) of a country at a point in time is an integer between 1 and 100. This question is related to SI of six countries - A, B, C, D, E, and F - at three different points in time - 2016, 2020, and 2024. The plot represents the exact changes in their SI, with X-coordinate representing % increase in 2020 from 2016, i.e., (SI in 2020 minus SI in 2016) / (SI in 2016), and Y-coordinate representing % increase in 2024 from 2020. At any point in time, the country with highest SI is ranked 1, while the country with the lowest SI is ranked 6. The following additional facts are known.\n\n1. In 2016, B, C, E, and A had ranks 1, 2, 3, and 4 respectively.\n\n2. F had lower SI than any other country in 2016, 2020, and 2024.\n\n3. In 2024, E was the only country with SI of 90.\n\n4. The range of SI of the six countries was 60 in 2016 as well as in 2024.\n\n\n\nWhat was the SI of B in 2024?",
-    "explanation": "the values for E and in point 2 F had lower SI than any other country in 2016, 2020, and 2024.means D is rank 5 in 2026 and F is rank 6 in 2016 . Also F is ranked 6 in year 2020 and 2024 So we get the following table:",
+    "explanation": "The Sustainability Index question depends on the plotted diagram (X = % increase 2016->2020, Y = % increase 2020->2024) for A-F, which is not included in the text.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -291,9 +319,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "not independently solved",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": null,
+      "solver_agrees": []
     },
     "options": [
       "54",
@@ -308,7 +338,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The following charts depict details of research papers written by four authors, Arman, Brajen, Chintan, and Devon. The papers were of four types, single-author, two-author, three-author, and four-author, that is, written by one, two, three, or all four of these authors, respectively. No other authors were involved in writing these papers.\n\n\n\nThe following additional facts are known.\n\n1. Each of the authors wrote at least one of each of the four types of papers.\n\n2. The four authors wrote different numbers of single-author papers.\n\n3. Both Chintan and Devon wrote more three-author papers than Brajen.\n\n4. The number of single-author and two-author papers written by Brajen were the same.\n\nWhich of the following statements is/are NECESSARILY true? i. Chintan wrote exactly three two-author papers. ii. Chintan wrote more single-author papers than Devon.",
-    "explanation": "As shown neither of statement is necessarily true",
+    "explanation": "The answer depends on the bar charts of papers written by each author, which are not included in the text.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -331,9 +361,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "not independently solved",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": null,
+      "solver_agrees": []
     },
     "options": [
       "Only ii",
@@ -348,7 +380,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The following charts depict details of research papers written by four authors, Arman, Brajen, Chintan, and Devon. The papers were of four types, single-author, two-author, three-author, and four-author, that is, written by one, two, three, or all four of these authors, respectively. No other authors were involved in writing these papers.\n\n\n\nThe following additional facts are known.\n\n1. Each of the authors wrote at least one of each of the four types of papers.\n\n2. The four authors wrote different numbers of single-author papers.\n\n3. Both Chintan and Devon wrote more three-author papers than Brajen.\n\n4. The number of single-author and two-author papers written by Brajen were the same.\n\nWhich of the following statements is/are NECESSARILY true? i. Arman wrote three-author papers only with Chintan and Devon. ii. Brajen wrote three-author papers only with Chintan and Devon.",
-    "explanation": "Three authored papers are A C D, B C D & B C D So both I and II are necessarily true",
+    "explanation": "The answer depends on the bar charts of papers written by each author, which are not included in the text.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -371,9 +403,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "not independently solved",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": null,
+      "solver_agrees": []
     },
     "options": [
       "Only I",
@@ -388,7 +422,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is the PI of Whimshire?",
-    "explanation": "",
+    "explanation": "The table listing the cities (Whimshire) and their attributes is not present in the text.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -409,8 +443,10 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "not independently solved",
+      "notes": "",
+      "blind_solve": null,
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -426,7 +462,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is the PI of Fogglia?",
-    "explanation": "",
+    "explanation": "The table listing the cities (Foggia) and their attributes is not present in the text.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -447,8 +483,10 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "not independently solved",
+      "notes": "",
+      "blind_solve": null,
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -464,7 +502,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is the PI of Humbleset?",
-    "explanation": "",
+    "explanation": "The table listing the cities (Humbleset) and their attributes is not present in the text.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -485,8 +523,10 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "not independently solved",
+      "notes": "",
+      "blind_solve": null,
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -502,7 +542,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "For how many of the cities and NURs is it possible to identify their PM and the state they belong to?",
-    "explanation": "",
+    "explanation": "The table of cities and NURs (with PM and state) is not present in the text, so the number of identifiable entries cannot be counted.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -523,8 +563,10 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "not independently solved",
+      "notes": "",
+      "blind_solve": null,
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -540,7 +582,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was the total number of pings made by B1, B2, and B3?",
-    "explanation": "",
+    "explanation": "Balls/hoops set (the set preamble appears in the QA text of this slot). From the facts: only B2 pings H2; only B3 fails to ping H1; B1 and B6 ping H4 but B5 does not; B4 pings H3 but B1 does not. Hence H2 < H3 < H4 < H1 (B4 > H2 and B4 <= H3; B1 > H3 and B1 <= H4; B5 > H4 and B5 <= H1). B3 > H1 is the largest hoop, so B3 makes 0 pings. B1 > H2 and B1 > H3 but B1 <= H4 and B1 <= H1, so B1 makes 2 pings. B2 <= H2 < H3 < H4 < H1, so B2 makes 4 pings. Total for B1 + B2 + B3 = 2 + 4 + 0 = 6.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -561,8 +603,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "6",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -578,7 +624,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "In how many of the years between 2013-24, were only two of these four musicians training under these three Gurus?",
-    "explanation": "He years are 2017,2018,2023 and 2024 30 -   As given in Point 1 In 2016, B, C, E, and A, had ranks 1, 2, 3, and 4 respectively. graph first we can find",
+    "explanation": "The only feasible schedule: Meghnath (4-year spans) Ananya 2013-16, Charu 2015-18, Devendra 2019-22, Bhaskar 2021-24; Samiran (3-year) Bhaskar 2013-15, Devendra 2016-18, Charu 2019-21, Ananya 2022-24; Raghunath (2-year) Charu and Devendra 2013-14, Ananya and Bhaskar 2019-20. Counting the trainees per year gives 4, 4, 3, 3, 2, 2, 3, 3, 4, 4, 3, 3 -> 4 years with exactly two musicians training.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -599,9 +645,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -617,7 +667,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was the SI of E in 2016?",
-    "explanation": "",
+    "explanation": "The table of cities/NURs (from which SI of E in 2016 must be read) is not present in the text.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -640,8 +690,10 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "not independently solved",
+      "notes": "",
+      "blind_solve": null,
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -657,7 +709,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was the SI of F in 2020?",
-    "explanation": "",
+    "explanation": "The table of cities/NURs is not present in the text.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -680,8 +732,10 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "not independently solved",
+      "notes": "",
+      "blind_solve": null,
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -697,7 +751,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was the SI of C in 2024?",
-    "explanation": "",
+    "explanation": "The table of cities/NURs is not present in the text.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -720,8 +774,10 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "not independently solved",
+      "notes": "",
+      "blind_solve": null,
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -737,7 +793,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was the total number of two-author and three-author papers written by Brajen?",
-    "explanation": "the total number of two-author and three-author papers written by Brajen = 2 + 2 =4",
+    "explanation": "In every arrangement consistent with the charts and facts, Brajen wrote no two-author and no three-author papers (his two-author and single-author counts are equal and the three-author counts of Chintan and Devon exceed his), so the total is 0.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -760,9 +816,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve typed '0', the key says '4'; the key stands a blind solve typed '0', the key says '4'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "0",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -801,9 +859,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "not independently solved",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": null,
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [

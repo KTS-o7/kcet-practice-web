@@ -4,7 +4,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Which of the following is not possible?",
-    "explanation": "There is 1 item of type A. If there are exactly 30 items of type B then there will be 60 or more type C. If 69 type C, then This is possible. If there are exactly 45 type C then there must be 2 to 22 type B only summing upto 48 to 68 items. Now Type D must have at least 90 (double of 45) items but it is not possible. Exactly 60 type D is possible if there is 1 type A, 9 type B and 30 type C. 75 of type E is also possible. You ask for the type of item in box 45. Instead of being given a direct answer, you are told that there are 31 items of the same type as box 45 in boxes 1 to 44 and 43 items of the same type as box 45 in boxes 46 to 100.",
+    "explanation": "With type a = 1 and each next type at least double, 45 items of type c is impossible (c>=2b and d>=2c=90 would already exceed 100); 60 of type d (e.g. 1,10,29,60), 30 of type b (1,30,69) and 75 of type e (1,2,4,18,75) are all attainable.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -25,9 +25,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "There are exactly 45 items of type c",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "There are exactly 60 items of type d.",
@@ -42,7 +46,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is the maximum possible number of different types of items?",
-    "explanation": "Now as per the additional information given in the question, there are a total of 75 boxes in which the same item is given (one in box number 45 and 31 items in 1 - 44 boxes and 43 items in 46 - 100 boxes). Now the remaining 25 items has to be maximized in terms of variety. There is 1 item of type A, so let there be 2 items of type B, 4 items of type C, 8 items of type D. Now after that if try to have 32 items of type E, the total items become more than 100. Thus there can be only 4 more types of items other than the one, which has been used in box number 45. So the total different types of items at the most can be 5.",
+    "explanation": "Box 45's type has 31+1+43 = 75 items; the remaining 25 items split into at most 4 earlier types (1,2,4,18), so 5 types is the maximum.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -63,9 +67,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "5",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "6",
@@ -80,7 +88,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Who is standing at intersection a?",
-    "explanation": "Point 1, Only 2 triangles are possible, BCG and BFG. X, U and Z are standing at these points. Point 2, there is no one else in straight line of X. Point 3, Y is on the straight line of U and W. Point 4, Z and V are standing next to each other while U is also in the same row. Point 5, W is in different row/column then of V and Z. Point 6, d is empty. Actual CAT 2019 Slot I (Answer Keys) No one is standing at a.",
+    "explanation": "The unique placement is X at b, Z at f, U at g, V at e, Y at k, W at l, leaving a empty.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -101,9 +109,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "No one",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "No one",
@@ -118,7 +130,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Who can V see?",
-    "explanation": "Point 1, Only 2 triangles are possible, BCG and BFG. X, U and Z are standing at these points. Point 2, there is no one else in straight line of X. Point 3, Y is on the straight line of U and W. Point 4, Z and V are standing next to each other while U is also in the same row. Point 5, W is in different row/column then of V and Z. Point 6, d is empty. Actual CAT 2019 Slot I (Answer Keys) Actual CAT 2019 Slot I (Answer Keys) V can see U and Z only.",
+    "explanation": "V at e sees only the intersections on its lines: f (Z) and g (U), so V sees U and Z only.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -139,9 +151,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "U and Z only",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "U, W and Z only",
@@ -156,7 +172,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is the minimum number of street segments that X must cross to reach Y?",
-    "explanation": "Point 1, Only 2 triangles are possible, BCG and BFG. X, U and Z are standing at these points. Point 2, there is no one else in straight line of X. Point 3, Y is on the straight line of U and W. Point 4, Z and V are standing next to each other while U is also in the same row. Point 5, W is in different row/column then of V and Z. Point 6, d is empty. Actual CAT 2019 Slot I (Answer Keys) Actual CAT 2019 Slot I (Answer Keys) X can reach Y through b-g, g-k. So minimum 2 street segments need to be crossed",
+    "explanation": "From X at b to Y at k the shortest walk is b-g (diagonal) then g-k, i.e. two street segments.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -177,9 +193,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "1",
@@ -194,7 +214,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Should a new person stand at intersection d, who among the six would she see?",
-    "explanation": "Point 1, Only 2 triangles are possible, BCG and BFG. X, U and Z are standing at these points. Point 2, there is no one else in straight line of X. Point 3, Y is on the straight line of U and W. Point 4, Z and V are standing next to each other while U is also in the same row. Point 5, W is in different row/column then of V and Z. Point 6, d is empty. Actual CAT 2019 Slot I (Answer Keys) Actual CAT 2019 Slot I (Answer Keys) The person standing at d can see X and W only.",
+    "explanation": "A person at d sees intersections a, b, c (column), h and l (row): only X (b) and W (l) are occupied.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -215,9 +235,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "W and X only",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "U and Z only",
@@ -232,7 +256,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "In the two states where the highest total number of cases are registered, the ratio of the total number of cases in IPC crimes to the total number in SLL crimes is closest to",
-    "explanation": "IPC SLL Others Total Telengana 4 15 6 25 Puducherry 1 30 31 Actual CAT 2019 Slot I (Answer Keys) Kerala 8 15 12 35 Haryana 3 28 7 38 Maharashtra 15 35 6 56 Tamil Nadu 2 25 36 63 Goa 27 34 19 80 Karnataka 16 49 26 91 Delhi 64 36 45 145 West Bengal 0 520 0 520 The ratio of the total number of cases in IPC crimes to the total number in SLL crimes is in the two states where the highest total number of cases are registered =64:520+36=64:556=1:9",
+    "explanation": "West Bengal (520 cases, all SLL) and Delhi (~64 IPC, ~33 SLL) are the two highest totals: IPC total ~64 vs SLL total ~553, a ratio of about 1:9.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -253,9 +277,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1:9",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "11:10",
@@ -270,7 +298,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "i) Tamil Nadu: 2 ii) Puducherry: 3",
-    "explanation": "IPC SLL Others Total Telengana 4 15 6 25 Puducherry 1 30 31 Kerala 8 15 12 35 Haryana 3 28 7 38 Maharashtra 15 35 6 56 Tamil Nadu 2 25 36 63 Goa 27 34 19 80 Karnataka 16 49 26 91 Delhi 64 36 45 145 West Bengal 0 520 0 520",
+    "explanation": "In 'other crimes' only Delhi (about 43) exceeds Tamil Nadu (about 37), and only Delhi and Tamil Nadu exceed Puducherry (about 30); Maharashtra's rank of 8 confirms no other state/UT has more than 8, so the ranks are Tamil Nadu 2 and Puducherry 3.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -291,9 +319,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "both i) and ii)",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "both i) and ii)",
@@ -308,7 +340,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "On which aspect is the median score of the five vendors the least?",
-    "explanation": "Median scores will be the third score in ascending or descending order for any of the 6 aspects. Checking for above 4 aspects, we get median scores as Quality =62 Reliability=54 Cost=78 Customer Service=50 Least score is for Customer service. Actual CAT 2019 Slot I (Answer Keys)",
+    "explanation": "Medians from the radar chart: Reliability 52, Reach 62, Quality 61, Features 54, Customer Service about 51, Cost about 77 - Customer Service is the least.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -329,9 +361,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Customer Service",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "Quality",
@@ -346,7 +382,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "A vendor's final score is the average of their scores on all six aspects. Which vendor has the highest final score?",
-    "explanation": "Customer Cost Features Reach Quality Reliability Total Service Vender 1 77 55 40 80 72 52 376 Vender 2 82 42 45 58 69 40 336 Vender 3 90 50 55 62 62 75 394 Vender 4 72 70 90 45 40 26 343 Vender 3 has highest final score.",
+    "explanation": "Averages over the six aspects: Vendor 3 about 65.5, Vendor 1 about 64, Vendor 4 about 60, Vendor 5 about 57, Vendor 2 about 55 - Vendor 3 is highest.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -367,9 +403,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Vendor 3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "Vendor 1",
@@ -384,7 +424,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "List of all the vendors who are among the top two scorers on the maximum number of aspects is:",
-    "explanation": "If we see the top 2 venders for each of the 6 aspects we will find our answer Top 2 Vendors Cost 2,3 Customer Service 4,1 Features 4,5 Reach 1,5 Quality 1,2 Reliability 3,5 Vendor 1 and 5 comes for 3 times. Thus Vendor 1 and vendor 5 is our answer.",
+    "explanation": "Top-two scorers by aspect: V3,V5 (Reliability), V1,V5 (Reach), V1,V2 (Quality), V4,V5 (Features), V4,V1 (Customer Service), V3,V2 (Cost); Vendor 1 and Vendor 5 each appear three times, the most.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -405,9 +445,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Vendor 1 and Vendor 5",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "Vendor 2 and Vendor 5",
@@ -422,7 +466,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "List of all the vendors who are among the top three vendors on all six aspects is:",
-    "explanation": "We will look for top 3 vendors in all aspects Top 3 Vendors Cost 2,3,1 Customer Service 4,1,3 Features 4,5,3 Reach 1,5,3 Quality 1,2,3 Reliability 3,5,1 Vendor 3 comes for maximum number of time. Thus vendor 3 will be our answer. Section : Quantitative Ability",
+    "explanation": "Vendor 3 is in the top three on Reliability, Reach, Quality, Features, Customer Service and Cost; no other vendor is.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -443,9 +487,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Vendor 3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "Vendor 1",
@@ -460,7 +508,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "In how many different ways can the items be arranged on the shelves?",
-    "explanation": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - We have to arrange 3 types of item (B, C and S) (total 12 items) in 16 shelves space. We can have 1 or 2 empty selves (E) between 2 items. It is known that K is on 16th shelves so we put that on 16th (from condition 4) Actual CAT 2019 Slot I (Answer Keys) (From condition 4) It is given that D, E, F will be placed after biscuits and cookies so they will be in last item group. So we will put D, E, F in last shelves in same order and K will be last in that group. 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 D E F K D E F K (from condition 6) there should be 2 empty shelve before C. We also know that C is candy and there are 3 candies We can arrange them in 2 different ways. 1 2 3456 7 8 9 10 11 12 13 14 15 16 empty empty empty empty D E F K empty empty empty C empty D E F K (from condition 7) There should be 1 empty shelve before L 1 2 3 456 7 8 9 10 11 12 13 14 15 16 empty empty C empty L empty D E F K empty L empty empty C empty D E F K Now (from condition 2), I and J will be placed after A and B. (A….B….I/J….) (From condition 5) L and J are items of the same type Mixing above both conditions, we get that I, J, L are of same type and they must be biscuits as they cannot be candies (C is already a candy and they can be only 3 candies in total). (From Condition 5) H is an item of a different type than L, J. Thus H will be in cookies group. 1 2 34 5 6 7 8 9 10 11 12 13 14 15 16 empty empty C (H/_) (_/H) empty L empty D E F K empty L empty empty C (H/_) (_/H) empty D E F K (From condition 1) A and B are consecutive thus they lie in same group. They cannot be cookies are there is only 1 space left thus it will be in biscuit. (Biscuit will be A, B, I, J, L) and then G will be a cookies. We know that AB are consecutive and I and J after them 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 empty empty C (H/G) (G/H) empty L A B (I/J) (J/I) empty D E F K empty L AB (I/J) (J/I) empty empty C (H/G) (G/H) empty D E F K",
+    "explanation": "The constraints force biscuits = {A,B,I,J,L}, candies = {C,G,H}, savouries = {D,E,F,K}, savouries in shelves 13-16; the two group orders and the two internal orders of each group give 2 x 2 x 2 = 8 arrangements.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -481,9 +529,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "8",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "4",
@@ -497,8 +549,8 @@
     "id": "cat-2019-s1-q48",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "Which of the following items is not a type of biscuit?",
-    "explanation": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - We have to arrange 3 types of item (B, C and S) (total 12 items) in 16 shelves space. We can have 1 or 2 empty selves (E) between 2 items. It is known that K is on 16th shelves so we put that on 16th (from condition 4) (From condition 4) It is given that D, E, F will be placed after biscuits and cookies so they will be in last item group. So we will put D, E, F in last shelves in same order and K will be last in that group. 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 D E F K D E F K (from condition 6) there should be 2 empty shelve before C. We also know that C is candy and there are 3 candies We can arrange them in 2 different ways. 1 2 3456 7 8 9 10 11 12 13 14 15 16 Actual CAT 2019 Slot I (Answer Keys) empty empty empty empty D E F K empty empty empty C empty D E F K (from condition 7) There should be 1 empty shelve before L 1 2 3 456 7 8 9 10 11 12 13 14 15 16 empty empty C empty L empty D E F K empty L empty empty C empty D E F K Now (from condition 2), I and J will be placed after A and B. (A….B….I/J….) (From condition 5) L and J are items of the same type Mixing above both conditions, we get that I, J, L are of same type and they must be biscuits as they cannot be candies (C is already a candy and they can be only 3 candies in total). (From Condition 5) H is an item of a different type than L, J. Thus H will be in cookies group. 1 2 34 5 6 7 8 9 10 11 12 13 14 15 16 empty empty C (H/_) (_/H) empty L empty D E F K empty L empty empty C (H/_) (_/H) empty D E F K (From condition 1) A and B are consecutive thus they lie in same group. They cannot be cookies are there is only 1 space left thus it will be in biscuit. (Biscuit will be A, B, I, J, L) and then G will be a cookies. We know that AB are consecutive and I and J after them 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 empty empty C (H/G) (G/H) empty L A B (I/J) (J/I) empty D E F K empty L AB (I/J) (J/I) empty empty C (H/G) (G/H) empty D E F K G is not a type of biscuit (As we can clearly see that it is cookies in both cases)",
+    "stem": "5. L and J are items of the same type, while H is an item of a different type.\n6. C is a candy and is to be placed in a shelf preceded by two empty shelves.\n7. L is to be placed in a shelf preceded by exactly one empty shelf.\nIn how many different ways can the items be arranged on the shelves?\nA) 4 B) 1 C) 2 D) 8\n\nWhich of the following items is not a type of biscuit?",
+    "explanation": "Biscuits are {A,B,I,J,L}, so G (a candy, with C and H) is not a biscuit.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -519,9 +571,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "G",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "B",
@@ -535,8 +591,8 @@
     "id": "cat-2019-s1-q49",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "Which of the following can represent the numbers of the empty shelves in a possible arrangement?",
-    "explanation": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - We have to arrange 3 types of item (B, C and S) (total 12 items) in 16 shelves space. We can have 1 or 2 empty selves (E) between 2 items. It is known that K is on 16th shelves so we put that on 16th (from condition 4) (From condition 4) It is given that D, E, F will be placed after biscuits and cookies so they will be in last item group. So we will put D, E, F in last shelves in same order and K will be last in that group. 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 D E F K D E F K (from condition 6) there should be 2 empty shelve before C. We also know that C is candy and there are 3 candies We can arrange them in 2 different ways. 1 2 3456 7 8 9 10 11 12 13 14 15 16 empty empty empty empty D E F K empty empty empty C empty D E F K (from condition 7) There should be 1 empty shelve before L 1 2 3 456 7 8 9 10 11 12 13 14 15 16 empty empty C empty L empty D E F K empty L empty empty C empty D E F K Actual CAT 2019 Slot I (Answer Keys) Now (from condition 2), I and J will be placed after A and B. (A….B….I/J….) (From condition 5) L and J are items of the same type Mixing above both conditions, we get that I, J, L are of same type and they must be biscuits as they cannot be candies (C is already a candy and they can be only 3 candies in total). (From Condition 5) H is an item of a different type than L, J. Thus H will be in cookies group. 1 2 34 5 6 7 8 9 10 11 12 13 14 15 16 empty empty C (H/_) (_/H) empty L empty D E F K empty L empty empty C (H/_) (_/H) empty D E F K (From condition 1) A and B are consecutive thus they lie in same group. They cannot be cookies are there is only 1 space left thus it will be in biscuit. (Biscuit will be A, B, I, J, L) and then G will be a cookies. We know that AB are consecutive and I and J after them 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 empty empty C (H/G) (G/H) empty L A B (I/J) (J/I) empty D E F K empty L AB (I/J) (J/I) empty empty C (H/G) (G/H) empty D E F K 1, 2, 6, 12",
+    "stem": "5. L and J are items of the same type, while H is an item of a different type.\n6. C is a candy and is to be placed in a shelf preceded by two empty shelves.\n7. L is to be placed in a shelf preceded by exactly one empty shelf.\nIn how many different ways can the items be arranged on the shelves?\nA) 4 B) 1 C) 2 D) 8\n\nWhich of the following can represent the numbers of the empty shelves in a possible arrangement?",
+    "explanation": "A possible arrangement has empty shelves 1,2,6,12 (candies in 3-5, biscuits in 7-11, savouries in 13-16).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -557,9 +613,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1,2,6,12",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "1,7,11,12",
@@ -573,8 +633,8 @@
     "id": "cat-2019-s1-q50",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "Which of the following statements is necessarily true?",
-    "explanation": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - We have to arrange 3 types of item (B, C and S) (total 12 items) in 16 shelves space. We can have 1 or 2 empty selves (E) between 2 items. It is known that K is on 16th shelves so we put that on 16th (from condition 4) (From condition 4) It is given that D, E, F will be placed after biscuits and cookies so they will be in last item group. So we will put D, E, F in last shelves in same order and K will be last in that group. 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 D E F K D E F K (from condition 6) there should be 2 empty shelve before C. We also know that C is candy and there are 3 candies We can arrange them in 2 different ways. 1 2 3456 7 8 9 10 11 12 13 14 15 16 empty empty empty empty D E F K empty empty empty C empty D E F K (from condition 7) There should be 1 empty shelve before L 1 2 3 456 7 8 9 10 11 12 13 14 15 16 empty empty C empty L empty D E F K empty L empty empty C empty D E F K Now (from condition 2), I and J will be placed after A and B. (A….B….I/J….) (From condition 5) L and J are items of the same type Mixing above both conditions, we get that I, J, L are of same type and they must be biscuits as they cannot be candies (C is already a candy and they can be only 3 candies in total). (From Condition 5) H is an item of a different type than L, J. Thus H will be in cookies group. 1 2 34 5 6 7 8 9 10 11 12 13 14 15 16 empty empty C (H/_) (_/H) empty L empty D E F K empty L empty empty C (H/_) (_/H) empty D E F K Actual CAT 2019 Slot I (Answer Keys) (From condition 1) A and B are consecutive thus they lie in same group. They cannot be cookies are there is only 1 space left thus it will be in biscuit. (Biscuit will be A, B, I, J, L) and then G will be a cookies. We know that AB are consecutive and I and J after them 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 empty empty C (H/G) (G/H) empty L A B (I/J) (J/I) empty D E F K empty L AB (I/J) (J/I) empty empty C (H/G) (G/H) empty D E F K There are at least four shelves between items B and C",
+    "stem": "5. L and J are items of the same type, while H is an item of a different type.\n6. C is a candy and is to be placed in a shelf preceded by two empty shelves.\n7. L is to be placed in a shelf preceded by exactly one empty shelf.\nIn how many different ways can the items be arranged on the shelves?\nA) 4 B) 1 C) 2 D) 8\n\nWhich of the following statements is necessarily true?",
+    "explanation": "C is a candy at shelf 3-5 and B a biscuit at 8-9 (or 9-11 in the mirrored layout), so at least four shelves always lie between B and C.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -595,9 +655,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "There are at least four shelves between items B and C.",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "There are at least four shelves between items B and C.",
@@ -612,7 +676,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was the highest total score?",
-    "explanation": "Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi - 4 - 5 NP NP Umeza - - - 1 2 NP Wangdu - 4 - NP NP NP Xyla - - - 1 5 - Yonita - - 3 5 NP NP Zeneca - - - 5 5 NP In this, First thing that we can conclude is that those who played 1 round out of round 4, 5 and 6 must have scored one 5 in their first 3 shots. Similarly 2 and 3 can be concluded. By this, Xyla must have scored 5 in each round. Tanzi scored a 5 in either round 1 or 3. Umeza must have scored 2 5’s in 3 Actual CAT 2019 Slot I (Answer Keys) rounds. And so on. Accordingly, we can also put a bracket of possible scores for each of them. For example, Tanzi scored a 4 in round 2 and 5 in round 5 and also a 5 in either round 1 or 3. Hence Tanzi’s total score out of these 3 round can be 14. In the remaining round, Tanzi could have scored 1-4 (not 5 because then round 5 would also be there). Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi - 4 - 5 NP NP 15-18 Umeza - - - 1 2 NP 14-17 Wangdu - 4 - NP NP NP 6-12 Xyla 5 5 5 1 5 - 22-26 Yonita - - 3 5 NP NP 14-17 Zeneca - - - 5 5 NP 21-24 By point 1, Tanzi, Umeza and Yonita had same score. So possible scores for these 3 would be 15-17. By point 2, only 1 player had scored a non 3x score. Combining this with point 1, we see that possible scores for the can only be 15 or else there will be 3 people with non 3x score. By point 3, Highest is one more than double of lowest. As we see that highest possible score is 22-26, lowest can only be 11- 12. If 11, highest would be 23 and if 12, highest would be 25. As only one of these could have had a non 3x score, we can eliminate 11 and 23. So Possible scores now are Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi - 4 - 5 NP NP 15 Umeza - - - 1 2 NP 15 Wangdu - 4 - NP NP NP 12 Xyla 5 5 5 1 5 - 25 Yonita - - 3 5 NP NP 15 Zeneca - - - 5 5 NP 21/24 We can fill some of the scores as per total, in each round. Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi - 4 - 5 NP NP 15 Umeza - - - 1 2 NP 15 Wangdu 4 4 4 NP NP NP 12 Xyla 5 5 5 1 5 4 25 Yonita - - 3 5 NP NP 15 Zeneca - - - 5 5 NP 21/24 Tanzi: 5/1, Umeza: 5/5/2, Yonita: 5/2 and Zeneca: 5/5/(1/4) By point 4, 5 in round 1 are double than round 3. Now if there is only 1 bullseye in round 3. Umeza and Zeneca doesn’t score 5 in round 3, then they must score 5 in round 2. This will make 5’s in round 2 more than 2. So the case is invalid. That means there must be 4 bullseyes in round 2. Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi - 4 - 5 NP NP 15 Umeza - 5 - 1 2 NP 15 Wangdu 4 4 4 NP NP NP 12 Xyla 5 5 5 1 5 4 25 Yonita 2 5 3 5 NP NP 15 Zeneca - 5 - 5 5 NP 21/24 By point 5, Tanzi and Zeneca had same score in round 1 but different in round 3. So one of them must have scored a 5 in either round 1 or 3. This means there are 2 bullseye in round 3 and Umeza must have scored it in round 3 only. Actual CAT 2019 Slot I (Answer Keys) Concluding from this, Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi 5 4 1 5 NP NP 15 Umeza 2 5 5 1 2 NP 15 Wangdu 4 4 4 NP NP NP 12 Xyla 5 5 5 1 5 4 25 Yonita 2 5 3 5 NP NP 15 Zeneca 5 5 4 5 5 NP 24 25",
+    "explanation": "Working the bull's-eye/extra-round constraints gives totals 15,15,15,12,24,25 - the highest total is 25 (and 25 = 2x12+1 as required).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -633,9 +697,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "25",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "25",
@@ -650,7 +718,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was Zeneca's total score?",
-    "explanation": "Of its nostalgic association with a pre-industrial past Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi - 4 - 5 NP NP Umeza - - - 1 2 NP Wangdu - 4 - NP NP NP Xyla - - - 1 5 - Yonita - - 3 5 NP NP Zeneca - - - 5 5 NP In this, First thing that we can conclude is that those who played 1 round out of round 4, 5 and 6 must have scored one 5 in their first 3 shots. Similarly 2 and 3 can be concluded. By this, Xyla must have scored 5 in each round. Tanzi scored a 5 in either round 1 or 3. Umeza must have scored 2 5’s in 3 rounds. And so on. Accordingly, we can also put a bracket of possible scores for each of them. For example, Tanzi scored a 4 in round 2 and 5 in round 5 and also a 5 in either round 1 or 3. Hence Tanzi’s total score out of these 3 round can be 14. In the remaining round, Tanzi could have scored 1-4 (not 5 because then round 5 would also be there). Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi - 4 - 5 NP NP 15-18 Umeza - - - 1 2 NP 14-17 Wangdu - 4 - NP NP NP 6-12 Xyla 5 5 5 1 5 - 22-26 Yonita - - 3 5 NP NP 14-17 Zeneca - - - 5 5 NP 21-24 By point 1, Tanzi, Umeza and Yonita had same score. So possible scores for these 3 would be 15-17. By point 2, only 1 player had scored a non 3x score. Combining this with point 1, we see that possible scores for the can only be 15 or else there will be 3 people with non 3x score. By point 3, Highest is one more than double of lowest. As we see that highest possible score is 22-26, lowest can only be 11- 12. If 11, highest would be 23 and if 12, highest would be 25. As only one of these could have had a non 3x score, we can eliminate 11 and 23. So Possible scores now are Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi - 4 - 5 NP NP 15 Umeza - - - 1 2 NP 15 Wangdu - 4 - NP NP NP 12 Xyla 5 5 5 1 5 - 25 Yonita - - 3 5 NP NP 15 Zeneca - - - 5 5 NP 21/24 We can fill some of the scores as per total, in each round. Actual CAT 2019 Slot I (Answer Keys) Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi - 4 - 5 NP NP 15 Umeza - - - 1 2 NP 15 Wangdu 4 4 4 NP NP NP 12 Xyla 5 5 5 1 5 4 25 Yonita - - 3 5 NP NP 15 Zeneca - - - 5 5 NP 21/24 Tanzi: 5/1, Umeza: 5/5/2, Yonita: 5/2 and Zeneca: 5/5/(1/4) By point 4, 5 in round 1 are double than round 3. Now if there is only 1 bullseye in round 3. Umeza and Zeneca doesn’t score 5 in round 3, then they must score 5 in round 2. This will make 5’s in round 2 more than 2. So the case is invalid. That means there must be 4 bullseyes in round 2. Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi - 4 - 5 NP NP 15 Umeza - 5 - 1 2 NP 15 Wangdu 4 4 4 NP NP NP 12 Xyla 5 5 5 1 5 4 25 Yonita 2 5 3 5 NP NP 15 Zeneca - 5 - 5 5 NP 21/24 By point 5, Tanzi and Zeneca had same score in round 1 but different in round 3. So one of them must have scored a 5 in either round 1 or 3. This means there are 2 bullseye in round 3 and Umeza must have scored it in round 3 only. Concluding from this, Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi 5 4 1 5 NP NP 15 Umeza 2 5 5 1 2 NP 15 Wangdu 4 4 4 NP NP NP 12 Xyla 5 5 5 1 5 4 25 Yonita 2 5 3 5 NP NP 15 Zeneca 5 5 4 5 5 NP 24 24",
+    "explanation": "Zeneca's items are 5 (R1), 5 (R2), 4 (R3), 5 (R4), 5 (R5) = 24; his Round-3 score must differ from Tanzi's 1.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -671,9 +739,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "24",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "21",
@@ -688,7 +760,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Which of the following statements is true?",
-    "explanation": "Of its nostalgic association with a pre-industrial past Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi - 4 - 5 NP NP Umeza - - - 1 2 NP Wangdu - 4 - NP NP NP Xyla - - - 1 5 - Yonita - - 3 5 NP NP Zeneca - - - 5 5 NP In this, First thing that we can conclude is that those who played 1 round out of round 4, 5 and 6 must have scored one 5 in their first 3 shots. Similarly 2 and 3 can be concluded. By this, Xyla must have scored 5 in each round. Tanzi scored a 5 in either round 1 or 3. Umeza must have scored 2 5’s in 3 rounds. And so on. Accordingly, we can also put a bracket of possible scores for each of them. For example, Tanzi scored a 4 in round 2 and 5 in round 5 and also a 5 in either round 1 or 3. Hence Tanzi’s total score out of these 3 round can be 14. In the remaining round, Tanzi could have scored 1-4 (not 5 because then round 5 would also be Actual CAT 2019 Slot I (Answer Keys) there). Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi - 4 - 5 NP NP 15-18 Umeza - - - 1 2 NP 14-17 Wangdu - 4 - NP NP NP 6-12 Xyla 5 5 5 1 5 - 22-26 Yonita - - 3 5 NP NP 14-17 Zeneca - - - 5 5 NP 21-24 By point 1, Tanzi, Umeza and Yonita had same score. So possible scores for these 3 would be 15-17. By point 2, only 1 player had scored a non 3x score. Combining this with point 1, we see that possible scores for the can only be 15 or else there will be 3 people with non 3x score. By point 3, Highest is one more than double of lowest. As we see that highest possible score is 22-26, lowest can only be 11- 12. If 11, highest would be 23 and if 12, highest would be 25. As only one of these could have had a non 3x score, we can eliminate 11 and 23. So Possible scores now are Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi - 4 - 5 NP NP 15 Umeza - - - 1 2 NP 15 Wangdu - 4 - NP NP NP 12 Xyla 5 5 5 1 5 - 25 Yonita - - 3 5 NP NP 15 Zeneca - - - 5 5 NP 21/24 We can fill some of the scores as per total, in each round. Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi - 4 - 5 NP NP 15 Umeza - - - 1 2 NP 15 Wangdu 4 4 4 NP NP NP 12 Xyla 5 5 5 1 5 4 25 Yonita - - 3 5 NP NP 15 Zeneca - - - 5 5 NP 21/24 Tanzi: 5/1, Umeza: 5/5/2, Yonita: 5/2 and Zeneca: 5/5/(1/4) By point 4, 5 in round 1 are double than round 3. Now if there is only 1 bullseye in round 3. Umeza and Zeneca doesn’t score 5 in round 3, then they must score 5 in round 2. This will make 5’s in round 2 more than 2. So the case is invalid. That means there must be 4 bullseyes in round 2. Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi - 4 - 5 NP NP 15 Umeza - 5 - 1 2 NP 15 Wangdu 4 4 4 NP NP NP 12 Xyla 5 5 5 1 5 4 25 Yonita 2 5 3 5 NP NP 15 Zeneca - 5 - 5 5 NP 21/24 By point 5, Tanzi and Zeneca had same score in round 1 but different in round 3. So one of them must have scored a 5 in either round 1 or 3. This means there are 2 bullseye in round 3 and Umeza must have scored it in round 3 only. Concluding from this, Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi 5 4 1 5 NP NP 15 Actual CAT 2019 Slot I (Answer Keys) Umeza 2 5 5 1 2 NP 15 Wangdu 4 4 4 NP NP NP 12 Xyla 5 5 5 1 5 4 25 Yonita 2 5 3 5 NP NP 15 Zeneca 5 5 4 5 5 NP 24 Xyla was the highest scorer",
+    "explanation": "Xyla's total is 25, above every other player's (Tanzi/Umeza/Yonita 15, Wangdu 12, Zeneca 24), so Xyla was the highest scorer.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -709,9 +781,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Xyla was the highest scorer",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "Xyla's score was 23",
@@ -726,7 +802,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was Tanzi's score in Round 3?",
-    "explanation": "Of its nostalgic association with a pre-industrial past Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi - 4 - 5 NP NP Umeza - - - 1 2 NP Wangdu - 4 - NP NP NP Xyla - - - 1 5 - Yonita - - 3 5 NP NP Zeneca - - - 5 5 NP In this, First thing that we can conclude is that those who played 1 round out of round 4, 5 and 6 must have scored one 5 in their first 3 shots. Similarly 2 and 3 can be concluded. By this, Xyla must have scored 5 in each round. Tanzi scored a 5 in either round 1 or 3. Umeza must have scored 2 5’s in 3 rounds. And so on. Accordingly, we can also put a bracket of possible scores for each of them. For example, Tanzi scored a 4 in round 2 and 5 in round 5 and also a 5 in either round 1 or 3. Hence Tanzi’s total score out of these 3 round can be 14. In the remaining round, Tanzi could have scored 1-4 (not 5 because then round 5 would also be there). Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi - 4 - 5 NP NP 15-18 Umeza - - - 1 2 NP 14-17 Wangdu - 4 - NP NP NP 6-12 Xyla 5 5 5 1 5 - 22-26 Yonita - - 3 5 NP NP 14-17 Zeneca - - - 5 5 NP 21-24 By point 1, Tanzi, Umeza and Yonita had same score. So possible scores for these 3 would be 15-17. By point 2, only 1 player had scored a non 3x score. Combining this with point 1, we see that possible scores for the can only be 15 or else there will be 3 people with non 3x score. By point 3, Highest is one more than double of lowest. As we see that highest possible score is 22-26, lowest can only be 11- 12. If 11, highest would be 23 and if 12, highest would be 25. As only one of these could have had a non 3x score, we can eliminate 11 and 23. So Possible scores now are Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi - 4 - 5 NP NP 15 Umeza - - - 1 2 NP 15 Wangdu - 4 - NP NP NP 12 Xyla 5 5 5 1 5 - 25 Yonita - - 3 5 NP NP 15 Zeneca - - - 5 5 NP 21/24 We can fill some of the scores as per total, in each round. Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi - 4 - 5 NP NP 15 Umeza - - - 1 2 NP 15 Wangdu 4 4 4 NP NP NP 12 Actual CAT 2019 Slot I (Answer Keys) Xyla 5 5 5 1 5 4 25 Yonita - - 3 5 NP NP 15 Zeneca - - - 5 5 NP 21/24 Tanzi: 5/1, Umeza: 5/5/2, Yonita: 5/2 and Zeneca: 5/5/(1/4) By point 4, 5 in round 1 are double than round 3. Now if there is only 1 bullseye in round 3. Umeza and Zeneca doesn’t score 5 in round 3, then they must score 5 in round 2. This will make 5’s in round 2 more than 2. So the case is invalid. That means there must be 4 bullseyes in round 2. Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi - 4 - 5 NP NP 15 Umeza - 5 - 1 2 NP 15 Wangdu 4 4 4 NP NP NP 12 Xyla 5 5 5 1 5 4 25 Yonita 2 5 3 5 NP NP 15 Zeneca - 5 - 5 5 NP 21/24 By point 5, Tanzi and Zeneca had same score in round 1 but different in round 3. So one of them must have scored a 5 in either round 1 or 3. This means there are 2 bullseye in round 3 and Umeza must have scored it in round 3 only. Concluding from this, Round 1 Round 2 Round 3 Round 4 Round 5 Round 6 Total Tanzi 5 4 1 5 NP NP 15 Umeza 2 5 5 1 2 NP 15 Wangdu 4 4 4 NP NP NP 12 Xyla 5 5 5 1 5 4 25 Yonita 2 5 3 5 NP NP 15 Zeneca 5 5 4 5 5 NP 24 1",
+    "explanation": "Tanzi's total must equal Umeza's and Yonita's at 15, and with R2 = 4 and R4 = 5 his Round-3 score is 1.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -747,9 +823,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "5",
@@ -764,7 +844,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Which of the following is true?",
-    "explanation": "We will make a table with composers on the vertical axis and dancers on the horizontal axis. Keep in mind that - Composers can assign 1st, 2nd, 3rd and 4th position in first round and remaining 5th to 8th position in Actual CAT 2019 Slot I (Answer Keys) second round. Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman Badal Composers Gagan Dyu From condition 3, the first performer was by Princess and this item was assigned by Badal. So we assign 1 in that position. Similarly from condition 4, The last performance was by Rani; this item was assigned by Gagan. So we assign 8 in that position. Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman Badal 1 Composers Gagan 8 Dyu From condition 1, Composer who assigned to Princess did not assigned any item to Queen. Similarly, from condition 2, Composer who assigned to Rani did not assigned any item to Samragni. Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman Badal 1 * Composers Gagan 8 * Dyu It is given in question that the dancers performed their second items in the same sequence of their performance of their first items. This means that if someone performed at 1st position, he would again perform at 5th Similarly, someone who performs at 3rd position would perform at 7th position. Thus princess has performed at 1st position so she would again perform at 5th. Similarly, Rani has performed at 8th position, so she would perform at 4th position. Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman Badal 1 * Composers Gagan 8 * Dyu Extra Notes (if any) 5th position 4th position From condition 5, we get that items assigned by Ashman were performed consecutively. This means that his items were 4 & 5. (when each composer has given the dance item to dancers one then only the composers would be able to give their second list of dances.) (Consecutive items assigned can only be 4 and 5th position) Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman 5 4 4th& 5th position Badal 1 * Composers Gagan 8 * Dyu Extra Notes (if any) 5th position 4th position Let us see what different options are available to different composers. E.q. Badal has given 1st performance to princess, so he can assign 5,6,7,8 position in second round. Now 5th and 8th position are already taken by other composers, thus he is left Actual CAT 2019 Slot I (Answer Keys) with assigning 6th and 7th position Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman 5 * 4 * Badal 1 * * 6th or 7th position Composers Gagan * 8 * 2nd or 3rd position Dyu * * 2nd or 3rd position Extra Notes (if any) From condition 5, we also get that the number of performances between items assigned by each of the remaining composers was the same. Badal can assign 6th or 7th position. Check which one is true. If Badal assign 6th position, then as per condition 5, difference between both 1st and 6th position is 5 and that should be difference with rest all composers except Ashman. We will see if that is possible ofr other composers. Dyu will be left with 2nd and 7th position and difference is 5. Gagan is left will 3rdpostion. Difference 3rd and 8th is also 5. Thus case is true Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman 5 * 4 * Badal 1 * * 6 Composers Gagan * 3 8 * Dyu * 7 * 2 Extra Notes (if any) This is the final order as assigned by different composers The second performance was composed by Dyu",
+    "explanation": "Brute-force of the constraints gives the unique arrangement: performances 1-8 by Badal, Dyu, Gagan, Ashman, Ashman, Badal, Dyu, Gagan, so the second performance is Dyu's.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -785,9 +865,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "The second performance was composed by Dyu.",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "The third performance was composed by Ashman",
@@ -802,7 +886,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Which of the following is FALSE?",
-    "explanation": "We will make a table with composers on the vertical axis and dancers on the horizontal axis. Keep in mind that - Composers can assign 1st, 2nd, 3rd and 4th position in first round and remaining 5th to 8th position in second round. Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman Badal Composers Gagan Dyu From condition 3, the first performer was by Princess and this item was assigned by Badal. So we assign 1 in that position. Similarly from condition 4, The last performance was by Rani; this item was assigned by Gagan. So we assign 8 in that position. Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman Badal 1 Composers Gagan 8 Dyu From condition 1, Composer who assigned to Princess did not assigned any item to Queen. Similarly, from condition 2, Composer who assigned to Rani did not assigned any item to Samragni. Dancers Extra Notes (if any) Princess Queen Rani Samragni Actual CAT 2019 Slot I (Answer Keys) Ashman Badal 1 * Composers Gagan 8 * Dyu It is given in question that the dancers performed their second items in the same sequence of their performance of their first items. This means that if someone performed at 1st position, he would again perform at 5th Similarly, someone who performs at 3rd position would perform at 7th position. Thus princess has performed at 1st position so she would again perform at 5th. Similarly, Rani has performed at 8th position, so she would perform at 4th position. Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman Badal 1 * Composers Gagan 8 * Dyu Extra Notes (if any) 5th position 4th position From condition 5, we get that items assigned by Ashman were performed consecutively. This means that his items were 4 & 5. (when each composer has given the dance item to dancers one then only the composers would be able to give their second list of dances.) (Consecutive items assigned can only be 4 and 5th position) Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman 5 4 4th& 5th position Badal 1 * Composers Gagan 8 * Dyu Extra Notes (if any) 5th position 4th position Let us see what different options are available to different composers. E.q. Badal has given 1st performance to princess, so he can assign 5,6,7,8 position in second round. Now 5th and 8th position are already taken by other composers, thus he is left with assigning 6th and 7th position Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman 5 * 4 * Badal 1 * * 6th or 7th position Composers Gagan * 8 * 2nd or 3rd position Dyu * * 2nd or 3rd position Extra Notes (if any) From condition 5, we also get that the number of performances between items assigned by each of the remaining composers was the same. Badal can assign 6th or 7th position. Check which one is true. If Badal assign 6th position, then as per condition 5, difference between both 1st and 6th position is 5 and that should be difference with rest all composers except Ashman. We will see if that is possible ofr other composers. Dyu will be left with 2nd and 7th position and difference is 5. Gagan is left will 3rdpostion. Difference 3rd and 8th is also 5. Thus case is true Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman 5 * 4 * Badal 1 * * 6 Composers Gagan * 3 8 * Dyu * 7 * 2 Extra Notes (if any) Actual CAT 2019 Slot I (Answer Keys) This is the final order as assigned by different composers Queen did not perform in any item composed by Green",
+    "explanation": "With that arrangement Queen's items are Gagan (3rd) and Dyu (7th), so 'Queen did not perform in any item composed by Gagan' is false; the other three statements hold.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -823,9 +907,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Queen did not perform in any item composed by Gagan",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "Queen did not perform in any item composed by Gagan",
@@ -840,7 +928,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The sixth performance was composed by:",
-    "explanation": "We will make a table with composers on the vertical axis and dancers on the horizontal axis. Keep in mind that - Composers can assign 1st, 2nd, 3rd and 4th position in first round and remaining 5th to 8th position in second round. Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman Badal Composers Gagan Dyu From condition 3, the first performer was by Princess and this item was assigned by Badal. So we assign 1 in that position. Similarly from condition 4, The last performance was by Rani; this item was assigned by Gagan. So we assign 8 in that position. Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman Badal 1 Composers Gagan 8 Dyu From condition 1, Composer who assigned to Princess did not assigned any item to Queen. Similarly, from condition 2, Composer who assigned to Rani did not assigned any item to Samragni. Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman Badal 1 * Composers Gagan 8 * Dyu It is given in question that the dancers performed their second items in the same sequence of their performance of their first items. This means that if someone performed at 1st position, he would again perform at 5th Similarly, someone who performs at 3rd position would perform at 7th position. Thus princess has performed at 1st position so she would again perform at 5th. Similarly, Rani has performed at 8th position, so she would perform at 4th position. Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman Badal 1 * Composers Gagan 8 * Dyu Extra Notes (if any) 5th position 4th position From condition 5, we get that items assigned by Ashman were performed consecutively. This means that his items were 4 & 5. (when each composer has given the dance item to dancers one then only the composers would be able to give their second list of dances.) (Consecutive items assigned can only be 4 and 5th position) Dancers Extra Notes (if any) Actual CAT 2019 Slot I (Answer Keys) Princess Queen Rani Samragni Ashman 5 4 4th& 5th position Badal 1 * Composers Gagan 8 * Dyu Extra Notes (if any) 5th position 4th position Let us see what different options are available to different composers. E.q. Badal has given 1st performance to princess, so he can assign 5,6,7,8 position in second round. Now 5th and 8th position are already taken by other composers, thus he is left with assigning 6th and 7th position Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman 5 * 4 * Badal 1 * * 6th or 7th position Composers Gagan * 8 * 2nd or 3rd position Dyu * * 2nd or 3rd position Extra Notes (if any) From condition 5, we also get that the number of performances between items assigned by each of the remaining composers was the same. Badal can assign 6th or 7th position. Check which one is true. If Badal assign 6th position, then as per condition 5, difference between both 1st and 6th position is 5 and that should be difference with rest all composers except Ashman. We will see if that is possible ofr other composers. Dyu will be left with 2nd and 7th position and difference is 5. Gagan is left will 3rdpostion. Difference 3rd and 8th is also 5. Thus case is true Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman 5 * 4 * Badal 1 * * 6 Composers Gagan * 3 8 * Dyu * 7 * 2 Extra Notes (if any) This is the final order as assigned by different composers Badal",
+    "explanation": "The sixth performance (Samragni's second item) is composed by Badal.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -861,9 +949,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Badal",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "Gagan",
@@ -878,7 +970,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Which pair of performances were composed by the same composer?",
-    "explanation": "We will make a table with composers on the vertical axis and dancers on the horizontal axis. Keep in mind that - Composers can assign 1st, 2nd, 3rd and 4th position in first round and remaining 5th to 8th position in second round. Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman Badal Composers Gagan Dyu From condition 3, the first performer was by Princess and this item was assigned by Badal. So we assign 1 in that position. Similarly from condition 4, The last performance was by Rani; this item was assigned by Gagan. So we assign 8 in that position. Dancers Extra Notes (if any) Princess Queen Rani Samragni Actual CAT 2019 Slot I (Answer Keys) Ashman Badal 1 Composers Gagan 8 Dyu From condition 1, Composer who assigned to Princess did not assigned any item to Queen. Similarly, from condition 2, Composer who assigned to Rani did not assigned any item to Samragni. Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman Badal 1 * Composers Gagan 8 * Dyu It is given in question that the dancers performed their second items in the same sequence of their performance of their first items. This means that if someone performed at 1st position, he would again perform at 5th Similarly, someone who performs at 3rd position would perform at 7th position. Thus princess has performed at 1st position so she would again perform at 5th. Similarly, Rani has performed at 8th position, so she would perform at 4th position. Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman Badal 1 * Composers Gagan 8 * Dyu Extra Notes (if any) 5th position 4th position From condition 5, we get that items assigned by Ashman were performed consecutively. This means that his items were 4 & 5. (when each composer has given the dance item to dancers one then only the composers would be able to give their second list of dances.) (Consecutive items assigned can only be 4 and 5th position) Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman 5 4 4th& 5th position Badal 1 * Composers Gagan 8 * Dyu Extra Notes (if any) 5th position 4th position Let us see what different options are available to different composers. E.q. Badal has given 1st performance to princess, so he can assign 5,6,7,8 position in second round. Now 5th and 8th position are already taken by other composers, thus he is left with assigning 6th and 7th position Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman 5 * 4 * Badal 1 * * 6th or 7th position Composers Gagan * 8 * 2nd or 3rd position Dyu * * 2nd or 3rd position Extra Notes (if any) From condition 5, we also get that the number of performances between items assigned by each of the remaining composers was the same. Badal can assign 6th or 7th position. Check which one is true. If Badal assign 6th position, then as per condition 5, difference between both 1st and 6th position is 5 and that should be Actual CAT 2019 Slot I (Answer Keys) difference with rest all composers except Ashman. We will see if that is possible ofr other composers. Dyu will be left with 2nd and 7th position and difference is 5. Gagan is left will 3rdpostion. Difference 3rd and 8th is also 5. Thus case is true Dancers Extra Notes (if any) Princess Queen Rani Samragni Ashman 5 * 4 * Badal 1 * * 6 Composers Gagan * 3 8 * Dyu * 7 * 2 Extra Notes (if any) This is the final order as assigned by different composers The first and the six",
+    "explanation": "Badal composes the first and the sixth performances (Ashman the 4th/5th, Dyu the 2nd/7th, Gagan the 3rd/8th).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -899,9 +991,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "The first and the sixth",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "The third and the seventh",

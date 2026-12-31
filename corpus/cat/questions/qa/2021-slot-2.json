@@ -4,7 +4,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Consider the pair of equations: x2 - xy - x = 22 and y2 - xy + y = 34. If x > y, then x - y equals",
-    "explanation": "We have x2 - xy - x = 22 ---(1) y2 - xy + y = 34 ---(2) Add the equation (1) & (2), we get x2 + y2 - 2xy - (x - y) = 56 ⇒ (x - y)2 - (x - y) = 56 ⇒ (x - y) (x - y - 1) = 56 As (x - y) and (x - y - 1) are consecutive numbers and their product is 56 ⇒ x - y = 8 & x - y - 1 = 7. ∴x-y=8",
+    "explanation": "Adding the two equations gives (x-y)^2 - (x-y) = 56, i.e. d^2 - d - 56 = 0 with d = x - y, so d = 8 or -7; since x > y, d = 8. (Check: x = 22/7, y = -34/7 satisfies both equations.)",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -25,9 +25,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "8",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "8",
@@ -42,7 +46,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Two trains A and B were moving in opposite DIRECTIONSs, their speeds being in the ratio 5 : 3. The front end of A crossed the\nrear end of B 46 seconds after the front ends of the trains had crossed each other. It took another 69 seconds for the rear ends\nof the trains to cross each other. The ratio of length of train A to that of train B is",
-    "explanation": "Let the speeds of trains A and B is 5x & 3x respectively and their lengths be l1 & l2 respectively. In the first case, distance travelled will be equal to length of train B In the second case, distance travelled will be equal to length of train A.",
+    "explanation": "Relative speed is 8v. From the front-crossing to A's front reaching B's rear, B's length is covered: L_B = 8v x 46. From then to rear-crossing, A's length is covered: L_A = 8v x 69. So L_A : L_B = 69 : 46 = 3 : 2.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -63,9 +67,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3 : 2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "3 : 2",
@@ -80,7 +88,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Anil can paint a house in 60 days while Bimal can paint it in 84 days. Anil starts painting and after 10 days, Bimal and Charu join\nhim. Together, they complete the painting in 14 more days. If they are paid a total of Rs. 21000 for the job, then the share of\nCharu, in INR, proportionate to the work done by him, is",
-    "explanation": "Let the total work is 420 units A can do 7 units/d, B can do 5 units / day Let C can do x units/d ∴ 7 × 24 + 5 × 14 + x × 14 = 420 ⇒ 14x + 238 = 420 ⇒ 14x = 182 ⇒ x = 13 Work done by A = 168 units Work done by B = 70 units Work done by C = 182 units ∴ Ratio of work done by A, B & C is 168 : 70 : 182 or 84 : 35 : 91 Actual CAT 2021 Slot III (Answer Keys) Directions of Test Test Name Actual CAT 2021 Slot III Total Questions 66 Total Time 180 Mins Section Name No. of Questions Time limit Marks per Question Negative Marking Verbal Ability 24 1:0(h:m) 3 1/3 DI & Reasoning 20 1:0(h:m) 3 1/3 Quantitative Ability 22 1:0(h:m) 3 1/3 Section : Verbal Ability",
+    "explanation": "Work done: Anil 10/60 + 14/60 = 2/5; Bimal 14/84 = 1/6; so Charu did 1 - 2/5 - 1/6 = 13/30. Charu's share = 21000 x 13/30 = 9100.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -101,9 +109,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "9100",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "9100",
@@ -118,7 +130,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Anil, Bobby and Chintu jointly invest in a business and agree to share the overall profit in proportion to their investments. Anil’s\nshare of investment is 70%. His share of profit decreases by Rs. 420 if the overall profit goes down from 18% to 15%. Chintu’s\nshare of profit increases by Rs. 80 if the overall profit goes up from 15% to 17%. The amount, in INR, invested by Bobby is",
-    "explanation": "Here the investment of Anil is 70% of the total investment. Now his share of profit decreased by Rs 420 when the profit decreased from 18% to 15%. So 70% of (decreased profit) = 420 ⇒ Decreased profit = 420/0.7 = Rs 600. Therefore, 3% of total investment = 600 ⇒ Total investment = Rs 20000 So, Anil’s investment is 70% of 20000 = Rs 14000. Now Chintu’s profit increased by Rs 80 when the profit increases from 15% to 17%. Therefore, 2% of Chintu’s investment = 80 ⇒ Chintu’s investment = 80/0.02 = Rs 4000 Hence, Bobby’s investment = 20000 – (14000 + 4000) = Rs 2000. Actual CAT 2021 Slot II (Answer Keys)",
+    "explanation": "Anil's profit falls by 70% x 3% x I = 420, so total investment I = 20000 and Anil invested 14000. Chintu's profit rises by (his fraction) x 2% x 20000 = 80, so his fraction = 0.2, i.e. 4000. Bobby invested 20000 - 14000 - 4000 = 2000.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -139,9 +151,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2000",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "2200",
@@ -156,7 +172,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "If a rhombus has area 12 sq cm and side length 5 cm, then the length, in cm, of its longer diagonal is",
-    "explanation": "Area of rhombus = 12 ⇒ 1/2 d1 × d2 = 12 d1 × d2 = 24 Now (d1 + d2)2 = d12 + d22 + 2d1d2 = 100 + 48 = 148 Again (d1 - d2)2 = d12 + d22 - 2d1d2 = 100 - 48 = 52 Actual CAT 2021 Slot II (Answer Keys)",
+    "explanation": "Half-diagonals p, q satisfy pq = 6 (area 12 = 2pq) and p^2 + q^2 = 25 (side 5), so (p+q)^2 = 37 and (p-q)^2 = 13; the longer diagonal is 2p = sqrt(37) + sqrt(13).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -177,9 +193,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "option order rebuilt from the source page: the booklet prints this question's options as unreadable glyphs",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "$\\sqrt{37}+\\sqrt{13}$",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "$\\frac{\\sqrt{37}-\\sqrt{13}}{2}$",
@@ -194,7 +214,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Three positive integers x, y and z are in arithmetic progression. If y − x > 2 and xyz = 5(x + y + z), then z − x equals",
-    "explanation": "Here x, y, 7 are in AP Now xyz = 5 (x + y + z) ⇒ xyz = 5 × (2y + y) ⇒ xyz = 5 × 3y ⇒ xz = 15 Now (x, z) can be (3, 5) & (1, 15) But if x & z are 3 & 5 then y - x is no greater than 2 ⇒ x = 1, z = 15 and y = 8 ⇒ z - x = 14.",
+    "explanation": "With y = x+d, z = x+2d, d>2: xyz = 15y gives xz = 15 (y>0), so (y-d)(y+d) = 15, i.e. (y-d, y+d) = (1,15) giving y = 8, d = 7 (the pair (3,5) gives d = 1, rejected). Hence x = 1, z = 15 and z - x = 14.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -215,9 +235,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "14",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "14",
@@ -232,7 +256,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "For a real number x the condition |3x - 20| + |3x - 40| = 20 necessarily holds if",
-    "explanation": "Here |3x - 20| + |3x - 40| = 20 ---(1) ⇒ -3x + 20 - 3x + 40 = 20 ∴ This is not possible Therefore, option (1) satisfies.",
+    "explanation": "The sum |3x-20| + |3x-40| equals 20 exactly when 3x lies between 20 and 40, i.e. 20/3 < x < 40/3 (6.67 < x < 13.33). Of the options only 7 < x < 12 lies entirely inside that interval.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -253,9 +277,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "7 <x< 12",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "7 <x< 12",
@@ -270,7 +298,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "The sides AB and CD of a trapezium ABCD are parallel, with AB being the smaller side. P is the midpoint of CD and ABPD is a\nparallelogram. If the difference between the areas of the parallelogram ABPD and the triangle BPC is 10 sq cm, then the area, in\nsq cm, of the trapezium ABCD is",
-    "explanation": "Join AP Here in ∆ADP & ∆BPC, AD = BP, DP = PC ∠BPC = ∠PBA = ∠ADP ⇒ ∆s ADP & BPC are congruent Also AP is diagonal of parallelogram ABPD ∴ Ar (∆ADP) = Ar (∆ABP) Let Ar (∆ADP) = x = Ar (∆ABP) = Ar (∆BPC) ∴ Area of trapezium ABCD = 3x Now given that 2x - x = 10 ⇒ x = 10 ∴ Area of trapezium = 10 × 3 = 30cm2",
+    "explanation": "ABPD being a parallelogram forces AB = PD = CD/2. Parallelogram area = AB x h = CD x h/2; triangle BPC = CD x h/4; their difference is CD x h/4 = 10, so CD x h = 40 and the trapezium area = (AB + CD)h/2 = 3 CD x h / 4 = 30.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -291,9 +319,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "30 DIRECTIONS for the question: Solve the following question and mark the best possible option.",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "40",
@@ -308,7 +340,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Raj invested Rs. 10000 in a fund. At the end of first year, he incurred a loss but his balance was more than Rs. 5000. This\nbalance, when invested for another year, grew and the percentage of growth in the second year was five times the percentage\nof loss in the first year. If the gain of Raj from the initial investment over the two year period is 35%, then the percentage of loss\nin the first year is",
-    "explanation": "Let the loss incurred in first year is x% As the balance is more than 5000 ⇒ x < 50% Profit in the next year = 5x & overall profit is 35% ⇒ x2 - 80x + 700 = 0 ⇒ (x - 70) (x - 10) = 0 ⇒ x = 10, 70 As x < 50% ⇒ x = 10%",
+    "explanation": "(1 - p)(1 + 5p) = 1.35 gives p = 0.1 or 0.7; p = 0.7 would leave only Rs 3000 after year 1, contradicting the balance being above Rs 5000. So the loss was 10% (balance 9000, then +50% = 13500).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -329,9 +361,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "10",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "10",
@@ -346,7 +382,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Suppose one of the roots of the equation ax2 - bx + c = 0 is where a, b and c are rational numbers and a ≠ 0. If b = c3\nthen |a| equals",
-    "explanation": "Given equation is ax2 - bx + c = 0 Also b = c3, (3) ⇒ c3 = 4c ⇒ c2 = 4 ⇒ c = 2, - 2 If c = 2 ⇒ b = 8 Actual CAT 2021 Slot II (Answer Keys)",
+    "explanation": "The other root must be 2 - sqrt(3), so b/a = 4 and c/a = 1, i.e. b = 4a and c = a. With b = c^3: 4a = a^3, so a^2 = 4 and |a| = 2.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -367,9 +403,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "4",
@@ -384,7 +424,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "For a sequence of real numbers x1, x2, …… xn, if x1 - x2 + x3 - …. + (-1)n + 1 xn, = n2 + 2n for all natural numbers n, then the sum\nx49 + x50 equals",
-    "explanation": "Here x1 - x2 + x3 - x4 + ------- + (- 1)n + 1 x4 = n2 + 2n n = 1 ⇒ x1 = 1 + 2 = 3 n = 2 ⇒ x1 - x2 = 8 ⇒ x2 = - 5 n = 3 ⇒ x1 - x2 + x3 = 15 ⇒ x3 = 7 n = 4 ⇒ x1 - x2 + x3 - x4 = 24 ⇒ x4 = - 9 and so on Now here x1 + x2 = - 2, x3 + x4 = -2 and so on, so x49 + x50 = - 2",
+    "explanation": "With S_n = n^2 + 2n and S_{n-1} = n^2 - 1, x_n = 2n + 1. So x49 = 99 and x50 = 101, giving 200.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -405,9 +445,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "200",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "200",
@@ -422,7 +466,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Two pipes A and B are attached to an empty water tank. Pipe A fills the tank while pipe B drains it. If pipe A is opened at 2 pm\nand pipe B is opened at 3 pm, then the tank becomes full at 10 pm. Instead, if pipe A is opened at 2 pm and pipe B is opened\nat 4 pm, then the tank becomes full at 6 pm. If pipe B is not opened at all, then the time, in minutes, taken to fill the tank is",
-    "explanation": "In the first case A worked for 8 hours and B worked for 7 hours. In the second case A worked for 4 hours and B worked for 2 hours. ∴ If B worked 5 hours less then time saved for A = 4 hour B does not work then time saved for A = 4/5 × 7 = 5.6 hours So in this A would have filled the tank in 8 - 5.6 = 2.4 hour or 144 minutes.",
+    "explanation": "Let a = filling rate and b = draining rate per hour: 8a - 7b = 1 (A from 2pm, B from 3pm, full at 10pm) and 4a - 2b = 1 (A from 2pm, B from 4pm, full at 6pm). Subtraction gives 4a = 5b, so a = 5/12 per hour and A alone fills the tank in 12/5 hours = 144 minutes.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -443,9 +487,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "144",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "264",
@@ -460,7 +508,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A person buys tea of three different qualities at Rs. 800, Rs. 500, and Rs. 300 per kg, respectively, and the amounts bought are\nin the proportion 2 : 3 : 5. She mixes all the tea and sells one-sixth of the mixture at Rs. 700 per kg. The price, in INR per kg, at\nwhich she should sell the remaining tea, to make an overall profit of 50%, is",
-    "explanation": "Let the quantitites bought are 6kg, 9kg & 15kg respectively. Total cost = 6 × 800 + 500 × 9 + 300 × 15 = Rs 13800 Total SP = 13800 × 1.5 = Rs 20700 SP of 5kg = 5 × 700 = Rs 3500 Remaining SP = Rs 17200",
+    "explanation": "Mixing 2 kg at 800, 3 kg at 500 and 5 kg at 300 costs 4600 for 10 kg, so total revenue needed for 50% profit is 6900. One sixth sold at 700 gives 3500/3, leaving 17200/3 for 25/3 kg, i.e. 688 per kg.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -481,9 +529,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "688",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "688",
@@ -615,7 +667,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "Let D and E be points on sides AB and AC, respectively, of a triangle ABC, such that AD : BD = 2 : 1 and AE : CE = 2 : 3. If the area of the triangle ADE is 8 sq cm, then the area of the triangle ABC, in sq cm, is",
-    "explanation": "Let AD = 2x, BD = x AE = 2y, EC = 3y Area of ∆AED = 8 ⇒ 1/2 × 2x × 2y × SinA = 8 ⇒2xy Sin A = 8 ⇒ xy Sin A = 4 ----(i) Area of ∆ABC = 1/2 × 3x × 5y Sin A = 1/2 × 15 × xy Sin A = 1/2 × 15 × 4 = 30 Sq unit",
+    "explanation": "AD : BD = 2 : 1 gives AD/AB = 2/3 and AE : CE = 2 : 3 gives AE/AC = 2/5. Triangles ADE and ABC share the angle at A, so their areas are in the ratio of the products of the two sides: area ADE / area ABC = (2/3)(2/5) = 4/15. With area ADE = 8, area ABC = 8 x 15/4 = 30 sq cm.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -636,9 +688,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "30",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -771,7 +827,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "If log2 [3 + log3 {4 + log4 (x - 1)}] - 2 = 0, then 4x equals (in numerical value)",
-    "explanation": "Here log2 [3 + log3 {4 + log4 (x-1)}] - 2 = 0 ⇒ log2 [3 + log3 {4 + log4 (x-1)}] = 2 ⇒ 3 + log3 {4 + log4 (x-1)} = 4 ⇒ log3 [4 + log4 (x-1)] = 1 ⇒ 4 + log4 (x-1) = 3",
+    "explanation": "log2[3 + log3{4 + log4(x - 1)}] - 2 = 0 gives log2[3 + log3{4 + log4(x - 1)}] = 2, so 3 + log3{4 + log4(x - 1)} = 4, hence log3{4 + log4(x - 1)} = 1, so 4 + log4(x - 1) = 3, giving log4(x - 1) = -1 and x - 1 = 4^-1 = 0.25. So x = 1.25 and 4x = 5.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -792,9 +848,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "the printed options and the key agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "5",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

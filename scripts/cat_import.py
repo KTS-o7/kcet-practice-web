@@ -145,26 +145,32 @@ def printed_range_for(lines, stem):
     return None
 
 
-def booklet_passages(lines) -> dict[int, list[str]]:
-    """The text printed above each question, up to the last DIRECTIONS block.
+SECTION_LINE = re.compile(r"^\s*(Section\s*-\s*[IVX]+|Verbal Ability|DI & Reasoning|Quantitative Ability)\b", re.I)
 
-    Some booklets print the passage or case in front of the questions that use it; the
-    solutions booklet of 2026 does, and the 2IIM pages of that year leave it out.
+
+def booklet_passages(lines, blocks: dict[int, dict]) -> dict[int, str]:
+    """The passage or case that belongs to each question.
+
+    A set of questions is introduced by a DIRECTIONS block, and the passage or the case is
+    printed after it; every question of the set needs it. Some booklets print the passage
+    without a DIRECTIONS block, right after the previous question.
     """
-    out: dict[int, list[str]] = {}
-    current: list[str] = []
-    for line in lines:
-        s = line.strip()
-        m = QNUM.match(line) or QNUM_Q.match(line)
-        if m:
-            out[int(m.group(1))] = list(current)
-            continue
-        if not s:
-            continue
-        if s.startswith("DIRECTIONS"):
-            current = []
-            continue
-        current.append(s)
+    lines = drop_page_noise(lines)
+    out: dict[int, str] = {}
+    set_text: list[str] = []
+    prev_end = 0
+    for num in sorted(blocks, key=lambda n: blocks[n]["start"]):
+        b = blocks[num]
+        text = [l.strip() for l in lines[prev_end:b["start"]] if l.strip()]
+        if any(l.upper().startswith("DIRECTIONS") for l in text):
+            start = max(i for i, l in enumerate(text) if l.upper().startswith("DIRECTIONS"))
+            set_text = text[start:]
+        elif any(SECTION_LINE.match(l) for l in text):
+            set_text = []
+        elif len(" ".join(text)) > 200:
+            set_text = text
+        out[num] = "\n".join(set_text)
+        prev_end = b["end"]
     return out
 
 
@@ -214,13 +220,14 @@ def split_slots(lines: list[str]) -> dict[str, list[str]]:
 
 
 QNUM = re.compile(r"^(\d{1,3})\.\s{2,}(\S.*)$")
-QNUM_Q = re.compile(r"^Q\.(\d{1,3})\s+(\S.*)$")
+QNUM_Q = re.compile(r"^Q\.(\d{1,3})(?:\s+(\S.*))?$")
 QNUM_LABEL = re.compile(r"^Question No\.\s*:\s*(\d{1,3})\s*$")
 MARK = re.compile(r"(\d|[A-D])[.)]\s+")
 LETTER = {"A": 1, "B": 2, "C": 3, "D": 4}
 
 # the running head and the page number, which the extractor prints between the questions
 PAGE_NOISE = [
+    HEADER,
     re.compile(r"^\s*Actual CAT \d{4}\s*$"),
     re.compile(r"^\s*Slot\s*-\s*(I{1,3})\s*$"),
     re.compile(r"^\s*\d{1,3}\s*$"),
@@ -275,7 +282,7 @@ def booklet_questions(lines: list[str]) -> dict[int, dict]:
         else:
             m = QNUM_Q.match(line)
             if m:
-                num, stem = int(m.group(1)), m.group(2).strip()
+                num, stem = int(m.group(1)), (m.group(2) or "").strip()
             else:
                 m = QNUM_LABEL.match(line.strip())
                 if m:
@@ -303,7 +310,8 @@ def booklet_questions(lines: list[str]) -> dict[int, dict]:
                 j += 1
                 continue
             if (QNUM.match(l2) or QNUM_Q.match(l2) or QNUM_LABEL.match(s2)
-                    or HEADER.match(s2) or s2.startswith("DIRECTIONS")):
+                    or HEADER.match(s2) or s2.startswith("DIRECTIONS")
+                    or SECTION_LINE.match(s2)):
                 break
             if len(options) >= 4:
                 break
@@ -330,7 +338,7 @@ def booklet_questions(lines: list[str]) -> dict[int, dict]:
             stem = (stem + " " + s2).strip()
             j += 1
         if num not in out:
-            out[num] = {"stem": norm(stem), "options": options}
+            out[num] = {"stem": norm(stem), "options": options, "start": i, "end": j}
         i = j
     return out
 
@@ -693,12 +701,24 @@ def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
             opts = list(pq.get("options") or [])
             stem = (pq.get("stem") or "").strip()
             if is_tita:
-                if opts:
-                    report["skipped"].append({"section": section, "number": num, "reason": "the key says a typed answer, the booklet prints options"})
-                    continue
                 typed = typed_value(value)
                 if not typed:
                     report["skipped"].append({"section": section, "number": num, "reason": "the typed answer is not one number"})
+                    continue
+                if opts:
+                    # a para-jumble: the booklet prints the four sentences to arrange and
+                    # the key gives the order as a four-digit number
+                    if len(typed) == 4 and all(c in "1234" for c in typed) and len(opts) == 4:
+                        sentences = "\n".join(f"{'ABCD'[i]}. {o}" for i, o in enumerate(opts))
+                        rows.append({
+                            "section": section, "number": num,
+                            "stem": (stem + "\n\n" + sentences).strip(),
+                            "options": [], "answer": -1, "images": [], "group": "",
+                            "note": "", "typed": typed, "from_booklet": True,
+                        })
+                        taken.add(num)
+                        continue
+                    report["skipped"].append({"section": section, "number": num, "reason": "the key says a typed answer, the booklet prints options"})
                     continue
                 if not stem:
                     report["skipped"].append({"section": section, "number": num, "reason": "the booklet prints no wording"})
@@ -738,11 +758,11 @@ def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
 
     # the passage of a set: the source pages carry it, unless that year's pages leave it
     # out; the booklet prints it above the questions of the set
-    passages = booklet_passages(booklet_lines(year, slot))
+    blocks = booklet_questions(booklet_lines(year, slot))
+    passages = booklet_passages(booklet_lines(year, slot), blocks)
     for row in rows:
         if not (row.get("group") or "").strip():
-            lines = passages.get(row["number"]) or []
-            text = "\n".join(lines).strip()
+            text = (passages.get(row["number"]) or "").strip()
             if len(text) > 200 and text[:100] not in row["stem"]:
                 row["group"] = text
                 row["stem"] = text + "\n\n" + row["stem"]

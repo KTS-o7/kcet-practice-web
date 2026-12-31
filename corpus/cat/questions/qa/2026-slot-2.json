@@ -3,7 +3,7 @@
     "id": "cat-2026-s2-q63",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "numbers is 27. The difference between the average of the first 15 numbers and the average of the next 5 numbers, is\nA) 4 B) 1 C) 2 D) 5\nQ.62\nIf , then the domain of x is\nA) (−∞, −1) ∪ (1, 3) ∪ (3, 4) B) (−∞, −4) ∪ (−1, 1) ∪ (3, 4) C) (−∞, −4) ∪ (−1, 3) ∪ (4, ∞) D) (−4, −1) ∪ (1, 3) ∪ (4, ∞)\nActual CAT 2026 Slot II 13\n\nIf 3 × 2x - 2x+y + 2 = 0 and 5 × 2x+1 - 2x+y-1 - 16 = 0, then the value of (3x + 2y) is",
+    "stem": "If 3 × 2x - 2x+y + 2 = 0 and 5 × 2x+1 - 2x+y-1 - 16 = 0, then the value of (3x + 2y) is",
     "explanation": "Let u = 2ˣ and v = 2ˣ⁺ʸ. The equations become 3u − v + 2 = 0 and From the second, v = 20u − 32; substituting: 3u − 20u + 32 + 2 = 0 → u = 2, v = 8. So x = 1 and x + y = 3, giving y = 2. Hence 3x + 2y = 3 + 4 = 7.",
     "status": "verified",
     "in_syllabus": true,
@@ -38,10 +38,48 @@
     "answer": 1
   },
   {
+    "id": "cat-2026-s2-q54",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "The value of the infinite sum , is",
+    "explanation": "The general term is The sum telescopes:",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 2",
+      "year": 2026,
+      "version": "Slot 2",
+      "number": 54,
+      "file": "sources/cat/2026/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 54,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "24",
+      "6",
+      "8",
+      "12"
+    ],
+    "answer": 1
+  },
+  {
     "id": "cat-2026-s2-q55",
     "subject": "qa",
-    "chapter": "geometry",
-    "stem": "investments earn the same rate of interest per annum, compounded annually. At the end of the first year, Anil earned an interest of Rs 540,\nand the value of Benu’s investment became Rs 6750. If the value of Anil and Benu’s investments at their respective maturities were in the\nratio 4 : 5, then the amount, in rupees, received by Anil at maturity is\nA) 7187.4 B) 6534 C) 8167.5 D) 5400\nsells it at a discount of 30% on its marked price and gives a cashback of 100 rupees, he earns a profit of 10%. The cost price, in rupees, of\nActual CAT 2026 Slot II 12\nthe article is\nA) 2250 B) 2375 C) 2450 D) 2275\nAB and BC, respectively, AD = 20 cm and FC = 5 cm, then the area of triangle ABC, in sq. cm, is\nA) 100 B) 625 C) 225 D) 400\nQ.54\nThe value of the infinite sum , is\nA) 24 B) 6 C) 8 D) 12\n\nWhen the selling price of a product is decreased by x%, the quantity sold increases by 2x%, and the revenue increases by 12%. Then, the minimum possible value of x is",
+    "chapter": "algebra",
+    "stem": "When the selling price of a product is decreased by x%, the quantity sold increases by 2x%, and the revenue increases by 12%. Then, the minimum possible value of x is",
     "explanation": "Revenue = price × quantity. Let the original price be P and the original quantity be Q, so the original revenue is PQ. After the change, the new price is and the new quantity is . Since the revenue increases by 12%, . Cancelling PQ and putting : . Using the quadratic formula, , so t = 0.3 or t = 0.2, i.e. x = 30 or x = 20. Check: for x = 20, price becomes 0.8P and quantity 1.4Q, so revenue = 1.12PQ; for x = 30, price becomes 0.7P and quantity 1.6Q, so revenue = 1.12PQ. Both values work, so the minimum possible value of x is 20.",
     "status": "verified",
     "in_syllabus": true,
@@ -74,6 +112,44 @@
       "25"
     ],
     "answer": 0
+  },
+  {
+    "id": "cat-2026-s2-q52",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A shopkeeper earns a profit of 20% if he sells an article at a discount of 20% on its marked price and gives a cashback of 250 rupees. If he sells it at a discount of 30% on its marked price and gives a cashback of 100 rupees, he earns a profit of 10%. The cost price, in rupees, of the article is",
+    "explanation": "Let marked price be M and cost price C. Case 1: 0.8M − 250 = 1.2C. Case 2: 0.7M − 100 = 1.1C. Subtracting: 0.1M − 150 = 0.1C → M = C + 1500. Substituting in case 1: 0.8C + 1200 − 250 = 1.2C → 0.4C = 950 → C = ₹2375.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 2",
+      "year": 2026,
+      "version": "Slot 2",
+      "number": 52,
+      "file": "sources/cat/2026/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 52,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "2250",
+      "2375",
+      "2450",
+      "2275"
+    ],
+    "answer": 1
   },
   {
     "id": "cat-2026-s2-q61",
@@ -117,7 +193,7 @@
     "id": "cat-2026-s2-q53",
     "subject": "qa",
     "chapter": "geometry",
-    "stem": "investments earn the same rate of interest per annum, compounded annually. At the end of the first year, Anil earned an interest of Rs 540,\nand the value of Benu’s investment became Rs 6750. If the value of Anil and Benu’s investments at their respective maturities were in the\nratio 4 : 5, then the amount, in rupees, received by Anil at maturity is\nA) 7187.4 B) 6534 C) 8167.5 D) 5400\nsells it at a discount of 30% on its marked price and gives a cashback of 100 rupees, he earns a profit of 10%. The cost price, in rupees, of\nActual CAT 2026 Slot II 12\nthe article is\nA) 2250 B) 2375 C) 2450 D) 2275\n\nTriangle ABC is right angled at B. If a square BDEF is drawn such that point E is on the hypotenuse while points D and F are on the sides AB and BC, respectively, AD = 20 cm and FC = 5 cm, then the area of triangle ABC, in sq. cm, is",
+    "stem": "Triangle ABC is right angled at B. If a square BDEF is drawn such that point E is on the hypotenuse while points D and F are on the sides AB and BC, respectively, AD = 20 cm and FC = 5 cm, then the area of triangle ABC, in sq. cm, is",
     "explanation": "Let the square have side s: BD = DE = EF = FB = s. DE ∥ BC and EF ∥ AB, so triangles ADE and EFC are similar (both right-angled with equal acute angles). Hence AD/DE = EF/FC → 20/s = s/5 → s² = 100 → s = 10. So AB = 20 + 10 = 30 cm, BC = 10 + 5 = 15 cm and area of triangle ABC = ½ × 30 × 15 = 225 sq cm.",
     "status": "verified",
     "in_syllabus": true,
@@ -231,7 +307,7 @@
     "id": "cat-2026-s2-q68",
     "subject": "qa",
     "chapter": "numbers",
-    "stem": "between the two ‘R’s, exactly two letters between the two ‘E’s, and an ‘R’ and an ‘E’ are never next to each other, is\nA) 4320 B) 2880 C) 2160 D) 3600\n\nLet abcde denote a 5-digit natural number, where a, b, c, d and e are five distinct digits between 1 and 5, both inclusive. If the 3-digit natural numbers cde, abc and bcd are divisible by 3, 4 and 5, respectively, then a (b - c + d) + e equals",
+    "stem": "Let abcde denote a 5-digit natural number, where a, b, c, d and e are five distinct digits between 1 and 5, both inclusive. If the 3-digit natural numbers cde, abc and bcd are divisible by 3, 4 and 5, respectively, then a (b - c + d) + e equals",
     "explanation": "bcd divisible by 5 → d = 5. abc divisible by 4 → bc divisible by 4 with digits from 1–4: bc = 12, 24 or 32. cde divisible by 3 → c + 5 + e is a multiple of 3. bc = 12: e ∈ {3, 4} gives 10 or 11 – fails. bc = 32: e ∈ {1, 4} gives 8 or 11 – fails. bc = 24: e ∈ {1, 3}; e = 3 gives 12 ✓, so a = 1. Number = 12453, and a(b − c + d) + e = 1 × (2 − 4 + 5) + 3 = 6.",
     "status": "verified",
     "in_syllabus": true,
@@ -304,10 +380,86 @@
     "answer": 1
   },
   {
+    "id": "cat-2026-s2-q62",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "If , then the domain of x is",
+    "explanation": "Factorise: x³ − 13x + 12 = (x − 1)(x − 3)(x + 4) and x² − 3x − 4 = (x − 4)(x + 1). Critical points: −4, −1, 1, 3, 4. For large positive x the expression is positive, and the sign changes at each simple critical point: positive on (4, ∞), negative on (3, 4), positive on (1, 3), negative on (−1, 1), positive on (−4, −1), negative on (−∞, −4). Hence the expression is negative for x ∈ (−∞, −4) ∪ (−1, 1) ∪ (3, 4).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 2",
+      "year": 2026,
+      "version": "Slot 2",
+      "number": 62,
+      "file": "sources/cat/2026/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 62,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "(−∞, −1) ∪ (1, 3) ∪ (3, 4)",
+      "(−∞, −4) ∪ (−1, 1) ∪ (3, 4)",
+      "(−∞, −4) ∪ (−1, 3) ∪ (4, ∞)",
+      "(−4, −1) ∪ (1, 3) ∪ (4, ∞)"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "cat-2026-s2-q64",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "If x2 + y2 - xy = 19 and , then (x - y)2 equals",
+    "explanation": "so let x² + y² = 29k and xy = 10k. Then x² + y² − xy = 19k = 19 → k = 1. (x − y)² = x² + y² − 2xy = 29 − 20 = 9.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 2",
+      "year": 2026,
+      "version": "Slot 2",
+      "number": 64,
+      "file": "sources/cat/2026/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 64,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "4",
+      "16",
+      "9",
+      "25"
+    ],
+    "answer": 2
+  },
+  {
     "id": "cat-2026-s2-q49",
     "subject": "qa",
-    "chapter": "geometry",
-    "stem": "Thereafter, one-third volume of the solution C is replaced with an equal volume from solution B to form a solution containing 60% acid.\nThen, the ratio x:y is\nA) 1 : 1 B) 1 : 2 C) 2 : 1 D) 2 : 3\n\nThree circles C1 , C2 , and C3 , have centers O1 , O2 , O3 , in a straight line, and their radii in the ratio 1 : 2 : 3, respectively. A common external tangent touches C1 , C2 and C3 at points A, B and C, respectively. Then, the areas of the quadrilaterals ABO2 O1 , and BCO3 O2 are in the ratio",
+    "chapter": "arithmetic",
+    "stem": "Three circles C1 , C2 , and C3 , have centers O1 , O2 , O3 , in a straight line, and their radii in the ratio 1 : 2 : 3, respectively. A common external tangent touches C1 , C2 and C3 at points A, B and C, respectively. Then, the areas of the quadrilaterals ABO2 O1 , and BCO3 O2 are in the ratio",
     "explanation": "O₁A, O₂B and O₃C are radii drawn to the points of contact, so each is perpendicular to the common tangent; hence O₁A ∥ O₂B ∥ O₃C, and ABO₂O₁ and BCO₃O₂ are both right trapezia. Let the radii be r, 2r and 3r. Area of ABO₂O₁ = ½ × (O₁A + O₂B) × AB = ½ × (r + 2r) × AB = × AB, and area of BCO₃O₂ = ½ × (O₂B + O₃C) × BC = ½ × (2r + 3r) × BC = The centres lie on one straight line, and each centre is at a distance from the tangent equal to its radius, so the radius changes in proportion to the distance moved along the line of centres, and therefore along the tangent. The radius increases by the same amount, r, from C₁ to C₂ as from C₂ to C₃, so AB = BC. Hence the required ratio =",
     "status": "verified",
     "in_syllabus": true,
@@ -419,6 +571,45 @@
     }
   },
   {
+    "id": "cat-2026-s2-q60",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "The base and the top opening of a vessel are regular hexagons, each with an area of $96\\sqrt{3}$ sq.cm. If all the lateral sides of the vessel are rectangular in shape and its total lateral surface area is 5040 sq.cm, then the height of the vessel, in cm, is",
+    "explanation": "Area of a regular hexagon of side → a² = 64 → a = 8 cm. The lateral surface consists of 6 rectangles of size 8 × h: 6 × 8 × h = 5040 → h = 105 cm.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 2",
+      "year": 2026,
+      "version": "Slot 2",
+      "number": 60,
+      "file": "sources/cat/2026/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 60,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "105"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
     "id": "cat-2026-s2-q65",
     "subject": "qa",
     "chapter": "arithmetic",
@@ -497,10 +688,49 @@
     }
   },
   {
+    "id": "cat-2026-s2-q47",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "If Let be natural numbers such that and x + y + z ≤ 20. Then the number of solutions of (x, y, z) is",
+    "explanation": "Left side = 2ˣ 3ʸ (2·3)ᶻ = 2ˣ⁺ᶻ 3ʸ⁺ᶻ; right side = 12 raised to the power raised to raised to . Equating powers of 2 and 3: x + z = x + y → z = y; and y + z = → 4y = x + y → x = 3y. Solutions are (3y, y, y) with x + y + z = 5y ≤ 20, so y = 1, 2, 3, 4: 4 solutions.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 2",
+      "year": 2026,
+      "version": "Slot 2",
+      "number": 47,
+      "file": "sources/cat/2026/booklet-slot-II.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 47,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "4"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
     "id": "cat-2026-s2-q57",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "of the job. Then, Anil starts the job alone and completes the remaining job. In this way, they complete the job in 13 days. If Anil and\nVimal had worked together from the start, then the number of days they would have taken to complete the job, is\n\nIf the equation x2 - (p + 3)x + (2p + 1) = 0 has roots α and α - 2, then α equals",
+    "stem": "If the equation x2 - (p + 3)x + (2p + 1) = 0 has roots α and α - 2, then α equals",
     "explanation": "Sum of roots: α + (α − 2) = p + 3 → p = 2α − 5. Product: α(α − 2) = 2p + 1 = 4α − 9. So α² − 6α + 9 = 0 → (α − 3)² = 0 → α = 3.",
     "status": "verified",
     "in_syllabus": true,
@@ -529,6 +759,84 @@
     "selection": "typed",
     "accepted_text": [
       "3"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s2-q59",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Let (x1 , y1 ) and (x2 , y2 ) be the solutions of the equations log4 x + logy 25 = 2, and . Then, x1 + x2 equals",
+    "explanation": "Let u = log₂x and v = log₅y. Then From the first Substituting → 12(4 − u) + 4u = 8u(4 − u) → 2u² − 10u + 12 = 0 → u² − 5u + 6 = 0 → u = 2 or 3. So x = 2² = 4 (v = 2, y = 25) or x = 2³ = 8 (v = 4, y = 625). Hence x₁ + x₂ = 4 + 8 = 12.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 2",
+      "year": 2026,
+      "version": "Slot 2",
+      "number": 59,
+      "file": "sources/cat/2026/booklet-slot-II.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 59,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "12"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s2-q66",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Let an be the n -th term of an arithmetic progression and for any natural number n. If b5 = 20 and b10 = 35, then b20 equals",
+    "explanation": "For an AP with first term a and common difference d, which is linear in n. From b₅ = 20 and b₁₀ = 35, bₙ rises by 15 over 5 steps, i.e. 3 per step Hence b₂₀ = 35 + 10 × 3 = 65.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 2",
+      "year": 2026,
+      "version": "Slot 2",
+      "number": 66,
+      "file": "sources/cat/2026/booklet-slot-II.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 66,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "65"
     ],
     "scoring": {
       "correct": 3,

@@ -4,7 +4,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "If a certain weight of an alloy of silver and copper is mixed with 3 kg of pure silver, the resulting alloy will have 90% silver by\nweight. If the same weight of the initial alloy is mixed with 2 kg of another alloy which has 90% silver by weight, the resulting\nalloy will have 84% silver by weight. Then, the weight of the initial alloy, in kg, is",
-    "explanation": "Let the weight of the initial alloy = x kg and percentage of silver in the alloy = p% Given, p% of x + 100% of 3 = 90% of (x + 3) px + 300 = 90x + 270, 90x – px = 30 Also, p% of x + 90% of 2 = 84% of (x + 2) px + 180 = 84x + 168, 84x – px = 12 Subtracting and solving, 6x = 18, x = 3 kg Actual CAT 2021 Slot III (Answer Keys)",
+    "explanation": "With alloy weight W, silver in it = 0.9(W + 3) - 3 = 0.9W - 0.3; adding 2 kg of 90% silver alloy gives 0.9W - 0.3 + 1.8 = 0.84(W + 2), so 0.06W = 0.18 and W = 3 kg.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -25,9 +25,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "3",
@@ -42,7 +46,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "In a triangle ABC, angle BCA = 50°. D and E are points on AB and AC, respectively, such that AD = DE. If F is a point on BC such\nthat BD = DF, then angle FDE, in degrees, is equal to",
-    "explanation": "Given, angle BCA = 50° AD = DE and BD = DF Let angle DAE = angle DEA = x So, angle ADE = 180° – 2x Also let angle BDF = angle BFD = y° So, angle BDF = 180° – 2y Also, angle A + B + C = 180° So, x + y = 130° Again, angle ADE + angle BDF + angle FDE = 180° 180° – 2x + 180° – 2y + angle FDE = 180° Angle FDE = 260° - 180° = 80° Actual CAT 2021 Slot III (Answer Keys)",
+    "explanation": "With angle A = a: AD = DE makes angle ADE = 180 - 2a and angle B = 130 - a; BD = DF makes angle BDF = 180 - 2(130 - a) = 2a - 80; hence angle FDE = angle BDA - angle BDF = 2a - (2a - 80) = 80 degrees.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -63,9 +67,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "80",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "72",
@@ -80,7 +88,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "For a real number a, if $\\frac{\\log _{15} a+\\log _{32} a}{\\left(\\log _{15} a\\right)\\left(\\log _{32} a\\right)}=$ = 4 then a must lie in the range",
-    "explanation": "(log15 a + log32 a)/(log15 a)(log32 a) = 4 [(log a)/(log 15) + (log a)/(log 32)]/[(log a)/(log 15) × (log a)/(log 32)] = 4 log 32 + log 15 = 4 log a, log 480 = log a4 Hence, 4 < a < 5",
+    "explanation": "(log15 a + log32 a)/[(log15 a)(log32 a)] = 1/log32 a + 1/log15 a = log_a 32 + log_a 15 = log_a 480 = 4. So a^4 = 480, and since 4^4 = 256 < 480 < 625 = 5^4, we get 4 < a < 5 (a = 480^(1/4) = 2 x 30^(1/4) = 2 x 2.3407 = 4.68).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -101,9 +109,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4 < a < 5",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "3 < a < 4",
@@ -118,7 +130,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "One part of a hostel’s monthly expenses is fixed, and the other part is proportional to the number of its boarders. The hostel\ncollects ₹ 1600 per month from each boarder. When the number of boarders is 50, the profit of the hostel is ₹ 200 per boarder,\nand when the number of boarders is 75, the profit of the hostel is ₹ 250 per boarder. When the number of boarders is 80, the\ntotal profit of the hostel, in INR, will be",
-    "explanation": "Total Expenses = Total Revenue – Total Profit Also, Total Expenses (T) = Fixed Expenses (F) + Variable Expenses per boarder (V) × Number of boarder (n) (1600 – 200) × 50 = 70000 = F + 50V (1600 – 250) × 75 = 101250 = F + 75V Solving, V = 1250 and F = 7500 Total Expenses (80 boarders) = 7500 + 80 × 1250 = 107500 Total Profit = 80 × 1600 – 107500 = 20500",
+    "explanation": "Fixed cost F and per-boarder cost c: F/50 + c = 1400 and F/75 + c = 1350 give F = 7500, c = 1250. At 80 boarders the profit per boarder is 1600 - 1250 - 7500/80 = 256.25, so the total profit is 80 x 256.25 = 20500.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -139,9 +151,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "20500",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "20200",
@@ -156,7 +172,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "One day, Rahul started a work at 9 AM and Gautam joined him two hours later. They then worked together and completed the\nwork at 5 PM the same day. If both had started at 9 AM and worked together, the work would have been completed 30\nminutes earlier. Working alone, the time Rahul would have taken, in hours, to complete the work is",
-    "explanation": "Let R and G be the efficiencies respectively Given, R × 8 + G × 6 = W (total work) × 5 Also, R × 7.5 + G × 7.5 = W ×4 Subtracting, 40R – 30R = W, R = W/10 Hence, Rahul alone would have taken 10 hours Actual CAT 2021 Slot III (Answer Keys)",
+    "explanation": "Let rates be r and g. Rahul works 8 hours and Gautam 6, so W = 8r + 6g; together from 9 AM they would take 7.5 hours, so W = 7.5(r + g), giving r = 3g. Rahul alone needs W/r = (8 x 3g + 6g)/3g = 10 hours.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -177,9 +193,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "10",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "12",
@@ -194,7 +214,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The total of male and female populations in a city increased by 25% from 1970 to 1980. During the same period, the male\npopulation increased by 40% while the female population increased by 20%. From 1980 to 1990, the female population\nincreased by 25%. In 1990, if the female population is twice the male population, then the percentage increase in the total of\nmale and female populations in the city from 1970 to 1990 is",
-    "explanation": "Given information can be gathered as follows Male Female Total 1970 m f 100 (let) 1980 1.4m 1.2f 125 m + f = 100 and 1.4m + 1.2f = 1250 Solving, m = 25 and f = 75 Male Female Total 1970 25 75 100 1980 35 90 125 90 + 25/100 × 1990 56.25 168.75 90 = 112.5 Required percentage increase = (168.75 – 100)/100 × 100 = 68.75%",
+    "explanation": "From 1970-1980: 1.4m + 1.2f = 1.25(m + f) gives f = 3m. Female in 1990 = 1.5f = 4.5m; with female twice male, male in 1990 = 2.25m, so the 1990 total is 6.75m against 4m in 1970 - an increase of 68.75%.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -215,9 +235,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "68.75",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "68.25",
@@ -232,7 +256,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "Let ABCD be a parallelogram. The lengths of the side AD and the diagonal AC are 10 cm and 20 cm, respectively. If the angle\n∆ADC is equal to 30° then the area of the parallelogram, in sq. cm, is",
-    "explanation": "Given, AD = 10 cm and AC = 20 cm Also angle ADC = 30° Drop perpendicular AE at DC Triangle DAE becomes 30-60-90 Since, AD = 10 cm, AE = 5 cm and DE = 5√3 cm Also, in right angled triangle AEC AC2 = AE2 + EC2 EC2 = 400 – 25 = 375, EC = 5√15 cm Required Area = AE × (DE + EC) = 5 × (5√3 + 5√15) = 25 (√3 + √15) cm2 Actual CAT 2021 Slot III (Answer Keys)",
+    "explanation": "In triangle ADC, AD = 10, AC = 20, angle ADC = 30 degrees: 400 = 100 + DC^2 - 20*DC*cos30 gives DC = 5(sqrt3 + sqrt15). Area = AD x DC x sin30 = 10 x 5(sqrt3 + sqrt15) x 1/2 = 25(sqrt3 + sqrt15).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -253,9 +277,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "option order rebuilt from the source page: the booklet prints this question's options as unreadable glyphs",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "$25(\\sqrt{3}+\\sqrt{15})$",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "$\\frac{25(\\sqrt{3}+\\sqrt{15})}{2}$",
@@ -270,7 +298,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "If 3x + 2|y| + y = 7 and x + |x| + 3y = 1, then x + 2y is",
-    "explanation": "3x + 2|y| + y = 7 and x + |x| + 3y = 1 Case I, x > 0, y > 0 Case II, x > 0, y < 0 3x + 3y = 7 3x – y = 7 2x + 3y = 1 2x + 3y = 1 Solving, x = 6 and y = -11/3 Solving, x = 2 and y = -1 rejected as y > 0 So, x + 2y = 0 Case III, x < 0, y > 0 Case IV, x < 0, y < 0 3x + 3y = 7 3x – y = 7 3y = 1 3y = 1 Solving, x = 2 and y = 1/3 Solving, x = 22/9 and y = 1/3 rejected as x < 0 rejected as x and y < 0 Hence, only case II possible, x + 2y = 0",
+    "explanation": "With x >= 0 and y < 0 the first equation gives 3x - y = 7 and the second 2x + 3y = 1, hence y = -1 and x = 2 (both consistent), so x + 2y = 2 - 2 = 0.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -291,9 +319,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "0",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "8/3",
@@ -308,7 +340,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "In a tournament, a team has played 40 matches so far and won 30% of them. If they win 60% of the remaining matches, their\noverall win percentage will be 50%. Suppose they win 90% of the remaining matches, then the total number of matches won by\nthe team in the tournament will be",
-    "explanation": "Matches played = 40, Won = 30% of 40 = 12 Let remaining matches = x, Win among them = 60% of x = 0.6 Overall win, 12 + 0.6x = 50% of (40 + x) Solving, x = 80 = remaining matches Required value = 12 + 90% of 80 = 84",
+    "explanation": "12 wins in 40 matches; if they win 60% of the next N matches then 12 + 0.6N = 0.5(40 + N), giving N = 80. Winning 90% of those 80 yields 12 + 72 = 84 wins.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -329,9 +361,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "84",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "84",
@@ -346,7 +382,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A shop owner bought a total of 64 shirts from a wholesale market that came in two sizes, small and large. The price of a small\nshirt was Rs 50 less than that of a large shirt. She paid a total of Rs 5000 for the large shirts, and a total of Rs 1800 for the small\nshirts. Then, the price of a large shirt and a small shirt together, in Rs, is",
-    "explanation": "Let the number of large size shirt = x and small size shirt = 64 – x Let the price of the large shirt = P, then price of small shirt = P – 50 Given, P × x = 5000 and (P – 50)(64 – x) = 1800 64P – Px – 3200 + 50x = 1800 64P + 50x = 10000 32P + 25 (5000/P) = 5000 32P2 – 5000P + 125000 = 0 4P2 – 625P + 15625 = 0 4P2 – 500P – 125P + 15625 = 0 (4P – 125)(P – 125) = 0 P = 125 (as P = 125/4 making P – 50 negative, so rejected) Hence the price of large shirt and small shirt together = P + (P – 50) = 200 Actual CAT 2021 Slot III (Answer Keys)",
+    "explanation": "Let L large shirts at price p and S = 64 - L small shirts at p - 50, with Lp = 5000 and S(p - 50) = 1800; solving gives L = 40, S = 24, p = 125 and small price 75, so large + small = 200.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -367,9 +403,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "200",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "150",
@@ -384,7 +424,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Consider a sequence of real number x1, x2, x3, … such that xn+1 = xn + n – 1 for all n ≥ 1. If x1 = -1 then x100 is equal to",
-    "explanation": "Given, x1 = -1 x2 = x1 + 1 – 1 = -1 x3 = x2 + 2 – 1 = 0 x4 = x3 + 3 – 1 = 2 x5 = x4 + 4 – 1 = 5 … Sum = x1 + x2 + x3 + x4 + x5 + … + xn Sum = -1 + -1 + 0 + 2 + 5 + … + xn Sum = -1 + -1 + 0 + 2 + 5 + … + xn-1 + xn Subtracting, 0 = -1 + 0 + 1 + 2 + 3 + … + (n – 2) – xn xn = n/2 (-1 + n – 2) = n(n – 3)/2 x100 = (100 × 97)/2 = 4850",
+    "explanation": "x_100 = x_1 + sum(n = 1 to 99)(n - 1) = -1 + (0 + 1 + ... + 98) = -1 + 4851 = 4850.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -405,9 +445,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4850",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "4949",
@@ -422,7 +466,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "The cost of fencing a rectangular plot is Rs 200 per ft along one side, and Rs 100 per ft along the three other sides. If the area\nof the rectangular plot is 60000 sq. ft, then the lowest possible cost of fencing all four sides, in Rs, is",
-    "explanation": "Let L and B be the length and breadth of rectangular plot One side cost = 200 be on one of the lengths and other three sides cost = 100 Total cost = 200L + 100L + 100B + 100B = 300L + 200B The cost to be lowest possible, 300L = 200B = k Area, L × B = 60000, k/300 × k/200 = 60000, k = 60000 Hence, L = 200 and B = 300 Required lowest cost = 300 × 200 + 200 × 300 = 120000",
+    "explanation": "With the expensive side x (200/ft) and the other side y (the remaining three sides at 100/ft, one of length x and two of length y), xy = 60000 and cost = 300x + 200y, minimised at x = 200, y = 300 giving 60000 + 60000 = 120000.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -443,9 +487,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "120000",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "100000",
@@ -460,7 +508,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Bank A offers 6% interest rate per annum compounded half yearly. Bank B and Bank Coffer simple interest but the annual\ninterest rate offered by Bank C is twice that of Bank B. Raju invests a certain amount in Bank B for a certain period and Rupa\ninvests Rs 10,000 in Bank C for twice that period. The interest that would accrue to Raju during that period is equal to the\ninterest that would have accrued had he invested the same amount in Bank A for one year. The interest accrued, in Rs, to Rupa\nis",
-    "explanation": "Let the rate of interest at bank B = R%, then at bank C = 2R% Let the principal invested by Raju at bank B = P Amount accrued by Raju = P + PRT/100 = P(1 + (6/2)/100)1×2 1 + RT/100 = (1.03)2, RT = 6.09, Rupa invested Rs 10000 at twice the rate and twice the period Rupa’s interest = 10000 × 4RT/100 = Rs 2436",
+    "explanation": "Bank A's effective annual rate is 1.03^2 - 1 = 6.09%, so Raju's simple-interest earn implies r x T = 6.09 (r = Bank B's rate, T years). Rupa's 2T years at 2r on Rs 10,000 earns 10000 x 4rT/100 = 4 x 6.09 x 100 = 2436.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -481,9 +529,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2436",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "1436",
@@ -498,7 +550,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "If f(x) = x2 – 7x and g(x) = x + 3, then the minimum value of f(g(x)) – 3x is",
-    "explanation": "f(g(x)) – 3x = f(x + 3) – 3x = (x + 3)2 – 7(x + 3) – 3x = x2 – 4x – 12 The minimum value of above function is at x = -(-4)/2 = 2 Hence, required value = 4 – 8 – 12 = -16",
+    "explanation": "f(g(x)) - 3x = (x + 3)^2 - 7(x + 3) - 3x = x^2 - 4x - 12 = (x - 2)^2 - 16, whose minimum is -16 at x = 2.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -519,9 +571,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "-16",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "-16",
@@ -575,7 +631,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The arithmetic mean of scores of 25 students in an examination is 50. Five of these students top the examination with the same score. If the scores of the other students are distinct integers with the lowest being 30, then the maximum possible score of the toppers is",
-    "explanation": "Sum (25 students) = 25 × 50 = 1250 Let the score of each topper = x, sum (5 toppers) = 5x Remaining students = 20 To maximize the score of the topper, we have to minimize the remaining score with 30 being least and all distinct integer Sum (20 students minimum) = 30 + 31 + 32 + … 20 values = 20/2 (2 × 30 + 19 × 1) = 790 So, Sum (5 toppers) = 5x = 1250 – 790 = 460 Hence, the score of each topper (maximum) = 460/5 = 92",
+    "explanation": "Total score = 25 x 50 = 1250. The 20 non-toppers have distinct integer scores with the lowest being 30; to maximise the toppers' common score we minimise the other scores: 30 + 31 + ... + 49 = 790. Then 5x = 1250 - 790 = 460, so x = 92 (and 92 > 49, so the toppers really are the top scorers).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -596,9 +652,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "92",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

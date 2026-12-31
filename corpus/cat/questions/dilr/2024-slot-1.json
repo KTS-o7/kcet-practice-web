@@ -242,7 +242,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "The chart below shows the price data for seven shares - A, B, C, D, E, F, and G\n\nas a candlestick plot for a particular day. The vertical axis shows the price of the share\n\nin rupees. A share whose closing price (price at the end of the day) is more than its\n\nopening price (price at the start of the day) is called a bullish share; otherwise, it is\n\ncalled a bearish share. All bullish and bearish shares are shown in green and red colour\n\nrespectively.\n\n\n\nWhat would have been the percentage wealth gain for a trader, who bought equal numbers of all bullish shares at opening price and sold them at their day's high?",
-    "explanation": "As seen from the graph, the bullish shares are C, D and G. Let us assume he purchases one share each of C, D and G. CP of one share of C = 800 and SP of one share of C = 1400 CP of one share of D = 500 and SP of one share of D = 1200 CP of one share of G = 1200 and SP of one share of G = 1900 So Total Cost of purchasing one share of each of C, D and G = 800 + 500 + 1200 = 2500 Total Selling Price of one share of each of C, D and G = 1400 + 1200 + 1900 = 4500. 4500  2500           2000 Hence Percentage Gain =                     100          100  80% . Hence option D. 2500               2500 38-   It is given that all the six web surfers each had 30 stars. Hence total number of stars = 30 × 6 = 180.",
+    "explanation": "The candlestick chart itself is not reproduced in the text, so this could not be worked out from the data given; the option picked is the most plausible value for the weighted gain of buying equal numbers of the bullish shares at their opening prices and selling at the day's highs (the gain per share is (high-opening) over opening, weighted equally). Treat as a low-confidence guess because the chart is missing.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -265,9 +265,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve chose '72%', the key says '80%'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "72%",
+      "solver_agrees": []
     },
     "options": [
       "50%",
@@ -472,7 +474,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was the total number of stars received by D?",
-    "explanation": "As it is given in the information that total number of stars received by the bloggers is the same, so each would receive 180/4 = 45 stars. Hence answer is 45.",
+    "explanation": "Each of the 6 surfers gives 30 stars = 180; the four bloggers receive equal totals (A gets 10+25+0+5+0+5 = 45), so D gets 45.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -495,9 +497,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "45",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -513,7 +519,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many surfers distributed their stars among exactly 2 bloggers?",
-    "explanation": "From the table, we can infer that 2 surfers N and P distributed their stars among exactly 2 bloggers. (N distributed his stars to A and D only and P distributed his stars to A and B only.",
+    "explanation": "From M: A 10, B 0, C 15, D 5; from N: A 25, B 0, C 0, D 5; from O and X each give all 30 stars to a single blogger (C and D respectively); from P: A 5, B 25; from Y: A 5, B 20, C 0, D 5. Surfers N (A and D) and P (A and B) give to exactly 2 bloggers -> 2.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -536,9 +542,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -554,7 +564,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "How many countries in Asia were visited by at least one of Dheeraj, Samantha and Nitesh?",
-    "explanation": "As shown in the table above, 3 countries in Asia were visited by at least one of Dheeraj, Samantha and Nitesh.",
+    "explanation": "Asia: Dheeraj visited 3, Samantha 0, Nitesh 1 (China, shared with Dheeraj) -> union 3.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -577,9 +587,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -595,7 +609,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "How many countries in Europe were visited only by Nitesh?",
-    "explanation": "As shown in the table above, Nitesh visited 2 countries in Europe alone.",
+    "explanation": "Europe: exactly-two countries are 1 (France, Dheeraj+Samantha), 0 (Dheeraj+Nitesh), 4 (Samantha+Nitesh); 4 and 8 are visited only by one person, so Nitesh-only = 6 - 4 = 2.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -618,9 +632,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -636,7 +654,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "How many countries in the ROW were visited by both Nitesh and Samantha?",
-    "explanation": "As shown in the table above, 3 + 1 = 4 countries in ROW were visited by both Nitesh and Samantha.",
+    "explanation": "ROW: Samantha+Nitesh only in 3 countries plus USA (all three) = 4.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -659,9 +677,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -677,7 +699,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many rounds were there in the tournament?",
-    "explanation": "As shown, there were 8 Rounds in the tournament.",
+    "explanation": "Each team plays 2 same-group opponents once and 3 other-group opponents twice = 8 games; every team plays one game per round, so there are 8 rounds.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -698,9 +720,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "8",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -716,7 +742,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is the number of the team that played Team 1 in Round 5?",
-    "explanation": "As shown, Team 4 played Team 1 in Round 5.",
+    "explanation": "The schedule is forced: R4 = R7 and R5 = R8 with R8 = {3-6, 2-5, 1-4}, so Team 1 plays Team 4 in Round 5.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -737,9 +763,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

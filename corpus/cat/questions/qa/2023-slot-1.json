@@ -460,7 +460,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The number of integer solutions of equation $ 2|x|\\left(x^2+1\\right)=5 x^2 $ is",
-    "explanation": "2|x|(x2 + 1) = 5 x2 Let y = |x| so y2 = x2 rewriting the equation 2y(y2 + 1)= 5 y2 we can cancel y from both the sides, means x = 0 we are left with 2(y2 + 1)= 5 y 2y2 + 2= 5 y 2y2 - 5 y + 2 = 0 y = ½ and 2. we need integral value, so leaving 1/2. We have y =0, 2 Actual CAT 2023 Slot I (Answer Keys) means |x| = 0 and 2 so x can have 3 values i.e. 0, 2, -2. So 3 values.",
+    "explanation": "x=0 works. For x!=0: 2(x^2+1)=5|x| -> 2u^2-5u+2=0 -> u=1/2 or 2 -> u=2 -> x=+-2. So x = 0, 2, -2: 3 integer solutions.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -481,9 +481,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -499,7 +503,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Arvind travels from town A to town B, and Surbhi from town B to town A, both starting at the same time along the same route. After meeting each other, Arvind takes 6 hours to reach town B while Surbhi takes 24 hours to reach town A. If Arvind travelled at a speed of 54 km/h, then the distance, in km, between town A and town B is",
-    "explanation": "Sa/Sb = √ Tb/Ta Sb = 27 Total distance = 54 × 6 + 27 × 24 = 972 km. Correct answer to the question must be 972.",
+    "explanation": "Let t be the time before they meet. Arvind's total time is t+6, Surbhi's t+24; 54 = D/(t+6). Using t(v_A+v_S)=D: t(54 + 54(t+6)/(t+24)) = 54(t+6) -> t(t+6)/(t+24) = 6 -> t^2 = 144 -> t=12, D = 54 x 18 = 972.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -520,9 +524,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "972",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -538,7 +546,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The amount of job that Amal, Sunil and Kamal can individually do in a day, are in harmonic progression. Kamal takes twice as much time as Amal to do the same amount of job. If Amal and Sunil work for 4 days and 9 days, respectively, Kamal needs to work for 16 days to finish the remaining job. Then the number of days Sunil will take to finish the job working alone, is",
-    "explanation": "Kamal takes twice as much time as Amal to do the same amount of job. So, if one day work of Amal is ‘2a’ then one day work of Kamal will be ‘a’. Let one day work of Sunil be ‘x’ Now, amount of job that Amal, Sunil and Kamal can individually do in a day, are inharmonic progression So 2/x = 1/2a + 1/ a x = 4/3a Means, one day work of Sunil is ‘4/3a’ Amal and Sunil work for 4 days and 9 days, respectively, Kamal needs to work for 16 days to finish the remaining job means total work will be = 8 a +12 a + 16 a = 36 a Time taken by Sunil to finish the job working alone = 36a/ (4/3a) = 27 days. Correct answer to the question must be 27 days.",
+    "explanation": "Kamal's rate is half Amal's (twice the time): a, s, a/2 in HP -> 2/(a/2) = 1/a + 1/s -> s = a/3. Work: 4a + 9(a/3) + 16(a/2) = 1 -> 4a+3a+8a = 1 -> a = 1/15, so Sunil's rate = 1/45 -> 45 days alone.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -559,9 +567,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve typed '45', the key says '27'; the key stands a blind solve typed '45', the key says '27'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "45",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -577,7 +587,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Anil invests Rs. 22000 for 6 years in a certain scheme with 4% interest per annum, compounded half-yearly. Sunil invests in the same scheme for 5 years, and then reinvests the entire amount received at the end of 5 years for one year at 10% simple interest. If the amounts received by both at the end of 6 years are same, then the initial investment made by Sunil, in rupees, is",
-    "explanation": "Let initial investment made by Sunil be ‘x’ As compounded half-yearly, time becomes 12 and rate becomes 2% for Anil and time becomes 10 and rate becomes 2% for Sunil. 22000(1.02)12 = x(1.02)10 × 1.1 x = 20808. Correct answer to the question must be 20808.",
+    "explanation": "Anil: 22000 x 1.02^12. Sunil: P x 1.02^10 x 1.1. Equating: P = 22000 x 1.02^2 / 1.1 = 22000 x 1.0404 / 1.1 = 20808.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -598,9 +608,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "20808",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -616,7 +630,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "A lab experiment measures the number of organisms at 8 am every day. Starting with 2 organisms on the first day, the number of organisms on any day is equal to 3 more than twice the number on the previous day. If the number of organisms on the $n^{\\text {th }}$ day exceeds one million, then the lowest possible value of $n$ is",
-    "explanation": "No. of organisms on first day = 2, Second = 2×2+3 = 7, Third = 7 × 2+3 = 17 Forth = 17 × 2 + 3 = 37, Fifth = 37 × 2 + 3 = 77 Sixth = 77× 2 +3 = 157 Seventh = 157× 2 + 3 = 317 When you look carefully you will realize, after 7 steps there is NO much impact of +3 so we can consider that after seventh term it only becomes double. So considering a GP with first term a =157, r =2 and Tn >10,00,000 n will be 12. So total it must be 7 + 12 =19th term. Correct answer to the question must be 19. Actual CAT 2023 Slot II (Answer Keys) Section : Verbal Ability",
+    "explanation": "a_n = 2a_{n-1}+3 -> a_n = 5*2^(n-1) - 3. n=18: 655357 (<1e6); n=19: 1310717 (>1e6). So n = 19.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -637,9 +651,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "19",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

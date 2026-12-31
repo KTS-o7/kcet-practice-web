@@ -1,9 +1,47 @@
 [
   {
-    "id": "cat-2026-s1-q60",
+    "id": "cat-2026-s1-q59",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "would have. Had he actually increased the price by 31%, the final price, in rupees, of the item would have been\nA) 1143 B) 1179 C) 1211 D) 1183\nQ.59\nFor positive real numbers x and y, the minimum possible value of , is\nA) B) 6 C) 5 D)\n\nAn amount of money invested for two years at a certain simple rate of interest, results in an amount that is 4% less than the amount that would have resulted if the interest had compounded annually for these two years. The rate of interest, in percentage, is",
+    "stem": "For positive real numbers x and y, the minimum possible value of , is",
+    "explanation": "Expanding: For t = by AM ≥ GM, with equality at t = 1. Minimum value = +2= .",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 59,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 59,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "option order rebuilt from the source page: the booklet prints this question's options as unreadable glyphs",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "$\\frac{36}{5}$",
+      "6",
+      "5",
+      "$\\frac{26}{5}$"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "cat-2026-s1-q60",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "An amount of money invested for two years at a certain simple rate of interest, results in an amount that is 4% less than the amount that would have resulted if the interest had compounded annually for these two years. The rate of interest, in percentage, is",
     "explanation": "Let the principal invested be ₹P and the annual rate of interest be r%. The amount after 2 years at simple interest is: A₁ = P + (P × r × 2)/100. = P(1 + 2r/100). The amount after 2 years at compound interest is: A₂ = P(1 + r/100)². According to the question, the simple-interest amount is 4% less than the compound-interest amount. Hence, P(1 + 2r/100) = P(1 + r/100)² × 96/100. Cancelling P and simplifying, 1 + 2r/100 = (1 + r/100)² × 24/25. Let t = r/100. Then, 1 + 2t = (1 + t)² × 24/25. 25(1 + 2t) = 24(1 + 2t + t²). 25 + 50t = 24 + 48t + 24t². 24t² − 2t − 1 = 0. Factorising, 24t² − 6t + 4t − 1 = 0. 6t(4t − 1) + 1(4t − 1) = 0. (6t + 1)(4t − 1) = 0. Therefore, t = −1/6 or t = 1/4. Since the rate of interest is positive, t = 1/4. Thus, r/100 = 1/4, giving r = 25%.",
     "status": "verified",
     "in_syllabus": true,
@@ -36,6 +74,82 @@
       "20"
     ],
     "answer": 2
+  },
+  {
+    "id": "cat-2026-s1-q47",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "If the roots of the equation x4 - x2 + qx + 16 = 0 are in arithmetic progression, then p + q equals",
+    "explanation": "The equation has no x3 term, so the sum of the four roots is 0. Four roots in AP with sum 0 can be written as −3d, −d, d, 3d. Then the polynomial is (x2 − d2 )(x2 − 9d2 ) = x4 − 10d2 x2 + 9d4 . Comparing with x4 − x2 + qx + 16: the x- term gives q = 0; the constant gives 9d4 = 16, so d2 = ; the x2 -term gives = 10d2 = , so p = 40. Hence p + q = 40.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 47,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 47,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "20",
+      "48",
+      "40",
+      "32"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "cat-2026-s1-q68",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "The domain of the real-valued function is",
+    "explanation": "The square root needs x + 3 ≥ 0, i.e. x ≥ −3. The denominator must not be zero: → x ≠ −2. Domain = [−3, −2) ∪ (−2, ∞).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 68,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 68,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "[–3, –2) ∪ (–2, ∞)",
+      "(–2, ∞)",
+      "(–3, –2) ∪ ( –2, ∞)",
+      "[–3, ∞)"
+    ],
+    "answer": 0
   },
   {
     "id": "cat-2026-s1-q65",
@@ -79,7 +193,7 @@
     "id": "cat-2026-s1-q54",
     "subject": "qa",
     "chapter": "numbers",
-    "stem": "item B is sold at a price which is 375 rupees less than the selling price of item A to earn a profit of 20%. If four units of item A and six\nunits of item B are sold, then the total profit earned, in rupees, is\nA) 3000 B) 2800 C) 2000 D) 2400\n\nTwo cubes are such that the length of a side of one cube is the reciprocal of the length of a side of the other cube. If the sum of the total surface areas of these two cubes is 474 sq. cm, then the sum of the volumes of these two cubes, in cc, is",
+    "stem": "Two cubes are such that the length of a side of one cube is the reciprocal of the length of a side of the other cube. If the sum of the total surface areas of these two cubes is 474 sq. cm, then the sum of the volumes of these two cubes, in cc, is",
     "explanation": "Let the sides be a and . → → → . Sum of volumes = 729 − 27 = 702 cc.",
     "status": "verified",
     "in_syllabus": true,
@@ -117,7 +231,7 @@
     "id": "cat-2026-s1-q56",
     "subject": "qa",
     "chapter": "geometry",
-    "stem": "item B is sold at a price which is 375 rupees less than the selling price of item A to earn a profit of 20%. If four units of item A and six\nunits of item B are sold, then the total profit earned, in rupees, is\nA) 3000 B) 2800 C) 2000 D) 2400\nsurface areas of these two cubes is 474 sq. cm, then the sum of the volumes of these two cubes, in cc, is\nA) 702 B) 729 C) 756 D) 720\ntill he meets Brinda. If the speed of Ajay is x times the speed of Brinda, then the fraction of the distance PQ that Brinda travels when she\nmeets Ajay, is\nActual CAT 2026 Slot I 12\nA) B) C) D)\n\nA solution M is prepared by mixing a 10% acid solution P with a 40% acid solution Q in some ratio by volume. This solution is then combined with a 70% acid solution in the ratio 3 : 2 by volume to obtain a 50% acid solution. All acid solutions consist of only acid and water. The ratio of the volumes of solutions P and Q used to form the solution M, is",
+    "stem": "A solution M is prepared by mixing a 10% acid solution P with a 40% acid solution Q in some ratio by volume. This solution is then combined with a 70% acid solution in the ratio 3 : 2 by volume to obtain a 50% acid solution. All acid solutions consist of only acid and water. The ratio of the volumes of solutions P and Q used to form the solution M, is",
     "explanation": "Let M be m% acid. Mixing M and the 70% solution in the ratio 3 : 2 gives 50%: 3m + 2 × 70 = 5 × 50 → m = . By alligation for P (10%) and Q (40%) giving :P:Q= = 1 : 8.",
     "status": "verified",
     "in_syllabus": true,
@@ -154,8 +268,8 @@
   {
     "id": "cat-2026-s1-q61",
     "subject": "qa",
-    "chapter": "algebra",
-    "stem": "would have. Had he actually increased the price by 31%, the final price, in rupees, of the item would have been\nA) 1143 B) 1179 C) 1211 D) 1183\nQ.59\nFor positive real numbers x and y, the minimum possible value of , is\nA) B) 6 C) 5 D)\nwould have resulted if the interest had compounded annually for these two years. The rate of interest, in percentage, is\nA) 15 B) 5 C) 25 D) 20\n\nLet N be a 4-digit natural number in which 4 and 7 appear as adjacent digits at least once. If N is also divisible by 15, the number of possible distinct values of N is",
+    "chapter": "numbers",
+    "stem": "Let N be a 4-digit natural number in which 4 and 7 appear as adjacent digits at least once. If N is also divisible by 15, the number of possible distinct values of N is",
     "explanation": "Since N is divisible by 15, its last digit must be either 0 or 5, and the sum of its digits must be divisible by 3. Therefore, the adjacent pair 47 or 74 must occupy either the 1st and 2nd positions or the 2nd and 3rd positions. The sum of the digits in this pair is 11. Case 1: The adjacent pair occupies the 1st and 2nd positions. If the last digit is 0, the 3rd digit can be 1, 4 or 7 to make the digit sum divisible by 3. Similarly, if the last digit is 5, the 3rd digit can be 2, 5 or 8. Thus, there are 2 × 6 = 12 possible numbers. Case 2: The adjacent pair occupies the 2nd and 3rd positions. The 1st digit has the same three possible choices for each of the two possible last digits (0 or 5). Hence, this case also gives 2 × 6 = 12 possible numbers. However, the numbers 4740 and 7470 are counted in both cases. Therefore, the total number of possible numbers is: 12 + 12 − 2 = 22.",
     "status": "verified",
     "in_syllabus": true,
@@ -226,6 +340,44 @@
       "2400"
     ],
     "answer": 0
+  },
+  {
+    "id": "cat-2026-s1-q63",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "If α, β and γ are the three roots of the equation 26x - 2 - 7 × 24x - 2 + 7 × 22x - 1 - 2 = 0, then the maximum possible value of α + 2β + 3γ is",
+    "explanation": "Put . Then , so = 0, i.e. t³ − 7t² + 14t − 8 = 0= (t − 1)(t − 2)(t − 4). So, t = 1, 2, 4 i.e. 2x = 0, 1, 2 and the roots are 0, , 1. α + 2β + 3γ is largest when the largest root gets the largest coefficient i.e. 0 + 2( )+ 3(1) = 4.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 63,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 63,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "17",
+      "2",
+      "4",
+      "8"
+    ],
+    "answer": 2
   },
   {
     "id": "cat-2026-s1-q58",
@@ -570,6 +722,45 @@
     "selection": "typed",
     "accepted_text": [
       "28"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s1-q57",
+    "subject": "qa",
+    "chapter": "numbers",
+    "stem": "If a, b are natural numbers such that , and the highest common factor of a and b is 3, then 2a + 3b equals",
+    "explanation": ". Also log₄ 9 = log₂ 3 and log₈ 27 = log₂ 3, so log₂ 3 + log₄ 9 + log₈ 27 = 3 log₂ 3. Product = × 3 log₂ 3 = . So = ; with HCF(a, b) = 3, a = 15 and b = 6. Hence 2a + 3b = 30 + 18 = 48.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 57,
+      "file": "sources/cat/2026/booklet-slot-I.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 57,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "48"
     ],
     "scoring": {
       "correct": 3,

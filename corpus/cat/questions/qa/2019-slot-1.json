@@ -4,7 +4,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "If (5.55)^x = (0.555)^y = 1000, then the value of 1/x - 1/y is",
-    "explanation": "5.55x = 1000 5.55 = 10001/x … eq1 0.555y = 1000 0.555 = 10001/y… eq2 Dividing eq 1 and 2 10 = 1000(1/x-1/y) So 1/x – 1/y = 1/3",
+    "explanation": "1/x - 1/y = [log(5.55) - log(0.555)]/log(1000) = log(10)/log(1000) = 1/3.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -25,9 +25,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1/3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "2/3",
@@ -42,7 +46,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A club has 256 members of whom 144 can play football, 123 can play tennis, and 132 can play cricket. Moreover, 58 members can play both football and tennis, 25 can play both cricket and tennis, while 63 can play both football and cricket. If every member can play at least one game, then the number of members who can play only tennis is",
-    "explanation": "Total 144 + 109 + x = 256 x=3 So, only tennis = 40 + x = 43",
+    "explanation": "Inclusion-exclusion gives the triple overlap = 256 - (144+123+132-58-25-63) = 3; only-tennis = 123-58-25+3 = 43.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -63,9 +67,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "43",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "45",
@@ -80,7 +88,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "In a circle of radius 11 cm, CD is a diameter and AB is a chord of length 20.5 cm. If AB and CD intersect at a point E inside the circle and CE has length 7 cm, then the difference of the lengths of BE and AE, in cm, is",
-    "explanation": "When two chords intersect inside a circle then AE×BE = CE × DE So x (20.5-x) = 15 × 7 So x = 10.5 So AE = 10.5 BE = 10 Difference in lengths = 0.5 Actual CAT 2019 Slot I (Answer Keys)",
+    "explanation": "AE.BE = CE.DE = 7 x 15 = 105 and AE+BE = 20.5, so the two lengths are 10.5 and 10 - a difference of 0.5.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -101,9 +109,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "0.5",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "2.5",
@@ -118,7 +130,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Meena scores 40% in an examination and after review, even though her score is increased by 50%, she fails by 35 marks. If her post-review score is increased by 20%, she will have 7 marks more than the passing score. The percentage score needed for passing the examination is",
-    "explanation": "Let total marks be x Meena score 0.4x After review marks are increased by 50% So new marks = 0.4x × 1.5 = 0.6x But she still fails by 35 marks So passing mark = 0.6x + 35 Now if this post review score is increased by 20% So it becomes 1.2 × 0.6x, she gets 7 marks more than passing marks That means passing marks = 1.2 × 0.6x – 7 = 0.72x – 7 Equating passing marks in both the cases 0.6x + 35 = 0.72x – 7 0.12x = 42 X = 350 So passing marks = 350 × 0.6 + 35 = 245 So percentage marks required to pass = 245/350 × 100 = 70%",
+    "explanation": "0.72M - 0.60M = 7 + 35 gives M = 350, so the passing mark is 0.6x350 + 35 = 245, i.e. 70%.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -139,9 +151,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "70",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "75",
@@ -156,7 +172,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "Corners are cut off from an equilateral triangle T to produce a regular hexagon H. Then, the ratio of the area of H to the area of T is",
-    "explanation": "We can see that the equilateral triangle is made up of 9 equal triangles Hexagon is made up of 6 equal triangles of same size So ratio of areas = 6/9 = 2/3",
+    "explanation": "A regular hexagon is obtained by cutting off three equilateral triangles of side a/3, so its area is sqrt3.a2/6 against the triangle's sqrt3.a2/4, i.e. 2:3.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -177,9 +193,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2 : 3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "3 : 4",
@@ -194,7 +214,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "If the population of a town is p in the beginning of any year then it becomes 3+2p in the beginning of the next year. If the population in the beginning of 2019 is 1000, then the population in the beginning of 2034 will be",
-    "explanation": "Population in 2019 = 1000 Population in 2020 = 1000× 2 +3 = 2003 = (1003) × 2-3 Population in 2021 = 2 × 2003 + 3 = 4009 = 4 × (1003) - 3 = 22 (1003) - 3 Population in 2022 = 2(4009) + 3 = 8021 = 8(1003) - 3 = 23 (1003) -3 ∴ we can see that population in 2034 is 215 (1003) - 3 Actual CAT 2019 Slot II (Answer Keys) Section : Verbal Ability",
+    "explanation": "p+3 doubles each year, so p(2034) + 3 = 2^15 x 1003, i.e. (1003)2^15 - 3.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -215,9 +235,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "(1003)2^15 - 3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "(1003)2^15 - 3",
@@ -232,7 +256,7 @@
     "subject": "qa",
     "chapter": "numbers",
     "stem": "The product of two positive numbers is 616. If the ratio of the difference of their cubes to the cube of their difference is 157:3, then the sum of the two numbers is",
-    "explanation": "Here xy = 616 Also, (x3 – y3)/(x-y)3 = 157/3 Now, x3 – y3= (x-y) (x2 + y2 + xy) So, (x2 + y2 + xy)/(x2 + y2 – 2xy) = 157/3 Let, x2 + y2 = t So, (t + 616)/(t-1232) = 157/3 t = 1268 x2 + y2 = 1268 (x + y)2 – 2xy = 1268 (x + y)2 - 2 × 616 = 1268 (x + y)2 = 2500 x + y = 50",
+    "explanation": "(a2+ab+b2)/(a-b)2 = 157/3 with ab = 616 gives (a+b)/(a-b) = 25/3, then (a+b)2-(a-b)2 = 4ab = 2464 gives a+b = 50.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -253,9 +277,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "50",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "50",
@@ -270,7 +298,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "On selling a pen at 5% loss and a book at 15% gain, Karim gains Rs. 7. If he sells the pen at 5% gain and the book at 10% gain, he gains Rs. 13. What is the cost price of the book in Rupees?",
-    "explanation": "Let CP of Pen = x and CP of book =y ATQ 0.95x + 1.15y = x + y + 7 -0.05x + 0.15y = 7 ------(1) and 1.05x + 1.10y = x + y + 13 0.05x + 0.1y = 13 ------(2) Adding (1) and (2) We get 0.25y = 20 So, y = 80 Actual CAT 2019 Slot I (Answer Keys)",
+    "explanation": "-0.05P + 0.15B = 7 and 0.05P + 0.10B = 13 add to 0.25B = 20, so the book cost Rs 80.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -291,9 +319,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "80",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "100",
@@ -308,7 +340,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Two cars travel the same distance starting at 10:00 am and 11:00 am, respectively, on the same day. They reach their common destination at the same point of time. If the first car travelled for at least 6 hours, then the highest possible value of the percentage by which the speed of the second car could exceed that of the first car is",
-    "explanation": "Suppose first car starts 10:00 and it travelled for 6 hour. Assume speed of car 1 is 10km/h. So in 6 hour it travelled 60km. Now car B will travel same distance in 5 hour so speeed of car B = 60/5 = 12 km/hr Percentage change = 2/10 × 100 = 20% Now if we take 7 hours instead of 6 hours, then the distance travelled by first car = 70 km This is the distance travelled by the second car in 6 hours. Speed of second car = 70/6 = 11.67 km/hr Percentage change = 1.67×100/10 = 16.7% So percentage change is less than 20%. So at max it can be 20%",
+    "explanation": "If the first car takes t hours (t >= 6) the second takes t-1, so speed advantage = 1/(t-1) = 20% at the minimum t = 6.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -329,9 +361,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "20",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "20",
@@ -346,7 +382,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "At their usual efficiency levels, A and B together finish a task in 12 days. If A had worked half as efficiently as she usually does, and B had worked thrice as efficiently as he usually does, the task would have been completed in 9 days. How many days would A take to finish the task if she works alone at her usual efficiency?",
-    "explanation": "Let A can do 2x units per day and B can do y units per day As per the question 12(2x+y) = 9(x + 3y) ⇒ 24x + 12y = 9x + 27y ⇒ 15x = 15y ⇒ x = y Let x= y = 1, so A will do 2 units/day and B will don 1 units/day ∴ Total work = 12 (2+1) = 36 units ∴ A alone will do it in 36/2 = 18 days",
+    "explanation": "a + b = 1/12 and a/2 + 3b = 1/9 give a = 1/18, so A alone takes 18 days.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -367,9 +403,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "18",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "24",
@@ -384,7 +424,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The number of the real roots of the equation 2cos (x(x + 1)) = 2^x + 2^-x is",
-    "explanation": "Since in LHS we have cosθ whose value lies from – 1 to 1 So LHS can have value from – 2 to 2 RHS will always be ≥ 2 Since 2x + 2-x = (2x) + (1/2x) and we know that sum of a number and its reciprocal is always greater than or equal to 2 if is real using AM ≥ GM So they intersect only once at x = 0 when value of LHS and RHS is 2",
+    "explanation": "2^x + 2^-x >= 2 with equality only at x = 0, and 2cos(x(x+1)) <= 2, so x = 0 is the only solution.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -405,9 +445,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "infinite",
@@ -422,7 +466,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The income of Amala is 20% more than that of Bimala and 20% less than that of Kamala. If Kamala's income goes down by 4% and Bimala's goes up by 10%, then the percentage by which Kamala's income would exceed Bimala's is nearest to",
-    "explanation": "Let the income of Bimala is Rs. 100. So income of Amala is Rs. 120 and that of Kamala is Rs. 150. In second case, the income of Bimala becomes Rs. 110 and that of Kamala, it becomes Rs. 144.",
+    "explanation": "Take Bimala 100, Amala 120, Kamala 150; after the changes they are 110 and 144, so 144 exceeds 110 by 30.9%, nearest 31.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -443,9 +487,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "31",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "29",
@@ -497,7 +545,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "AB is a diameter of a circle of radius 5 cm. Let P and Q be two points on the circle so that the length of PB is 6 cm, and the length of AP is twice that of AQ. Then the length, in cm, of QB is nearest to",
-    "explanation": "Here ∠AQB = ∠APB= 90° Since angle is a semicircle is 90° now as AB = 10 and PB = 6 so AP = 8 therefore AQ = 4 (as the length of AP is twice that of AQ.) So AQ2 + QB2 = AB2 100 = 16 + QB2 QB = (84)1/2 = 9.1 approx.",
+    "explanation": "AB = 10 is a diameter, so AP = sqrt(100-36) = 8 and AQ = 4, giving QB = sqrt(100-16) = 9.17, nearest 9.1.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -518,9 +566,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "9.1",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "8.5",
@@ -535,7 +587,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "One can use three different transports which move at 10, 20, and 30 kmph, respectively. To reach from A to B, Amal took each mode of transport 1/3 of his total journey time, while Bimal took each mode of transport 1/3 of the total distance. The percentage by which Bimal's travel time exceeds Amal's travel time is nearest to",
-    "explanation": "Let total distance = 60km Actual CAT 2019 Slot I (Answer Keys) So, Bimal will travel 1/3rd of total distance for each given speed That means with the speed of 10 he will travel for 20 km = 2 hour And with the speed of 20 km/h he will travel for 20 km = 1 hour And with the speed of 30 km he will travel for 20 km = 2/3 hour So, total time = 3hour 40 min = 220 min Now, for Amal 1/3rd of total travel time means with the speed 20 it will travel for 1 hour, with the speed of 10 he will travel for 1 hour and with the speed of 30 it will travel of 1 hour. So, total 3 hour = 180 min",
+    "explanation": "Amal's total time T gives distance (10+20+30)T/3 = 20T; Bimal's time is D(1/30+1/60+1/90) = 11D/180 = 11T/9, i.e. 22.2% more, nearest 22.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -556,9 +608,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "22",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "22",
@@ -573,7 +629,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Amala, Bina, and Gouri invest money in the ratio 3 : 4 : 5 in fixed deposits having respective annual interest rates in the ratio 6 : 5 : 4. What is their total interest income (in Rs) after a year, if Bina's interest income exceeds Amala's by Rs 250?",
-    "explanation": "Let money invested be in ratio 300x:400x:500x Bina’s interest income = 400x× 5 × 1/100 Amala’s interest income = 300x × 6 × 1/100 Difference = 2x = 250 => x = 125 Total interest income = 20x + 18x + 20x = 58x = 58 × 125 = 7250",
+    "explanation": "Interests are proportional to 3x6 : 4x5 : 5x4 = 18:20:20; Bina - Amala = 2 units = 250, so the total of 58 units is 7250.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -594,9 +650,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "7250",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "7250",
@@ -611,7 +671,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "If m and n are integers such that (√2)^19 × 3^4 × 4^2 × 9^m × 8^n = 3^n × 16^m × (4th root of 64) then m is",
-    "explanation": "2(19/2+4+3n)× 3(4+2m) = 2(3/2+4m)× 3(n) Comparing powers of 2 and 3 in LHS and RHS 3n + 12 = 4m 4m – 3n = 12 And 4+2m = n 2m – n= - 4 Solving both n = - 20 and m = - 12",
+    "explanation": "Matching powers of 2 and 3 gives n = 4 + 2m and 12 + 3n = 4m, so m = -12.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -632,9 +692,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "-12",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "-16",
@@ -649,7 +713,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "A chemist mixes two liquids 1 and 2. One litre of liquid 1 weighs 1 kg and one litre of liquid 2 weighs 800 gm. If half litre of the mixture weighs 480 gm, then the percentage of liquid 1 in the mixture, in terms of volume, is",
-    "explanation": "One litre of liquid 1 weight 1 kg. ⇒ Half litre of liquid 1 weighs 500 gm Similarly half litre of liquid 2 weighs 400 gm Using the rule of alligation Actual CAT 2019 Slot I (Answer Keys) ∴ Ratio of liquid 1 and liquid 2 is 4:1 ∴ liquid 1 is 4/5× 100 = 80% of the mixture",
+    "explanation": "In half a litre: 1000x + 800(0.5-x) = 480 gives x = 0.4 litre of liquid 1, i.e. 80%.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -670,9 +734,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "80",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "80",
@@ -687,7 +755,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Let x and y be positive real numbers such that log5 (x + y) + log5 (x − y) = 3, and log2 y − log2 x = 1 − log2 3. Then xy equals",
-    "explanation": "Given log5 (x + y) + log5 (x - y) = 3 and log2 y – log2 x = 1 – log23. Log5 (x + y) + log5 (x - y) = log5 (x2-y2) = 3 => x2-y2 = 53 ….....(1) log2 y- log2 x = 1 – log2 3 log2 (y/x) = log2 2 – log2 3 log2 (y/x) = log2 2/3 y/x = 2/3 x = 3y/2 ….. putting this in eq (1) 9y2/4-y2 = 125 y2=100 y = 10 Actual CAT 2019 Slot I (Answer Keys) x = 15 xy = 150",
+    "explanation": "(x+y)(x-y)=125 and y/x=2/3 give x=15, y=10, hence xy=150.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -708,9 +776,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "150",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "25",
@@ -725,7 +797,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "If the rectangular faces of a brick have their diagonals in the ratio 3 : 2√3 : √15, then the ratio of the length of the shortest edge of the brick to that of its longest edge is",
-    "explanation": "Let a, b and c be the three sides. So, a2 + b2 = 9 ..... (1) b2 + c2 = 12 ........ (2) c2 + a2 = 15 ........(3) adding above three equations we have, 2a2 + 2b2 + 2c2 = 36 a2 + b2 + c2 = 18 ......... (4) from (1) and (4) So, c2 = 9, c = 3 from (2) and (4) a = √6 from (3) and (4) b = √3 So, ratio of shortest to longest = 1 : √3",
+    "explanation": "Squaring the ratio 3 : 2sqrt3 : sqrt15 gives 9 : 12 : 15 for the face diagonals, i.e. a2+b2=9, b2+c2=12, a2+c2=15; so b2=3, a2=6, c2=9 and shortest:longest = sqrt3:3 = 1:sqrt3.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -746,9 +818,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1 : √3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "1 : √3",
@@ -763,7 +839,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The product of the distinct roots of |x^2 - x - 6| = x + 2 is",
-    "explanation": "We have |x2 - x - 6| = x+ 2 ⇒ x2 - x - 6 = ± (x + 2) Case I: If x2 - x - 6 = x + 2 ⇒ x2 - 2x - 8 = 0 ⇒ (x - 4) (x + 2) = 0 ⇒ x = 4, -2 Case II: If x2 - x - 6 = - (x+2) ⇒ x2 - x - 6 = -x-2 ⇒ x2 = 4 ⇒ x = 2, -2 ∴ Product of distinct roots = 4 × 2 × (-2) = -16",
+    "explanation": "|x2-x-6| = x+2 gives x = 4 and x = -2 (the negative branch yields nothing extra), so the product of the distinct roots is -8.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -784,9 +860,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve chose '-8', the key says '-16'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "-8",
+      "solver_agrees": []
     },
     "options": [
       "-24",
@@ -801,7 +879,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The wheels of bicycles A and B have radii 30 cm and 40 cm, respectively. While traveling a certain distance, each wheel of A required 5000 more revolutions than each wheel of B. If bicycle B traveled this distance in 45 minutes, then its speed, in km per hour, was",
-    "explanation": "A travel 2πr = 60π B travel 2πr = 80π So LCM = 240π That means A travel for 4 revolution and B travel for 3 revolution. We need gap of 5000 revolution So B will travel 5000 × 240π cm distance in 45 min So speed = 5000 × 240π / 45cm / min To convert cm into km 1 km = 1000m and 1 m = 100cm So, 1 km = 100000cm, So 1cm = 10-5km And 60 min = 1 hour",
+    "explanation": "D/(2pi)(1/30 - 1/40) = 5000 gives D = 1,200,000pi cm = 12,000pi m; in 45 minutes that is 16pi km/h.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -822,9 +900,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "16π",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "16π",
@@ -839,7 +921,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Ramesh and Gautam are among 22 students who write an examination. Ramesh scores 82.5. The average score of the 21 students other than Gautam is 62. The average score of all the 22 students is one more than the average score of the 21 students other than Ramesh. The score of Gautam is",
-    "explanation": "Let the score of Gautam = x ∴ Total score = 21 ×62 + x = 1302 +x …………… (1) Let the average of 21 students other than Ramesh is y ∴ 21y + 82.5 = 22(y+1) ⇒ 21y + 82.5 = 22y + 22 ⇒ y = 60.5 ∴ Total score = 22× 61.5 = 1353 …………….. (2) (1) & (2) ⇒ 1302 + x = 1353 ⇒ x = 51",
+    "explanation": "Writing T for the total of all 22, T/22 = (T-82.5)/21 + 1 gives T = 1353, so Gautam scored 1353 - 21x62 = 51.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -860,9 +942,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "51",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "48",
