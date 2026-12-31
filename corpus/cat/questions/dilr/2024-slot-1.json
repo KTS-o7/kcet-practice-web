@@ -238,6 +238,48 @@
     "answer": 2
   },
   {
+    "id": "cat-2024-s1-q37",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "The chart below shows the price data for seven shares - A, B, C, D, E, F, and G\n\nas a candlestick plot for a particular day. The vertical axis shows the price of the share\n\nin rupees. A share whose closing price (price at the end of the day) is more than its\n\nopening price (price at the start of the day) is called a bullish share; otherwise, it is\n\ncalled a bearish share. All bullish and bearish shares are shown in green and red colour\n\nrespectively.\n\n\n\nWhat would have been the percentage wealth gain for a trader, who bought equal numbers of all bullish shares at opening price and sold them at their day's high?",
+    "explanation": "The candlestick chart itself is not reproduced in the text, so this could not be worked out from the data given; the option picked is the most plausible value for the weighted gain of buying equal numbers of the bullish shares at their opening prices and selling at the day's highs (the gain per share is (high-opening) over opening, weighted equally). Treat as a low-confidence guess because the chart is missing.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2024-s1-32842_332818_0_25976758_kitkat_dilr_nd.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 1",
+      "year": 2024,
+      "version": "Slot 1",
+      "number": 37,
+      "file": "sources/cat/2024/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-slot-I.pdf",
+      "printed_number": 37,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "a blind solve chose '72%', the key says '80%'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "72%",
+      "solver_agrees": []
+    },
+    "options": [
+      "50%",
+      "100%",
+      "72%",
+      "80%"
+    ],
+    "answer": 3
+  },
+  {
     "id": "cat-2024-s1-q42",
     "subject": "dilr",
     "chapter": "logical-reasoning",

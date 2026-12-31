@@ -54,6 +54,13 @@ def pdf_text(path: str) -> str:
 def norm(s: str) -> str:
     s = (s or "").replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"')
     s = s.replace("—", "-").replace("–", "-").replace("−", "-")
+    # the running head and the page number, which the extractor prints inside the text
+    s = re.sub(r"\s*Actual CAT \d{4}\s*\d{0,3}\b", " ", s)
+    s = re.sub(r"\s*Slot\s*-\s*(I{1,3})\b", " ", s)
+    s = re.sub(r"\s*SECTION:\s*[A-Z &]+", " ", s)
+    # the bullets the source pages print in a symbol font
+    s = s.replace("\uf0b7", "\u2022 ")
+    s = re.sub(r"[\ue000-\uf8ff]", "", s)
     return re.sub(r"\s+", " ", s).strip()
 
 
@@ -161,7 +168,7 @@ def booklet_passages(lines, blocks: dict[int, dict]) -> dict[int, str]:
     prev_end = 0
     for num in sorted(blocks, key=lambda n: blocks[n]["start"]):
         b = blocks[num]
-        text = [l.strip() for l in lines[prev_end:b["start"]] if l.strip()]
+        text = [norm(l) for l in lines[prev_end:b["start"]] if l.strip()]
         if any(l.upper().startswith("DIRECTIONS") for l in text):
             start = max(i for i, l in enumerate(text) if l.upper().startswith("DIRECTIONS"))
             set_text = text[start:]
