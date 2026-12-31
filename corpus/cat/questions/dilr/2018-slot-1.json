@@ -1028,5 +1028,199 @@
       "correct": 3,
       "wrong": 0
     }
+  },
+  {
+    "id": "cat-2018-s1-q36",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What is the minimum number of different numerals needed to fill a 5×5 square matrix?",
+    "explanation": "Given that n × n square matrix to be filled with numerals so that no two adjacent cells have the same numeral. Also, two cells are called adjacent if they touch each other horizontally, vertically or diagonally. As per the given information, in the following matrix, the cells adjacent to A11 are A12,A21 and A22 i.e. 3 adjacent cells for corner cell and A11,A21,A22,A23,A13 are adjacent to A12 A11 A12 A13 A21 A22 A23 A31 A32 A33 For minimum number of different numerals to fill 5 x 5 square matrix, we can fill 1 in A11 ,A13 , A15 , A31 , A33 , A35 , A51 , A53 , A55 , then 1 cannot be placed in any other cell . Again if we put 2 in A12, A14, A32, A34, A52, A54, then 2 cannot be place in any other cell. Similarly if we put 3 in A22 , A24 , A42 , A44 then 3 cannot be placed in any other cell , now we can put 4 in remaining places (A21 , A23 , A25 , A41 , A43 , A45) 1 2 1 2 1 4 3 4 3 4 1 2 1 2 1 4 3 4 3 4 1 2 1 2 1 So, we require minimum 4 different elements to fill 5 x 5 square matrix .",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 36,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 36,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "4"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s1-q41",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If all the candidates except Ajay and Danish had different marks in DI, and Bala's composite score was less than Chetna's composite score, then what is the maximum marks that Bala could have scored in DI?",
+    "explanation": "Jatin and Indu scored 100% in exactly one section, So Jatin must have scored 20 in DI. Composite score of Jatin = 20(2) + 16 + 14 = 70 and he will be recruited as he scores more than Indu and it is given that Indu is recruited. Indu's score will be 70 – 10 = 60. Indu scored 100% in exactly one section but that cannot be DI because If Indu scores 20 in DI, Indus's score in GA = 60 – 40 – 8 = 12 In this case, Indu will not qualify as she will have two sections with less than 70%. So she must have scored 20 in GA Indu’s score in DI= (60 - 20-8)/2= 16 So Danish, Harini and Indu scored 20 in GA Actual CAT 2018 Slot I (Answer Keys) Score of Danish is 2(8) + 15 + 20 = 51 Hence, Score of Ajay is 2(8) + 20 + 16 = 52 because Ajay is unique highest scorer in WE section, so he must have scored 19 or 20 but 19 is not possible because in that case composite score of Ajay would also become 51, which is not possible. Chetna’s composite score = 19(2) + 4 + 12 = 54 but she is not recruited as she scored less than 70% in two sections. Ester’s composite score = 12(2) + 18 + 16 = 58 so Ester also is recruited. Geeta is recruited with lowest composite score, So she must have scored more than Ajay. Maximum possible composite score of Geeta can be 54, but 54 is not possible. So Geeta’s composite score= 14(2) + 19 + 6 = 53 DI WE GA SCORE A 8 20 16 52 B 9 11 C 19 4 12 54 D 8 15 20 51 E 12 18 16 58 F 15 7 10 47 G 14 19 6 53 H 5 20 I 16 8 20 60 J 20 16 14 70 Bala cannot score 20 or 19 as they are already scored by Jatin and Chetna. If Bala scores 18 in DI then his composite score will be 56 which is more than that of Chetna. So it is not possible. If he scores 17 then his composite score will be 54 which is equal to Chetna’s score. So it is again not possible. Next he cannot score 16 or 15. If he scores 13 then his composite score will be 46 which is possible.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 41,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 41,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "13"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s1-q42",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If all the candidates scored different marks in WE then what is the maximum marks that Harini could have scored in WE?",
+    "explanation": "Jatin and Indu scored 100% in exactly one section, So Jatin must have scored 20 in DI. Composite score of Jatin = 20(2) + 16 + 14 = 70 and he will be recruited as he scores more than Indu and it is given that Indu is recruited. Indu's score will be 70 – 10 = 60. Indu scored 100% in exactly one section but that cannot be DI because If Indu scores 20 in DI, Indus's score in GA = 60 – 40 – 8 = 12 In this case, Indu will not qualify as she will have two sections with less than 70%. So she must have scored 20 in GA Indu’s score in DI= (60 - 20-8)/2= 16 So Danish, Harini and Indu scored 20 in GA Score of Danish is 2(8) + 15 + 20 = 51 Hence, Score of Ajay is 2(8) + 20 + 16 = 52 because Ajay is unique highest scorer in WE section, so he must have scored 19 or 20 but 19 is not possible because in that case composite score of Ajay would also become 51, which is not possible. Chetna’s composite score = 19(2) + 4 + 12 = 54 but she is not recruited as she scored less than 70% in two sections. Ester’s composite score = 12(2) + 18 + 16 = 58 so Ester also is recruited. Geeta is recruited with lowest composite score, So she must have scored more than Ajay. Maximum possible composite score of Geeta can be 54, but 54 is not possible. So Geeta’s composite score= 14(2) + 19 + 6 = 53 DI WE GA SCORE A 8 20 16 52 B 9 11 C 19 4 12 54 D 8 15 20 51 E 12 18 16 58 F 15 7 10 47 G 14 19 6 53 H 5 20 I 16 8 20 60 Actual CAT 2018 Slot I (Answer Keys) J 20 16 14 70 Harini cannot score 20, 19 and 18. If she scores 17 then her score will be 47 which is equal to Falak’s score. Next she cannot score 16 and 15. If she scores 14 then her composite score will be 44 which is possible.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 42,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 42,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "14"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s1-q49",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If the contamination level at P11 was recorded as low, then which of the following MUST be true?",
+    "explanation": "To start of this question, lets analyze each statement individually. S1 : Out of first 5 pipes, there are 3 H. So remaining two will be M or L. S2 : Out of first 10 pipes, there is only 1 L. Combining the above 2, it is clear that out of first 5, there will be 3 H and 2 M. S3 : P7 and P8 both recorded HH/MM and other than these two, there are no other consecutive pipes of same type. S4 : P16 to P20 there are no H. Also we can think, that since we cannot have consecutive pipes of same type, so out of these 5 there have to 3M + 2L OR 3L + 2M. S5 : H = 2L which means that H has to be an even number. Lets fill the values P1 to P20 with all possible combinations clear till now. 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 C1 H M H M H L H H M H ML ML M C2 H M H M H L M M H M ML ML M C3 H M H M H L H H M H L ML ML C4 H M H M H L M M H M L ML ML Considering C2. C2 has 4H, 3L already. As per condition S5, H can either be 6 or 8. If we take H as 6, then L will be 3. See C2 carefully, it already has 3 L’s. This means that P11 to P15 will have 2H and 3M which can happen only if P11 is M. This is not possible Actual CAT 2018 Slot I (Answer Keys) since P10 and P11 will get same values which is not allowed. If we take H as 8, then we need 4H from P11 to P15 which again is not possible. So C2 is rejected completely. Considering C4. C4 has 4H, 4L already. As per S5, even if we keep L at 4, we need total 8H, which means 4H are required from P11 to P15 which again is not possible. So C4 is also rejected. Considering C1. It has 6H, 3L already. So we need to add more H, L to this otherwise P11 to P15 will be all M, which is not allowed. So next possible value is 4L,8H. Infact this is the only possible combination, because if we go higher to 5L,10H then total will go beyond 20 considering already existing 6M. Continuing with 4L, 8H we see that from P11 to P15 we need 1L, 2H, 2M. 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 C1 H M H M H L H H M H M H M H L M L M L M HMHMHL HHMH M H M L H M L M L M HMHMHL HHMH M H L M H M L M L M HMHMHL HHMH L M H M H M L M L M Similarly considering C3, there are 6H, 4L, 5M. So to match condition S5, we need total 8H, 4L, 8M which means that there should be 2H, 3M from P11 to P15. 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 C3 H M H M H L H H M H M H M H M L M L M L Another possibility is we can have final 10H, 5L, 5M, already present are 6H, 4L, 5M which means we need 4H and 1L from P11 to P15 which is clearly rejected because this would result in consecutive H’s. So total 5 cases are possible. There is only 1 case where P11 is low. In this arrangement, we have P14 as M. So option 4.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 49,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 49,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "the wording and the options are read from the printed booklet",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "The contamination level at P15 was recorded as medium",
+      "The contamination level at P18 was recorded as low",
+      "The contamination level at P12 was recorded as high",
+      "The contamination level at P14 was recorded as medium"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "cat-2018-s1-q55",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "In how many different ways can the ATM serve a customer who gives 500 rupee notes as her preference?",
+    "explanation": "The ATM dispenses only 500, 200 and 100 notes and since 500 rupee notes is the preference, it has to dispense more 500 rupee notes than the other two notes combined. The following ways are possible: 500 rupee notes 200 rupee notes 100 rupee notes 10 0 0 9 2 1 9 1 3 9 0 5 8 5 0 8 4 2 8 3 4 Hence, a total of seven ways are possible.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 55,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 55,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "7"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
   }
 ]

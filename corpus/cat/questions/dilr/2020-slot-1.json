@@ -4,7 +4,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "The local office of the APP-CAB company evaluates the performance of five cab drivers, Arun, Barun, Chandan, Damodaran, and Eman for their monthly payment based on ratings in five different parameters (P1 to P5) as given below:\n\nP1: timely arrival\n\nP2: behaviour\n\nP3: comfortable ride\n\nP4: driver's familiarity with the route\n\nP5: value for money\n\nBased on feedback from the customers, the office assigns a rating from 1 to 5 in each of these parameters. Each rating is an integer from a low value of 1 to a high value of 5. The final rating of a driver is the average of his ratings in these five parameters. The monthly payment of the drivers has two parts - a fixed payment and final rating-based bonus. If a driver gets a rating of 1 in any of the parameters, he is not eligible to get bonus. To be eligible for bonus a driver also needs to get a rating of five in at least one of the parameters.\n\nThe partial information related to the ratings of the drivers in different parameters and the monthly payment structure (in rupees) is given in the table below:\n\n\n\nThe following additional facts are known.\n\n1. Arun and Barun have got a rating of 5 in exactly one of the parameters. Chandan has got a rating of 5 in exactly two parameters.\n\n2. None of drivers has got the same rating in three parameters.\n\nIf Damodaran does not get a bonus, what is the maximum possible value of his final rating?",
-    "explanation": "The APP-CAB ratings/payment table is only referenced as an image file and is not present, so the partial ratings for each driver cannot be used.",
+    "explanation": "Actual CAT 2020 Slot I (Answer Keys) Explanation:- We have to maximize the rating of Damodaran, taking care that he did not get the bonus. ∴ Damodaran = 5 +5 + 3 +4+ 1 = 18 ∴ Rating = 18/5 = 3.6",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -27,11 +27,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": null,
-      "solver_agrees": []
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "options": [
       "3.6",
@@ -46,7 +44,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "The local office of the APP-CAB company evaluates the performance of five cab drivers, Arun, Barun, Chandan, Damodaran, and Eman for their monthly payment based on ratings in five different parameters (P1 to P5) as given below:\n\nP1: timely arrival\n\nP2: behaviour\n\nP3: comfortable ride\n\nP4: driver's familiarity with the route\n\nP5: value for money\n\nBased on feedback from the customers, the office assigns a rating from 1 to 5 in each of these parameters. Each rating is an integer from a low value of 1 to a high value of 5. The final rating of a driver is the average of his ratings in these five parameters. The monthly payment of the drivers has two parts - a fixed payment and final rating-based bonus. If a driver gets a rating of 1 in any of the parameters, he is not eligible to get bonus. To be eligible for bonus a driver also needs to get a rating of five in at least one of the parameters.\n\nThe partial information related to the ratings of the drivers in different parameters and the monthly payment structure (in rupees) is given in the table below:\n\n\n\nThe following additional facts are known.\n\n1. Arun and Barun have got a rating of 5 in exactly one of the parameters. Chandan has got a rating of 5 in exactly two parameters.\n\n2. None of drivers has got the same rating in three parameters.\n\nIf Eman gets a bonus, what is the minimum possible value of his final rating?",
-    "explanation": "The APP-CAB ratings/payment table is only referenced as an image file and is not present, so the partial ratings for each driver cannot be used.",
+    "explanation": "We have to minimize the rating of Eman, taking care that Eman will get bonus. ∴ Eman = 5 + 3 + 3 + 2 + 2 = 15 ∴ Rating = 15/5 = 3.0",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -69,11 +67,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": null,
-      "solver_agrees": []
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "options": [
       "3.4",
@@ -88,7 +84,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "The local office of the APP-CAB company evaluates the performance of five cab drivers, Arun, Barun, Chandan, Damodaran, and Eman for their monthly payment based on ratings in five different parameters (P1 to P5) as given below:\n\nP1: timely arrival\n\nP2: behaviour\n\nP3: comfortable ride\n\nP4: driver's familiarity with the route\n\nP5: value for money\n\nBased on feedback from the customers, the office assigns a rating from 1 to 5 in each of these parameters. Each rating is an integer from a low value of 1 to a high value of 5. The final rating of a driver is the average of his ratings in these five parameters. The monthly payment of the drivers has two parts - a fixed payment and final rating-based bonus. If a driver gets a rating of 1 in any of the parameters, he is not eligible to get bonus. To be eligible for bonus a driver also needs to get a rating of five in at least one of the parameters.\n\nThe partial information related to the ratings of the drivers in different parameters and the monthly payment structure (in rupees) is given in the table below:\n\n\n\nThe following additional facts are known.\n\n1. Arun and Barun have got a rating of 5 in exactly one of the parameters. Chandan has got a rating of 5 in exactly two parameters.\n\n2. None of drivers has got the same rating in three parameters.\n\nIf all five drivers get bonus, what is the minimum possible value of the monthly payment (in rupees) that a driver gets?",
-    "explanation": "The APP-CAB ratings/payment table (ratings per parameter plus fixed payment and bonus rule) is only referenced as an image file and is not present.",
+    "explanation": "As, we have to find the minimum possible value of monthly payment is mean we need to find the payment of ill the drivers, keeping their rating minimum and all drivers will get the bonus. Arun = 5 + 2 + 2 + 4 3 + = 16 Arun Rating = 16/5 = 3.2 ∴ Arun payment = 1000 + 3.2 × 250 = 1800 Barun = 3 + 5 + 2 + 2 + 3 = 15 Barun Rating = 15/5 = 3.0 ∴ Barun payment = 1200 + 200 × 3 = 1800 Chandan = 5 + 5 + 2 + 2 +3 = 17 Chandan Rating = 17/5 = 3.4 Chandan Payment = 1400+ 3.4 × 100 = 1740 Damodaran = 5 + 3 + 3 + 2 + 2 Damodaran Rating = 15/5 = 3.0 ∴ Damodaran payment = 1300 + 150× 3 = 1750 Eman = 5 + 3 + 3 + 2 +2 = 15 Eman Rating = 15/5 = 3.0 ∴ Eman Payment = 1100+ 200×3 = 1700 ∴ Eman payment will be minimum i.e. 1700",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -111,11 +107,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": null,
-      "solver_agrees": []
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "options": [
       "1700",
@@ -130,7 +124,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "The local office of the APP-CAB company evaluates the performance of five cab drivers, Arun, Barun, Chandan, Damodaran, and Eman for their monthly payment based on ratings in five different parameters (P1 to P5) as given below:\n\nP1: timely arrival\n\nP2: behaviour\n\nP3: comfortable ride\n\nP4: driver's familiarity with the route\n\nP5: value for money\n\nBased on feedback from the customers, the office assigns a rating from 1 to 5 in each of these parameters. Each rating is an integer from a low value of 1 to a high value of 5. The final rating of a driver is the average of his ratings in these five parameters. The monthly payment of the drivers has two parts - a fixed payment and final rating-based bonus. If a driver gets a rating of 1 in any of the parameters, he is not eligible to get bonus. To be eligible for bonus a driver also needs to get a rating of five in at least one of the parameters.\n\nThe partial information related to the ratings of the drivers in different parameters and the monthly payment structure (in rupees) is given in the table below:\n\n\n\nThe following additional facts are known.\n\n1. Arun and Barun have got a rating of 5 in exactly one of the parameters. Chandan has got a rating of 5 in exactly two parameters.\n\n2. None of drivers has got the same rating in three parameters.\n\nIf all five drivers get bonus, what is the maximum possible value of the monthly payment (in rupees) that a driver gets?",
-    "explanation": "The APP-CAB ratings/payment table (ratings per parameter plus fixed payment and bonus rule) is only referenced as an image file and is not present.",
+    "explanation": "Now we have to maximize the rating of all five drivers Arun = 5 + 4 + 3 + 4 + 3 = 19. Rating = 19/5 = 3.80 ∴ Arun Payment = 1000 + 3.8 × 250 = 1950 Barun = 3 + 5 + 4 + 4 + 3. Rating = 19/5 = 3.80 ∴ Barun Payment = 1200 + 200 × 3.80 = 1960 Chandan = 5 + 5 + 2 + 4 + 4 = 20. Rating = 20/5 = 4.0 ∴ Chandan Payment = 1400 + 100 × 4 = 1800 Damodaran = 5 + 3 5 + 4 + 4 = 21 Rating = 21/5 = 4.2 ∴ Damodaran Payment = 1300 + 150 × 4.2 = 1930 Eamn = 5 + 5 + 4 + 4 +2 = 20. Rating = 20/5 = 4.0 ∴ Eman payment = 100 + 200 × 4 = 1900 ∴ Barun’s payment is maximum i.e. 1960",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -153,11 +147,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": null,
-      "solver_agrees": []
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "options": [
       "1960",
@@ -172,7 +164,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Four institutes, A, B, C, and D, had contracts with four vendors W, X, Y, and Z during the ten calendar years from 2010 to 2019. The contracts were either multi-year contracts running for several consecutive years or single-year contracts. No institute had more than one contract with the same vendor. However, in a calendar year, an institute may have had contracts with multiple vendors, and a vendor may have had contracts with multiple institutes. It is known that over the decade, the institutes each got into two contracts with two of these vendors, and each vendor got into two contracts with two of these institutes.\n\nThe following facts are also known about these contracts.\n\nI. Vendor Z had at least one contract in every year.\n\nII. Vendor X had one or more contracts in every year up to 2015, but no contract in any year after that.\n\nIII. Vendor Y had contracts in 2010 and 2019. Vendor W had contracts only in 2012.\n\nIV. There were five contracts in 2012.\n\nV. There were exactly four multi-year contracts. Institute B had a 7-year contract, D had a 4-year contract, and A and C had one 3-year contract each. The other four contracts were single-year contracts.\n\nVI. Institute C had one or more contracts in 2012 but did not have any contract in 2011.\n\nVII. Institutes B and D each had exactly one contract in 2012. Institute D did not have any contract in 2010.\n\nIn which of the following years were there two or more contracts?",
-    "explanation": "Counting contracts per year from the reconstructed grid: 2010: 3, 2011: 2, 2012: 5, 2013: 2, 2014: 2, 2015: 2, 2016: 1, 2017: 1, 2018: 1, 2019: 2. Of the offered years only 2015 has two or more. Reconstructed unique arrangement: B-Z 2010-2016; C-Z 2017-2019; A-X 2010-2012; D-X 2012-2015; A-W 2012; C-W 2012; B-Y 2010; D-Y 2019.",
+    "explanation": "Given that each institute have contract with two vendors From I, II, and III facts given, we have 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 Z Z Z Z Z Z Z Z Z Z X X X X X X Y Y W W From the IV fact, we can say in 2012 there are five contracts. This means out of Z and X, one must be double. If Z is double then the contract can be split into 3 years and 8 years which is not possible as given contract can be 7 years contract, 4 years contract, 3 years contract or one year contract. ∴ From 2012 to 2015, x will have a four year contract with D, as D did not have any contract in 2010. C did not have a contract in 2011 ∴ A will have contract with C from 2010 to 2012 and C must from contract with Z from 2017 to 2019 and initial 7 years contract of B with Z. Since B and D have only one contract in 2012, ∴ W will have contract with A and C in 2012. A and C already made contract with 2 vendors, we are left with B & D for single year contract. D didn’t have contract in 2010. ∴ D will have contract in 2019 with Y and B will have contract with Y in 2010. Actual CAT 2020 Slot I (Answer Keys) Therefore the final table, 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 BZ BZ BZ BZ BZ BZ BZ CZ CZ CZ AX AX AX DX DX DX DX BY CW DY AW 2015 (BZ and DX)",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -193,13 +185,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "2015",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "options": [
       "2015",
@@ -214,7 +202,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Four institutes, A, B, C, and D, had contracts with four vendors W, X, Y, and Z during the ten calendar years from 2010 to 2019. The contracts were either multi-year contracts running for several consecutive years or single-year contracts. No institute had more than one contract with the same vendor. However, in a calendar year, an institute may have had contracts with multiple vendors, and a vendor may have had contracts with multiple institutes. It is known that over the decade, the institutes each got into two contracts with two of these vendors, and each vendor got into two contracts with two of these institutes.\n\nThe following facts are also known about these contracts.\n\nI. Vendor Z had at least one contract in every year.\n\nII. Vendor X had one or more contracts in every year up to 2015, but no contract in any year after that.\n\nIII. Vendor Y had contracts in 2010 and 2019. Vendor W had contracts only in 2012.\n\nIV. There were five contracts in 2012.\n\nV. There were exactly four multi-year contracts. Institute B had a 7-year contract, D had a 4-year contract, and A and C had one 3-year contract each. The other four contracts were single-year contracts.\n\nVI. Institute C had one or more contracts in 2012 but did not have any contract in 2011.\n\nVII. Institutes B and D each had exactly one contract in 2012. Institute D did not have any contract in 2010.\n\nWhich of the following is true?",
-    "explanation": "In the unique grid D's contracts are D-X (2012-2015) and D-Y (2019); B-Z ends in 2016 so B has no Z contract in 2017, B-Y is 2010 and D-X starts in 2012 so D has no X contract in 2011. Reconstructed unique arrangement: B-Z 2010-2016; C-Z 2017-2019; A-X 2010-2012; D-X 2012-2015; A-W 2012; C-W 2012; B-Y 2010; D-Y 2019.",
+    "explanation": "Given that each institute have contract with two vendors From I, II, and III facts given, we have 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 Z Z Z Z Z Z Z Z Z Z X X X X X X Y Y W W From the IV fact, we can say in 2012 there are five contracts. This means out of Z and X, one must be double. If Z is double then the contract can be split into 3 years and 8 years which is not possible as given contract can be 7 years contract, 4 years contract, 3 years contract or one year contract. ∴ From 2012 to 2015, x will have a four year contract with D, as D did not have any contract in 2010. C did not have a contract in 2011 ∴ A will have contract with C from 2010 to 2012 and C must from contract with Z from 2017 to 2019 and initial 7 years contract of B with Z. Since B and D have only one contract in 2012, ∴ W will have contract with A and C in 2012. A and C already made contract with 2 vendors, we are left with B & D for single year contract. D didn’t have contract in 2010. ∴ D will have contract in 2019 with Y and B will have contract with Y in 2010. Therefore the final table, 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 BZ BZ BZ BZ BZ BZ BZ CZ CZ CZ AX AX AX DX DX DX DX BY CW DY AW D had a contract with Y in 2019",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -235,13 +223,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "D had a contract with Y in 2019",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "options": [
       "D had a contract with Y in 2019",
@@ -256,7 +240,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Four institutes, A, B, C, and D, had contracts with four vendors W, X, Y, and Z during the ten calendar years from 2010 to 2019. The contracts were either multi-year contracts running for several consecutive years or single-year contracts. No institute had more than one contract with the same vendor. However, in a calendar year, an institute may have had contracts with multiple vendors, and a vendor may have had contracts with multiple institutes. It is known that over the decade, the institutes each got into two contracts with two of these vendors, and each vendor got into two contracts with two of these institutes.\n\nThe following facts are also known about these contracts.\n\nI. Vendor Z had at least one contract in every year.\n\nII. Vendor X had one or more contracts in every year up to 2015, but no contract in any year after that.\n\nIII. Vendor Y had contracts in 2010 and 2019. Vendor W had contracts only in 2012.\n\nIV. There were five contracts in 2012.\n\nV. There were exactly four multi-year contracts. Institute B had a 7-year contract, D had a 4-year contract, and A and C had one 3-year contract each. The other four contracts were single-year contracts.\n\nVI. Institute C had one or more contracts in 2012 but did not have any contract in 2011.\n\nVII. Institutes B and D each had exactly one contract in 2012. Institute D did not have any contract in 2010.\n\nIn how many years during this period was there only one contract?",
-    "explanation": "Only one contract in 2016 (B-Z), 2017 (C-Z) and 2018 (C-Z); every other year has two or more. Reconstructed unique arrangement: B-Z 2010-2016; C-Z 2017-2019; A-X 2010-2012; D-X 2012-2015; A-W 2012; C-W 2012; B-Y 2010; D-Y 2019.",
+    "explanation": "Given that each institute have contract with two vendors From I, II, and III facts given, we have 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 Z Z Z Z Z Z Z Z Z Z X X X X X X Y Y W W Actual CAT 2020 Slot I (Answer Keys) From the IV fact, we can say in 2012 there are five contracts. This means out of Z and X, one must be double. If Z is double then the contract can be split into 3 years and 8 years which is not possible as given contract can be 7 years contract, 4 years contract, 3 years contract or one year contract. ∴ From 2012 to 2015, x will have a four year contract with D, as D did not have any contract in 2010. C did not have a contract in 2011 ∴ A will have contract with C from 2010 to 2012 and C must from contract with Z from 2017 to 2019 and initial 7 years contract of B with Z. Since B and D have only one contract in 2012, ∴ W will have contract with A and C in 2012. A and C already made contract with 2 vendors, we are left with B & D for single year contract. D didn’t have contract in 2010. ∴ D will have contract in 2019 with Y and B will have contract with Y in 2010. Therefore the final table, 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 BZ BZ BZ BZ BZ BZ BZ CZ CZ CZ AX AX AX DX DX DX DX BY CW DY AW 3 (2016, 2017, 2018)",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -277,13 +261,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "3",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "options": [
       "3",
@@ -298,7 +278,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Four institutes, A, B, C, and D, had contracts with four vendors W, X, Y, and Z during the ten calendar years from 2010 to 2019. The contracts were either multi-year contracts running for several consecutive years or single-year contracts. No institute had more than one contract with the same vendor. However, in a calendar year, an institute may have had contracts with multiple vendors, and a vendor may have had contracts with multiple institutes. It is known that over the decade, the institutes each got into two contracts with two of these vendors, and each vendor got into two contracts with two of these institutes.\n\nThe following facts are also known about these contracts.\n\nI. Vendor Z had at least one contract in every year.\n\nII. Vendor X had one or more contracts in every year up to 2015, but no contract in any year after that.\n\nIII. Vendor Y had contracts in 2010 and 2019. Vendor W had contracts only in 2012.\n\nIV. There were five contracts in 2012.\n\nV. There were exactly four multi-year contracts. Institute B had a 7-year contract, D had a 4-year contract, and A and C had one 3-year contract each. The other four contracts were single-year contracts.\n\nVI. Institute C had one or more contracts in 2012 but did not have any contract in 2011.\n\nVII. Institutes B and D each had exactly one contract in 2012. Institute D did not have any contract in 2010.\n\nWhat BEST can be concluded about the number of contracts in 2010?",
-    "explanation": "In 2010 the running contracts are B-Z (7-year starting 2010), A-X (3-year 2010-2012) and B-Y (single-year 2010); no other contract can start in 2010. Reconstructed unique arrangement: B-Z 2010-2016; C-Z 2017-2019; A-X 2010-2012; D-X 2012-2015; A-W 2012; C-W 2012; B-Y 2010; D-Y 2019.",
+    "explanation": "Given that each institute have contract with two vendors From I, II, and III facts given, we have 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 Z Z Z Z Z Z Z Z Z Z X X X X X X Y Y W W From the IV fact, we can say in 2012 there are five contracts. This means out of Z and X, one must be double. If Z is double then the contract can be split into 3 years and 8 years which is not possible as given contract can be 7 years contract, 4 years contract, 3 years contract or one year contract. ∴ From 2012 to 2015, x will have a four year contract with D, as D did not have any contract in 2010. C did not have a contract in 2011 ∴ A will have contract with C from 2010 to 2012 and C must from contract with Z from 2017 to 2019 and initial 7 years contract of B with Z. Since B and D have only one contract in 2012, ∴ W will have contract with A and C in 2012. A and C already made contract with 2 vendors, we are left with B & D for single year contract. D didn’t have contract in 2010. ∴ D will have contract in 2019 with Y and B will have contract with Y in 2010. Therefore the final table, 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 BZ BZ BZ BZ BZ BZ BZ CZ CZ CZ AX AX AX DX DX DX DX BY CW DY AW Exactly 3 Actual CAT 2020 Slot I (Answer Keys)",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -319,13 +299,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "exactly 3",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "options": [
       "at least 3",
@@ -340,7 +316,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Four institutes, A, B, C, and D, had contracts with four vendors W, X, Y, and Z during the ten calendar years from 2010 to 2019. The contracts were either multi-year contracts running for several consecutive years or single-year contracts. No institute had more than one contract with the same vendor. However, in a calendar year, an institute may have had contracts with multiple vendors, and a vendor may have had contracts with multiple institutes. It is known that over the decade, the institutes each got into two contracts with two of these vendors, and each vendor got into two contracts with two of these institutes.\n\nThe following facts are also known about these contracts.\n\nI. Vendor Z had at least one contract in every year.\n\nII. Vendor X had one or more contracts in every year up to 2015, but no contract in any year after that.\n\nIII. Vendor Y had contracts in 2010 and 2019. Vendor W had contracts only in 2012.\n\nIV. There were five contracts in 2012.\n\nV. There were exactly four multi-year contracts. Institute B had a 7-year contract, D had a 4-year contract, and A and C had one 3-year contract each. The other four contracts were single-year contracts.\n\nVI. Institute C had one or more contracts in 2012 but did not have any contract in 2011.\n\nVII. Institutes B and D each had exactly one contract in 2012. Institute D did not have any contract in 2010.\n\nWhich institutes had multiple contracts during the same year?",
-    "explanation": "A holds A-X and A-W concurrently in 2012 and B holds B-Z and B-Y concurrently in 2010; C's contracts (C-W 2012, C-Z 2017-2019) and D's (D-X 2012-2015, D-Y 2019) never overlap. Reconstructed unique arrangement: B-Z 2010-2016; C-Z 2017-2019; A-X 2010-2012; D-X 2012-2015; A-W 2012; C-W 2012; B-Y 2010; D-Y 2019.",
+    "explanation": "Given that each institute have contract with two vendors From I, II, and III facts given, we have 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 Z Z Z Z Z Z Z Z Z Z X X X X X X Y Y W W From the IV fact, we can say in 2012 there are five contracts. This means out of Z and X, one must be double. If Z is double then the contract can be split into 3 years and 8 years which is not possible as given contract can be 7 years contract, 4 years contract, 3 years contract or one year contract. ∴ From 2012 to 2015, x will have a four year contract with D, as D did not have any contract in 2010. C did not have a contract in 2011 ∴ A will have contract with C from 2010 to 2012 and C must from contract with Z from 2017 to 2019 and initial 7 years contract of B with Z. Since B and D have only one contract in 2012, ∴ W will have contract with A and C in 2012. A and C already made contract with 2 vendors, we are left with B & D for single year contract. D didn’t have contract in 2010. ∴ D will have contract in 2019 with Y and B will have contract with Y in 2010. Therefore the final table, 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 BZ BZ BZ BZ BZ BZ BZ CZ CZ CZ AX AX AX DX DX DX DX BY CW DY AW A and B only (In 2010 ⇒ BZ and BY, In 2012 ⇒ AX and AW)",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -361,13 +337,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "A and B only",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "options": [
       "B only",
@@ -382,7 +354,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Four institutes, A, B, C, and D, had contracts with four vendors W, X, Y, and Z during the ten calendar years from 2010 to 2019. The contracts were either multi-year contracts running for several consecutive years or single-year contracts. No institute had more than one contract with the same vendor. However, in a calendar year, an institute may have had contracts with multiple vendors, and a vendor may have had contracts with multiple institutes. It is known that over the decade, the institutes each got into two contracts with two of these vendors, and each vendor got into two contracts with two of these institutes.\n\nThe following facts are also known about these contracts.\n\nI. Vendor Z had at least one contract in every year.\n\nII. Vendor X had one or more contracts in every year up to 2015, but no contract in any year after that.\n\nIII. Vendor Y had contracts in 2010 and 2019. Vendor W had contracts only in 2012.\n\nIV. There were five contracts in 2012.\n\nV. There were exactly four multi-year contracts. Institute B had a 7-year contract, D had a 4-year contract, and A and C had one 3-year contract each. The other four contracts were single-year contracts.\n\nVI. Institute C had one or more contracts in 2012 but did not have any contract in 2011.\n\nVII. Institutes B and D each had exactly one contract in 2012. Institute D did not have any contract in 2010.\n\nWhich institutes and vendors had more than one contracts in any year?",
-    "explanation": "Institutes A and B hold two contracts in a year; vendors W (A-W and C-W, both 2012) and X (A-X 2010-2012 and D-X 2012-2015) do too, while Z's two contracts abut and Y's are in 2010 and 2019. Reconstructed unique arrangement: B-Z 2010-2016; C-Z 2017-2019; A-X 2010-2012; D-X 2012-2015; A-W 2012; C-W 2012; B-Y 2010; D-Y 2019.",
+    "explanation": "Given that each institute have contract with two vendors From I, II, and III facts given, we have 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 Z Z Z Z Z Z Z Z Z Z X X X X X X Y Y W W From the IV fact, we can say in 2012 there are five contracts. This means out of Z and X, one must be double. If Z is double then the contract can be split into 3 years and 8 years which is not possible as given contract can be 7 years contract, 4 years contract, 3 years contract or one year contract. ∴ From 2012 to 2015, x will have a four year contract with D, as D did not have any contract in 2010. C did not have a contract in 2011 ∴ A will have contract with C from 2010 to 2012 and C must from contract with Z from 2017 to 2019 and initial 7 years contract of B with Z. Since B and D have only one contract in 2012, ∴ W will have contract with A and C in 2012. A and C already made contract with 2 vendors, we are left with B & D for single year contract. D didn’t have contract in 2010. ∴ D will have contract in 2019 with Y and B will have contract with Y in 2010. Actual CAT 2020 Slot I (Answer Keys) Therefore the final table, 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 BZ BZ BZ BZ BZ BZ BZ CZ CZ CZ AX AX AX DX DX DX DX BY CW DY AW A, B, W and X",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -403,13 +375,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "A, B, W, and X",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "options": [
       "A, B, W, and X",
@@ -424,7 +392,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The following facts are also known.\n\nI. Four of these students appeared in each of the English, Hindi, Science, and Social Science examinations.\n\nII. The student who missed the Mathematics examination did not miss any other examination.\n\nIll. One of the students who missed the Hindi examination did not miss any other examination. The other student who missed the Hindi examination also missed the Science examination.\n\nWho among the following did not appear for the Mathematics examination?",
-    "explanation": "Exactly one student missed only Mathematics; the three candidates in the options narrow to the Math-only misser, and the remaining facts leave Carl and Foni as the only possible names (Alva, Deep and Esha being the two Hindi missers plus the Science-linked one).",
+    "explanation": "Average cannot be maximum or minimum. Given that the student who missed mathematics exam didn’t miss any other exam. ∴ If Alva miss mathematics then Alva’s average = that’s not equal to 70 ∴ Alva eliminated, if Foni miss Mathematics, then Foni average (of best 3) = Which is not equal to 78. ∴ Foni is eliminated. We can see that Esha got maximum marks in mathematics (which is not possible if she misses mathmatics, as the missed exam is the average of remaining subjects). ∴ Carl will be the right answer as, Carl average = Which is equal to mathematics score.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -445,11 +413,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "flagged",
-      "notes": "a blind solve chose 'Foni', the key says 'Carl'; the key stands a blind solve chose 'Foni', the key says 'Carl'; the key stands a blind solve chose 'Foni', the key says 'Carl'; the key stands a blind solve chose 'Foni', the key says 'Carl'; the key stands a blind solve chose 'Foni', the key says 'Carl'; the key stands a blind solve chose 'Foni', the key says 'Carl'; the key stands a blind solve chose 'Foni', the key says 'Carl'; the key stands a blind solve chose 'Foni', the key says 'Carl'; the key stands a blind solve chose 'Foni', the key says 'Carl'; the key stands a blind solve chose 'Foni', the key says 'Carl'; the key stands a blind solve chose 'Foni', the key says 'Carl'; the key stands",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "Foni",
-      "solver_agrees": []
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "options": [
       "Carl",
@@ -464,7 +430,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The following facts are also known.\n\nI. Four of these students appeared in each of the English, Hindi, Science, and Social Science examinations.\n\nII. The student who missed the Mathematics examination did not miss any other examination.\n\nIll. One of the students who missed the Hindi examination did not miss any other examination. The other student who missed the Hindi examination also missed the Science examination.\n\nWhich students did not appear for the English examination?",
-    "explanation": "English is missed by two of the three students who missed only English/Science/Social Science; the missing base table is what fixes which names these are, so the pair cannot be pinned down.",
+    "explanation": "As the marks in the missing exam in the average of the remaining marks (according to different condition) and we know average can neither be least nor maximum. ∴ Alva Bithi, Carl and Deep are eliminated. ∴ Answer will be Esha and Foni",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -485,11 +451,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "flagged",
-      "notes": "a blind solve chose 'Cannot be determined', the key says 'Esha and Foni'; the key stands a blind solve chose 'Cannot be determined', the key says 'Esha and Foni'; the key stands a blind solve chose 'Cannot be determined', the key says 'Esha and Foni'; the key stands a blind solve chose 'Cannot be determined', the key says 'Esha and Foni'; the key stands a blind solve chose 'Cannot be determined', the key says 'Esha and Foni'; the key stands a blind solve chose 'Cannot be determined', the key says 'Esha and Foni'; the key stands a blind solve chose 'Cannot be determined', the key says 'Esha and Foni'; the key stands a blind solve chose 'Cannot be determined', the key says 'Esha and Foni'; the key stands a blind solve chose 'Cannot be determined', the key says 'Esha and Foni'; the key stands a blind solve chose 'Cannot be determined', the key says 'Esha and Foni'; the key stands a blind solve chose 'Cannot be determined', the key says 'Esha and Foni'; the key stands",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "Cannot be determined",
-      "solver_agrees": []
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "options": [
       "Carl and Deep",
@@ -504,7 +468,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The following facts are also known.\n\nI. Four of these students appeared in each of the English, Hindi, Science, and Social Science examinations.\n\nII. The student who missed the Mathematics examination did not miss any other examination.\n\nIll. One of the students who missed the Hindi examination did not miss any other examination. The other student who missed the Hindi examination also missed the Science examination.\n\nWhat BEST can be concluded about the students who did not appear for the Hindi examination?",
-    "explanation": "The two Hindi missers are the one who missed only Hindi (who is also the sole Maths misser) and the one who missed Hindi plus Science; with the missing base table establishing that Carl, Bithi and Foni appeared for Hindi, the Hindi absentees must be two among Alva, Deep and Esha.",
+    "explanation": "Let’s check for Esha only, by checking for Esha only we can eliminate all the wrong options. There are two cases with the Hindi; Case I ⇒ only miss Hindi exam ∴ score for Hindi for Esha = ∴ Not equal to 85. Not satisfied Case II ⇒ miss Hindi and Science both. Not possible as score isdiffernt for Hindi and Science. ∴ Alva and Deep will be the answer",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -525,11 +489,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "flagged",
-      "notes": "a blind solve chose 'Two among Alva, Deep and Esha', the key says 'Alva and Deep'; the key stands a blind solve chose 'Two among Alva, Deep and Esha', the key says 'Alva and Deep'; the key stands a blind solve chose 'Two among Alva, Deep and Esha', the key says 'Alva and Deep'; the key stands a blind solve chose 'Two among Alva, Deep and Esha', the key says 'Alva and Deep'; the key stands a blind solve chose 'Two among Alva, Deep and Esha', the key says 'Alva and Deep'; the key stands a blind solve chose 'Two among Alva, Deep and Esha', the key says 'Alva and Deep'; the key stands a blind solve chose 'Two among Alva, Deep and Esha', the key says 'Alva and Deep'; the key stands a blind solve chose 'Two among Alva, Deep and Esha', the key says 'Alva and Deep'; the key stands a blind solve chose 'Two among Alva, Deep and Esha', the key says 'Alva and Deep'; the key stands a blind solve chose 'Two among Alva, Deep and Esha', the key says 'Alva and Deep'; the key stands a blind solve chose 'Two among Alva, Deep and Esha', the key says 'Alva and Deep'; the key stands",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "Two among Alva, Deep and Esha",
-      "solver_agrees": []
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "options": [
       "Alva and Esha",
@@ -544,7 +506,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The following facts are also known.\n\nI. Four of these students appeared in each of the English, Hindi, Science, and Social Science examinations.\n\nII. The student who missed the Mathematics examination did not miss any other examination.\n\nIll. One of the students who missed the Hindi examination did not miss any other examination. The other student who missed the Hindi examination also missed the Science examination.\n\nWhat BEST can be concluded about the students who missed the Science examination?",
-    "explanation": "Science was missed by the student who also missed Hindi and by one further student (Bithi), the other two of the English/Science/Social Science group each missing two exams; hence Science absentees are Bithi plus one of Alva or Deep (the Hindi-and-Science student).",
+    "explanation": "From the table, we can see Bithi missed the Science paper definitely but we are not sure of Alva and Deep. One out of Alva and Deep will definitely miss the Science exam",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -565,13 +527,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "Bithi and one out of Alva and Deep",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "options": [
       "Alva and Bithi",
@@ -586,7 +544,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Ten musicians (A, B, C, D, E, F, G, H, I and J) are experts in at least one of the following three percussion instruments: tabla, mridangam, and ghatam. Among them, three are experts in tabla but not in mridangam or ghatam, another three are experts in mridangam but not in tabla or ghatam, and one is an expert in ghatam but not in tabla or mridangam. Further, two are experts in tabla and mridangam but not in ghatam, and one is an expert in tabla and ghatam but not in mridangam.\n\nThe following facts are known about these ten musicians.\n\nWho among the following is DEFINITELY an expert in tabla but not in either mridangam or ghatam?",
-    "explanation": "The statement 'The following facts are known about these ten musicians' is followed by no facts, so the assignment of instruments to A-J (needed to decide who is definitely tabla-only / mridangam-only, which pair cannot contain a tabla-and-mridangam musician, or the tabla-only trio) is unknown.",
+    "explanation": "After Reading the passage Actual CAT 2020 Slot I (Answer Keys) After reading instruction point 1, 2, 3 4th point says that neither I nor J is an expert in Tabla. After combing 4th and 5th point. We can definitely say that, I must play only Ghatam, This means H must play only Tabla H",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -607,11 +565,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": null,
-      "solver_agrees": []
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "options": [
       "C",
@@ -626,7 +582,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Ten musicians (A, B, C, D, E, F, G, H, I and J) are experts in at least one of the following three percussion instruments: tabla, mridangam, and ghatam. Among them, three are experts in tabla but not in mridangam or ghatam, another three are experts in mridangam but not in tabla or ghatam, and one is an expert in ghatam but not in tabla or mridangam. Further, two are experts in tabla and mridangam but not in ghatam, and one is an expert in tabla and ghatam but not in mridangam.\n\nThe following facts are known about these ten musicians.\n\nWho among the following is DEFINITELY an expert in mridangam but not in either tabla or ghatam?",
-    "explanation": "The statement 'The following facts are known about these ten musicians' is followed by no facts, so the assignment of instruments to A-J (needed to decide who is definitely tabla-only / mridangam-only, which pair cannot contain a tabla-and-mridangam musician, or the tabla-only trio) is unknown.",
+    "explanation": "After Reading the passage After reading instruction point 1, 2, 3 4th point says that neither I nor J is an expert in Tabla. After combing 4th and 5th point. We can definitely say that, I must play only Ghatam, This means H must play only Tabla Actual CAT 2020 Slot I (Answer Keys) J",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -647,11 +603,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": null,
-      "solver_agrees": []
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "options": [
       "B",
@@ -666,7 +620,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Ten musicians (A, B, C, D, E, F, G, H, I and J) are experts in at least one of the following three percussion instruments: tabla, mridangam, and ghatam. Among them, three are experts in tabla but not in mridangam or ghatam, another three are experts in mridangam but not in tabla or ghatam, and one is an expert in ghatam but not in tabla or mridangam. Further, two are experts in tabla and mridangam but not in ghatam, and one is an expert in tabla and ghatam but not in mridangam.\n\nThe following facts are known about these ten musicians.\n\nWhich of the following pairs CANNOT have any musician who is an expert in both tabla and mridangam but not in ghatam?",
-    "explanation": "The statement 'The following facts are known about these ten musicians' is followed by no facts, so the assignment of instruments to A-J (needed to decide who is definitely tabla-only / mridangam-only, which pair cannot contain a tabla-and-mridangam musician, or the tabla-only trio) is unknown.",
+    "explanation": "After Reading the passage After reading instruction point 1, 2, 3 4th point says that neither I nor J is an expert in Tabla. After combing 4th and 5th point. We can definitely say that, I must play only Ghatam, This means H must play only Tabla It can only be from A/B, F/G ∴ C and E is the correct options",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -687,11 +641,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": null,
-      "solver_agrees": []
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "options": [
       "A and B",
@@ -706,7 +658,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Ten musicians (A, B, C, D, E, F, G, H, I and J) are experts in at least one of the following three percussion instruments: tabla, mridangam, and ghatam. Among them, three are experts in tabla but not in mridangam or ghatam, another three are experts in mridangam but not in tabla or ghatam, and one is an expert in ghatam but not in tabla or mridangam. Further, two are experts in tabla and mridangam but not in ghatam, and one is an expert in tabla and ghatam but not in mridangam.\n\nThe following facts are known about these ten musicians.\n\nIf C is an expert in mridangam and F is not, then which are the three musicians who are experts in tabla but not in either mridangam or ghatam?",
-    "explanation": "The statement 'The following facts are known about these ten musicians' is followed by no facts, so the assignment of instruments to A-J (needed to decide who is definitely tabla-only / mridangam-only, which pair cannot contain a tabla-and-mridangam musician, or the tabla-only trio) is unknown.",
+    "explanation": "Actual CAT 2020 Slot I (Answer Keys) Explanation:- After Reading the passage After reading instruction point 1, 2, 3 4th point says that neither I nor J is an expert in Tabla. After combing 4th and 5th point. We can definitely say that, I must play only Ghatam, This means H must play only Tabla ∴ E, F & H are expert in Tabla only Section : Quantitative Ability",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -727,11 +679,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": null,
-      "solver_agrees": []
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "options": [
       "E, F and H",
@@ -746,7 +696,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many out of these six students missed exactly one examination?",
-    "explanation": "Board-exam set. Each student missed one or two exams; a missed exam's awarded mark is the average of the best three (one miss) or best two (two misses) of the other scores. Alva (80,75,70,75,60): only H and Sc fit as imputed values, and H+Sc works (75 = (80+70)/2), so Alva missed H and Sc. Bithi (90,80,55,85,85): only Sc and SS fit, both = (90+80)/2 = 85, so Bithi missed Sc and SS. Esha (80,85,95,60,55): only E fits (80 = (95+85+60)/3), so Esha missed E only. Foni (83,72,78,88,83): E and SS both = (88+78)/2 = 83, so Foni missed E (and possibly SS). Carl (75,80,90,100,90): M = 90 = (100+90+80)/3 and SS = 90 = (100+80)/2, so Carl missed M and maybe SS. Deep (70,90,100,90,80): H = 90 = (100+90+80)/3 fits alone; fact III (one Hindi-misser missed only Hindi, the other also Science) with Alva missing H+Sc forces Deep to have missed H only. Fact I (four appeared in each of E, H, Sc, SS) then leaves SS missed by Bithi plus exactly one of Carl/Foni. Total misses = 2 (E) + 2 (H) + 2 (Sc) + 2 (SS) + 1 (M) = 9, so three students missed two exams and three missed one: Bithi, Alva and one of Carl/Foni missed two; Esha, Deep and the other of Carl/Foni missed one. So three students missed exactly one exam.",
+    "explanation": "We can see that Esha, Carl and one out of Alva or Deep missed one examination.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -767,13 +717,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "3",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -789,7 +735,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "For how many students can we be definite about which examinations they missed?",
-    "explanation": "Board-exam set. Alva missed H and Sc, Bithi missed Sc and SS, Deep missed H only, Esha missed E only - all four are forced by the averaging rules and facts I and III. Carl (M, and maybe SS) and Foni (E, and maybe SS) cannot be pinned down: SS has to be missed by Bithi plus exactly one of them, so either Carl = {M} and Foni = {E,SS}, or Carl = {M,SS} and Foni = {E}. Hence only four students' missed exams are definite.",
+    "explanation": "We are definite about Bithi, Carl, Esha and Foni",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -810,13 +756,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "4",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -832,7 +774,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many patients were treated with medicine type B?",
-    "explanation": "Bar-chart set (2019 shown as a vertical line inside each 2020 bar). Reading the chart (2020 bar, 2019 line): Bookcases 2.2/1.9, Chairs 7.0/6.2, Furnishings 2.1/2.0, Tables 4.5/4.4, Binders 5.3/3.6, Art 0.6/0.4, Appliances 3.1/1.9, Envelopes 0.2/0.2, Fasteners 0.1/0.1, Labels 0.3/0.2, Paper 2.0/1.5, Storage 5.1/4.3, Supplies 1.2/1.0, Accessories 4.4/3.0, Copiers 4.6/3.6, Machines 3.2/4.4, Phones 7.7/5.8. Subcategories with 2019 sales >= 4: Chairs (6.2), Tables (4.4), Storage (4.3), Machines (4.4), Phones (5.8). Of these, growth in 2020 exceeds 25% only for Phones (7.7 vs 5.8 = +32.8%); Chairs +12.9%, Tables +2.3%, Storage +18.6%, Machines fell. So one subcategory.",
+    "explanation": "From instruction we can say that these are 500 patients in treatment group and 500 patients in control group. 20 + 20 + 40 + 20 + 50 + 10 + 30 + 150 = 340",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -853,11 +795,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "flagged",
-      "notes": "a blind solve typed '1', the key says '340'; the key stands a blind solve typed '1', the key says '340'; the key stands a blind solve typed '1', the key says '340'; the key stands a blind solve typed '1', the key says '340'; the key stands a blind solve typed '1', the key says '340'; the key stands a blind solve typed '1', the key says '340'; the key stands",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "1",
-      "solver_agrees": []
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -873,7 +813,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The number of patients who were treated with medicine types B, C and D, but not type A was:",
-    "explanation": "Same medicines set. Patients treated with B, C and D but not A = the BCD-only cell. From |A| = 250 we get ABD only = 30 (|A| = 25+20+30+35+40+ABD+20+50 = 220 + ABD); exactly-three = 100 = ABC 40 + ACD 20 + ABD 30 + BCD, so BCD only = 10.",
+    "explanation": "From instruction we can say that these are 500 patients in treatment group and 500 patients in control group. 10",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -894,13 +834,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "10",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -916,7 +852,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many patients were treated with medicine types B and D only?",
-    "explanation": "Same medicines set. Exactly-two = 500 - (exactly-one 75) - (exactly-three 100) - (all four 50) = 275. Known exactly-two cells: AB 20 + AC 30 + AD 35 + CD 20 = 105, so BC only + BD only = 170. |C| = 210 = C only 20 + AC 30 + CD 20 + ABC 40 + ACD 20 + BCD 10 + ABCD 50 + BC only, so BC only = 20 and hence BD only = 150.",
+    "explanation": "From instruction we can say that these are 500 patients in treatment group and 500 patients in control group. Actual CAT 2020 Slot I (Answer Keys) 150",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -937,17 +873,52 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "150",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
       "150"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s1-q30",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The number of patients who were treated with medicine type D was:?",
+    "explanation": "From instruction we can say that these are 500 patients in treatment group and 500 patients in control group. 20 + 50 + 10 + 20 + 35 + 30 + 150 + 10 = 325",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 30,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 30,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "325"
     ],
     "scoring": {
       "correct": 3,

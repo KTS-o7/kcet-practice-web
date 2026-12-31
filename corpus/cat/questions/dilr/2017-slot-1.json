@@ -1107,5 +1107,122 @@
       "correct": 3,
       "wrong": 0
     }
+  },
+  {
+    "id": "cat-2017-s1-q45",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If the number of candidates who are at or above the 90th percentile overall and also at or above the 80th percentile in all three sections in CET is actually a multiple of 5, then how many candidates were shortlisted for the AET for AIE?",
+    "explanation": "It is given that 200 candidates scored above 90th percentile overall in CET. Let the following Venn diagram represent the number of persons who scored above 80 percentile in CET in each of the three sections: From 1, h = 0. From 2, d + e + f = 150 From 3, a = b = c Since there are a total of 200 candidates, 3a + g = 200 – 150 = 50 From 4, (2a + f) : (2a + e) : (2a + d) = 4 : 2 : 1 Therefore, 6a + (d + e + f) is divisible by 4 + 2 + 1 = 7. Actual CAT 2017 Slot I (Answer Keys) Since d + e + f = 150, 6a + 150 is divisible by 7, i.e., 6a + 3 is divisible by 7. Hence, a = 3, 10, 17, . . . Further, since 3a + g = 50, a must be less than 17. Therefore, only two cases are possible for the value of a, i.e., 3 or 10. We can calculate the values of the other variables for the two cases. a = 3 or 10 d = 18 or 10 e = 42 or 40 f = 90 or 100 g = 41 or 20 Among the candidates who are at or above 90th percentile, the candidates who are at or above 80th percentile in at least two sections are selected for AET. Hence, the candidates represented by d, e, f and g are selected for AET. BIE will consider the candidates who are appearing for AET and are at or above 80th percentile in P. Hence, BIE will consider the candidates represented by d, e and g, which can be 104 or 80. BIE will conduct a separate test for the other students who are at or above 80th percentile in P. Given that there are a total of 400 candidates at or above 80th percentile in P, and since there are 104 or 80 candidates at or above 80th percentile in P and are at or above 90th percentile overall, there must be 296 or 320 candidates at or above 80th percentile in P who scored less than 90th percentile overall. In this case, g = 20. Number of candidates shortlisted for AET = d + e + f + g = 10 + 40 + 100 + 20 = 170",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 45,
+      "file": "sources/cat/2017/booklet-slot-I.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 45,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "170"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2017-s1-q61",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Then the minimum number of direct flights that satisfies the underlying principle of the airline is:",
+    "explanation": "Given that G1 has the cities A, B and C. G2, G3 and G4 have 3, 2 and 2 cities respectively. From the given conditions, we can see that a city in G2 cannot be connected by a direct flight to a city in G3 or G4. Hence, for a person to travel from a city in G2 to a city in G3 or G4, all the cities in G2 must be connected to A and from A, he can travel to B or C to travel to a city G3 or G4 respectively. Hence, the 3 cities in G2 must be connected to A. Between each pair of cities there must be four flights. Hence, there must be 4 × 3 = 12 flights between cities in G2 and A. Since there are 2 cities in G3, there must be 2 × 4 = 8 flights between cities in G3 and B. Since there are 2 cities in G4, there must be 2 × 4 = 8 flights between cities in G4 and C. Also, the cities in G1, i.e., A, B and C must be connected to each other. Hence, there must be an additional 4 × 3 = 12 flights between these three cities. Therefore, the total minimum number of direct flights that must be scheduled = 12 + 8 + 8 + 12 = 40",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 61,
+      "file": "sources/cat/2017/booklet-slot-I.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 61,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "40"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2017-s1-q62",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What would be the maximum reduction in the number of direct flights as compared to the situation before the operational difficulties arose?",
+    "explanation": "It is given that the cities in G2 will be assigned to G3 or G4. However, this, by itself, will not result in any reduction in the number of flights because the cities in G2 will still have to be connected to either B or C. However, it is also given that there are now no flights between A and C. Hence, the 4 flights that would have been scheduled in the previous case, will now not be scheduled. Hence, the reduction in the number of flights can be a maximum of 4.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 62,
+      "file": "sources/cat/2017/booklet-slot-I.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 62,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "4"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
   }
 ]

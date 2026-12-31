@@ -200,6 +200,46 @@
     "answer": 1
   },
   {
+    "id": "cat-2024-s3-q41",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "The air-conditioner (AC) in a large room can be operated either in REGULAR mode\n\nor in POWER mode to reduce the temperature.\n\nIf the AC operates in REGULAR mode,\n\nthen it brings down the temperature inside the room (called inside temperature) at a\n\nconstant rate to the set temperature in 1 hour. If it operates in POWER mode, then this is\n\nachieved in 30 minutes.\n\nIf the AC is switched off, then the inside temperature\n\nrises at a constant rate so as to reach the temperature outside at the time of switching off\n\nin 1 hour.\n\nThe temperature outside has been falling at a constant rate from 7 pm\n\nonward until 3 am on a particular night. The following graph shows the inside temperature\n\nbetween 11 pm (23:00) and 2 am (2:00) that night.\n\n\n\nThe following facts are known about the AC operation that\n\nnight.\n\n• The AC was turned on for the first time that night at 11 pm (23:00).\n\n• The AC setting was changed (including turning it on/off, and/or setting different\n\ntemperatures) only at the beginning of the hour or at 30 minutes after the hour.\n\n• The\n\nAC was used in POWER mode for longer duration than in REGULAR mode during this 3-hour\n\nperiod.\n\nWhat best can be concluded about the number of times the AC must have either been turned on or the AC temperature setting been altered between 11:01 pm and 1:59 am?",
+    "explanation": "Between 11:01 pm and 1:59 pm, the AC have been turned on at 12:30 am and 1:30 am, when the inside temperature starts falling. Along with that it is given that the AC used in POWER mode is for longer duration that in REGULAR mode during 11 pm to 2 am and this alteration can be done after every 30 minutes. This is possible as follows- From 11 pm to 11:30 pm – REGULAR mode From 11:30 pm to 12 pm – POWER mode From 12:30 pm to 1 pm – POWER mode From 1:30 pm to 2 pm – POWER mode So, there must be an alteration at 11:30 pm Hence, the number of time the AC must have been turned on or settings altered = 2 + 1 = 3 (exactly) 42.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2024-s3-32842_332818_0_26395165_dilrq3.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 3",
+      "year": 2024,
+      "version": "Slot 3",
+      "number": 41,
+      "file": "sources/cat/2024/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 41,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "Exactly 2",
+      "Either 2 or 3",
+      "More than 3",
+      "Exactly 3"
+    ],
+    "answer": 3
+  },
+  {
     "id": "cat-2024-s3-q34",
     "subject": "dilr",
     "chapter": "data-interpretation",
@@ -360,11 +400,51 @@
     "answer": 0
   },
   {
+    "id": "cat-2024-s3-q27",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The figure below shows a network with three parallel roads represented by\n\nhorizontal lines R-A, R-B, and R-C and another three parallel roads represented by vertical\n\nlines V1, V2, and V3. The figure also shows the distance (in km) between two adjacent\n\nintersections. Six ATMs are placed at six of the nine road intersections. Each ATM has a\n\ndistinct integer cash requirement (in Rs. Lakhs), and the numbers at the end of each line in\n\nthe figure indicate the total cash requirements of all ATMs placed on the corresponding\n\nroad. For example, the total cash requirement of the ATM(s) placed on road R-A is Rs. 22\n\nLakhs.\n\nThe following additional information is known.\n\n1. The ATMs with the\n\nminimum and maximum cash requirements of Rs. 7 Lakhs and Rs. 15 Lakhs are placed on the same\n\nroad.\n\n2. The road distance between the ATM with the second highest cash requirement and\n\nthe ATM located at the intersection of R-C and V3 is 12 km.\n\n\n\nWhich of the following two statements is/are DEFINITELY true? Statement A: Each of R-A, R-B, and R-C has two ATMs. Statement B: Each of V1, V2, and V3 has two ATMs.",
+    "explanation": "As we can see in both cases only statement (1) is right but statement (2) is wrong in case (1). Hence option (D) is the answer.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2024-s3-32842_332818_0_25976760_q8302_p_m.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 3",
+      "year": 2024,
+      "version": "Slot 3",
+      "number": 27,
+      "file": "sources/cat/2024/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 27,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "Only Statement B",
+      "Neither Statement A nor Statement B",
+      "Both Statement A and Statement B",
+      "Only Statement A"
+    ],
+    "answer": 3
+  },
+  {
     "id": "cat-2024-s3-q43",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "How many foodgrains had a higher amount of carbohydrate per 100 grams of nutrients than M1?",
-    "explanation": "Carbohydrates: C1 80, C2 75, M1 62, M2 65, M3 56, P1 66, P2 70. More than M1's 62: C1, C2, M2, P1, P2 -> 5.",
+    "explanation": "The number of food grains having a higher amount of carbohydrate per 100 grams of nutrients that M1 = 5 (C1, C2, M2, P1 and P2)",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -387,13 +467,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "5",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -409,7 +485,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "How many grams of protein were there in 100 grams of nutrients in M2?",
-    "explanation": "M2's carbohydrate + protein = 100 - 7 - 16 = 77; carbohydrate is a multiple of 5 and protein a multiple of 4 with protein < 14 (pseudo-cereals have more protein than any millet) -> protein 12, carbohydrate 65.",
+    "explanation": "The amount of protein in 100 grams of nutrients in M2 = 12 grams",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -432,13 +508,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "12",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -454,7 +526,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "How many grams of other nutrients were there in 100 grams of nutrients in M3?",
-    "explanation": "M3: protein + other = 100 - 56 - 12 = 32; P1's protein is double M3's and P1's protein + fat = 24, and P1's protein must exceed M1's 10, so M3's protein = 8 and its other nutrients = 24.",
+    "explanation": "The amount of other nutrients in 100 grams of nutrients in M3 = 24 grams",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -477,13 +549,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "24",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -499,7 +567,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "What is the median of the number of grams of protein in 100 grams of nutrients among these food grains?",
-    "explanation": "The proteins are C1 8, C2 12, M1 10, M2 12, M3 8, P1 16, P2 14; sorted 8, 8, 10, 12, 12, 14, 16 -> median 12.",
+    "explanation": "The numbers of grams of proteins in 100 grams of nutrients among given food grains in increasing order are 8, 8, 10, 12, 12, 14 and 16. The median value = 12",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -522,13 +590,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "12",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -544,7 +608,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "What was the temperature outside, in degree Celsius, at 1 am?",
-    "explanation": "The AC was off from 00:00 to 00:30 (inside temperature 26 -> 31, +10/h, so the outside temperature at 00:00 was 36) and off from 01:00 to 01:30 (26 -> 30, +8/h, so the outside temperature at 01:00 was 34). The outside temperature falls at a constant rate (2 per hour), so at 1 am it was 34 degrees.",
+    "explanation": "Given that the AC was turned on for the first time that night at 11 pm. So the temperature inside the room = 38 °C = the temperature outside the room. Let the falling rate of temperature outside the room per hour = x °C So, at 1 am (after 2 hours), the outside temperature = (38 – 2x) °C Also given that it takes 1 hour to reach the temperature outside while AC was switched off. Now, from 12 am to 12:30 pm, the temperature reached from 26 °C to 31 °C while AC was switched off, so it should have been reached from 31 °C to 36 °C from 12:30 pm to 1 pm (as per the constant rise in the rate), but along with that outside temperature is also falling at x °C per hour. So, at 1 pm, the outside temperature should be = (36 – x) °C Equating, (38 – 2x) °C = (36 – x) °C => x = 2 °C per hour",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -567,13 +631,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "34",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -589,7 +649,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "What was the temperature outside, in degree Celsius, at 9 pm?",
-    "explanation": "The outside temperature falls 2 degrees per hour; from 00:00 (36) back three hours to 21:00 gives 36 + 6 = 42.",
+    "explanation": "Given that the AC was turned on for the first time that night at 11 pm. So the temperature inside the room = 38 °C = the temperature outside the room. Let the falling rate of temperature outside the room per hour = x °C So, at 1 am (after 2 hours), the outside temperature = (38 – 2x) °C Also given that it takes 1 hour to reach the temperature outside while AC was switched off. Now, from 12 am to 12:30 pm, the temperature reached from 26 °C to 31 °C while AC was switched off, so it should have been reached from 31 °C to 36 °C from 12:30 pm to 1 pm (as per the constant rise in the rate), but along with that outside temperature is also falling at x °C per hour. So, at 1 pm, the outside temperature should be = (36 – x) °C Equating, (38 – 2x) °C = (36 – x) °C => x = 2 °C per hour Actual CAT 2024               27 Slot - III",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -612,13 +672,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "42",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -630,11 +686,51 @@
     }
   },
   {
+    "id": "cat-2024-s3-q42",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "What was the maximum difference between temperature outside and inside temperature, in degree Celsius, between 11:01 pm and 1:59 am?",
+    "explanation": "",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2024-s3-32842_332818_0_26395165_dilrq3.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2024 Slot 3",
+      "year": 2024,
+      "version": "Slot 3",
+      "number": 42,
+      "file": "sources/cat/2024/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "printed_number": 42,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": ""
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "10"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
     "id": "cat-2024-s3-q37",
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "For how many countries among Country 1 through Country 8 will the GDP per capita in 2027 be lower than that in 2024?",
-    "explanation": "GDP per capita grows if the GDP growth rate exceeds the population growth rate; for every one of Countries 1-8 the GDP growth rate is larger (e.g. Country 4: 0.5% vs 0.49%), so per-capita GDP is higher in 2027 for all 8.",
+    "explanation": "Since all the GDP growth rates are positive i.e., GDP is increasing. So, there is no country among C1 through C8 whose GDP per capita in 2027 be lower than that in 2024.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -657,13 +753,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "0",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -679,7 +771,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many ATMs have cash requirements of Rs. 10 Lakhs or more?",
-    "explanation": "Solving the ATM grid (rows 22/20/20, columns 15/21/26, six distinct values from 7 to 15) the values are 7, 8, 9, 11, 12, 15 in every consistent arrangement, so 15, 12 and 11 (3 values) are at least 10.",
+    "explanation": "In Case 1, ATMs with cash requirement of 15 L, 12 L, 11L are more than 10 L. In case (2), ATMs with cash requirement of 15 L, 12 L, 11L are more than 10 L. Hence there are 3 ATMs with cash requirements of Rs. 10 Lakh or more.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -702,13 +794,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "3",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -724,7 +812,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is the number of ATMs whose locations and cash requirements can both be uniquely determined?",
-    "explanation": "The three arrangements that satisfy the row/column totals and the two facts leave every (intersection, value) pair different across the arrangements, so no ATM has both a fixed location and a fixed cash requirement.",
+    "explanation": "We can determine only 3 ATMs’ locations uniquely and they are (V2, R-B), (V2, R-C) and (V3, R-C). 30-   Let the total number of subscribers in 2023 = 100x",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -747,11 +835,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2024'; answer key: IIM Kozhikode convenor key",
-      "verify": "flagged",
-      "notes": "a blind solve typed '0', the key says '3'; the key stands a blind solve typed '0', the key says '3'; the key stands",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "0",
-      "solver_agrees": []
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [

@@ -690,5 +690,239 @@
       "E is guided by R."
     ],
     "answer": 3
+  },
+  {
+    "id": "cat-2020-s2-q27",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The total number of possible configurations using beads of only two colors is:",
+    "explanation": "If we have to use 2 colors, then those two colors have to be Blue and Green only, because if red color is used, then there has to be at least one green and one blue between any two beads. There are two possible configurations if exactly 2 colors are used. Diagrams are shown below: A BLUE GREEN BLUE GREEN BLUE GREEN BLUE GREEN BLUE GREEN BLUE GREEN BLUE GREEN BLUE GREEN BLUE GREEN BLUE GREEN BLUE GREEN BLUE GREEN BLUE B GREEN BLUE GREEN BLUE GREEN BLUE GREEN BLUE GREEN BLUE GREEN BLUE GREEN BLUE GREEN BLUE GREEN BLUE GREEN BLUE GREEN BLUE GREEN BLUE GREEN",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 27,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 27,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "2"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s2-q28",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What is the maximum possible number of Red beads that can appear in any configuration?",
+    "explanation": "Maximum number of red beads can appear only when we minimize Blue and Green colored beads. The arrangement is as given below: RED GREEN BLUE RED GREEN GREEN RED GREEN BLUE RED BLUE GREEN RED GREEN BLUE RED BLUE GREEN RED GREEN GREEN RED BLUE GREEN RED So we can see that there are 9 Red colored beads in the above arrangement.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 28,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 28,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "9"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s2-q29",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What is the minimum number of Blue beads in any configuration?",
+    "explanation": "Minimum number of blue beads can appear only when we maximize Red and Green colored beads. The arrangement is as given below: RED GREEN BLUE RED GREEN GREEN RED GREEN BLUE RED BLUE GREEN RED GREEN BLUE RED BLUE GREEN RED GREEN GREEN RED BLUE GREEN RED So we can see that there are 6 Blue colored beads in the above arrangement.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 29,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 29,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "6"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s2-q30",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Two Red beads have been placed in 'second row, third column' and 'third row, second column'. How many more Red beads can be placed so as to maximise the number of Red beads used in the configuration?",
+    "explanation": "We will make the arrangement as given in the question: RED RED RED RED RED RED RED Actual CAT 2020 Slot II (Answer Keys) RED Now we can see that there will be maximum 6 red colored beads which satisfy the given arrangement.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 30,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 30,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "6"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s2-q37",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What is the percentage of votes polled in total by all the candidates who lost their security deposits while contesting for constituency A?",
+    "explanation": "A B C D Number of candidates 10 12 5 8 Total valid votes 500000 325000 600030 Winning candidate 275000 48750 First runner up 95000 37500 Second runner up (85000) 30000 % of votes by Third runner up 10% Votes got by Second runner up from A= 95000-10000= 85000 Votes got by the candidates who lost their security deposits= 500000-275000-95000-85000= 45000",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 37,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 37,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "9"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s2-q38",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How many candidates who contested in constituency B lost their security deposit?",
+    "explanation": "A B C D Number of candidates 10 12 5 8 Actual CAT 2020 Slot II (Answer Keys) Total valid votes 500000 325000 600030 Winning candidate 275000 48750 First runner up 95000 37500 Second runner up (85000) 30000 % of votes by Third runner up 10% So all the candidates except the winner lose their security deposit because they got less than 1/6 of the total valid votes. So ans is 12-1= 11",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 38,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 38,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "11"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
   }
 ]

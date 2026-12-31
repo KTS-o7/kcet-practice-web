@@ -682,5 +682,317 @@
       "2020"
     ],
     "answer": 2
+  },
+  {
+    "id": "cat-2020-s3-q57",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "In a trapezium ABCD, AB is parallel to DC, BC is perpendicular to DC and ∠BAD = 45°. If DC = 5 cm, BC = 4cm, the area of the trapezium in sq cm is (in numerical value)",
+    "explanation": "Required Area = (5 × 4) + ½ x 4 x 4 = 28 Actual CAT 2020 Slot III (Answer Keys)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 3",
+      "year": 2020,
+      "version": "Slot 3",
+      "number": 57,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 57,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "28"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s3-q59",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "(2 × 4 × 8 × 16) / ((log_2 4)^2 (log_4 8)^3 (log_8 16)^4) (in numerical value)",
+    "explanation": "(2 × 4 × 8 × 16) / (4 × 27/8 × 256/81) = 24",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 3",
+      "year": 2020,
+      "version": "Slot 3",
+      "number": 59,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 59,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "24"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s3-q60",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Let N, x and y be positive integers such that N = x + y, 2 < x < 10 and 14 < y < 23. If N > 25, then how many distinct values are possible for N? (in numerical value)",
+    "explanation": "N=x + y Minimum of x + y = 3 + 15 =18 Maximum value of x + y = 9 + 22 = 31 Now as N > 25, so all values from 26 to 31 are possible. 6 values are possible",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 3",
+      "year": 2020,
+      "version": "Slot 3",
+      "number": 60,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 60,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "6"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s3-q63",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "How many integers in the set {100, 101, 102, ..., 999} have at least one digit repeated? (in numerical value)",
+    "explanation": "Three digit numbers without repetition = 9 × 9 × 8 = 648 So three digit numbers with at least one digit repeated = 900 – 648 = 252",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 3",
+      "year": 2020,
+      "version": "Slot 3",
+      "number": 63,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 63,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "252"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s3-q66",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Dick is thrice as old as Tom and Harry is twice as old as Dick. If Dick's age is 1 year less than the average age of all three, then Harry's age, in years, is (in numerical value)",
+    "explanation": "Let age of Tom = x So age of Dick = 3x and Harry = 6x So (x + 3x + 6x)/3 - 3x = 1 x=3 So Harry’s age = 18",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 3",
+      "year": 2020,
+      "version": "Slot 3",
+      "number": 66,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 66,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "18"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s3-q68",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A person invested a certain amount of money at 10% annual interest, compounded half-yearly. After one and a half years, the interest and principal together became Rs 18522. The amount, in rupees, that the person had invested is (in numerical value)",
+    "explanation": "P (1 +5/100)3 = 18522 P = 16000",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 3",
+      "year": 2020,
+      "version": "Slot 3",
+      "number": 68,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 68,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "16000"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s3-q69",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "If a, b, c are non-zero and 14^a = 36^b = 84^c, then 6b (1/c - 1/a) is equal to (in numerical value)",
+    "explanation": "14a = 36b = 84c = K 14 = k1/a 84 = k1/c 36 = k1/b (84/14)2 = 36 K(2/c – 2/a) = K1/b 2(1/c – 1/a) = 1/b 2b(1/c - 1/a) = 1 So 6b(1/c - 1/a) = 3",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 3",
+      "year": 2020,
+      "version": "Slot 3",
+      "number": 69,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 69,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "3"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s3-q74",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A contractor agreed to construct a 6 km road in 200 days. He employed 140 persons for the work. After 60 days, he realized that only 1.5 km road has been completed. How many additional people would he need to employ in order to finish the work exactly on time? (in numerical value)",
+    "explanation": "To complete 1.5 km, 140 persons took 60 days So to complete the remaining 4.5 km, 140 persons would have taken = 60×3 = 180 days Now to complete 180 days work in (200 – 60) = 140 days: Number of persons required = 140 × 180/140 = 180 Additional persons = 180 – 140 = 40",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 3",
+      "year": 2020,
+      "version": "Slot 3",
+      "number": 74,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 74,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "40"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
   }
 ]

@@ -760,6 +760,44 @@
     "answer": 2
   },
   {
+    "id": "cat-2017-s2-q66",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How many different sequences of scans are allowed if the original scan sequence is LRLTIM?",
+    "explanation": "Given LRLTIM The distinct possibilities are: 1. No shift = 1 way 2. (a) LR = 1 way (b) LR + LT = 1 way (c) LR + LT + IM = 1 way (d) LR + IM = 1 way (e) LR + IT = 1 way (Total 5 ways) 3. (a) RL = 1 way (b) RL + TI = 1 way (c) RL + IM = 1 way (Total 3 ways) 4. (a) LT = 1 way (b) LT + IM = 1 way (Total 2 way) 5. TI = 1 way 6. IM = 1 way Total ways = 1 + 5 + 3 +2 +1 + 1 = 13 ways. Choice (3) Section : Quantitative Ability",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 66,
+      "file": "sources/cat/2017/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 66,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "8",
+      "11",
+      "13",
+      "14"
+    ],
+    "answer": 2
+  },
+  {
     "id": "cat-2017-s2-q53",
     "subject": "dilr",
     "chapter": "logical-reasoning",
@@ -907,6 +945,278 @@
     "selection": "typed",
     "accepted_text": [
       "4"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2017-s2-q42",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Which of the following is a correct sequence of electives in decreasing order of their final enrollments?",
+    "explanation": "STEP I: Actual CAT 2017 Slot II (Answer Keys) Given that after change, E2 is 30 more than before. E2 before was at least 46. E2 (after was 76). So, E2 before must have been 76-30 = 46. That indicates that the two empty cells can be filled as 0 each across the row E2. Hence, the table will be as follows (after this condition). STEP II: Given that before change E1 = E4 + 6. Now, E1 (before) = 31. Further, E4 (before) must be more than 23 (3 + 2 + 14 + 4 + data in two empty cells). That indicates, the two empty cells across E4 must be 1 and 1. So, after this step, the cells can be filled up as follows. STEP III: Given that after change, E1 = E4 -3. It is to be noted that E1 (afterwards) can be at least 16 and at most 18. E4 (column) cannot be 20, as in that case, the total number of zeroes will cross 4. E4 must be 21. So, that E1 (afterwards) will be 18. This indicates, there must be 3 zeroes in E4 and one entry as “1” in the column E4. All other entries will be “1”. Total number of persons in E1 (after the shift) is less than 20. All the 31 persons (earlier in E1) stayed back in E1. This implies no one shifted to E2, E3, E4, E5 and E6. In this scenario, total number of persons is as shown below. The number of persons in decreasing order: E2, E3, E6, E5, E1, E4.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 42,
+      "file": "sources/cat/2017/booklet-slot-II.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 42,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "the wording and the options are read from the printed booklet",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "E2, E3, E6, E5, El, E4",
+      "E3, E2, E6, E5, E4, El",
+      "E2, E5, E3, El, E4, E6",
+      "E2, E3, E5, E6, El, E3"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "cat-2017-s2-q44",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How many flats did Neeta receive?",
+    "explanation": "Total amount distributed by the old woman = Rs.70 lakh (bank deposits) + Rs.50 lakh (House) + Rs.90 lakhs (3 flats) i.e Rs.210 lakhs + Gold coins worth Rs.1 lakh each Given that Neeta received the least amount and Geeta received the highest amount in bank deposits. Given, all assets are equally distributed. Hence each one should get Rs.70 lakh. Neeta should get 2 flats (Rs.60 lakh), Seetha should get the house and Geeta should get 1 flat (Rs.30 lakh). So Neeta should get 2 flats.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 44,
+      "file": "sources/cat/2017/booklet-slot-II.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 44,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "2"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2017-s2-q46",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How much did Geeta get in bank deposits (in lakhs of rupees)?",
+    "explanation": "Total amount distributed by the old woman = Rs.70 lakh (bank deposits) + Rs.50 lakh (House) + Rs.90 lakhs (3 flats) i.e Rs.210 lakhs + Gold coins worth Rs.1 lakh each From the given data, the gold coins were distributed in the ratio 2 : 3 : 4, and the total assets were distributed in the ratio 1 : 2 : 3. From both the ratios, we can see that Seeta received 1/3 of the total property and 1/3 of the gold coins. This means her share is 1/3 (Bank deposits + house + flats) = Rs.70 lakhs. Also, one child got all the three flats but not the house. One child other than Geeta got Rs.30 lakhs in bank deposits. From this we can conclude that Seeta cannot get all the three flats. As her share is Rs.70 lakhs + 1/3 (gold coins). ∴Seeta should receive one house and bank deposits of Rs.20 lakhs. This implies Neeta should get Rs.30 lakhs in bank deposits. Hence Geeta should get Rs.20 lakhs in bank deposits.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 46,
+      "file": "sources/cat/2017/booklet-slot-II.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 46,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "20"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2017-s2-q48",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What is the total cost of repairing the odd-numbered dorms (in Rs. Crores)?",
+    "explanation": "From the data, there are 2 dorms which require Rs.1 crore, 1 dorm which requires Rs.2 crore, 3 dorms which require Rs.3 crore, 1 dorm which requires Rs.4 crore, 1 dorm which requires Rs.5 crore and two dorms which require Rs.6 crore. Hence the total amount needed is Rs.34 crore. Dorms 4 to 9 have different repair costs. Dorm 7 needs the maximum and Dorm 8 needs the minimum. From the other conditions given, we have the following table with partial data. Dorm Number 1 2 3 4 5 6 7 8 9 10 Repair Type H/M L /H M L/H M/H L M/H L/H M L /H Conclusion 3 1/6 3 5 3/4 2 6 1 4/3 6/1 (Rs. in Cr) L= Light M= Moderate H = Extensive The total cost for the odd numbered dorms are 3 + 3 + 3 (or) 4 + 6 + 4 (or) 3 i.e. Rs.19 crore Ans : 19",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 48,
+      "file": "sources/cat/2017/booklet-slot-II.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 48,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "19"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2017-s2-q49",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Suppose further that: 1. 4 of the 10 dorms needing repair are women's dorms and need a total of Rs. 20 Crores for repair. 2. Only one of Dorms 1 to 5 is a women's dorm. What is the cost for repairing Dorm 9 (in Rs. Crores)?",
+    "explanation": "From the data, there are 2 dorms which require Rs.1 crore, 1 dorm which requires Rs.2 crore, 3 dorms which require Rs.3 crore, 1 dorm which requires Rs.4 crore, 1 dorm which requires Rs.5 crore and two dorms which require Rs.6 crore. Hence the total amount needed is Rs.34 crore. Dorms 4 to 9 have different repair costs. Dorm 7 needs the maximum and Dorm 8 needs the minimum. From the other conditions given, we have the following table with partial data. Dorm Number 1 2 3 4 5 6 7 8 9 10 Repair Type H/M L /H M L/H M/H L M/H L/H M L /H Conclusion 3 1/6 3 5 3/4 2 6 1 4/3 6/1 (Rs. in Cr) L= Light M= Moderate H = Extensive Additional data for Solutions 4 of the 10 dorms are women's dorms which need Rs.20 crore for repairs. Also from 1 to 5 there is only one women's dorm. This is possible with repairing costs Rs.6, Rs.6, Rs.5 and Rs.3 crore. Among the first 5, dorm 4 should be women's dorm. Rs.6 cr dorms can only be dorm 7 and dorm 10. Rs.3 crore can be from dorm 1, 3, 5 or 9. But 1, 3 or 5 are not women's dorm. So it has to be dorm 9. From the above, the repair cost for dorm 9 is Rs.3 crore Ans : 3",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 49,
+      "file": "sources/cat/2017/booklet-slot-II.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 49,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "3"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2017-s2-q63",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How many different sequences of scans are allowed for any given person's original scan?",
+    "explanation": "Since the order of exactly one out of the five scans can’t be changed, either all the scans are in the correct order or one pair of scans can be varied, i.e. their positions can be interchanged. Case (1): when all the scans are in the correct order = 1 way Case (2): when exactly two are interchanged: Actual CAT 2017 Slot II (Answer Keys) We can choose any two of the five scans that can be interchanged in 5C2 ways, viz. 10 Both case (1) and case (2) together = 11. Ans: (11)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 63,
+      "file": "sources/cat/2017/booklet-slot-II.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 63,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "11"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2017-s2-q65",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How many different sequences of scans are allowed for any given person's original scan?",
+    "explanation": "Let us say original input: TIMTRL. Case (1): None of them misplaced : 1. Case (2): When exactly two are misplaced. T can be misplaced →4 ways. I can be misplaced →4 ways. M can be misplaced →3 ways. T can be misplaced →2 ways. R can be misplaced →1 way. Total ways in case (2) = 4 + 4 + 3 + 2 + 1 = 14 ways. Both case (1) and case (2) = 14 + 1 = 15 ways",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 65,
+      "file": "sources/cat/2017/booklet-slot-II.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 65,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "15"
     ],
     "scoring": {
       "correct": 3,

@@ -114,6 +114,44 @@
     "answer": 1
   },
   {
+    "id": "cat-2023-s2-q52",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Pipes A and C are ﬁll pipes while Pipe B is a drain pipe of a tank. Pipe B empties the full tank in one hour less than the time taken by Pipe A to ﬁll the empty tank. When pipes A, B and C are turned on together, the empty tank is ﬁlled in two hours. If pipes B and C are turned on together when the tank is empty and Pipe B is turned off after one hour, then Pipe C takes another one hour and 15 minutes to ﬁll the remaining tank. If Pipe A can ﬁll the empty tank in less than ﬁve hours, then the time taken, in minutes, by Pipe C to ﬁll the empty tank is",
+    "explanation": "Let time taken by inlet pipe A = a hrs. Then time taken by outlet pipe B = (a - 1) hrs. Then time taken by outlet pipe C = C hrs. When all pipes work together, tank gets filled in 2 hrs. When B & C are turned on together and pipe B is turned off after one hour, then pipe C takes another 1. 25 hours to fill the tank. Also, a < 5. Solving (1) & (2) ⇒ 8a - 18 = a2 - a ⇒ a2 - 9a + 18 = 0 ⇒ a = 6, 3 but a < 5 So, a = 3 Put a = 3 in (2), Actual CAT 2023 Slot II (Answer Keys)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 2",
+      "year": 2023,
+      "version": "Slot 2",
+      "number": 52,
+      "file": "sources/cat/2023/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 52,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "60",
+      "75",
+      "120",
+      "90"
+    ],
+    "answer": 3
+  },
+  {
     "id": "cat-2023-s2-q55",
     "subject": "qa",
     "chapter": "arithmetic",
@@ -346,7 +384,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The number of positive integers less than 50, having exactly two distinct factors other than 1 and itself, is",
-    "explanation": "Numbers < 50 with exactly 4 divisors: p^3 (8, 27) and p*q distinct primes (6,10,14,15,21,22,26,33,34,35,38,39,46) = 2 + 13 = 15.",
+    "explanation": "Actual CAT 2023 Slot II (Answer Keys) Explanation:- Since the required number has exactly 4 factors So, the number should be either in the form of p3 or p × q, where p and q are prime numbers For p3 , possible numbers < 50 are 23 and 33, 2 such numbers are possible For p ×q, possible numbers < 50 are 2 × 3, 2 × 5, 2 × 7, 2 × 11, 2 × 13, 2 × 17, 2 × 19, 2 × 23, 3 × 5, 3 × 7, 3 × 11, 3 × 13, 5 × 7, 13 such numbers are there Hence, in total, there are 15 such numbers",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -367,13 +405,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "15",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -389,7 +423,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "A container has 40 liters of milk. Then, 4 liters are removed from the container and replaced with 4 liters of water. This process of replacing 4 liters of the liquid in the container with an equal volume of water is continued repeatedly. The smallest number of times of doing this process, after which the volume of milk in the container becomes less than that of water, is",
-    "explanation": "Milk fraction 0.9^n; need 40*0.9^n < 20 -> n > 6.58 -> n = 7 (n=6 gives 21.26 > 20).",
+    "explanation": "The volume of milk in the container becomes less than that of water means the percentage of milk should be < 50% of the total Every time 4 litres is removed out of 40 litres i.e. 1/10th is removed Let the process is repeated n number of times So, the remaining milk By trial and error, we may calculate that the smallest value of n = 7",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -410,13 +444,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "7",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -432,7 +462,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Jayant bought a certain number of white shirts at the rate of Rs 1000 per piece and a certain number of blue shirts at the rate of Rs 1125 per piece. For each shirt, he then set a fixed market price which was 25% higher than the average cost of all the shirts. He sold all the shirts at a discount of 10% and made a total profit of Rs 51000. If he bought both colors of shirts, then the maximum possible total number of shirts that he could have bought is",
-    "explanation": "Profit = 0.125 x total cost = 51000 -> total cost 408000 -> 8w + 9b = 3264 with w,b >= 1. Total shirts = 408 - b/8, maximised by the smallest b with 9b = 0 (mod 8), i.e. b = 8, w = 399 -> 407 shirts.",
+    "explanation": "Let the number of white shirts = x and blue shirts = y Total CP = 1000x + 1125y => Total MP = 1.25 × (1000x + 1125y) and Total SP = 0.9 × 1.25 × (1000x + 1125y) = 1.125 (1000x + 1125y) Profit = 0.125 (1000x + 1125y) = 51000 => 1000x + 1125y = 408000 => 8x + 9y = 3264 => 9y = 8 (408 - x) So, y should be a multiple of 8 If y = 8, x = 399 => x + y = 407 If y = 16, y = 390 => x + y = 406 If y = 24, y = 381 => x + y = 405 and so on Hence, maximum possible value of x + y = 407 Alternate approach Let average cost of all shirts = 4a Then average MP = 4a + 25% of 4a = 5a Average Profit = S.P. - C.P. = 0.5a Let the total number of shirts = n Then n (0.5) a = 51000 ⇒ an = 102000 ……… (1) Now n has to be maximized i.e. a has to be minimized i.e. 4a has to be minimized. i.e. 4a > 1000 ⇒ a > 250 ⇒ n < 408 nmax = 407",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -453,13 +483,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "407",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -475,7 +501,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "The area of the quadrilateral bounded by the $Y$-axis, the line $x=5$, and the lines $|x-y|-|x-5|=2$, is",
-    "explanation": "For x<5: |x-y|-|x-5| = 2 gives the lines y = 2x-7 and y = 7; for x>5: y = 3 and y = 2x-3. The region between x=0 and x=5 is bounded above by y=7 and below by y=2x-7: area = integral(14-2x) from 0 to 5 = 45.",
+    "explanation": "Case 1: When x - y > 0 & x - 5 > 0 Equation becomes, x - y - (x - 5) = 2 ⇒ y = 3 where x > 5 and x > y Case 2: When x - y < 0 and x - 5 < 0 ⇒ x < y and x < 5 So, equation becomes, - (x - y) + (x - 5) = 2 ⇒ y = 7 where x < 5 and x < y Case 3: When x - y < 0 & x - 5 > 0 ⇒x<y &x>5 So, equation becomes - (x - y) - (x - 5) = 2 Actual CAT 2023 Slot II (Answer Keys) ⇒ y - 2x = - 3 ⇒ 2x - y = 3, x < y, x > 5 Case 4: When x - y > 0 and x - 5 < 0 ⇒ x > y and x < 5 So, equation becomes x-y+x-5=2 ⇒ 2x - y = 7 where x > y and x < 5 So, we can see the required figure is a trapezium. So required area is 1/2. (14 + 4) 5 = 45",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -496,17 +522,130 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "45",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
       "45"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2023-s2-q49",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Let k be the largest integer such that the equation (x - 1)2 + 2kx + 11 = 0 has no real roots. If y is a positive real number, then the least possible value of k/4y + 9y is (type in numerical)",
+    "explanation": "(x – 1)2 + 2kx + 11 = 0 => x2 – 2x + 1 + 2kx + 11 = 0 => x2 + x (2k – 2) + 12 = 0 Since roots are not real, => (2k – 2)2 – 4 × 1 × 12 < 0 => 4k2 + 4 – 8k – 48 < 0 => 4k2 – 8k – 44 < 0 => k2 – 2k – 11 < 0 => k2 – 2k + 1 – 12 < 0 => (k – 1)2 < 12 So, the largest integral value of k = 4 which satisfies the above inequality Now, since k and y are positive numbers, AM ≥ GM Hence, the required answer is 6",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 2",
+      "year": 2023,
+      "version": "Slot 2",
+      "number": 49,
+      "file": "sources/cat/2023/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 49,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "6"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2023-s2-q59",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "If certain amount of money is divided equally among n person, each one receives Rs 352. However, if two persons receive Rs 506 each and the remaining amount is divided equally among the other persons, each of them received less than or equal to Rs 330. Then, the maximum possible value of n is (type in numerical)",
+    "explanation": "Actual CAT 2023 Slot II (Answer Keys) The total amount = 352n Also, 352n = 2 × 506 + (n - 2) y, where y ≤ 330 where y = per head money received by other people => 2 ≤ n ≤ 16 So, the maximum possible value of n = 16",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 2",
+      "year": 2023,
+      "version": "Slot 2",
+      "number": 59,
+      "file": "sources/cat/2023/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 59,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "16"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2023-s2-q66",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Let an and bn be two sequences such that an = 13 + 6 (n - 1) and bn = 15 + 7 (n - 1) for all natural numbers n. Then, the largest three digit integer that is common to both these sequences, is (type in numerical)",
+    "explanation": "an = 13 + 6 (n - 1) = 6n + 7 = 7, 13, 19 ,25, 31, 37, 43…. bn = 15 + 7 (n - 1) = 8 + 7n = 8, 15, 22, 29, 36, 43….. Since, we are looking for common terms. First common term is 43. All the common terms should be in the form of n(L.C.M. (6, 7)) + 43 = 42n + 43. Now 42n + 43 < 1000 ⇒ 42 n < 957 ⇒ n < 22.7…… ⇒ the largest possible value of n = 22. So, the largest 3 digit integer = 42n + 43 = 42 (22) + 43 = 967. Actual CAT 2023 Slot III (Answer Keys) Section : Verbal Ability",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 2",
+      "year": 2023,
+      "version": "Slot 2",
+      "number": 66,
+      "file": "sources/cat/2023/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 66,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "967"
     ],
     "scoring": {
       "correct": 3,

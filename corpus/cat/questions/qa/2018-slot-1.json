@@ -1186,5 +1186,83 @@
       "correct": 3,
       "wrong": 0
     }
+  },
+  {
+    "id": "cat-2018-s1-q84",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Let f(x) = min{2x^2, 52-5x}, where x is any positive real number. Then the maximum possible value of f(x) is",
+    "explanation": "The maximum value of f(x) will occur when 2𝑥 2 = 52 - 5x i.e. when 2𝑥 2+5𝑥−52=0 i.e. when 2 𝑥 2+13𝑥−8𝑥−52=0 ⇒ (2x + 13)(x – 4)=0 ⇒ x = -13/2 or 4. But x is any positive real number. So, x = 4. Maximum value of f (x) = 2(42) = 32",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 84,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 84,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "32"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s1-q86",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "John borrowed Rs.2,10,000 from a bank at an interest rate of 10% per annum, compounded annually. The loan was repaid in two equal installments, the first after one year and the second after another year. The first installment was interest of one year plus part of the principal amount, while the second was the rest of the principal amount plus due interest thereon. Then each installment, in Rs., is",
+    "explanation": "Let each instalment be Rs. x. Equating the present value of both the instalments to the money borrowed, x = 121000",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 86,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 86,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "121000"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
   }
 ]

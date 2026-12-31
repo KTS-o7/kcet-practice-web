@@ -760,6 +760,43 @@
     "answer": 3
   },
   {
+    "id": "cat-2017-s2-q99",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "An infinite geometric progression a1, a2, a3,... has the property that an = 3(an+ l + an+2 +….) for every n ≥ 1. If the sum a1 + a2 + a3 +….... = 32, then a5 is",
+    "explanation": "",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 99,
+      "file": "sources/cat/2017/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 99,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": ""
+    },
+    "options": [
+      "1/32",
+      "2/32",
+      "3/32",
+      "4/32"
+    ],
+    "answer": 2
+  },
+  {
     "id": "cat-2017-s2-q100",
     "subject": "qa",
     "chapter": "arithmetic",
@@ -1181,6 +1218,45 @@
     "selection": "typed",
     "accepted_text": [
       "1"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2017-s2-q92",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "If log (2a × 3b × 5C) is the arithmetic mean of log (22 × 33 × 5), log (26 × 3 × 57), and log (2 × 32 × 54), then a equals",
+    "explanation": "Actual CAT 2017 Slot II (Answer Keys) Explanation:- While it is not explicitly stated that a, b and c are integers, going by the spirit of the question, we are forced to assume that they are integers. In that case, we can equate the powers of 2, 3 and 5 on the LHS and the RHS and say that a= 3, b = 2, and c = 4.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 2",
+      "year": 2017,
+      "version": "Slot 2",
+      "number": 92,
+      "file": "sources/cat/2017/booklet-slot-II.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 92,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "3"
     ],
     "scoring": {
       "correct": 3,

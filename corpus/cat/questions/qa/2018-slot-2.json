@@ -1068,5 +1068,239 @@
       "correct": 3,
       "wrong": 0
     }
+  },
+  {
+    "id": "cat-2018-s2-q68",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A water tank has inlets of two types A and B. All inlets of type A when open, bring in water at the same rate. All inlets of type B, when open, bring in water at the same rate. The empty tank is completely filled in 30 minutes if 10 inlets of type A and 45 inlets of type B are open, and in 1 hour if 8 inlets of type A and 18 inlets of type B are open. In how many minutes will the empty tank get completely filled if 7 inlets of type A and 27 inlets of type B are open?",
+    "explanation": "Let the rate at which each inlet of type A brings water be 'x' and from B be 'y' Then, work done can be equated 1/2 × (10x + 45y) = 1(8x + 18y) 6x = 9y ⇒ x : y = 3:2; Total capacity of tank =8x+18y= 8 × 3 + 18 × 2 = 60 litre Now 7 inlets of type A and 27 inlets of type B will fill 7x + 27y = 7 × 3 + 27 × 2 = 75 litre in one hour Time taken to fill 60 litre = 60/75 hrs = 60/75 × 60 = 48 minutes",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 68,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 68,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "48"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q79",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Gopal borrows Rs. X from Ankit at 8% annual interest. He then adds Rs. Y of his own money and lends Rs. X+Y to Ishan at 10% annual interest. At the end of the year, after returning Ankit's dues, the net interest retained by Gopal is the same as that accrued to Ankit. On the other hand, had Gopal lent Rs. X+2Y to Ishan at 10%, then the net interest retained by him would have increased by Rs. 150. If all interests are compounded annually, then find the value of X + Y.",
+    "explanation": "Interest to be repaid to Ankit at the end of the year = 0.08X Interest that Gopal would receive from Ishan in two cases are as given. Case I: if he lends X + Y Interest received = (X + Y) × 0.1 = 0.1X + 0.1Y Interest retained by Gopal after paying to Ankit = (0.1X + 0.1Y) – (0.08X) = 0.02X + 0.1Y Given that Interest retained by Gopal is same as that accrued by Ankit ⇒ (0.02X + 0.1Y) = 0.08X ⇒ Y = 0.6X Case II: if he lends X + 2Y Interest received = (X + 2Y) × 0.1 = 0.1X + 0.2Y Interest retained by Gopal after paying to Ankit = (0.1X + 0.2Y) – (0.08X) = 0.02X + 0.2Y Given that interest retained by Gopal would increase by 150 ⇒ (0.02X + 0.2Y) – (0.02X + 0.1Y) = 150 0.1Y = 150 ⇒ Y = 1500 and X = 1500/0.6= 2500 Hence X + Y = 2500 + 1500 = 4000",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 79,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 79,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "4000"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q88",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Points A and B are 150 km apart. Cars 1 and 2 travel from A to B, but car 2 starts from A when car 1 is already 20 km away from A. Each car travels at a speed of 100 kmph for the first 50 km, at 50 kmph for the next 50 km, and at 25 kmph for the last 50 km. The distance, in km, between car 2 and B when car 1 reaches B is",
+    "explanation": "Both the cars 1 and 2 travel first 50 km at 100 kmph, next 50 km at 50 kmph, last 50 km at 25 kmph. By the time car 2 started, car 1 travelled 20 km. Hence car 1 started 12 minutes before car 2. The speeds with which car 1 and car 2 travelled certain distances are same. So the time difference between car 1 and car 2 will also be same. When car 1 reached B, car 2 will be 12 minutes behind A. Therefore the distance between car 2 and B when car 1 reached at B =",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 88,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 88,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "5"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q89",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Let f(x)=max{5x, 52-2x^2}, where x is any positive real number. Then the minimum possible value of f(x) is",
+    "explanation": "f(x) will be minimized when 5x = 52 - 2x2 . This will happen when x=4. Therefore, minimum value of f(x) = 20.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 89,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 89,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "20"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q91",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Let t1, t2, ... be real numbers such that t1 + t2 + ... + tn = 2n^2 + 9n + 13, for every positive integer n >= 2. If t_k = 103, then k equals",
+    "explanation": "For n=2 we get, t1+t2 = 39……… (1) For n=3 t1+t2+t3 = 58…….. (2) Using (1) we get t3 = 19 For n=4 t1+t2+t3+t4 = 81…… (3) Using (2) we get t4= 23 For n=5 t1+t2+t3+t4+t5 = 108……. (4) Using (3) we get t5 = 27 Proceeding in the same manner, we get tn are in an AP with common difference of 4. Therefore, t24 = 103 Therefore k=24",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 91,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 91,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "24"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q93",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "On a triangle ABC, a circle with diameter BC is drawn, intersecting AB and AC at points P and Q, respectively. If the lengths of AB, AC, and CP are 30 cm, 25 cm, and 20 cm respectively, then the length of BQ, in cm, is",
+    "explanation": "Since BC is the diameter the circle, PC ⊥ AB and BQ ⊥ AC (angle in a semicircle) BQ = 24 cm",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 93,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 93,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "24"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
   }
 ]

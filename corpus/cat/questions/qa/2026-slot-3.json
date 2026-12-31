@@ -1,0 +1,655 @@
+[
+  {
+    "id": "cat-2026-s3-q67",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Sunil, who is a member of the group, can complete the task in N days, working alone. If the group starts working together on the task and\nSunil leaves after 6 days, the other members of the group take 6 additional days to complete the remaining portion of the task. Then the\nvalue of N is\nA) 24 B) 27 C) 12 D) 18\nand Renu received a 5% increase in their salaries. After these changes, the difference between the highest and the lowest salaries became\n260 rupees. The initial salary of Renu, in rupees, was\nA) 1200 B) 800 C) 600 D) 1000\nreceived 1.16 times the number of votes received by B. In the second phase, the remaining voters casted their votes, and A received 1.25\ntimes the number of votes received by B. If A received 816 more votes than B across the two phases, then the total number of votes casted\nin the election was\nA) 9060 B) 12240 C) 10200 D) 9180\n\nFor real values of x, the maximum value of the function f(x) = ax2 + bx + c is 24. If f(5) = f(-7) = 15, then the value of f(-2) is",
+    "explanation": "f(5) = f(−7) implies b=2a and for maximum we put x = in ax² + bx + c = 0. So, x = ⇒x= −1, putting in x = −1 in the equation and equating it with 24, we get c = 24 + a and f(5) = c + 35a = 15 putting value of c, we get a = and c = . Now, f(−2) = 4a − 4b + c = .",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 67,
+      "file": "sources/cat/2026/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 67,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "option order rebuilt from the source page: the booklet prints this question's options as unreadable glyphs",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "$23 \\frac{3}{4}$",
+      "$23 \\frac{1}{4}$",
+      "$23 \\frac{2}{5}$",
+      "$23 \\frac{1}{2}$"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "cat-2026-s3-q61",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "solution C is prepared by mixing some amount of solution A with some amount of solution B, so that the resulting solution has 60%\nalcohol. The amount of solution B, in litres, required to prepare the solution C, is\nActual CAT 2026 Slot III 13\nA) 80 B) 60 C) 48 D) 36\n\nA cylindrical water tank, with diameter 7 meters and height 10 meters, is 80% full, and water is being pumped out from it at a rate of 7 litres per second. At the same time, rainwater is falling directly into the tank through its open circular top, at a rate of 1 litre per minute per square meter. Using and 1 cubic meter = 1000 litres, the number of minutes it will take for the tank to be 50% full, is nearest to",
+    "explanation": "Radius = 3.5 m, so the base area = × 3.5² = 38.5 m² and the volume = 38.5 × 10 = 385 m³. Going from 80% to 50% full removes 30% = 115.5 m³ = 115500 litres. Outflow = 7 × 60 = 420 litres/min; rain inflow = 38.5 × 1 = 38.5 litres/min; net loss = 381.5 litres/min. Time = 115500 ÷ 381.5 ≈ 302.75, i.e. about 303 minutes.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 61,
+      "file": "sources/cat/2026/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 61,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "305",
+      "300",
+      "308",
+      "303"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "cat-2026-s3-q66",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Sunil, who is a member of the group, can complete the task in N days, working alone. If the group starts working together on the task and\nSunil leaves after 6 days, the other members of the group take 6 additional days to complete the remaining portion of the task. Then the\nvalue of N is\nA) 24 B) 27 C) 12 D) 18\nand Renu received a 5% increase in their salaries. After these changes, the difference between the highest and the lowest salaries became\n260 rupees. The initial salary of Renu, in rupees, was\nA) 1200 B) 800 C) 600 D) 1000\n\nAn election is conducted between two candidates A and B in two phases. In the first phase, 60% of the voters casted their votes, and A received 1.16 times the number of votes received by B. In the second phase, the remaining voters casted their votes, and A received 1.25 times the number of votes received by B. If A received 816 more votes than B across the two phases, then the total number of votes casted in the election was",
+    "explanation": "Let the total votes be V. Phase 1: 0.6V votes split as 116 : 100, so A's lead = 0.6V × . Phase 2: 0.4V votes split as 125 : 100, so A's lead = 0.4V × . Total lead = = 816 → V = 9180.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 66,
+      "file": "sources/cat/2026/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 66,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "9060",
+      "12240",
+      "10200",
+      "9180"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "cat-2026-s3-q55",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "The arithmetic mean of the cubes of the roots of the equation x3 - 97x + 265 = 0, is",
+    "explanation": "For the roots α, β, γ: α + β + γ = 0 and αβγ = −265. Since α³ + β³ + γ³ − 3αβγ = (α + β + γ)(…) = 0, we get α³ + β³ + γ³ = 3αβγ = −795. Arithmetic mean of the cubes =",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 55,
+      "file": "sources/cat/2026/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 55,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "−97",
+      "265",
+      "97",
+      "-265"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "cat-2026-s3-q52",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "If the function f(x) = 2ax2 - 6ax + 5c has a minimum value of 30, where a and c are positive integers with c ≤ 100, then the maximum possible value of c is",
+    "explanation": "As a > 0, f has its minimum at x = = 2a( ) − 9a + 5c = 5c − = 30 → 9a = 10c − 60 → a = 10 . For a to be a positive integer, c − 6 must be a positive multiple of 9: c = 15, 24, …, 96 (with c ≤ 100). Maximum possible c = 96 (a = 100).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 52,
+      "file": "sources/cat/2026/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 52,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "99",
+      "98",
+      "96",
+      "97"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "cat-2026-s3-q57",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A) −97 B) 265 C) 97 D) -265\nA) 64 B) 60 C) 62 D) 56\n\nThe annual revenues of stores A and B in the year 2022 were in the ratio 1 : 4. Over the next three years, the annual revenues of store A increased by a constant percentage year on year, while that of store B decreased by the same constant percentage year on year. If the annual revenues for stores A and B in the year 2024 were equal, and the difference in the annual revenues for stores A and B in the year 2025 was 48 crore rupees, then the annual revenue, in crore rupees, of store B in 2022, was",
+    "explanation": "Let 2022 revenues be x and 4x, and the yearly rate r. In 2024: x(1 + r)² = 4x(1 − r)² → 1 + r = 2(1 − r) → r = . In 2025: A = x )3 = and B = 4x( )³ = ; difference = = 48 → x = 40.5. B's 2022 revenue = 4x = 162 crore rupees.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 57,
+      "file": "sources/cat/2026/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 57,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "158",
+      "166",
+      "160",
+      "162"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "cat-2026-s3-q56",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "The product of two natural numbers is 2880. Then, the sum of all possible distinct values of their HCF is",
+    "explanation": "Write the numbers as hm and hn with HCF h and m, n co-prime. Then h²mn = 2880 = 2⁶ × 3² × 5, so h² must divide 2880: h = 2ᵃ3ᵇ with a ≤ 3, b ≤ 1 (5 appears only once). Every such h is possible (take m = 1, n = 2880/h²). Sum of possible HCFs = (1 + 2 + 4 + 8)(1 + 3) = 15 × 4 = 60.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 56,
+      "file": "sources/cat/2026/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 56,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "64",
+      "60",
+      "62",
+      "56"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "cat-2026-s3-q65",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Sunil, who is a member of the group, can complete the task in N days, working alone. If the group starts working together on the task and\nSunil leaves after 6 days, the other members of the group take 6 additional days to complete the remaining portion of the task. Then the\nvalue of N is\nA) 24 B) 27 C) 12 D) 18\n\nThe initial salaries of Peter, Mary and Renu were in the ratio 5 : 6 : 4. Then, Peter received a 10% increase, Mary had a 20% decrease, and Renu received a 5% increase in their salaries. After these changes, the difference between the highest and the lowest salaries became 260 rupees. The initial salary of Renu, in rupees, was",
+    "explanation": "Let the salaries be 5k, 6k and 4k. After the changes: Peter 5.5k, Mary 4.8k, Renu 4.2k. Highest − lowest = 5.5k − 4.2k = 1.3k = 260 → k = 200. Renu's initial salary = 4k = ₹800.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 65,
+      "file": "sources/cat/2026/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 65,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "1200",
+      "800",
+      "600",
+      "1000"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "cat-2026-s3-q64",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Working together, a group of few members can complete a task in 9 days. Sunil, who is a member of the group, can complete the task in N days, working alone. If the group starts working together on the task and Sunil leaves after 6 days, the other members of the group take 6 additional days to complete the remaining portion of the task. Then the value of N is",
+    "explanation": "The group does of the work per day, so in 6 days it completes . The other members finish the remaining in 6 days, so their rate is per day. Sunil's rate = , so N = 18.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 64,
+      "file": "sources/cat/2026/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 64,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "24",
+      "27",
+      "12",
+      "18"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "cat-2026-s3-q51",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "If y3 - 2y2 - y + 2 = 0, the value of (y25 - y24) cannot be equal to",
+    "explanation": "y³ − 2y² − y + 2 = y²(y − 2) − (y − 2) = (y − 2)(y − 1)(y + 1), so y = 2, 1 or −1. Also y²⁵ − y²⁴ = y²⁴(y − 1): for y = 2 it is 2²⁴; for y = 1 it is 0; for y = −1 it is 1 × (−2) = −2. The only listed value it can never take is 2.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 51,
+      "file": "sources/cat/2026/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 51,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "options": [
+      "−2",
+      "0",
+      "224",
+      "2"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "cat-2026-s3-q59",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Ravi spent Rs. 774 buying apples. He bought 25% of the apples at a price of Rs. 25 per apple, 35% of the apples at a price of Rs. 40 per apple, and the remaining apples at a price of Rs. 30 per apple. The total number of apples that Ravi bought is",
+    "explanation": "Let N apples be bought. The remaining share is 100% − 25% − 35% = 40%. Average price = 0.25 × 25 + 0.35 × 40 + 0.40 × 30 = 6.25 + 14 + 12 = ₹32.25. N = 774 ÷ 32.25 = 24.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 59,
+      "file": "sources/cat/2026/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 59,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "24"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s3-q62",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "In an arithmetic progression, four times the tenth term is equal to 7 times the sixth term. If the sum of the first twelve terms of the arithmetic progression is 840, then the sum of the first eight terms is",
+    "explanation": "4T₁₀ = 7T₆ → 4(a + 9d) = 7(a + 5d) → d = 3a. S₁₂ = 6(2a + 11d) = 6(2a + 33a) = 210a = 840 → a = 4, d = 12. S₈ = 4(2a + 7d) = 4(8 + 84) = 368.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 62,
+      "file": "sources/cat/2026/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 62,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "368"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s3-q48",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "The radius of the circle passing through the points (-14, 10), (-14, -6) and (16, -6), is",
+    "explanation": "(−14, 10) and (−14, −6) lie on a vertical line, and (−14, −6) and (16, −6) on a horizontal line, so the triangle is right-angled at (−14, −6) with legs 16 and 30. The hypotenuse = is a diameter of the circumcircle, so the radius = 17.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 48,
+      "file": "sources/cat/2026/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 48,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "17"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s3-q50",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "In a class, each student scored at least 60 marks, and five students scored exactly 100 marks each. If the average score of all the students in the class is 76, then the minimum possible number of students in the class is",
+    "explanation": "Let there be n students. Total = 76n, of which the five toppers contribute 500, and each of the other n − 5 scores at least 60: 76n ≥ 500 + 60(n − 5) → 16n ≥ 200 → n ≥ 12.5. So n ≥ 13; n = 13 works (the other 8 students total 988 − 500 = 488, an average of 61). Minimum number of students = 13.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 50,
+      "file": "sources/cat/2026/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 50,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "13"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s3-q63",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Two trains A and B cross a stationary pole in 20 seconds and 25 seconds, respectively. Moving in the same direction on parallel tracks, it takes 119 seconds for train A to cross train B completely from the time the head of train A meets the tail of train B. The additional time, in seconds, required for the distance between the trains, along the direction of the tracks, to subsequently become equal to the length of train B, is",
+    "explanation": "Let the speeds be u (A) and v (B); lengths are 20u and 25v. Moving the same way, A passes B completely by covering 20u + 25v at relative speed u − v: 20u + 25v = 119(u − v) → 99u = 144v → u : v = 16 : 11. Take u = 16 and v = 11: lengths 320 and 275, relative speed 5. Once A has fully crossed B, the gap between them is 0 and grows at 5 per second; it equals B's length 275 after 275 ÷ 5 = 55 seconds.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 63,
+      "file": "sources/cat/2026/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 63,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "55"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s3-q58",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "The possible values of the sum of any three distinct elements of the set {a, b, c, d} are -1, 3, 5 and 8. Then, the largest element in the set is",
+    "explanation": "Let S = a + b + c + d. Each sum of three elements equals S minus the fourth element, and the four such sums are −1, 3, 5, 8. Adding them: 3S = 15 → S = 5. The elements are 5 − (−1) = 6, 5 − 3 = 2, 5 − 5 = 0 and 5 − 8 = −3. Largest element = 6.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 58,
+      "file": "sources/cat/2026/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 58,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "6"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s3-q68",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "For real numbers p and q, if the system of equations 2x + 3y = 5, (2p + q)x + (p + 2q) 7 = 15, has infinitely many solutions for (x, y), then the value of (p + q)2 - (p - q)2 is",
+    "explanation": "For infinitely many solutions the coefficients must be proportional: = 3. So 2p + q = 6 and p + 2q = 9, giving p = 1 and q = 4. (p + q)² − (p − q)² = 4pq = 16.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 68,
+      "file": "sources/cat/2026/booklet-slot-III.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-hitbullseye.pdf",
+      "printed_number": 68,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "16"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  }
+]

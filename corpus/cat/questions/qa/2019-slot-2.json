@@ -1146,5 +1146,122 @@
       "correct": 3,
       "wrong": 0
     }
+  },
+  {
+    "id": "cat-2019-s2-q81",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "How many pairs (m, n) of positive integers satisfy the equation m2 + 105 = n2 ? (type in box)",
+    "explanation": "105 = n2 – m2 = (n-m) (n+m) 31×71×51 = (n-m) (n+m) Number of factors of 105 = (1+1) (1+1) (1+1) = 8 So possible pairs for (n-m) & (n+m) are four (Answer = 4.)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 81,
+      "file": "sources/cat/2019/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 81,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "4"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s2-q89",
+    "subject": "qa",
+    "chapter": "numbers",
+    "stem": "How many factors of 2^4 x 3^5 x 10^4 are perfect squares which are greater than 1? (type in box)",
+    "explanation": "24 × 35 × 104 = 28 × 3 5 × 5 4 Which has (8+1) (5+1) (4+1) factors i.e. 270 factors out of which perfect squares greater than 1 will be made by combinations of ( 20,22,24,26,28) × (30,32,34) ×(50,52,54) excluding the combination 20 × 30 × 50 So, possible combinations are = (5 × 3 × 3) – 1 = 44 Alternate method 28 × 35 × 54 = (24×32×52)2×3 Total factors which are perfect squares= (4+1)(2+1)(2+1)=45 Required factors = 45-1=44",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 89,
+      "file": "sources/cat/2019/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 89,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "44"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s2-q96",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "If (2n + 1) + (2n + 3) + (2n + 5) + …. + (2n + 47) = 5280, then what is the value of 1 + 2 + 3 + …+ n? (type in box)",
+    "explanation": "The given series has 24 terms and hence can be written as: 48 n + [ 1+3+5+--------47] = 5280 48 n + 576 = 5280 So, n = 98",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 96,
+      "file": "sources/cat/2019/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 96,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "4851"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
   }
 ]

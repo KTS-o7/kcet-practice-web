@@ -570,6 +570,43 @@
     "answer": 3
   },
   {
+    "id": "cat-2017-s1-q89",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "The value of log_{0.008} √5 + log_{√3} 81 − 7 is equal to",
+    "explanation": "",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 89,
+      "file": "sources/cat/2017/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 89,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": ""
+    },
+    "options": [
+      "1/3",
+      "2/3",
+      "5/6",
+      "7/6"
+    ],
+    "answer": 2
+  },
+  {
     "id": "cat-2017-s1-q90",
     "subject": "qa",
     "chapter": "arithmetic",

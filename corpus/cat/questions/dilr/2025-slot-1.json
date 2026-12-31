@@ -392,7 +392,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many tickets were booked from Station A to Station E?",
-    "explanation": "Let A->C = A->E = x (fact 4), B->C = 40, B->E = 30. CD carries 190 seats (95% of 200) and only BC is busier, so BC = 200. Then 2x + A->D = 130 and A->C + A->E + A->D + B->C + B->E = 200 -> 2x + A->D + 70 = 200. Also A->C + A->E + A->D + B->C + B->E + C->D + C->E = 190 and (A->E + B->E) = 4/7 of D-E's seats. The only integer solution is x = 50.",
+    "explanation": "Number of tickets booked from Station A – E = s = 50",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -413,13 +413,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "50",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -435,7 +431,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many tickets were booked from Station C?",
-    "explanation": "C's bookings: C->D 20 and C->E 60 -> 80 tickets booked from Station C.",
+    "explanation": "Number of tickets booked from station C = Tickets (C-D + C-E + D-E) = 20 + 60 + 0 = 80",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -456,13 +452,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "80",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -478,7 +470,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is the difference between the number of tickets booked to Station C and the number of tickets booked to Station D?",
-    "explanation": "Booked to C: A->C 50 + B->C 40 = 90; booked to D: A->D 30 + C->D 20 = 50; difference 40.",
+    "explanation": "Number of tickets booked to station C = Tickets (A-C + B-C) = 50 + 40 = 90 Number of tickets booked to station D = Tickets (A-D + B-D + C-D) = 30 + 0 + 20 = 50 Required difference = 90 – 50 = 40",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -499,13 +491,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "40",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -521,7 +509,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many tickets were booked to travel in exactly one segment?",
-    "explanation": "One-segment trips are B->C (40) and C->D (20) -> 60.",
+    "explanation": "Number of tickets booked to travel in exactly one segment = Tickets (A-B + B-C + C-D + D-E) = 0 + 40 + 20 + 0 = 60 30 -   Considering point 3, Bunty received a rating of 1 from Lalu in Quarter 2. But in Quarter 1, he was in group Elite",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -542,13 +530,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "60",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -564,7 +548,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was Eklavya's score at the end of Quarter 2?",
-    "explanation": "Eklavya's ratings: 1 (Q1) and 3 (Q2) -> cumulative score after Q2 = 4.",
+    "explanation": "Eklavya’s score at the end of Quarter 2 is 4",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -585,13 +569,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "4",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -607,7 +587,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many employees changed groups more than once up to the beginning of Quarter 4?",
-    "explanation": "The forced roster has every employee changing group at most once (B demoted after Q1, A after Q2, C after Q3, E and F promoted after Q1 and Q2, D promoted after Q3) -> 0 employees changed groups more than once.",
+    "explanation": "No employee changed group more than once up to the beginning of Quarter 4",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -628,13 +608,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "0",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -650,7 +626,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was Bunty's score at the end of Quarter 3?",
-    "explanation": "Bunty's ratings: 1 (Q1), 1 (Q2), 3 (Q3) -> cumulative 5 at the end of Q3.",
+    "explanation": "Bunty’s score at the end of Quarter 3 is 5",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -671,13 +647,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "5",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -693,7 +665,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "For how many employees can the scores at the end of Quarter 3 be determined with certainty?",
-    "explanation": "At the end of Quarter 3 the cumulative ratings of Bunty (5), Dolly (6), Eklavya (6) and Yusuf (9) are forced, while Amala's and Mathew's are not, so 4 employees' scores can be determined with certainty.",
+    "explanation": "The scores at the end of Quarter 3 can be determined with certainty for 4 employees Actual CAT 2025 26 Slot - I",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -714,13 +686,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "4",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -736,7 +704,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "What is the number of the chair initially occupied by Bashir?",
-    "explanation": "Simulating the seven-chair circle with the given facts leaves exactly two schedules, both with Bashir initially on chair 4 (Aslam 6, Bashir 4, Chhavi 7, Davies 2).",
+    "explanation": "The number of the chair initially occupied by Bashir is Chair 4",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -757,13 +725,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "4",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -779,7 +743,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many taps did Clive receive for his question?",
-    "explanation": "Alia's responses are 2 (Badal), 1 (Clive), 1 (Dilshan), 2 (Ehsaan); Badal's 1,2,2,1; Clive's 2,1,3,2; Dilshan's 3,2,3,3; Ehsaan's 3,3,1,2. The column of Clive's question sums to 1+2+1+3 = 7 taps.",
+    "explanation": "Clive received 7 taps for his question.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -800,13 +764,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "7",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -822,7 +782,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many \"Yes\" responses were received across all the questions?",
-    "explanation": "Counting the 1-tap (Yes) entries in the forced matrix: Alia gives 2, Badal 2, Clive 1, Dilshan 0, Ehsaan 1 -> 6 Yes responses in all.",
+    "explanation": "6 “Yes” responses were received across all the questions. 43 -   The given information in the charts can be gathered as follows: 46. Import tariff in Billion USD charged on Import tariff % on country country By ↓      US     France    India    Japan    UK          By ↓     US   France       India    Japan    UK US        –      20%       40%      30%     30%          US       –       6          4.5       7       3 France    30%       –        40%      30%     40%        France    5.5      –          6.5       4      4.5 India    40%      50%        –       50%     20%         India     9       5           –       3.5      5 Japan     40%      30%       50%       –      40%        Japan      4       3           8        –       3 UK      20%      30%       30%      40%      –           UK      2.5      4           3        6       –",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -843,13 +803,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "6",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [

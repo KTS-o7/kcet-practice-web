@@ -494,6 +494,43 @@
     "answer": 3
   },
   {
+    "id": "cat-2020-s1-q54",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "If y is a negative number such that 2^(y^2 log_3 5) = 5^(log_2 3), then y equals",
+    "explanation": "",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 54,
+      "file": "sources/cat/2020/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 54,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": ""
+    },
+    "options": [
+      "-log2(1/5)",
+      "log2(1/5)",
+      "-log2(1/3)",
+      "log2(1/3)"
+    ],
+    "answer": 3
+  },
+  {
     "id": "cat-2020-s1-q68",
     "subject": "qa",
     "chapter": "geometry",
@@ -606,5 +643,316 @@
       "96"
     ],
     "answer": 2
+  },
+  {
+    "id": "cat-2020-s1-q52",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A gentleman decided to treat a few children in the following manner. He gives half of his total stock of toffees and one extra to the first child, and then the half of the remaining stock along with one extra to the second and continues giving away in this fashion. His total stock exhausts after he takes care of 5 children. How many toffees were there in his stock initially?",
+    "explanation": "Let the number of toffees be x. Toffees Given to first child = (x/2)+1 Toffees given to second child= (1/2) (x- (x/2) -1) + 1 = (x/4)+(1/2) We find the symmetry in the pattern of toffees distribution, Therefore toffees distribution done [(x/2)+1] ,[(x/4)+(1/2)] ,[(x/8)+(1/4)] ,[(x/16)+(1/8)] ,[(x/32)+(1/16)] ⇒ [(x/2)+1] + [(x/4)+(1/2)] + [(x/8)+(1/4)] + [(x/16)+(1/8)] + [(x/32)+(1/16)] = x ⇒ (62/32) = x – (31/32)x ⇒ x=62",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 52,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 52,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "62"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s1-q53",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Veeru invested Rs 10000 at 5% simple annual interest, and exactly after two years, Joy invested Rs 8000 at 10% simple annual interest. How many years after Veeru's investment, will their balances, i.e., principal plus accumulated interest, be equal?",
+    "explanation": "Let x be the number of year after which veeru amount will be equal to Joy amount. So, (principle + Interest) for Veeru after x year = 10,000 + 10,000 and (principle + Interest) for Joy after (x – 2) years = 8000 + 8000 Accroding to given condtion, ⇒ 10000 + 500x = 800 + 800x – 1600 ⇒ x = 12",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 53,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 53,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "12"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s1-q58",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "A solution, of volume 40 litres, has dye and water in the proportion 2 : 3. Water is added to the solution to change this proportion to 2 : 5. If one-fourths of this diluted solution is taken out, how many litres of dye must be added to the remaining solution to bring the proportion back to 2 : 3?",
+    "explanation": "Dye Water 40L ⇒ 2 : 3 ⇒ 16 24 Now, water is added and ratio becomes 2:5 but dye volume in the solution is same Let, x L ⇒ 2 : 5 ⇒ 16 ? ⇒ 16 40 Now, one fourth of solution taken out ⇒ 12 30 Now, dye is added but water volume remain same and ratio become 2:3 Let y2 ⇒ 2 : 3 ? 30 ∴ 50L ⇒ 2 : 3 ⇒ 20 30 This means 8L dye is added.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 58,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 58,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "8"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s1-q60",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "How many 3-digit numbers are there, for which the product of their digits is more than 2 but less than 7?",
+    "explanation": "113, 114, 115, 116, 122 cases for each number. 123 ⇒ 3! = 6 cases for 123. ∴ Total = 15 + 6 = 21",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 60,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 60,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "21"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s1-q62",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "If log_4 5 = (log_4 y)(log_6 √5), then y equals",
+    "explanation": "",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 62,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 62,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": ""
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "36"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s1-q69",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "The number of distinct real roots of the equation (x + 1/x)^2 - 3(x + 1/x) + 2 = 0 equals",
+    "explanation": "⇒ y2 – 3y + 2 = 0 = 2, 1 ⇒ x2 + 1 – 2x = 0 ⇒ x2+1-x = 0 =1 Imaginary root ∴ x = 1. Only one real root",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 69,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 69,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "1"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s1-q71",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "The area of the region satisfying the inequalities |x| - y ≤ 1, y ≥ 0 and y ≤ 1 is (in numerical value)",
+    "explanation": "x| - y ≤ 1, y ≥ 0, y ≤ 1 If x > 0 ⇒ x – y = 1 ……… (1) And x < 0 ⇒ x – y = 1 Or x + y = -1 ……………. (2) Put x = 0 in (1), y = -1 Put y = 0 in (1) x = 1 Put y = 1 in (1), x = 2 Put x = 0 in (2), y = -1 Y = 0 in (2), x = -1 Y = 1 in (2), x = -2 Shaded area is trapezium = ½ [ 2 + 4] × 1 = 3.5 sq. units",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 71,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 71,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "3.5"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s1-q75",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A person spent Rs 50000 to purchase a desktop computer and a laptop computer. He sold the desktop at 20% profit and the laptop at 10% loss. If overall he made a 2% profit then the purchase price, in rupees, of the desktop is",
+    "explanation": "Let the purchase price of develop be x ∴ 1.2x + 0.9 (50000-x) = 1.02 × 50000",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 75,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 75,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "20000"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
   }
 ]

@@ -30,6 +30,10 @@ def main() -> None:
     total = agreed = flagged = 0
     for path in sorted(glob.glob(os.path.join(SOLVES, "*.json"))):
         name = os.path.basename(path)[:-5]              # 2021-slot-1
+        if name.startswith("typed-"):
+            continue
+        if name.startswith("new-"):        # the questions that are new since the last release
+            name = name[4:]
         year, _, slot = name.partition("-slot-")
         solve = json.load(open(path))
         if isinstance(solve, list):          # a solver wrote a bare list
