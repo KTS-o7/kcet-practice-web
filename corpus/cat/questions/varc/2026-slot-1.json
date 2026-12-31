@@ -33,7 +33,7 @@
       "the passage could be an excerpt from a review of a book by Richard Dawkins.",
       "the theory of natural selection was not given much attention, not only in the social sciences but even in biology.",
       "the primary purpose of the theory of natural selection is to explain social behaviour at the species level.",
-      "repetition through successive and successful reproduction is one of the reasons why certain specific traits appear to dominate in a"
+      "repetition through successive and successful reproduction is one of the reasons why certain specific traits appear to dominate in a species."
     ],
     "answer": 2
   },
@@ -71,7 +71,7 @@
       "“Natural selection has built us, and it is natural selection we must understand if we are to comprehend our own identities.”",
       "“Within each species some individuals leave more surviving offspring than others, so that the inheritable traits (genes) of the reproductively successful become more numerous in the next generation. This is natural selection: the non-random differential reproduction of genes.”",
       "“The chimpanzee and the human share about 99.5 per cent of their evolutionary history, yet most human thinkers regard the chimp as a malformed, irrelevant oddity while seeing themselves as stepping-stones to the Almighty.”",
-      "“Thus, the conventional view that natural selection favors nervous systems which produce ever more accurate images of the world"
+      "“Thus, the conventional view that natural selection favors nervous systems which produce ever more accurate images of the world must be a very naive view of mental evolution.”"
     ],
     "answer": 0
   },
@@ -185,7 +185,7 @@
       "Factory discipline is a contested feature of capitalism in which critics emphasise that it curtailed autonomy by compelling workers to operate under externally imposed conditions and intensified labour beyond their independent preference.",
       "Factory discipline is an institutional shift that improved coordination within industrial systems while simultaneously limiting worker flexibility, suggesting that reduced autonomy was a necessary compromise for greater productivity.",
       "Factory discipline is a structural adjustment within capitalism that primarily addressed inefficiencies in labour organisation, indicating that concerns about coercion were secondary to the broader need for systematic control of production.",
-      "Factory discipline is an economic arrangement in which workers voluntarily exchanged autonomy for stable wages, implying that"
+      "Factory discipline is an economic arrangement in which workers voluntarily exchanged autonomy for stable wages, implying that constraints on hours and intensity were balanced by increased individual choice within the labour market."
     ],
     "answer": 0
   },
@@ -375,7 +375,7 @@
       "The octopus's intelligence is unusual because most of its neurons sit in its semi-autonomous arms rather than in a central brain, which is why each arm can taste, feel and seize prey without instructions from above.",
       "The octopus's intelligence is unusual because most of its neurons sit in its semi-autonomous arms rather than in a central brain, suggesting that complex minds can arise from many local processors rather than one controlling hub.",
       "The octopus's intelligence is unusual because most of its neurons sit in its semi-autonomous arms rather than in a central brain, confirming that its mind is so unlike ours that it is best regarded as a genuinely alien form of life.",
-      "The octopus's intelligence is unusual because most of its neurons sit in its semi-autonomous arms rather than in a central brain,"
+      "The octopus's intelligence is unusual because most of its neurons sit in its semi-autonomous arms rather than in a central brain, allowing individual arms to solve problems independently while the brain merely establishes an overall objective."
     ],
     "answer": 1
   },
@@ -413,7 +413,7 @@
       "The life choices that individuals make can lead to them thinking of themselves as failures in relation to others who made different choices.",
       "In any society, social relations are such that people live shared lives, even with those who are considered failures in that society.",
       "In any society, the most successful individuals are those who do not share their lives with others, especially with those who are considered failures.",
-      "The life choices that any individual makes inevitably exclude other possible choices that could have led to other lives and, therefore,"
+      "The life choices that any individual makes inevitably exclude other possible choices that could have led to other lives and, therefore, other ways of being."
     ],
     "answer": 3
   },
@@ -641,7 +641,7 @@
       "Both pairs reject the idea of a crisis in American universities because both favour the greater participation of corporate institutions and industry in higher education.",
       "The first pair is used to show that the concerns that the second pair perceive to be of their own era actually pre-date them by many decades.",
       "Veblen and Sinclair were sociologists, while Miller and Aronowitz were literary critics; hence, the author is seeking to contrast their perceptions.",
-      "Miller and Aronowitz are used to show that corporates influence the functioning of universities, while Veblen and Sinclair are used to"
+      "Miller and Aronowitz are used to show that corporates influence the functioning of universities, while Veblen and Sinclair are used to show that they do not."
     ],
     "answer": 1
   },
@@ -679,7 +679,7 @@
       "Whether there is a crisis or not, it is true that urgent problems need to be addressed immediately with heroic solutions.",
       "The nature of the antagonism between corporate America and American universities has become a crisis of late and needs immediate attention.",
       "Terms like crisis are not useful in understanding the actual nature of the relationship between corporate America and American universities.",
-      "The term crisis originates from the Greek word ‘krísis’, meaning “act of separating, decision, judgment, or turning point” and is a"
+      "The term crisis originates from the Greek word ‘krísis’, meaning “act of separating, decision, judgment, or turning point” and is a legal term implying complicated disputes that require judicial resolution."
     ],
     "answer": 2
   },
@@ -687,7 +687,7 @@
     "id": "cat-2026-s1-q01",
     "subject": "varc",
     "chapter": "verbal-ability",
-    "stem": "DIRECTIONS for the question: The four sentences (labelled 1, 2, 3, and 4) given below, when properly sequenced, would yield a coherent\nparagraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.\n\nA. Their use in machine learning had been constrained by the very limited amount of human-written formal data available, while natural language–based approaches, despite access to far greater data volumes, remained vulnerable to generating plausible but incorrect intermediate reasoning steps.\nB. AlphaProof was built to prove mathematical statements in the formal programming language Lean, which offers the critical advantage that proofs can be mechanically verified for correctness.\nC. A bridge between these two complementary spheres was established by fine-tuning a language model to automatically translate natural language problem statements into formal ones, creating a large library of problems spanning a wide range of difficulty.\nD. Large language model–based AI systems struggled with mathematical reasoning because their tendency to hallucinate made sustained,",
+    "stem": "DIRECTIONS for the question: The four sentences (labelled 1, 2, 3, and 4) given below, when properly sequenced, would yield a coherent\nparagraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.\n\nA. Their use in machine learning had been constrained by the very limited amount of human-written formal data available, while natural language–based approaches, despite access to far greater data volumes, remained vulnerable to generating plausible but incorrect intermediate reasoning steps.\nB. AlphaProof was built to prove mathematical statements in the formal programming language Lean, which offers the critical advantage that proofs can be mechanically verified for correctness.\nC. A bridge between these two complementary spheres was established by fine-tuning a language model to automatically translate natural language problem statements into formal ones, creating a large library of problems spanning a wide range of difficulty.\nD. Large language model–based AI systems struggled with mathematical reasoning because their tendency to hallucinate made sustained, multi-step deduction unreliable.",
     "explanation": "Sentence 4 opens with the problem: language models can invent reasoning steps, so extended mathematical deduction becomes unreliable. Sentence 2 introduces AlphaProof and explains why Lean helps: its formal proofs can be checked mechanically. Sentence 1 picks up those formal methods with “Their use” and contrasts scarce formal data with abundant natural-language data that can still yield faulty reasoning. Sentence 3 closes by bridging the two approaches: automatic translation turns natural-language problems into formal ones and builds a much larger problem library.",
     "status": "verified",
     "in_syllabus": true,
@@ -726,7 +726,7 @@
     "id": "cat-2026-s1-q07",
     "subject": "varc",
     "chapter": "verbal-ability",
-    "stem": "DIRECTIONS for the question: The four sentences (labelled 1, 2, 3, and 4) given below, when properly sequenced, would yield a coherent\nparagraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.\n\nA. That is mere sentimentality that lies abed by day and thinks itself white, far from the tan and callus of experience.\nB. The callous palms of the laborer are conversant with finer tissues of self-respect and heroism, whose touch thrills the heart, than the languid fingers of idleness.\nC. Perhaps we should be more susceptible to some influences important to our intellectual and moral growth, if the sun had shone and the wind blown on us a little less; and no doubt it is a nice matter to proportion rightly the thick and thin skin.\nD. But I think that is a scurf that will fall off fast enough—that the natural remedy is to be found in the proportion which the night bears",
+    "stem": "DIRECTIONS for the question: The four sentences (labelled 1, 2, 3, and 4) given below, when properly sequenced, would yield a coherent\nparagraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.\n\nA. That is mere sentimentality that lies abed by day and thinks itself white, far from the tan and callus of experience.\nB. The callous palms of the laborer are conversant with finer tissues of self-respect and heroism, whose touch thrills the heart, than the languid fingers of idleness.\nC. Perhaps we should be more susceptible to some influences important to our intellectual and moral growth, if the sun had shone and the wind blown on us a little less; and no doubt it is a nice matter to proportion rightly the thick and thin skin.\nD. But I think that is a scurf that will fall off fast enough—that the natural remedy is to be found in the proportion which the night bears to the day, the winter to the summer, thought to experience.",
     "explanation": "Sentence 3 opens with a question of balance: less exposure to hardship may increase sensitivity, but both “thick and thin skin” have a role. Sentence 4 follows with “But” and proposes balancing thought with experience. Sentence 2 makes that balance concrete by showing how the labourer’s calloused hands can still be associated with fine qualities such as self-respect and heroism. Sentence 1 closes by dismissing the idle pose as “mere sentimentality” and returning to the imagery of skin and calluses.",
     "status": "verified",
     "in_syllabus": true,
@@ -843,7 +843,7 @@
     "id": "cat-2026-s1-q14",
     "subject": "varc",
     "chapter": "verbal-ability",
-    "stem": "DIRECTIONS for the question: The four sentences (labelled 1, 2, 3, and 4) given below, when properly sequenced, would yield a coherent\nparagraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.\n\nA. Why not just enjoy the music instead of expecting activism from musicians, too?\nB. The idea that artists should make their political sentiments known is often dismissed as a parasocial delusion, one particularly rampant among young people on social media.\nC. The problem with that idea is that it treats a separation of art and politics as natural rather than something determined by historical convention.\nD. Artists aren’t politicians, the criticism goes, and to consider them as such distracts from, even compromises, the purpose of art as a",
+    "stem": "DIRECTIONS for the question: The four sentences (labelled 1, 2, 3, and 4) given below, when properly sequenced, would yield a coherent\nparagraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.\n\nA. Why not just enjoy the music instead of expecting activism from musicians, too?\nB. The idea that artists should make their political sentiments known is often dismissed as a parasocial delusion, one particularly rampant among young people on social media.\nC. The problem with that idea is that it treats a separation of art and politics as natural rather than something determined by historical convention.\nD. Artists aren’t politicians, the criticism goes, and to consider them as such distracts from, even compromises, the purpose of art as a forum for personal expression and of escapism.",
     "explanation": "Sentence 2 introduces the debate by describing how calls for artists to express political views are dismissed. Sentence 4 follows with “the criticism goes” and spells out the objection that treating artists as politicians distracts from art’s purpose. Sentence 1 gives that objection a concrete form by asking why listeners cannot simply enjoy the music. Sentence 3 closes by challenging the premise behind the objection: the separation of art and politics is a historical convention that the critics treat as natural.",
     "status": "verified",
     "in_syllabus": true,

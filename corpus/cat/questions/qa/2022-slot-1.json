@@ -127,7 +127,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Trains A and B start traveling at the same time towards each other with constant speeds from stations X and Y, respectively. Train A reaches station Y in 10 minutes while train B takes 9 minutes to reach station X after meeting train A. Then the total time taken, in minutes, by train B to travel from station Y to station X is",
-    "explanation": "",
+    "explanation": "Let the distance be D, train B's speed v, and the meeting time t. D = t(D/10 + v) and the distance B covers after meeting is 9v, so D = v(t + 9). Substituting: (t+9)(1 - t/10) = t, giving t^2 + 9t - 90 = 0, so t = 6. Hence D = v(6 + 9) = 15v and train B needs 15 minutes to travel from Y to X.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -148,8 +148,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "15",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "12",
@@ -196,7 +200,7 @@
       "3",
       "5",
       "4",
-      "1"
+      "1 1      n N"
     ],
     "answer": 1
   },
@@ -492,7 +496,7 @@
     "subject": "qa",
     "chapter": "counting",
     "stem": "The number of ways of distributing 20 identical balloons among 4 children such that each child gets some balloons but no child gets an odd number of balloons, is",
-    "explanation": "",
+    "explanation": "Each child must get a positive even number of balloons. Writing each share as 2y_i with y_i >= 1 gives y_1+...+y_4 = 10 with all y_i >= 1, so the number of solutions is C(9,3) = 84.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -513,8 +517,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "84",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -530,7 +538,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Pinky is standing in a queue at a ticket counter. Suppose the ratio of the number of persons standing ahead of Pinky to the number of persons standing behind her in the queue is 3 : 5. If the total number of persons in the queue is less than 300, then the maximum possible number of persons standing ahead of Pinky is",
-    "explanation": "",
+    "explanation": "Let the people ahead and behind be 3k and 5k; the queue then has 8k + 1 people (including Pinky). Since 8k + 1 < 300, k <= 37, so the maximum number ahead is 3 x 37 = 111.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -551,8 +559,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "111",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -568,7 +580,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "In a village, the ratio of number of males to females is 5 : 4. The ratio of number of literate males to literate females is 2 : 3. The ratio of the number of illiterate males to illiterate females is 4 : 3. If 3600 males in the village are literate, then the total number of females in the village is",
-    "explanation": "",
+    "explanation": "Let literate males = 2m, literate females = 3m, illiterate males = 4n, illiterate females = 3n. Males : females = 5:4 gives 4(2m+4n) = 5(3m+3n), so 8m+16n = 15m+15n, i.e. n = 7m. With 2m = 3600, m = 1800 and n = 12600. Females = 3m + 3n = 5400 + 37800 = 43200 (check males = 3600 + 50400 = 54000, ratio 5:4).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -589,8 +601,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "43200",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -606,7 +622,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Amal buys 110 kg of syrup and 120 kg of juice, syrup being 20% less costly than juice, per kg. He sells 10 kg of syrup at 10% profit and 20 kg of juice at 20% profit. Mixing the remaining juice and syrup, Amal sells the mixture at ₹ 308.32 per kg and makes an overall profit of 64%. Then, Amal's cost price for syrup, in rupees per kg, is",
-    "explanation": "",
+    "explanation": "Let the juice cost Rs j per kg; the syrup costs 20% less, 0.8j. Total cost = 110(0.8j) + 120j = 208j. Revenue = 10 kg syrup at 10% profit (8.8j) + 20 kg juice at 20% profit (24j) + 100 kg of mixture sold at Rs 308.32 per kg (Rs 30,832) = 32.8j + 30,832. With an overall profit of 64%, revenue = 1.64 x 208j = 341.12j, so 308.32j = 30,832 and j = 100. The syrup therefore costs Rs 80 per kg.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -627,8 +643,10 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "flagged",
+      "notes": "a blind solve typed '80', the key says '160'; the key stands a blind solve typed '80', the key says '160'; the key stands",
+      "blind_solve": "80",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [

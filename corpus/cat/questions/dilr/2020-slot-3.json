@@ -730,7 +730,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve typed '1', the key says '4'; the key stands",
+      "notes": "a blind solve typed '1', the key says '4'; the key stands a blind solve typed '1', the key says '4'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "1",
       "solver_agrees": []
@@ -771,7 +771,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve typed '3', the key says '4'; the key stands",
+      "notes": "a blind solve typed '3', the key says '4'; the key stands a blind solve typed '3', the key says '4'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "3",
       "solver_agrees": []
@@ -875,7 +875,7 @@
     "id": "cat-2020-s3-q39",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "What was the number of schools having only facilities F1 and F3?",
+    "stem": "1. 80 schools did not have any of the four facilities – F1, F2, F3, F4.\n2. 40 schools had all four facilities.\n3. The number of schools with only F1, only F2, only F3, and only F4 was 25, 30, 26 and 20 respectively.\n4. The number of schools with exactly three of the facilities was the same irrespective of which three were considered.\n5. 313 schools had F2.\n6. 26 schools had only F2 and F3 (but neither F1 nor F4).\n7. Among the schools having F4, 24 had only F3, and 45 had only F2.\n8. 162 schools had both F1 and F2.\n9. The number of schools having F1 was the same as the number of schools having F4.\nWhat was the total number of schools having exactly three of the four facilities?\nA) 200 B) 50 C) 64 D) 80\n\nWhat was the number of schools having only facilities F1 and F3?",
     "explanation": "Schools/facilities set (600 schools). Let the 15 Venn cells be the only/pair/triple/quadruple counts; triples are all equal (= k) and all-four = 40. |F1 n F2| = 162 = p12 + 2k + 40, so p12 + 2k = 122. |F2| = 313 = only-F2 30 + p23 26 + p24 45 + p12 + 3k + 40, so p12 + 3k = 172. Hence k = 50 and p12 = 22. Total count: 80 + (25+30+26+20) + (p12+p13+p14+26+45+24) + 4k + 40 = 600, so p13 + p14 = 62. |F1| = 25 + 22 + (p13+p14) + 3(50) + 40 = 299; |F4| = 20 + p14 + 45 + 24 + 150 + 40 = 279 + p14; fact 9 gives |F1| = |F4| so p14 = 20 and p13 = 42. 'Only facilities F1 and F3' = p13 = 42.",
     "status": "verified",
     "in_syllabus": true,

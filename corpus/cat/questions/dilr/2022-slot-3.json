@@ -127,7 +127,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Pulak, Qasim, Ritesh, and Suresh participated in a tournament comprising of eight rounds. In each round, they formed two pairs, with each of them being in exactly one pair. The only restriction in the pairing was that the pairs would change in successive rounds. For example, if Pulak formed a pair with Qasim in the first round, then he would have to form a pair with Ritesh or Suresh in the second round. He would be free to pair with Qasim again in the third round. In each round, each pair decided whether to play the game in that round or not. If they decided not to play, then no money was exchanged between them. If they decided to play, they had to bet either ₹1 or ₹2 in that round. For example, if they chose to bet ₹2, then the player winning the game got ₹2 from the one losing the game.\n\nAt the beginning of the tournament, the players had ₹10 each. The following table shows partial information about the amounts that the players had at the end of each of the eight rounds. It shows every time a player had ₹10 at the end of a round, as well as every time, at the end of a round, a player had either the minimum or the maximum amount that he would have had across the eight rounds. For example, Suresh had ₹10 at the end of Rounds 1, 3, and 8 and not after any of the other rounds. The maximum amount that he had at the end of any round was ₹13 (at the end of Round 5), and the minimum amount he had at the end of any round was ₹8 (at the end of Round 2). At the end of all other rounds, he must have had either ₹9, ₹11, or ₹12.\n\nIt was also known that Pulak and Qasim had the same amount of money with them at the end of Round 4.\n\nWhat BEST can be said about the amount of money that Ritesh had with him at the end of Round 8?",
-    "explanation": "",
+    "explanation": "Solving the table with the rules (pairs change each round, bets of Rs.1 or Rs.2, blank cells are neither Rs.10 nor that player's minimum/maximum) plus Pulak = Qasim at Round 4 gives a unique schedule, in which Ritesh's amounts are 10, 9, 8, 6, 7, 5, 4, 6 - so at the end of Round 8 he had exactly Rs.6.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -148,10 +148,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "agreed",
       "notes": "",
-      "blind_solve": null,
-      "solver_agrees": []
+      "blind_solve": "Exactly Rs.6",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "Rs.5 or Rs.6",
@@ -166,7 +168,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Pulak, Qasim, Ritesh, and Suresh participated in a tournament comprising of eight rounds. In each round, they formed two pairs, with each of them being in exactly one pair. The only restriction in the pairing was that the pairs would change in successive rounds. For example, if Pulak formed a pair with Qasim in the first round, then he would have to form a pair with Ritesh or Suresh in the second round. He would be free to pair with Qasim again in the third round. In each round, each pair decided whether to play the game in that round or not. If they decided not to play, then no money was exchanged between them. If they decided to play, they had to bet either ₹1 or ₹2 in that round. For example, if they chose to bet ₹2, then the player winning the game got ₹2 from the one losing the game.\n\nAt the beginning of the tournament, the players had ₹10 each. The following table shows partial information about the amounts that the players had at the end of each of the eight rounds. It shows every time a player had ₹10 at the end of a round, as well as every time, at the end of a round, a player had either the minimum or the maximum amount that he would have had across the eight rounds. For example, Suresh had ₹10 at the end of Rounds 1, 3, and 8 and not after any of the other rounds. The maximum amount that he had at the end of any round was ₹13 (at the end of Round 5), and the minimum amount he had at the end of any round was ₹8 (at the end of Round 2). At the end of all other rounds, he must have had either ₹9, ₹11, or ₹12.\n\nIt was also known that Pulak and Qasim had the same amount of money with them at the end of Round 4.\n\nWhat BEST can be said about the amount of money that Pulak had with him at the end of Round 6?",
-    "explanation": "",
+    "explanation": "In the same unique reconstruction Pulak's amounts are 12, 13, 11, 11, 10, 12, 12, 13, so at the end of Round 6 he had exactly Rs.12 (Rs.13, his maximum, occurs only in Rounds 2 and 8).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -187,10 +189,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "agreed",
       "notes": "",
-      "blind_solve": null,
-      "solver_agrees": []
+      "blind_solve": "Exactly Rs.12",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "Rs.11 or Rs.12",
@@ -205,7 +209,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Pulak, Qasim, Ritesh, and Suresh participated in a tournament comprising of eight rounds. In each round, they formed two pairs, with each of them being in exactly one pair. The only restriction in the pairing was that the pairs would change in successive rounds. For example, if Pulak formed a pair with Qasim in the first round, then he would have to form a pair with Ritesh or Suresh in the second round. He would be free to pair with Qasim again in the third round. In each round, each pair decided whether to play the game in that round or not. If they decided not to play, then no money was exchanged between them. If they decided to play, they had to bet either ₹1 or ₹2 in that round. For example, if they chose to bet ₹2, then the player winning the game got ₹2 from the one losing the game.\n\nAt the beginning of the tournament, the players had ₹10 each. The following table shows partial information about the amounts that the players had at the end of each of the eight rounds. It shows every time a player had ₹10 at the end of a round, as well as every time, at the end of a round, a player had either the minimum or the maximum amount that he would have had across the eight rounds. For example, Suresh had ₹10 at the end of Rounds 1, 3, and 8 and not after any of the other rounds. The maximum amount that he had at the end of any round was ₹13 (at the end of Round 5), and the minimum amount he had at the end of any round was ₹8 (at the end of Round 2). At the end of all other rounds, he must have had either ₹9, ₹11, or ₹12.\n\nIt was also known that Pulak and Qasim had the same amount of money with them at the end of Round 4.\n\nIn 2000, what was the ratio of the number of dead males to dead females among those being tracked?",
-    "explanation": "",
+    "explanation": "Alive in 2000 the study had 645 males (180 + 205 + 160 + 100) and 655 females (210 + 175 + 150 + 120) out of the 1,000 of each sex tracked, so the dead were 355 males and 345 females. The ratio 355 : 345 reduces to 71 : 69.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -226,10 +230,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "agreed",
       "notes": "",
-      "blind_solve": null,
-      "solver_agrees": []
+      "blind_solve": "71 : 69",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "41 : 43",
@@ -244,7 +250,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Pulak, Qasim, Ritesh, and Suresh participated in a tournament comprising of eight rounds. In each round, they formed two pairs, with each of them being in exactly one pair. The only restriction in the pairing was that the pairs would change in successive rounds. For example, if Pulak formed a pair with Qasim in the first round, then he would have to form a pair with Ritesh or Suresh in the second round. He would be free to pair with Qasim again in the third round. In each round, each pair decided whether to play the game in that round or not. If they decided not to play, then no money was exchanged between them. If they decided to play, they had to bet either ₹1 or ₹2 in that round. For example, if they chose to bet ₹2, then the player winning the game got ₹2 from the one losing the game.\n\nAt the beginning of the tournament, the players had ₹10 each. The following table shows partial information about the amounts that the players had at the end of each of the eight rounds. It shows every time a player had ₹10 at the end of a round, as well as every time, at the end of a round, a player had either the minimum or the maximum amount that he would have had across the eight rounds. For example, Suresh had ₹10 at the end of Rounds 1, 3, and 8 and not after any of the other rounds. The maximum amount that he had at the end of any round was ₹13 (at the end of Round 5), and the minimum amount he had at the end of any round was ₹8 (at the end of Round 2). At the end of all other rounds, he must have had either ₹9, ₹11, or ₹12.\n\nIt was also known that Pulak and Qasim had the same amount of money with them at the end of Round 4.\n\nHow many people who were being tracked and who were between 30 and 40 years of age in 1980 survived until 2010?",
-    "explanation": "",
+    "explanation": "Those who were 30-40 in 1980 are the 40-50 band in 1990, the 50-60 band in 2000, the 60-70 band in 2010 and the 70-80 band in 2020. In the 2010 chart the 60-70 band holds 90 males and 100 females, so 90 + 100 = 190 of them survived until 2010.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -265,10 +271,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "agreed",
       "notes": "",
-      "blind_solve": null,
-      "solver_agrees": []
+      "blind_solve": "190",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "190",
@@ -283,7 +291,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "In the following, a year corresponds to 1st of January of that year.\n\nA study to determine the mortality rate for a disease began in 1980. The study chose 1000 males and 1000 females and followed them for forty years or until they died, whichever came first. The 1000 males chosen in 1980 consisted of 250 each of ages 10 to less than 20, 20 to less than 30, 30 to less than 40, and 40 to less than 50. The 1000 females chosen in 1980 also consisted of 250 each of ages 10 to less than 20, 20 to less than 30, 30 to less than 40, and 40 to less than 50.\n\nThe four figures below depict the age profile of those among the 2000 individuals who were still alive in 1990, 2000, 2010, and 2020. The blue bars in each figure represent the number of males in each age group at that point in time, while the pink bars represent the number of females in each age group at that point in time. The numbers next to the bars give the exact numbers being represented by the bars. For example, we know that 230 males among those tracked and who were alive in 1990 were aged between 20 and 30.\n\n\n\nHow many individuals who were being tracked and who were less than 30 years of age in 1980 survived until 2020?",
-    "explanation": "",
+    "explanation": "Those under 30 in 1980 were the 10-20 and 20-30 cohorts. The 10-20 cohort is the 50-60 band in 2020 (140 males and 100 females) and the 20-30 cohort is the 60-70 band in 2020 (125 males and 105 females). Together 140 + 100 + 125 + 105 = 470 of them survived until 2020.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -306,10 +314,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "not independently solved",
+      "verify": "agreed",
       "notes": "",
-      "blind_solve": null,
-      "solver_agrees": []
+      "blind_solve": "470",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
       "230",
@@ -530,8 +540,8 @@
     "id": "cat-2022-s3-q26",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "How many CS students failed in ML?",
-    "explanation": "",
+    "stem": "DIRECTIONS for questions 25 to 29: Read the information given below and answer the question that\nfollows.\nAll the first-year students in the computer science (CS) department in a university take both the courses (i) AI\nand (ii) ML. Students from other departments (non-CS students) can also take one of these two courses, but\nnot both. Students who fail in a course get an F grade; others pass and are awarded A or B or C grades\ndepending on their performance. The following are some additional facts about the number of students who\ntook these two courses this year and the grades they obtained.\n1. The numbers of non-CS students who took AI and ML were in the ratio 2 : 5.\n2. The number of non-CS students who took either AI or ML was equal to the number of CS students.\n3. The numbers of non-CS students who failed in the two courses were the same and their total is equal\nto the number of CS students who got a C grade in ML.\n4. In both the courses, 50% of the students who passed got a B grade. But, while the numbers of students\nwho got A and C grades were the same for AI, they were in the ratio 3 : 2 for ML.\n5. No CS student failed in AI, while no non-CS student got an A grade in AI.\n6. The numbers of CS students who got A, B and C grades respectively in AI were in the ratio 3 : 5 : 2,\nwhile in ML the ratio was 4 : 5 : 2.\n7. The ratio of the total number of non-CS students failing in one of the two courses to the number of CS\nstudents failing in one of the two courses was 3 : 1.\n8. 30 students failed in ML.\n\nHow many CS students failed in ML?",
+    "explanation": "CS ML ratio A:B:C = 4:5:2 (unit u), so CS failed ML = N-11u; non-CS failures = u in each course; fact 7 gives 2u:(N-11u) = 3:1; fact 8 gives (N-11u)+u = 30. Solving: u = 18, N = 210, so CS failures in ML = 210-198 = 12.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -552,8 +562,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "12",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -568,8 +582,8 @@
     "id": "cat-2022-s3-q27",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "How many non-CS students got A grade in ML?",
-    "explanation": "",
+    "stem": "DIRECTIONS for questions 25 to 29: Read the information given below and answer the question that\nfollows.\nAll the first-year students in the computer science (CS) department in a university take both the courses (i) AI\nand (ii) ML. Students from other departments (non-CS students) can also take one of these two courses, but\nnot both. Students who fail in a course get an F grade; others pass and are awarded A or B or C grades\ndepending on their performance. The following are some additional facts about the number of students who\ntook these two courses this year and the grades they obtained.\n1. The numbers of non-CS students who took AI and ML were in the ratio 2 : 5.\n2. The number of non-CS students who took either AI or ML was equal to the number of CS students.\n3. The numbers of non-CS students who failed in the two courses were the same and their total is equal\nto the number of CS students who got a C grade in ML.\n4. In both the courses, 50% of the students who passed got a B grade. But, while the numbers of students\nwho got A and C grades were the same for AI, they were in the ratio 3 : 2 for ML.\n5. No CS student failed in AI, while no non-CS student got an A grade in AI.\n6. The numbers of CS students who got A, B and C grades respectively in AI were in the ratio 3 : 5 : 2,\nwhile in ML the ratio was 4 : 5 : 2.\n7. The ratio of the total number of non-CS students failing in one of the two courses to the number of CS\nstudents failing in one of the two courses was 3 : 1.\n8. 30 students failed in ML.\n\nHow many non-CS students got A grade in ML?",
+    "explanation": "With u = 18: CS ML = A72, B90, C36, F12. Course ML totals are A = 72+mA, B = 90+mB, C = 36+mC with B = A+C (50% B rule) and A:C = 3:2; non-CS ML totals mA+mB+mC = 150-18 = 132, giving mA = 27, mC = 30, mB = 75.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -590,8 +604,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "27",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -606,8 +624,8 @@
     "id": "cat-2022-s3-q43",
     "subject": "dilr",
     "chapter": "data-interpretation",
-    "stem": "How many games were played with a bet of ₹2?",
-    "explanation": "",
+    "stem": "DIRECTIONS for questions 40 to 44: Read the information given below and answer the question that\nfollows.\nPulak, Qasim, Ritesh, and Suresh participated in a tournament comprising of eight rounds. In each round, they\nformed two pairs, with each of them being in exactly one pair. The only restriction in the pairing was that the\npairs would change in successive rounds. For example, if Pulak formed a pair with Qasim in the first round,\nthen he would have to form a pair with Ritesh or Suresh in the second round. He would be free to pair with\nQasim again in the third round. In each round, each pair decided whether to play the game in that round or\nnot. If they decided not to play, then no money was exchanged between them. If they decided to play, they\nhad to bet either Rs.1 or Rs.2 in that round. For example, if they chose to bet Rs.2, then the player winning the\ngame got Rs.2 from the one losing the game.\nAt the beginning of the tournament, the players had Rs.10 each. The following table shows partial information\nabout the amounts that the players had at the end of each of the eight rounds. It shows every time a player had\nRs.10 at the end of a round, as well as every time, at the end of a round, a player had either the minimum or\nthe maximum amount that he would have had across the eight rounds. For example, Suresh had Rs.10 at the\nend of Rounds 1, 3, and 8 and not after any of the other rounds. The maximum amount that he had at the end\nof any round was Rs.13 (at the end of Round 5), and the minimum amount he had at the end of any round was\nRs.8 (at the end of Round 2). At the end of all other rounds, he must have had either Rs.9, Rs.11, or Rs.12.\nIt was also known that Pulak and Qasim had the same amount of money with them at the end of Round 4.\nPulak Qasim Ritesh Suresh\nRound 1 Rs.8 Rs.10 Rs.10\nRound 2 Rs.13 Rs.10 Rs.8\nRound 3 Rs.10\nRound 4\nRound 5 Rs.10 Rs.10 Rs.13\nRound 6\nRound 7 Rs.12 Rs.4\nRound 8 Rs.13 Rs.10\n\nHow many games were played with a bet of ₹2?",
+    "explanation": "Reconstructing the unique table (Pulak/Qasim/Ritesh/Suresh = R1 12,8,10,10; R2 13,10,9,8; R3 11,11,8,10; R4 11,11,6,12; R5 10,10,7,13; R6 12,11,5,12; R7 12,12,4,12; R8 13,11,6,10), the Rs.2 games occur in rounds 1, 2, 3, 4, 6 and 8 - six games; every other played game was a Rs.1 bet.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -628,8 +646,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "6",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -644,8 +666,8 @@
     "id": "cat-2022-s3-q33",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "How many of the males who were being tracked and who were between 20 and 30 years of age in 1980 died in the period 2000 to 2010?",
-    "explanation": "",
+    "stem": "DIRECTIONS for questions 30 to 34: Read the information given below and answer the question that\nfollows.\nIn the following, a year corresponds to 1st of January of that year.\nA study to determine the mortality rate for a disease began in 1980. The study chose 1000 males and 1000\nfemales and followed them for forty years or until they died, whichever came first. The 1000 males chosen in\n1980 consisted of 250 each of ages 10 to less than 20, 20 to less than 30, 30 to less than 40, and 40 to less than\n50. The 1000 females chosen in 1980 also consisted of 250 each of ages 10 to less than 20, 20 to less than 30,\n30 to less than 40, and 40 to less than 50.\nThe four figures below depict the age profile of those among the 2000 individuals who were still alive in\n1990, 2000, 2010, and 2020. The blue bars in each figure represent the number of males in each age group at\nthat point in time, while the pink bars represent the number of females in each age group at that point in time.\nThe numbers next to the bars give the exact numbers being represented by the bars. For example, we know\nthat 230 males among those tracked and who were alive in 1990 were aged between 20 and 30.\n\nHow many of the males who were being tracked and who were between 20 and 30 years of age in 1980 died in the period 2000 to 2010?",
+    "explanation": "The males who were 20-30 in 1980 are the 40-50 band in 2000 (205 alive) and the 50-60 band in 2010 (165 alive). Those alive in 2000 but dead by 2010 died in that decade, so 205 - 165 = 40 of them died between 2000 and 2010.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -668,8 +690,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "40",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -684,8 +710,8 @@
     "id": "cat-2022-s3-q34",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "How many of the females who were being tracked and who were between 20 and 30 years of age in 1980 died between the ages of 50 and 60?",
-    "explanation": "",
+    "stem": "DIRECTIONS for questions 30 to 34: Read the information given below and answer the question that\nfollows.\nIn the following, a year corresponds to 1st of January of that year.\nA study to determine the mortality rate for a disease began in 1980. The study chose 1000 males and 1000\nfemales and followed them for forty years or until they died, whichever came first. The 1000 males chosen in\n1980 consisted of 250 each of ages 10 to less than 20, 20 to less than 30, 30 to less than 40, and 40 to less than\n50. The 1000 females chosen in 1980 also consisted of 250 each of ages 10 to less than 20, 20 to less than 30,\n30 to less than 40, and 40 to less than 50.\nThe four figures below depict the age profile of those among the 2000 individuals who were still alive in\n1990, 2000, 2010, and 2020. The blue bars in each figure represent the number of males in each age group at\nthat point in time, while the pink bars represent the number of females in each age group at that point in time.\nThe numbers next to the bars give the exact numbers being represented by the bars. For example, we know\nthat 230 males among those tracked and who were alive in 1990 were aged between 20 and 30.\n\nHow many of the females who were being tracked and who were between 20 and 30 years of age in 1980 died between the ages of 50 and 60?",
+    "explanation": "The females who were 20-30 in 1980 are the 40-50 band in 2000 (175 alive) and the 50-60 band in 2010 (145 alive). Those alive in 2000 (aged 40-49) but dead by 2010 died when they were 50-59, so 175 - 145 = 30 died between the ages of 50 and 60.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -708,8 +734,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "30",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

@@ -496,7 +496,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Working alone, the times taken by Anu, Tanu and Manu to complete any job are in the ratio 5 : 8 : 10. They accept a job which they can finish in 4 days if they all work together for 8 hours per day. However, Anu and Tanu work together for the first 6 days, working 6 hours 40 minutes per day. Then, the number of hours that Manu will take to complete the remaining job working alone is",
-    "explanation": "",
+    "explanation": "Times in ratio 5:8:10, and together they finish in 4 days x 8 hours = 32 hours, so 1/5k + 1/8k + 1/10k = 1/32 gives k = 13.6; Anu 68 h, Tanu 108.8 h, Manu 136 h. Anu+Tanu rate = 1/68 + 1/108.8 = 13/544 job per hour. Over 6 days x 6h40m = 40 hours they do 40 x 13/544 = 520/544, leaving 24/544 = 3/68 of the job. Manu's rate is 1/136 per hour, so he needs (3/68) x 136 = 6 hours.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -517,8 +517,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "6",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -534,7 +538,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Regular polygons A and B have number of sides in the ratio 1 : 2 and interior angles in the ratio 3 : 4. Then the number of sides of B equals",
-    "explanation": "",
+    "explanation": "Let A have n sides and B have 2n. Interior angles ratio = ((n-2)/n) / ((2n-2)/(2n)) = (n-2)/(n-1) = 3/4, so 4n - 8 = 3n - 3, giving n = 5. Hence B has 10 sides.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -555,8 +559,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "10",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -572,7 +580,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The average of a non-decreasing sequence of $N$ numbers $a_1, a_2, \\ldots, a_N$ is 300 . If $a_1$ is replaced by $6 a_1$, the new average becomes 400 . Then, the number of possible values of $a_1$ is",
-    "explanation": "",
+    "explanation": "Sum = 300N; after replacing a1 by 6a1 the sum is 300N + 5a1 = 400N, so a1 = 20N. Since the sequence is non-decreasing, a1 is the minimum, so a1 <= 300 (the average), giving N <= 15; N = 1 is impossible since then a1 would have to equal both 300 and 20. Every N from 2 to 15 is achievable (e.g. remaining terms equal and >= a1), giving a1 in {40, 60, ..., 300}, i.e. 14 possible values.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -593,8 +601,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "14",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -610,7 +622,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The number of distinct integer values of $n$ satisfying $\\frac{4-\\log _2 n}{3-\\log _4 n}\\lt0$, is",
-    "explanation": "",
+    "explanation": "Let x = log2 n, so log4 n = x/2 and the inequality is (4 - x)/(3 - x/2) < 0 (with n != 64). The expression is negative only when 4 < x < 6, i.e. 16 < n < 64. The integers 17 to 63 give 63 - 17 + 1 = 47 values.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -631,8 +643,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "47",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -648,7 +664,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "In an examination, there were 75 questions. 3 marks were awarded for each correct answer, 1 mark was deducted for each wrong answer and 1 mark was awarded for each unattempted question. Rayan scored a total of 97 marks in the examination. If the number of unattempted questions was higher than the number of attempted questions, then the maximum number of correct answers that Rayan could have given in the examination is",
-    "explanation": "",
+    "explanation": "Let C, W, U be correct, wrong, unattempted. C + W + U = 75 and 3C - W + U = 97, so 4C + 2U = 172, i.e. 2C + U = 86. Unattempted > attempted means U > 75 - U, so U >= 38. To maximise C take the smallest such U: U = 38 (must be even), giving C = (86 - 38)/2 = 24 and W = 13; check 3(24) - 13 + 38 = 97 and 38 > 24 + 13 = 37. Any larger C would force U <= 36, violating the condition.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -669,8 +685,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "24",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -686,7 +706,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The number of integer solutions of the equation $\\left(x^2-10\\right)^{\\left(x^2-3 x-10\\right)}=1$ is",
-    "explanation": "",
+    "explanation": "A^B = 1 with A = x^2-10 and B = x^2-3x-10. Base = 1: x^2 = 11, no integer x. Base = -1 with even exponent: x^2 = 9 gives x = 3 (B = -10, even) and x = -3 (B = 8, even), both valid. Exponent = 0 with base != 0: x^2-3x-10 = 0 gives x = 5 (base 15) and x = -2 (base -6), both valid. Base 0 needs x^2 = 10, not an integer. So four integer solutions: -3, -2, 3, 5.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -707,8 +727,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -724,7 +748,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Mr. Pinto invests one-fifth of his capital at 6%, one-third at 10% and the remaining at 1%, each rate being simple interest per annum. Then, the minimum number of years required for the cumulative interest income from these investments to equal or exceed his initial capital is",
-    "explanation": "",
+    "explanation": "Weighted rate per annum = (1/5)(6) + (1/3)(10) + (7/15)(1) = 1.2 + 3.333 + 0.4667 = 5% (remaining fraction = 1 - 1/5 - 1/3 = 7/15). Simple interest of 5% per year on the capital equals the capital in 100/5 = 20 years, so the minimum number of years is 20.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -745,8 +769,12 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": ""
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "20",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

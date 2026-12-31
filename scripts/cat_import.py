@@ -313,10 +313,11 @@ def booklet_questions(lines: list[str]) -> dict[int, dict]:
                     or HEADER.match(s2) or s2.startswith("DIRECTIONS")
                     or SECTION_LINE.match(s2)):
                 break
-            if len(options) >= 4:
-                break
             hits = option_marks(s2)
             if hits:
+                if len(options) >= 4:
+                    # a fifth option: the line starts another list, so the question is over
+                    break
                 indent = len(l2) - len(l2.lstrip())
                 for k, mm in enumerate(hits):
                     label = mm.group(1)
@@ -468,11 +469,11 @@ def section_counts(year: int, slot: int) -> dict:
     return counts
 
 
-def case_before(printed_stem: str, wording: str) -> str:
+def case_before(printed_text: str, wording: str) -> str:
     """The case the booklet prints above a question's own wording."""
-    if not printed_stem or not wording:
+    if not printed_text or not wording:
         return ""
-    stem = re.sub(r"\s+", " ", printed_stem).strip()
+    stem = re.sub(r"\s+", " ", printed_text).strip()
     needle = re.sub(r"\s+", " ", wording).strip()[:60]
     if len(needle) < 20:
         return ""
@@ -774,14 +775,21 @@ def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
 
     # the passage of a set: the source pages carry it, unless that year's pages leave it
     # out; the booklet prints it above the questions of the set
-    blocks = booklet_questions(booklet_lines(year, slot))
-    passages = booklet_passages(booklet_lines(year, slot), blocks)
+    raw = drop_page_noise(booklet_lines(year, slot))
+    blocks = booklet_questions(raw)
+    passages = booklet_passages(raw, blocks)
     for row in rows:
-        if not (row.get("group") or "").strip():
-            text = (passages.get(row["number"]) or "").strip()
-            if len(text) > 200 and text[:100] not in row["stem"]:
-                row["group"] = text
-                row["stem"] = text + "\n\n" + row["stem"]
+        text = (passages.get(row["number"]) or "").strip()
+        if len(text) <= 200:
+            continue
+        group = (row.get("group") or "").strip()
+        if len(group) > 400 and group[:120] in row["stem"]:
+            # the source pages already carry the case
+            continue
+        if text[:100] in row["stem"]:
+            continue
+        row["group"] = group or text
+        row["stem"] = text + "\n\n" + row["stem"]
 
     # Some booklets print the case of a set with the first question of the set, so the
     # questions that follow it have no case of their own. The wording of the question
@@ -795,7 +803,9 @@ def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
             own = (row.get("group") or "").strip()
             # the booklet's own reading of the question holds the case; the hand-read
             # files hold only the question
-            stem = (blocks.get(num, {}) or {}).get("stem", "") or row.get("printed_stem") or ""
+            block = blocks.get(num) or {}
+            stem = " ".join(l.strip() for l in raw[block["start"] + 1:block["end"]] if l.strip()) \
+                if block else (row.get("printed_stem") or "")
             cases[key] = (own if len(own) > 150 else
                           case_before(stem, row.get("wording") or ""))
         if (row.get("group") or "").strip():
