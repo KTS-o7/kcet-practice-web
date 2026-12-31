@@ -618,16 +618,19 @@ def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
                 report["skipped"].append({"section": section, "number": num, "reason": "the printed number is already used"})
                 continue
             claimed.add(num)
-            # the printed wording of the question, with the passage the set belongs to
+            # the wording: the source pages carry it as clean text and LaTeX; the booklet
+            # prints it with the passage of the set and, for the older papers, with the
+            # maths as unreadable glyphs
             printed_stem = printed.get(num, {}).get("stem", "")
-            if not printed_stem.strip():
-                # the solutions booklet of 2026 prints the options but not the question
-                printed_stem = norm(q.get("question") or q["stem"])
+            wording = norm(q.get("question") or q.get("stem") or "")
             group = q.get("group", "")
-            if printed_stem and len(printed_stem.strip()) > 20:
-                body = printed_stem.strip()
-                if len(group) > 400 and group[:120] not in body:
-                    body = group + "\n\n" + body
+            if len(group) > 400 and group[:120] not in wording:
+                body = group.strip() + "\n\n" + wording
+            elif len(wording) > 20:
+                body = wording
+            else:
+                body = printed_stem.strip() or wording
+            if body:
                 q = dict(q, stem=body)
             ans = answers.get(num)
             if not ans:
