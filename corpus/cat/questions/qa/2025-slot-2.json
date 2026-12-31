@@ -38,47 +38,6 @@
     "answer": 3
   },
   {
-    "id": "cat-2025-s2-q60",
-    "subject": "qa",
-    "chapter": "arithmetic",
-    "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nThere are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a\nball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball\nhaving a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\nThe following additional information is known:\n1. B1 and B6 each made a ping on H4, but B5 did not.\n2. B4 made a ping on H3, but B1 did not.\n3. All balls, except B3, made pings on H1.\n4. None of the balls, except B2, made a ping on H2.\n\nIf $ 9 ^ { x ^ { 2 } + 2 x - 3 } - 4 \\left( 3 ^ { x ^ { 2 } + 2 x - 2 } \\right) + 27 = 0 $, then the product of all possible values of $ x $ is",
-    "explanation": "Put t = x^2+2x-2: the equation becomes y^2/9 - 4y + 27 = 0 with y = 3^t, i.e. y^2 - 36y + 243 = 0, so y = 27 or 9, giving x^2+2x-5=0 or x^2+2x-4=0; the product of all four roots is (-5)(-4) = 20.",
-    "status": "verified",
-    "in_syllabus": true,
-    "images": [],
-    "source": {
-      "type": "pyq",
-      "name": "CAT 2025 Slot 2",
-      "year": 2025,
-      "version": "Slot 2",
-      "number": 60,
-      "file": "sources/cat/2025/slot-2/2iim-Quant.html",
-      "page": 0,
-      "key_file": "sources/cat/2025/key-slot-II.pdf"
-    },
-    "checks": {
-      "key_official": true,
-      "key_source": "sources/cat/2025/key-slot-II.pdf",
-      "printed_number": 60,
-      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
-      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
-      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
-      "notes": "",
-      "blind_solve": "20",
-      "solver_agrees": [
-        "blind-solve"
-      ]
-    },
-    "options": [
-      "15",
-      "20",
-      "5",
-      "30"
-    ],
-    "answer": 1
-  },
-  {
     "id": "cat-2025-s2-q48",
     "subject": "qa",
     "chapter": "geometry",
@@ -606,7 +565,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve typed '380', the key says '340'; the key stands a blind solve typed '380', the key says '340'; the key stands a blind solve typed '380', the key says '340'; the key stands",
+      "notes": "a blind solve typed '380', the key says '340'; the key stands",
       "blind_solve": "380",
       "solver_agrees": []
     },
@@ -731,7 +690,7 @@
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve typed '1', the key says '2'; the key stands a blind solve typed '1', the key says '2'; the key stands a blind solve typed '1', the key says '2'; the key stands",
+      "notes": "a blind solve typed '1', the key says '2'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "1",
       "solver_agrees": []
@@ -814,7 +773,7 @@
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve typed '16', the key says '17'; the key stands a blind solve typed '16', the key says '17'; the key stands a blind solve typed '16', the key says '17'; the key stands",
+      "notes": "a blind solve typed '16', the key says '17'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "16",
       "solver_agrees": []

@@ -258,7 +258,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve chose 'very few mainstream English-language novels have historicall', the key says 'most mainstream English-language novels have historically pr'; the key stands a blind solve chose 'very few mainstream English-language novels have historicall', the key says 'most mainstream English-language novels have historically pr'; the key stands",
+      "notes": "a blind solve chose 'very few mainstream English-language novels have historicall', the key says 'most mainstream English-language novels have historically pr'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "very few mainstream English-language novels have historically been set in American and European metropolitan centres.",
       "solver_agrees": []
@@ -550,6 +550,48 @@
     "answer": 3
   },
   {
+    "id": "cat-2023-s1-q24",
+    "subject": "varc",
+    "chapter": "reading-comprehension",
+    "stem": "The passage below is accompanied by four questions. Based on the passage,\n\nchoose the best answer for each question.\n\nRESIDENTS of Lozère, a hilly department\n\nin southern France, recite complaints familiar to many rural corners of Europe. In remote\n\nhamlets and villages, with names such as Le Bacon and Le Bacon Vieux, mayors grumble about a\n\nlack of local schools, jobs, or phone and internet connections. Farmers of grazing animals\n\nadd another concern: the return of wolves. Eradicated from France last century, the\n\npredators are gradually creeping back to more forests and hillsides. \"The wolf must be taken\n\nin hand,\" said an aspiring parliamentarian, Francis Palombi, when pressed by voters in an\n\nelection campaign early this summer. Tourists enjoy visiting a wolf park in Lozère, but\n\nfarmers fret over their livestock and their livelihoods. . . .\n\nAs early as the\n\nninth century, the royal office of the Luparii-wolf-catchers-was created in France to tackle\n\nthe predators. Those official hunters (and others) completed their job in the 1930s, when\n\nthe last wolf disappeared from the mainland. Active hunting and improved technology such as\n\nrifles in the 19th century, plus the use of poison such as strychnine later on,\n\ncaused the population collapse. But in the early 1990s the animals reappeared. They crossed\n\nthe Alps from Italy, upsetting sheep farmers on the French side of the border. Wolves have\n\nsince spread to areas such as Lozère, delighting environmentalists, who see the predators'\n\npresence as a sign of wider ecological health. Farmers, who say the wolves cause the deaths\n\nof thousands of sheep and other grazing animals, are less cheerful. They grumble that green\n\nactivists and politically correct urban types have allowed the return of an old\n\nenemy.\n\nVarious factors explain the changes of the past few decades. Rural\n\ndepopulation is part of the story. In Lozère, for example, farming and a once-flourishing\n\nmining industry supported a population of over 140,000 residents in the mid-19th\n\ncentury. Today the department has fewer than 80,000 people, many in its towns. As humans\n\nwithdraw, forests are expanding. In France, between 1990 and 2015, forest cover increased by\n\nan average of 102,000 hectares each year, as more fields were given over to trees. Now,\n\nnearly one-third of mainland France is covered by woodland of some sort. The decline of\n\nhunting as a sport also means more forests fall quiet. In the mid-to-late 20th\n\ncentury over 2m hunters regularly spent winter weekends tramping in woodland, seeking\n\nboars, birds and other prey. Today the Fédération Nationale des Chasseurs, the national\n\nbody, claims 1.1m people hold hunting licences, though the number of active hunters is\n\nprobably lower. The mostly protected status of the wolf in Europe-hunting them is now\n\nforbidden, other than when occasional culls are sanctioned by the state-plus the efforts of\n\nNGOs to track and count the animals, also contribute to the recovery of wolf\n\npopulations.\n\nAs the lupine population of Europe spreads westwards, with\n\noccasional reports of wolves seen closer to urban areas, expect to hear of more clashes\n\nbetween farmers and those who celebrate the predators' return. Farmers' losses are real, but\n\nare not the only economic story. Tourist venues, such as parks where wolves are kept and the\n\nanimals' spread is discussed, also generate income and jobs in rural areas.\n\nThe passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage. Manipulating information was a feature of history long before modern journalism established rules of integrity. A record dates back to ancient Rome, when Antony met Cleopatra and his political enemy Octavian launched a smear campaign against him with \"short, sharp slogans written upon coins.\" The perpetrator became the first Roman Emperor and \"fake news had allowed Octavian to hack the republican system once and for all\". But the 21st century has seen the weaponization of information on an unprecedented scale. Powerful new technology makes the fabrication of content simple, and social networks amplify falsehoods peddled by States, populist politicians, and dishonest corporate entities. The platforms have become fertile ground for computational propaganda, 'trolling' and 'troll armies'.",
+    "explanation": "This is a summary question. The passage's essence is that manipulating information to gain power is as old as Octavian's smear campaign against Antony, while new technology and social networks have given the weaponisation of information an unprecedented scale today. Option A carries both halves; the others add claims the passage never makes (corruption, a need for readers to be critical) or merely retell the Octavian anecdote.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 1",
+      "year": 2023,
+      "version": "Slot 1",
+      "number": 24,
+      "file": "sources/cat/2023/slot-1/2iim-VARC.html",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 24,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Use of misinformation for attaining power, a practice that is as old as the Octavian era, is currently fueled by technology.",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "Use of misinformation for attaining power, a practice that is as old as the Octavian era, is currently fueled by technology.",
+      "People need to become critical of what they read, since historically, weaponization of information has led to corruption.",
+      "Disinformation, which is mediated by technology today, is not new and has existed since ancient times.",
+      "Octavian used fake news to manipulate people and attain power and inﬂuence, just as people do today."
+    ],
+    "answer": 0
+  },
+  {
     "id": "cat-2023-s1-q23",
     "subject": "varc",
     "chapter": "reading-comprehension",
@@ -756,47 +798,5 @@
       "correct": 3,
       "wrong": 0
     }
-  },
-  {
-    "id": "cat-2023-s1-q24",
-    "subject": "varc",
-    "chapter": "reading-comprehension",
-    "stem": "The passage below is accompanied by four questions. Based on the passage,\n\nchoose the best answer for each question.\n\nRESIDENTS of Lozère, a hilly department\n\nin southern France, recite complaints familiar to many rural corners of Europe. In remote\n\nhamlets and villages, with names such as Le Bacon and Le Bacon Vieux, mayors grumble about a\n\nlack of local schools, jobs, or phone and internet connections. Farmers of grazing animals\n\nadd another concern: the return of wolves. Eradicated from France last century, the\n\npredators are gradually creeping back to more forests and hillsides. \"The wolf must be taken\n\nin hand,\" said an aspiring parliamentarian, Francis Palombi, when pressed by voters in an\n\nelection campaign early this summer. Tourists enjoy visiting a wolf park in Lozère, but\n\nfarmers fret over their livestock and their livelihoods. . . .\n\nAs early as the\n\nninth century, the royal office of the Luparii-wolf-catchers-was created in France to tackle\n\nthe predators. Those official hunters (and others) completed their job in the 1930s, when\n\nthe last wolf disappeared from the mainland. Active hunting and improved technology such as\n\nrifles in the 19th century, plus the use of poison such as strychnine later on,\n\ncaused the population collapse. But in the early 1990s the animals reappeared. They crossed\n\nthe Alps from Italy, upsetting sheep farmers on the French side of the border. Wolves have\n\nsince spread to areas such as Lozère, delighting environmentalists, who see the predators'\n\npresence as a sign of wider ecological health. Farmers, who say the wolves cause the deaths\n\nof thousands of sheep and other grazing animals, are less cheerful. They grumble that green\n\nactivists and politically correct urban types have allowed the return of an old\n\nenemy.\n\nVarious factors explain the changes of the past few decades. Rural\n\ndepopulation is part of the story. In Lozère, for example, farming and a once-flourishing\n\nmining industry supported a population of over 140,000 residents in the mid-19th\n\ncentury. Today the department has fewer than 80,000 people, many in its towns. As humans\n\nwithdraw, forests are expanding. In France, between 1990 and 2015, forest cover increased by\n\nan average of 102,000 hectares each year, as more fields were given over to trees. Now,\n\nnearly one-third of mainland France is covered by woodland of some sort. The decline of\n\nhunting as a sport also means more forests fall quiet. In the mid-to-late 20th\n\ncentury over 2m hunters regularly spent winter weekends tramping in woodland, seeking\n\nboars, birds and other prey. Today the Fédération Nationale des Chasseurs, the national\n\nbody, claims 1.1m people hold hunting licences, though the number of active hunters is\n\nprobably lower. The mostly protected status of the wolf in Europe-hunting them is now\n\nforbidden, other than when occasional culls are sanctioned by the state-plus the efforts of\n\nNGOs to track and count the animals, also contribute to the recovery of wolf\n\npopulations.\n\nAs the lupine population of Europe spreads westwards, with\n\noccasional reports of wolves seen closer to urban areas, expect to hear of more clashes\n\nbetween farmers and those who celebrate the predators' return. Farmers' losses are real, but\n\nare not the only economic story. Tourist venues, such as parks where wolves are kept and the\n\nanimals' spread is discussed, also generate income and jobs in rural areas.\n\nManipulating information was a feature of history long before modern journalism established rules of integrity. A record dates back to ancient Rome, when Antony met Cleopatra and his political enemy Octavian launched a smear campaign against him with \"short, sharp slogans written upon coins.\" The perpetrator became the ﬁrst Roman Emperor and \"fake news had allowed Octavian to hack the republican system once and for all\". But the 21st century has seen the weaponization of information on an unprecedented scale. Powerful new technology makes the fabrication of content simple, and social networks amplify falsehoods peddled by States, populist politicians, and dishonest corporate entities. The platforms have become fertile ground for computational propaganda, 'trolling' and 'troll armies'.",
-    "explanation": "This is a summary question. The passage's essence is that manipulating information to gain power is as old as Octavian's smear campaign against Antony, while new technology and social networks have given the weaponisation of information an unprecedented scale today. Option A carries both halves; the others add claims the passage never makes (corruption, a need for readers to be critical) or merely retell the Octavian anecdote.",
-    "status": "verified",
-    "in_syllabus": true,
-    "images": [],
-    "source": {
-      "type": "pyq",
-      "name": "CAT 2023 Slot 1",
-      "year": 2023,
-      "version": "Slot 1",
-      "number": 24,
-      "file": "sources/cat/2023/booklet-hitbullseye.pdf",
-      "page": 0,
-      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
-    },
-    "checks": {
-      "key_official": true,
-      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
-      "printed_number": 24,
-      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
-      "answer_source": "the convenor key, counted against the printed options",
-      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
-      "notes": "the wording and the options are read from the printed booklet",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "Use of misinformation for attaining power, a practice that is as old as the Octavian era, is currently fueled by technology.",
-      "solver_agrees": [
-        "blind-solve"
-      ]
-    },
-    "options": [
-      "Use of misinformation for attaining power, a practice that is as old as the Octavian era, is currently fueled by technology.",
-      "People need to become critical of what they read, since historically, weaponization of information has led to corruption.",
-      "Disinformation, which is mediated by technology today, is not new and has existed since ancient times.",
-      "Octavian used fake news to manipulate people and attain power and inﬂuence, just as people do today. Section : DI & Reasoning"
-    ],
-    "answer": 0
   }
 ]

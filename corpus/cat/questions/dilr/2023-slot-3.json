@@ -659,7 +659,7 @@
     "id": "cat-2023-s3-q36",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "5. Team 1 and Team 4 are the only teams that patrol the street connecting stations A and E.\n6. Team 4 never passes through Stations B, D or F.\nWhich one among the following stations is visited the largest number of times?\nA) Station F B) Station C C) Station D D) Station E\n\nHow many times do the teams pass through Station B in a day?",
+    "stem": "The teams need 30 minutes to cross a street connecting one police station to another. All four teams start from Station A at\n09:00 hrs and must return to Station A by 12:00 hrs. They can also pass via Station A at any point on their journeys.\nThe following facts are known.\n1. None of the streets has more than one team traveling along it in any direction at any point in time.\n2. Teams 2 and 3 are the only ones in stations E and D respectively at 10:00 hrs.\n3. Teams 1 and 3 are the only ones in station E at 10:30 hrs.\n4. Teams 1 and 4 are the only ones in stations B and E respectively at 11:30 hrs.\n5. Team 1 and Team 4 are the only teams that patrol the street connecting stations A and E.\n6. Team 4 never passes through Stations B, D or F.\nWhich one among the following stations is visited the largest number of times?\nA) Station F B) Station C C) Station D D) Station E\n\nHow many times do the teams pass through Station B in a day?",
     "explanation": "Team 1's route is forced to be A-B-A-E-A-B-A (it is in B at 11:30 and in E at 10:30), so it passes through Station B twice; no other team visits B (B is a dead end reached only over the A-B street, which fact 1 leaves free only to Team 1's schedule).",
     "status": "verified",
     "in_syllabus": true,
@@ -704,7 +704,7 @@
     "id": "cat-2023-s3-q38",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "5. Team 1 and Team 4 are the only teams that patrol the street connecting stations A and E.\n6. Team 4 never passes through Stations B, D or F.\nWhich one among the following stations is visited the largest number of times?\nA) Station F B) Station C C) Station D D) Station E\n\nHow many times does Team 4 pass through Station E in a day?",
+    "stem": "The teams need 30 minutes to cross a street connecting one police station to another. All four teams start from Station A at\n09:00 hrs and must return to Station A by 12:00 hrs. They can also pass via Station A at any point on their journeys.\nThe following facts are known.\n1. None of the streets has more than one team traveling along it in any direction at any point in time.\n2. Teams 2 and 3 are the only ones in stations E and D respectively at 10:00 hrs.\n3. Teams 1 and 3 are the only ones in station E at 10:30 hrs.\n4. Teams 1 and 4 are the only ones in stations B and E respectively at 11:30 hrs.\n5. Team 1 and Team 4 are the only teams that patrol the street connecting stations A and E.\n6. Team 4 never passes through Stations B, D or F.\nWhich one among the following stations is visited the largest number of times?\nA) Station F B) Station C C) Station D D) Station E\n\nHow many times does Team 4 pass through Station E in a day?",
     "explanation": "Team 4 never visits B, D or F, so it can only use the streets A-E and A-C; its route is A-E-A-C-A-E-A (or A-C-A-C-A-E-A). With facts 2-5 and the no-two-teams-on-one-street rule, Team 4 passes through E twice.",
     "status": "verified",
     "in_syllabus": true,
@@ -744,45 +744,5 @@
       "correct": 3,
       "wrong": 0
     }
-  },
-  {
-    "id": "cat-2023-s3-q35",
-    "subject": "dilr",
-    "chapter": "data-interpretation",
-    "stem": "An air conditioner (AC) company has four dealers - D1, D2, D3 and D4 in a city.\n\nIt is evaluating sales performances of these dealers. The company sells two variants of ACs\n\n- Window and Split. Both these variants can be either Inverter type or Non-inverter type. It\n\nis known that of the total number of ACs sold in the city, 25% were of Window variant, while\n\nthe rest were of Split variant. Among the Inverter ACs sold, 20% were of Window\n\nvariant.\n\nThe following information is also known:\n\n1. Every dealer sold at least\n\ntwo window ACs.\n\n2. D1 sold 13 inverter ACs, while D3 sold 5 Non-inverter ACs.\n\n3. A\n\ntotal of six Window Non-inverter ACs and 36 Split Inverter ACs were sold in the city.\n\n4. The\n\nnumber of Split ACs sold by D1 was twice the number of Window ACs sold by it.\n\n5. D3 and D4\n\nsold an equal number of Window ACs and this number was one-third of the number of similar\n\nACs sold by D2.\n\n6. D2 and D3 were the only ones who sold Window Non-inverter ACs. The number\n\nof these ACs sold by D2 was twice the number of these ACs sold by D3.\n\n7. D3 and D4 sold\n\nan equal number of Split Inverter ACs. This number was half the number of similar ACs sold\n\nby D2.\n\nA, B, C, D, E and F are the six police stations in an area, which are connected by streets as shown below. Four teams - Team 1, Team 2, Team 3 and Team 4 - patrol these streets continuously between 09:00 hrs and 12:00 hrs each day. The teams need 30 minutes to cross a street connecting one police station to another. All four teams start from Station A at 09:00 hrs and must return to Station A by 12:00 hrs. They can also pass via Station A at any point on their journeys. The following facts are known.",
-    "explanation": "NOTE: the option list in the sheet for this item is corrupted - it holds four of the \"facts given\" of the set rather than the real options. The real CAT 2023 Slot 3 Q35 asks which one among the following stations is visited the largest number of times, with options Station F / Station C / Station D / Station E.\nReasoning: every team starts and ends at A and crosses a street every 30 minutes (six crossings in the three hours), and no street may carry two teams at the same time.\nFrom the facts: at 10:00 Teams 2 and 3 are at E and D, so Teams 1 and 4 are at A or F; Team 4 never visits B, D or F, so Team 4 is at A at 10:00; Team 1 must be at B at 11:30, so Team 1 is at F at 10:00, at E at 10:30, at A at 11:00 and at B at 11:30.\nEnumerating every admissible set of routes (allowing teams to wait at a station, and also with continuous movement) always gives the same ranking of station-visit counts: E is visited far more often than F, C or D (in the unique continuous-movement solution E is visited about 11 times, F and C 6 times each and D 4 times).\nHence the station visited the largest number of times is Station E.",
-    "status": "verified",
-    "in_syllabus": true,
-    "images": [],
-    "source": {
-      "type": "pyq",
-      "name": "CAT 2023 Slot 3",
-      "year": 2023,
-      "version": "Slot 3",
-      "number": 35,
-      "file": "sources/cat/2023/booklet-hitbullseye.pdf",
-      "page": 0,
-      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
-    },
-    "checks": {
-      "key_official": true,
-      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
-      "printed_number": 35,
-      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
-      "answer_source": "the convenor key, counted against the printed options",
-      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "flagged",
-      "notes": "the wording and the options are read from the printed booklet a blind solve chose 'Station E', the key says 'Teams 1 and 4 are the only ones in stations B and E respecti'; the key stands a blind solve chose 'Station E', the key says 'Teams 1 and 4 are the only ones in stations B and E respecti'; the key stands",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "Station E",
-      "solver_agrees": []
-    },
-    "options": [
-      "None of the streets has more than one team traveling along it in any direction at any point in time.",
-      "Teams 2 and 3 are the only ones in stations E and D respectively at 10:00 hrs.",
-      "Teams 1 and 3 are the only ones in station E at 10:30 hrs.",
-      "Teams 1 and 4 are the only ones in stations B and E respectively at 11:30 hrs."
-    ],
-    "answer": 3
   }
 ]

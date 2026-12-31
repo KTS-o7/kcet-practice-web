@@ -126,48 +126,6 @@
     "answer": 3
   },
   {
-    "id": "cat-2026-s3-q60",
-    "subject": "qa",
-    "chapter": "arithmetic",
-    "stem": "Two solutions, labeled A and B, are prepared by mixing alcohol and water in the ratio 7 : 5 and 5 : 1, respectively. Thereafter, a 720 litres solution C is prepared by mixing some amount of solution A with some amount of solution B, so that the resulting solution has 60% alcohol. The amount of solution B, in litres, required to prepare the solution C, is",
-    "explanation": "Solution A (7:5) is 7/12 = 58.33% alcohol; solution B (5:1) is 5/6 = 83.33% alcohol. Let x litres of A and 720 - x litres of B give 60% alcohol: (7/12)x + (5/6)(720 - x) = 432.\nSo (7/12 - 10/12)x = 432 - 600 = -168, giving x = 672 litres of A and therefore 720 - 672 = 48 litres of B.",
-    "status": "verified",
-    "in_syllabus": true,
-    "images": [],
-    "source": {
-      "type": "pyq",
-      "name": "CAT 2026 Slot 3",
-      "year": 2026,
-      "version": "Slot 3",
-      "number": 60,
-      "file": "sources/cat/2026/slot-3/2iim-Quant.html",
-      "page": 0,
-      "key_file": "sources/cat/2026/key-slot-III.pdf"
-    },
-    "checks": {
-      "key_official": true,
-      "key_source": "sources/cat/2026/key-slot-III.pdf",
-      "printed_number": 60,
-      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
-      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
-      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "48",
-      "solver_agrees": [
-        "blind-solve"
-      ]
-    },
-    "options": [
-      "80",
-      "60",
-      "48",
-      "36"
-    ],
-    "answer": 2
-  },
-  {
     "id": "cat-2026-s3-q55",
     "subject": "qa",
     "chapter": "algebra",

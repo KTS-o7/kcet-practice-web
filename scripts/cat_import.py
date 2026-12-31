@@ -301,6 +301,7 @@ def booklet_questions(lines: list[str]) -> dict[int, dict]:
         options: list[str] = []
         expect = 1
         indent = 0
+        blanks = 0
         j = i + 1
         if stem and MARK.match(stem):
             # the first option is printed on the question's own line
@@ -314,8 +315,13 @@ def booklet_questions(lines: list[str]) -> dict[int, dict]:
             l2 = lines[j]
             s2 = l2.strip()
             if not s2:
+                blanks += 1
+                if blanks >= 3 and stem and not options:
+                    # a typed question, and the case of the next set follows
+                    break
                 j += 1
                 continue
+            blanks = 0
             if (QNUM.match(l2) or QNUM_Q.match(l2) or QNUM_LABEL.match(s2)
                     or HEADER.match(s2) or s2.startswith("DIRECTIONS")
                     or SECTION_LINE.match(s2)):
@@ -338,6 +344,9 @@ def booklet_questions(lines: list[str]) -> dict[int, dict]:
                 j += 1
                 continue
             if options:
+                if len(options) >= 4 and options[-1].rstrip().endswith((".", "!", "?")):
+                    # the question is over: what follows is the next set's case
+                    break
                 if len(l2) - len(l2.lstrip()) >= indent:
                     options[-1] += " " + s2
                     j += 1
@@ -489,6 +498,9 @@ def case_before(printed_text: str, wording: str) -> str:
         pos = stem.lower().find(needle.lower())
         if pos >= 0:
             return stem[:pos].strip()
+    # the booklet prints the whole case and the question after it
+    if len(stem) > 150 and len(stem) > 1.5 * len(wording):
+        return stem
     return ""
 
 
@@ -810,7 +822,7 @@ def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
     cases: dict[str, str] = {}
     for num in sorted(by_number):
         row = by_number[num]
-        key = (passages.get(num) or "").strip()[:80]
+        key = passages.get(num) or ""
         if key not in cases:
             own = (row.get("group") or "").strip()
             # the booklet's own reading of the question holds the case; the hand-read

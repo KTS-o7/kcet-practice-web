@@ -589,7 +589,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve typed '290', the key says '200'; the key stands a blind solve typed '290', the key says '200'; the key stands a blind solve typed '290', the key says '200'; the key stands a blind solve typed '290', the key says '200'; the key stands a blind solve typed '290', the key says '200'; the key stands a blind solve typed '290', the key says '200'; the key stands",
+      "notes": "a blind solve typed '290', the key says '200'; the key stands a blind solve typed '290', the key says '200'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "290",
       "solver_agrees": []
@@ -632,7 +632,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve typed '2', the key says '3'; the key stands a blind solve typed '2', the key says '3'; the key stands a blind solve typed '2', the key says '3'; the key stands a blind solve typed '2', the key says '3'; the key stands a blind solve typed '2', the key says '3'; the key stands a blind solve typed '2', the key says '3'; the key stands",
+      "notes": "a blind solve typed '2', the key says '3'; the key stands a blind solve typed '2', the key says '3'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "2",
       "solver_agrees": []
@@ -650,7 +650,7 @@
     "id": "cat-2023-s1-q43",
     "subject": "dilr",
     "chapter": "data-interpretation",
-    "stem": "What is the maximum possible quoted price (in lakhs of Rs.) for a vacant house in Column-E?",
+    "stem": "Some of the houses are occupied. The remaining ones are vacant and are the only ones available for sale.\nThe road adjacency value of a house is the number of its sides adjacent to a road. For example, the road adjacency values of C2,\nF2, and B1 are 2, 1, and 0, respectively. The neighbour count of a house is the number of sides of that house adjacent to\noccupied houses in the same block. For example, E1 and C1 can have the maximum possible neighbour counts of 3 and 2,\nrespectively.\nThe base price of a vacant house is Rs. 10 lakhs if the house does not have a parking space, and Rs. 12 lakhs if it does. The\nquoted price (in lakhs of Rs.) of a vacant house is calculated as (base price) + 5 × (road adjacency value) + 3 × (neighbour\ncount).\nThe following information is also known.\n1. The maximum quoted price of a house in Block XX is Rs. 24 lakhs. The minimum quoted price of a house in block YY is Rs. 15\nlakhs, and one such house is in Column-E.\n2. Row-1 has two occupied houses, one in each block.\n3. Both houses in Column-E are vacant. Each of Column-D and Column-F has at least one occupied house.\n4. There is only one house with parking space in Block YY.\nHow many houses are vacant in Block XX? (in numerial value)\n\nWhat is the maximum possible quoted price (in lakhs of Rs.) for a vacant house in Column-E?",
     "explanation": "In Block YY, E1 is the single house with a parking space (it is the 15-lakh house: 12 + 3x1) and the only parking space, so E2 gets no parking. E2's quoted price = 10 + 5x1 (front road) + 3x(neighbours). F1 is occupied and D2 is occupied (Column D needs an occupied house as D1 is vacant), so E2 can have at most 2 occupied neighbours -> 10+5+6 = 21.",
     "status": "verified",
     "in_syllabus": true,
@@ -718,7 +718,7 @@
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "the wording and the options are read from the printed booklet a blind solve chose 'Prof. Pakrasi and Prof. Qureshi', the key says 'Faculty members cannot vote for a candidate from their own d'; the key stands a blind solve chose 'Prof. Pakrasi and Prof. Qureshi', the key says 'Faculty members cannot vote for a candidate from their own d'; the key stands a blind solve chose 'Prof. Pakrasi and Prof. Qureshi', the key says 'Faculty members cannot vote for a candidate from their own d'; the key stands",
+      "notes": "the wording and the options are read from the printed booklet a blind solve chose 'Prof. Pakrasi and Prof. Qureshi', the key says 'Faculty members cannot vote for a candidate from their own d'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "Prof. Pakrasi and Prof. Qureshi",
       "solver_agrees": []

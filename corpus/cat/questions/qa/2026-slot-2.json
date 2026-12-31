@@ -114,44 +114,6 @@
     "answer": 0
   },
   {
-    "id": "cat-2026-s2-q52",
-    "subject": "qa",
-    "chapter": "arithmetic",
-    "stem": "A shopkeeper earns a profit of 20% if he sells an article at a discount of 20% on its marked price and gives a cashback of 250 rupees. If he sells it at a discount of 30% on its marked price and gives a cashback of 100 rupees, he earns a profit of 10%. The cost price, in rupees, of the article is",
-    "explanation": "Let marked price be M and cost price C. Case 1: 0.8M − 250 = 1.2C. Case 2: 0.7M − 100 = 1.1C. Subtracting: 0.1M − 150 = 0.1C → M = C + 1500. Substituting in case 1: 0.8C + 1200 − 250 = 1.2C → 0.4C = 950 → C = ₹2375.",
-    "status": "verified",
-    "in_syllabus": true,
-    "images": [],
-    "source": {
-      "type": "pyq",
-      "name": "CAT 2026 Slot 2",
-      "year": 2026,
-      "version": "Slot 2",
-      "number": 52,
-      "file": "sources/cat/2026/slot-2/2iim-Quant.html",
-      "page": 0,
-      "key_file": "sources/cat/2026/key-slot-II.pdf"
-    },
-    "checks": {
-      "key_official": true,
-      "key_source": "sources/cat/2026/key-slot-II.pdf",
-      "printed_number": 52,
-      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
-      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
-      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
-    },
-    "options": [
-      "2250",
-      "2375",
-      "2450",
-      "2275"
-    ],
-    "answer": 1
-  },
-  {
     "id": "cat-2026-s2-q61",
     "subject": "qa",
     "chapter": "algebra",
