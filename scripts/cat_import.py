@@ -474,13 +474,15 @@ def case_before(printed_text: str, wording: str) -> str:
     if not printed_text or not wording:
         return ""
     stem = re.sub(r"\s+", " ", printed_text).strip()
-    needle = re.sub(r"\s+", " ", wording).strip()[:60]
-    if len(needle) < 20:
-        return ""
-    pos = stem.lower().find(needle.lower())
-    if pos < 0:
-        return ""
-    return stem[:pos].strip()
+    wording = re.sub(r"\s+", " ", wording).strip()
+    for size in (60, 40, 25):
+        needle = wording[:size]
+        if len(needle) < 20:
+            break
+        pos = stem.lower().find(needle.lower())
+        if pos >= 0:
+            return stem[:pos].strip()
+    return ""
 
 
 def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
