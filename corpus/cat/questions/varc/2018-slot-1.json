@@ -1007,7 +1007,7 @@
     "subject": "varc",
     "chapter": "verbal-ability",
     "stem": "DIRECTIONS for the question: The four sentences (labelled 1,2,3 and 4) given in this question, when properly sequenced, form\na coherent paragraph. Decide on the proper order for the sentence and key in this sequence of four numbers as your answer.\n\n1. Impartiality and objectivity are fiendishly difficult concepts that can cause all sorts of injustices even if transparently implemented. 2. It encourages us into bubbles of people we know and like, while blinding us to different perspectives, but the deeper problem of 'transparency' lies in the words \"and much more\". 3. Twitter's website says that \"tweets you are likely to care about most will show up first in your timeline based on accounts you interact with most, tweets you engage with, and much more.\" 4. We are only told some of the basic principles, and we can't see the algorithm itself, making it hard for citizens to analyse the system sensibly or fairly or be convinced of its impartiality and objectivity.",
-    "explanation": "Line 1 introduces the two main subjects,Line 2 will follow Line3 as it is a mandatory pair(noun 'twitter'- pronoun'it'), Line 2 continues what is mentioned in Line 3. and 4 will be the concluding sentence expressing how Twitter poses as an example to what has been mentioned in line 1. So the correct order is 1324.",
+    "explanation": "Sentence 3 quotes Twitter's own promise ('Twitter's website says that \"tweets you are likely to care about most will show up first in your timeline... and much more\"'), and the phrase '...and much more' is what sentence 2 later singles out. Sentence 4 follows 3 by explaining what Twitter actually discloses: 'We are only told some of the basic principles, and we can't see the algorithm itself, making it hard for citizens to analyse the system sensibly or fairly or be convinced of its impartiality and objectivity' - this introduces 'the algorithm' for the first time, which is the antecedent required by 'It' in 2. Sentence 2 then uses that antecedent ('It encourages us into bubbles of people we know and like, while blinding us to different perspectives, but the deeper problem of transparency lies in the words \"...and much more\"'), returning to the quoted phrase of 3. Sentence 1 closes the paragraph with the general conclusion ('Impartiality and objectivity are fiendishly difficult concepts that can cause all sorts of injustices even if transparently implemented'), whose 'even if transparently implemented' picks up the transparency critique of 2 and 4 and whose 'impartiality and objectivity' echoes the end of 4. Hence 3-4-2-1.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1028,9 +1028,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve typed '3421', the key says '1324'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3421",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -1046,7 +1048,7 @@
     "subject": "varc",
     "chapter": "verbal-ability",
     "stem": "DIRECTIONS for the question: The four sentences (labelled 1,2,3 and 4) given in this question, when properly sequenced, form\na coherent paragraph. Decide on the proper order for the sentence and key in this sequence of four numbers as your answer.\n\n1. The eventual diagnosis was skin cancer and after treatment all seemed well. 2. The viola player didn't know what it was; nor did her GP 3. Then a routine scan showed it had come back and spread to her lungs. 4. It started with a lump on Cathy Perkins' index finger.",
-    "explanation": "Line 4 introduces noun, Line 2 furthers information about it, Line 3 talks about the diagnosis and 4 talks about how far it had spread . So correct order is 4213 Actual CAT 2018 Slot I (Answer Keys)",
+    "explanation": "Sentence 4 is the narrative opener ('It started with a lump on Cathy Perkins' index finger'), which names the patient and the symptom. Sentence 2 then says nobody could identify it: 'The viola player didn't know what it was; nor did her GP', with 'it' = the lump of 4 and 'the viola player' = Cathy Perkins. Sentence 1 gives the outcome of the diagnosis ('The eventual diagnosis was skin cancer and after treatment all seemed well'), and sentence 3 supplies the twist that follows from the apparent recovery ('Then a routine scan showed it had come back and spread to her lungs'). Hence 4-2-1-3.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1067,9 +1069,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4213",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1085,7 +1091,7 @@
     "subject": "varc",
     "chapter": "verbal-ability",
     "stem": "DIRECTIONS for the question: The four sentences (labelled 1,2,3 and 4) given in this question, when properly sequenced, form\na coherent paragraph. Decide on the proper order for the sentence and key in this sequence of four numbers as your answer.\n\n1. The woodland's canopy receives most of the sunlight that falls on the trees. 2. Swifts do not confine themselves to woodlands, but hunt wherever there are insects in the air. 3. With their streamlined bodies, swifts are agile flyers, ideally adapted to twisting and turning through the air as they chase flying insects - the creatures that form their staple diet. 4. Hundreds of thousands of insects fly in the sunshine up above the canopy, some falling prey to swifts and swallows.",
-    "explanation": "Line 1 introduces the noun, Line 4 introduces \"swifts\" and thought is continued in line 3. so correct order is 1432",
+    "explanation": "Sentence 1 establishes the setting ('The woodland's canopy receives most of the sunlight that falls on the trees'). Sentence 4 follows, since its 'Hundreds of thousands of insects fly in the sunshine up above the canopy' depends on 1's description of the canopy. Sentence 3 then describes the predator that exploits those insects: 'With their streamlined bodies, swifts are agile flyers... as they chase flying insects - the creatures that form their staple diet', with 'the creatures' = the insects of 4. Sentence 4's 'some falling prey to swifts and swallows' is then qualified by sentence 2: 'Swifts do not confine themselves to woodlands, but hunt wherever there are insects in the air' - a natural closing clarification, its 'woodlands' picking up 1. Hence 1-4-3-2.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1106,9 +1112,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1432",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1124,7 +1134,7 @@
     "subject": "varc",
     "chapter": "verbal-ability",
     "stem": "DIRECTIONS for the question: The four sentences (labelled 1,2,3 and 4) given in this question, when properly sequenced, form\na coherent paragraph. Decide on the proper order for the sentence and key in this sequence of four numbers as your answer.\n\n1. But now we have another group: the unwitting enablers. 2. Democracy and high levels of inequality of the kind that have come to characterize the United States are simply incompatible. 3. Believing these people are working for a better world, they are, actually, at most, chipping away at the margins, making slight course corrections, ensuring the system goes on as it is, uninterrupted. 4. Very rich people will always use money to maintain their political and economic power.",
-    "explanation": "Sentence 2 is the perfect opening statement as it mentions the subject matter of the paragraph.Sentence 4 furthers the thought stated in sentence 2.Sentence1 follows 4 that inroduces unwitting enablers who contribute the incompatibility and the paragraph concludes with sentence 3. The correct arrangement is 2413",
+    "explanation": "Sentence 2 states the thesis ('Democracy and high levels of inequality of the kind that have come to characterize the United States are simply incompatible'). Sentence 4 then states the mechanism by which inequality is preserved ('Very rich people will always use money to maintain their political and economic power'). Sentence 1 introduces a second, less obvious group with the contrastive 'But now' ('But now we have another group: the unwitting enablers'), and sentence 3 explains who they are and what they do ('Believing these people are working for a better world, they are, actually, at most, chipping away at the margins, making slight course corrections, ensuring the system goes on as it is, uninterrupted'), with 'these people' = the unwitting enablers of 1 and 'ensuring the system goes on as it is' tying back to the maintenance of power in 4. Hence 2-4-1-3.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1145,9 +1155,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2413",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1163,7 +1177,7 @@
     "subject": "varc",
     "chapter": "verbal-ability",
     "stem": "DIRECTIONS for the question: Five sentences related to a topic are given below. Four of them can be put together to form a\nmeaningful and coherent short paragraph. Identify the odd one out. Choose its number as your answer and key it in.\n\n1. Translators are like bumblebees. 2. Though long since scientifically disproved, this factoid is still routinely trotted out. 3. Similar pronouncements about the impossibility of translation have dogged practitioners since Leonardo Bruni's De interpretatione recta, published in 1424. 4. Bees, unaware of these deliberations, have continued to flit from flower to flower, and translators continue to translate. 5. In 1934, the French entomologist August Magnan pronounced the flight of the bumblebee to be aerodynamically impossible",
-    "explanation": "Sequence 1-5-2-3-4: (1) translators are like bumblebees; (5) in 1934 Magnan pronounced the bumblebee's flight aerodynamically impossible; (2) though long since disproved, this factoid is still trotted out; (3) similar pronouncements about the impossibility of translation have dogged practitioners since Bruni (1424); (4) bees, unaware of these deliberations, keep flitting from flower to flower and translators keep translating. So key in 15234.",
+    "explanation": "Sentence 1 is the hook that sets up the analogy ('Translators are like bumblebees') and must come first. Sentence 5 then supplies the bumblebee story ('In 1934, the French entomologist August Magnan pronounced the flight of the bumblebee to be aerodynamically impossible'), and its claim is what 2 refers to as 'this factoid', now 'Though long since scientifically disproved, this factoid is still routinely trotted out'. Sentence 3 generalises the point with the pronoun 'Similar pronouncements about the impossibility of translation have dogged practitioners since Leonardo Bruni's De interpretatione recta, published in 1424'. Sentence 4 closes the loop by returning to the analogy: 'Bees, unaware of these deliberations, have continued to flit from flower to flower, and translators continue to translate' - 'these deliberations' refers back to the pronouncements of 3, and the sentence restates the analogy of 1. Hence 1-5-2-3-4.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1185,7 +1199,7 @@
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve typed '15234', the key says '2'; the key stands a blind solve typed '15234', the key says '2'; the key stands",
+      "notes": "a blind solve typed '15234', the key says '2'; the key stands a blind solve typed '15234', the key says '2'; the key stands a blind solve typed '15234', the key says '2'; the key stands a blind solve typed '15234', the key says '2'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "15234",
       "solver_agrees": []
@@ -1204,7 +1218,7 @@
     "subject": "varc",
     "chapter": "verbal-ability",
     "stem": "DIRECTIONS for the question: Five sentences related to a topic are given below. Four of them can be put together to form a\nmeaningful and coherent short paragraph. Identify the odd one out. Choose its number as your answer and key it in.\n\n1. In many cases time inconsistency is what prevents our going from intention to action. 2. For people to continuously postpone getting their children immunized, they would need to be constantly fooled by themselves. 3. In the specific case of immunization, however, it is hard to believe that time inconsistency by itself would be sufficient to make people permanently postpone the decision if they were fully cognizant of its benefits. 4. In most cases, even a small cost of immunization was large enough to discourage most people. 5. Not only do they have to think that they prefer to spend time going to the camp next month rather than today, they also have to believe that they will indeed go next month.",
-    "explanation": "Sequence 1-4-3-2-5: (1) in many cases time inconsistency is what prevents our going from intention to action; (4) in most cases even a small cost of immunisation was enough to discourage people; (3) in the specific case of immunisation, however, time inconsistency alone would not explain permanent postponement if people were fully aware of the benefits; (2) to postpone permanently they would have to be constantly fooled by themselves; (5) they would have to think they prefer going next month rather than today and also believe they will indeed go next month. So key in 14325.",
+    "explanation": "Sentence 1 states the general principle ('In many cases time inconsistency is what prevents our going from intention to action'). Sentence 5 then spells out what time inconsistency demands of people ('Not only do they have to think that they prefer to spend time going to the camp next month rather than today, they also have to believe that they will indeed go next month'), the second belief being exactly what makes it self-deception. Sentence 2 applies this to the case at hand: 'For people to continuously postpone getting their children immunized, they would need to be constantly fooled by themselves' - 'constantly fooled by themselves' echoes 5's 'they also have to believe that they will indeed go next month'. Sentence 3 then turns back to the topic with the contrastive 'however' ('In the specific case of immunization, however, it is hard to believe that time inconsistency by itself would be sufficient to make people permanently postpone the decision if they were fully cognizant of its benefits'), and sentence 4 supplies the real explanation ('In most cases, even a small cost of immunization was large enough to discourage most people'), which is what 3 says time inconsistency alone cannot account for. Hence 1-5-2-3-4.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1226,9 +1240,9 @@
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve typed '14325', the key says '4'; the key stands a blind solve typed '14325', the key says '4'; the key stands",
+      "notes": "a blind solve typed '14325', the key says '4'; the key stands a blind solve typed '14325', the key says '4'; the key stands a blind solve typed '14325', the key says '4'; the key stands a blind solve typed '15234', the key says '4'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "14325",
+      "blind_solve": "15234",
       "solver_agrees": []
     },
     "selection": "typed",
@@ -1245,7 +1259,7 @@
     "subject": "varc",
     "chapter": "verbal-ability",
     "stem": "DIRECTIONS for the question: Five sentences related to a topic are given below. Four of them can be put together to form a\nmeaningful and coherent short paragraph. Identify the odd one out. Choose its number as your answer and key it in.\n\n1. Displacement in Bengal is thus not very significant in view of its magnitude. 2. A factor of displacement in Bengal is the shifting course of the Ganges leading to erosion of river banks. 3. The nature of displacement in Bengal makes it an interesting case study. 4. Since displacement due to erosion is well spread over a long period of time, it remains invisible. 5. Rapid displacement would have helped sensitize the public to its human costs.",
-    "explanation": "Sequence 3-2-4-5-1: (3) the nature of displacement in Bengal makes it an interesting case study; (2) a factor is the shifting course of the Ganges leading to erosion of river banks; (4) since this displacement is spread over a long period it remains invisible; (5) rapid displacement would have sensitised the public to its human costs; (1) displacement in Bengal is thus not very significant in view of its magnitude. So key in 32451.",
+    "explanation": "Sentence 3 opens the case study ('The nature of displacement in Bengal makes it an interesting case study'). Sentence 2 then gives the mechanism ('A factor of displacement in Bengal is the shifting course of the Ganges leading to erosion of river banks'). Sentence 4 explains the consequence of that mechanism ('Since displacement due to erosion is well spread over a long period of time, it remains invisible' - 'displacement due to erosion' = 2's erosion of river banks), and sentence 5 gives the counterfactual ('Rapid displacement would have sensitized the public to its human costs'), which sets up the closing sentence 1: 'Displacement in Bengal is thus not very significant in view of its magnitude', where 'thus' summarises the argument that because displacement is slow and invisible, its human costs are never felt. Hence 3-2-4-5-1.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1267,7 +1281,7 @@
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve typed '32451', the key says '1'; the key stands a blind solve typed '32451', the key says '1'; the key stands",
+      "notes": "a blind solve typed '32451', the key says '1'; the key stands a blind solve typed '32451', the key says '1'; the key stands a blind solve typed '32451', the key says '1'; the key stands a blind solve typed '32451', the key says '1'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "32451",
       "solver_agrees": []

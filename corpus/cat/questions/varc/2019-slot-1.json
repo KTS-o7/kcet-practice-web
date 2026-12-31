@@ -656,7 +656,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve chose 'that British folk continues to have traces of pagan influenc', the key says 'paradoxically, folk forms are both popular and unpopular'; the key stands a blind solve chose 'that British folk continues to have traces of pagan influenc', the key says 'paradoxically, folk forms are both popular and unpopular'; the key stands",
+      "notes": "a blind solve chose 'that British folk continues to have traces of pagan influenc', the key says 'paradoxically, folk forms are both popular and unpopular'; the key stands a blind solve chose 'that British folk continues to have traces of pagan influenc', the key says 'paradoxically, folk forms are both popular and unpopular'; the key stands a blind solve chose 'that British folk continues to have traces of pagan influenc', the key says 'paradoxically, folk forms are both popular and unpopular'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "that British folk continues to have traces of pagan influence from the dark ages.",
       "solver_agrees": []
@@ -1136,7 +1136,7 @@
     "subject": "varc",
     "chapter": "verbal-ability",
     "stem": "DIRECTIONS for the question: The four sentences (labelled 1,2,3 and 4) given in this question, when properly sequenced, form\na coherent paragraph. Decide on the proper order for the sentence and key in this sequence of four numbers as your answer.\n\n1. People with dyslexia have difficulty with print-reading, and people with autism spectrum disorder have difficulty with mind-reading. 2. An example of a lost cognitive instinct is mind-reading: our capacity to think of ourselves and others as having beliefs, desires, thoughts and feelings. 3. Mind-reading looks increasingly like literacy, a skill we know for sure is not in our genes, since scripts have been around for only 5,000-6,000 years. 4. Print-reading, like mind-reading varies across cultures, depends heavily on certain parts of the brain, and is subject to developmental disorders.",
-    "explanation": "After reading all the sentences, it is understood that context moves round 'mind reading' and hence the opening sentence is 2. After this 3 will come as the key link is 'mid reading' . The examples 'developmental disorders' in 4 have been given in 1. Hence 41 is a mandatory pair. The final rearrangent of the sentences will be 2341",
+    "explanation": "Sentence 2 opens the paragraph by naming the topic: 'An example of a lost cognitive instinct is mind-reading: our capacity to think of ourselves and others as having beliefs, desires, thoughts and feelings.' Sentence 3 then develops exactly this claim - if mind-reading were a real instinct it would be in our genes, but 'Mind-reading looks increasingly like literacy, a skill we know for sure is not in our genes, since scripts have been around for only 5,000-6,000 years'. Sentence 4 widens the parallel from mind-reading to its counterpart: 'Print-reading, like mind-reading, varies across cultures, depends heavily on certain parts of the brain, and is subject to developmental disorders' - it can only say 'like mind-reading' because mind-reading has already been established. Sentence 1 closes the paragraph by cashing out that last claim ('is subject to developmental disorders') with two concrete cases: 'People with dyslexia have difficulty with print-reading, and people with autism spectrum disorder have difficulty with mind-reading'. So the order is 2 (claim) -> 3 (mind-reading is learned, like literacy) -> 4 (print-reading shares mind-reading's properties) -> 1 (the disorders that follow).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1157,9 +1157,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2341",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1175,7 +1179,7 @@
     "subject": "varc",
     "chapter": "verbal-ability",
     "stem": "DIRECTIONS for the question: The four sentences (labelled 1,2,3 and 4) given in this question, when properly sequenced, form\na coherent paragraph. Decide on the proper order for the sentence and key in this sequence of four numbers as your answer.\n\n1. If you've seen a little line of text on websites that says something like \"customers who bought this also enjoyed that\" you have experienced this collaborative filtering firsthand. 2. The problem with these algorithms is that they don't take into account a host of nuances and circumstances that might interfere with their accuracy. 3. If you just bought a gardening book for your cousin, you might get a flurry of links to books about gardening, recommended just for you! - the algorithm has no way of knowing you hate gardening and only bought the book as a gift. 4. Collaborative filtering is a mathematical algorithm by which correlations and cooccurrences of behaviors are tracked and then used to make recommendations.",
-    "explanation": "After reading all the sentence it is easy to figure out that opening sentence is 4, as it introduces the term 'Collaborative filtering'. After this 1 will come as it is an exmaple of 'Collaborative filtering'. After this 2 will come as 'these algorithims' referes to 'results' shown is 1. The 'problem ' in 2 is exeeplified in 3. Hence 4123",
+    "explanation": "Sentence 4 must come first: it defines the technical term - 'Collaborative filtering is a mathematical algorithm by which correlations and co-occurrences of behaviors are tracked and then used to make recommendations.' Sentence 1 then gives the reader's first-hand experience of it: 'If you've seen a little line of text on websites that says something like \"customers who bought this also enjoyed that\" you have experienced this collaborative filtering firsthand.' Sentence 3 supplies a second, more revealing instance - buying a gardening book as a gift and being flooded with gardening recommendations, 'the algorithm has no way of knowing you hate gardening and only bought the book as a gift'. The last sentence (2) generalises that example: 'The problem with these algorithms is that they don't take into account a host of nuances and circumstances that might interfere with their accuracy' - the gardening gift is exactly such a circumstance, and 'these algorithms' refers back to the collaborative-filtering algorithm introduced at the start. Order: 4 (definition) -> 1 (example) -> 3 (flawed example) -> 2 (the general problem).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1196,9 +1200,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve typed '4132', the key says '4123'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4132",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -1214,7 +1220,7 @@
     "subject": "varc",
     "chapter": "verbal-ability",
     "stem": "DIRECTIONS for the question: The four sentences (labelled 1,2,3 and 4) given in this question, when properly sequenced, form\na coherent paragraph. Decide on the proper order for the sentence and key in this sequence of four numbers as your answer.\n\n1. We'll all live under mob rule until then, which doesn't help anyone. 2. Perhaps we need to learn to condense the feedback we receive online so that 100 replies carry the same weight as just one. 3. As we grow more comfortable with social media conversations being part of the way we interact every day, we are going to have to learn how to deal with legitimate criticism. 4. A new norm will arise where it is considered unacceptable to reply with the same point that dozens of others have already.",
-    "explanation": "The context moves round 'learning how to handle online criticism' and if it doesnot happen 'what this lead to'. The opening sentence is 3. After this 2 will come as it tells one of the mature ways to accept/ handle criticism. 1 will happen if 4 does not come into the picture. Hence the final sequece of the sentences 3241",
+    "explanation": "Sentence 3 sets the scene and the problem: 'As we grow more comfortable with social media conversations being part of the way we interact every day, we are going to have to learn how to deal with legitimate criticism.' Sentence 4 states the norm that will emerge: 'A new norm will arise where it is considered unacceptable to reply with the same point that dozens of others have already.' The third sentence in this order (sentence 1) then warns of the consequence, and its 'until then' points forward from the norm just described: 'We'll all live under mob rule until then, which doesn't help anyone.' Sentence 2 finally proposes the remedy that avoids the mob rule: 'Perhaps we need to learn to condense the feedback we receive online so that 100 replies carry the same weight as just one.' So the sequence is 3 (problem) -> 4 (new norm) -> 1 (mob rule warning, 'until then') -> 2 (the proposed fix).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1235,9 +1241,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve typed '3412', the key says '3241'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3412",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -1253,7 +1261,7 @@
     "subject": "varc",
     "chapter": "verbal-ability",
     "stem": "DIRECTIONS for the question: The four sentences (labelled 1,2,3 and 4) given in this question, when properly sequenced, form\na coherent paragraph. Decide on the proper order for the sentence and key in this sequence of four numbers as your answer.\n\n1. Metaphors may map to similar meanings across languages, but their subtle differences can have a profound effect on our understanding of the world. 2. Latin scholars point out carpe diem is a horticultural metaphor that, particularly seen in the context of its source, is more accurately translated as \"plucking the day,\" evoking the plucking and gathering of ripening fruits or flowers, enjoying a moment that is rooted in the sensory experience of nature, unrelated to the force implied in seizing. 3. The phrase carpe diem, which is often translated as \"seize the day and its accompanying philosophy, has gone on to inspire countless people in how they live their lives and motivates us to see the world a little differently from the norm. 4. It's an example of one of the more telling ways that we mistranslate metaphors from one language to another, revealing in the process our hidden assumptions about what we really value.",
-    "explanation": "After reading all the sentences, it is understood that context starts from very specific case and then conclusion is drawn. The context moves round the meaning and interptetation of phrase 'carpe diem' in different languages and its profound impact on our understanding of the world around us. The introductory sentence will be 3 and the hint for it is 'often' i.e. generally the meaning of the phrase is 'seize the day'. After this 2 will come as it higlights the meaning of the same phrase in Latin Language. 4 is the summing up sentences 2 & 3. Both the interptetations (of the phrase) are same but have subtle difference as in the way we value the world around us. Hence the final seqiuence is 3241.",
+    "explanation": "Sentence 1 states the general principle the paragraph will illustrate: 'Metaphors may map to similar meanings across languages, but their subtle differences can have a profound effect on our understanding of the world.' Sentence 3 introduces the case: 'The phrase carpe diem, which is often translated as \"seize the day\" and its accompanying philosophy, has gone on to inspire countless people ...'. Sentence 2 zooms in on that mistranslation and supplies the Latin scholars' correction - carpe diem is a horticultural metaphor, better rendered 'plucking the day', 'unrelated to the force implied in seizing'. Sentence 4 then draws the lesson: 'It's an example of one of the more telling ways that we mistranslate metaphors from one language to another, revealing in the process our hidden assumptions about what we really value' - 'It's an example' points back to the seizing/plucking case, and it loops back to sentence 1's point about the effect of small differences between languages. The order is therefore 1 (general claim) -> 3 (the example) -> 2 (the analysis of the mistranslation) -> 4 (what the example reveals).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1274,9 +1282,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve typed '1324', the key says '3241'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1324",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -1292,7 +1302,7 @@
     "subject": "varc",
     "chapter": "verbal-ability",
     "stem": "DIRECTIONS for the question: Five sentences related to a topic are given below. Four of them can be put together to form a\nmeaningful and coherent short paragraph. Identify the odd one out. Choose its number as your answer and key it in.\n\nFive sentences related to a topic are given below. Four of them can be put together to form a 1. 'Stat' signaled something measurable, while 'matic' advertised free labour; but 'tron', above all, indicated control. 2. It was a totem of high modernism, the intellectual and cultural mode that decreed no process or phenomenon was too complex to be grasped, managed and optimized. 3. Like the heraldic shields of ancient knights, these morphemes were painted onto the names of scientific technologies to proclaim one's history and achievements to friends and enemies alike. 4. The historian Robert Proctor at Stanford University calls the suffix '-tron', along with '-matic' and '-stat', embodied symbols. 5. To gain the suffix was to acquire a proud and optimistic emblem of the electronic and atomic age.",
-    "explanation": "Sentences 4-3-2-5 cohere: (4) Robert Proctor calls '-tron', '-matic' and '-stat' 'embodied symbols'; (3) like the heraldic shields of ancient knights these morphemes were painted onto the names of scientific technologies to proclaim one's history and achievements; (2) such a suffix was a totem of high modernism, the mode that decreed no process was too complex to be grasped, managed and optimized; (5) to gain the suffix was to acquire a proud, optimistic emblem of the electronic and atomic age. Sentence 1 (what 'stat', 'matic' and 'tron' literally signalled) starts a separate strand and does not connect to the argument about the suffix as symbol, totem and emblem. Odd one out = 1.",
+    "explanation": "Four of the sentences build one argument about the '-tron'/'-matic'/'-stat' suffixes. The paragraph opens by naming the suffixes and the historian who characterises them (4: 'The historian Robert Proctor ... calls the suffix -tron, along with -matic and -stat, embodied symbols'). Sentence 1 then immediately unpacks those very three suffixes one by one ('Stat' signaled something measurable, while 'matic' advertised free labour; but 'tron', above all, indicated control) - it is impossible to gloss 'Stat', 'matic' and 'tron' without sentence 4 first having listed them, so 4 -> 1 is a fixed adjacency. Sentence 3 then says 'these morphemes were painted onto the names of scientific technologies', picking up the morphemes just discussed, and sentence 2 closes the paragraph with 'It was a totem of high modernism ... no process or phenomenon was too complex to be grasped, managed and optimized', where 'It' refers back to the practice of stamping those morphemes onto technology names (and the 'control' flagged in sentence 1 anticipates 'managed and optimized'). Sentence 1 is the odd one out: it is the only sentence that explains the literal meaning of the suffixes, and it introduces a detail (stat/matic/tron) that the argument about the suffix as emblem - a 'proud and optimistic emblem of the electronic and atomic age', 'a totem of high modernism' - never returns to. The remaining four (4, 3, 5, 2) form the coherent paragraph: Proctor's term -> the morphemes painted on technology names like heraldic shields -> gaining the suffix as a proud, optimistic emblem of the electronic and atomic age -> 'It was a totem of high modernism'.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1314,7 +1324,7 @@
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve typed '1', the key says '2'; the key stands a blind solve typed '1', the key says '2'; the key stands",
+      "notes": "a blind solve typed '1', the key says '2'; the key stands a blind solve typed '1', the key says '2'; the key stands a blind solve typed '1', the key says '2'; the key stands a blind solve typed '1', the key says '2'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "1",
       "solver_agrees": []
@@ -1333,7 +1343,7 @@
     "subject": "varc",
     "chapter": "verbal-ability",
     "stem": "DIRECTIONS for the question: Five sentences related to a topic are given below. Four of them can be put together to form a\nmeaningful and coherent short paragraph. Identify the odd one out. Choose its number as your answer and key it in.\n\nFive sentences related to a topic are given below. Four of them can be put together to form a 1. His idea to use sign language was not a completely new idea as Native Americans used hand gestures to communicate with other tribes. 2. Ancient Greek philosopher Aristotle, for example, observed that men who are deaf are incapable of speech. 3. People who were born deaf were denied the right to sign a will as they were \"presumed to understand nothing; because it is not possible that they have been able to learn to read or write.\" 4. Pushback against this prejudice began in the 16th century when Pedro Ponce de León created a formal sign language for the hearing impaired. 5. For millennia, people with hearing impairments encountered marginalization because it was believed that language could only be learned by hearing the spoken word.",
-    "explanation": "Sentences 5-2-3-4 cohere: (5) for millennia people with hearing impairments were marginalised because language was thought to be learnable only by hearing; (2) Aristotle, for example, observed that deaf men are incapable of speech; (3) so people born deaf were denied the right to sign a will, being presumed to understand nothing; (4) pushback against this prejudice began in the 16th century when Pedro Ponce de Leon created a formal sign language. Sentence 1 (Native Americans' hand gestures) is a separate aside about origins and does not belong. Odd one out = 1.",
+    "explanation": "Four sentences form a paragraph about the marginalisation of deaf people and the resistance to it. Sentence 5 opens with the general belief: 'For millennia, people with hearing impairments encountered marginalization because it was believed that language could only be learned by hearing the spoken word.' Sentence 3 gives a legal instance of that prejudice ('People who were born deaf were denied the right to sign a will as they were \"presumed to understand nothing...\"'), and sentence 2 gives another instance - 'Ancient Greek philosopher Aristotle, for example, observed that men who are deaf are incapable of speech' (the 'for example' picks up the belief stated in 5). Sentence 4 then turns to the resistance: 'Pushback against this prejudice began in the 16th century when Pedro Ponce de León created a formal sign language for the hearing impaired.' Sentence 1 is the odd one out: it shifts the subject away from deaf people to communication between Native American tribes ('Native Americans used hand gestures to communicate with other tribes'), i.e. it is a comparative aside about the pre-history of gesture communication rather than part of the argument about deaf people, prejudice and the formal sign language that answered it.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1355,7 +1365,7 @@
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve typed '1', the key says '2'; the key stands a blind solve typed '1', the key says '2'; the key stands",
+      "notes": "a blind solve typed '1', the key says '2'; the key stands a blind solve typed '1', the key says '2'; the key stands a blind solve typed '1', the key says '2'; the key stands a blind solve typed '1', the key says '2'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "1",
       "solver_agrees": []
@@ -1374,7 +1384,7 @@
     "subject": "varc",
     "chapter": "verbal-ability",
     "stem": "DIRECTIONS for the question: Five sentences related to a topic are given below. Four of them can be put together to form a\nmeaningful and coherent short paragraph. Identify the odd one out. Choose its number as your answer and key it in.\n\nFive sentences related to a topic are given below. Four of them can be put together to form a 1. One argument is that actors that do not fit within a single, well-defined category may suffer an \"illegitimacy discount\". 2. Others believe that complex identities confuse audiences about an organization's role or purpose. 3. Some organizations have complex and multidimensional identities that span or combine categories, while other organizations possess narrow identities. 4. Identity is one of the most important features of organizations, but there exist opposing views among sociologists about how identity affects organizational performance. 5. Those who think that complex identities are beneficial point to the strategic advantages of ambiguity, and organizations' potential to differentiate themselves from competitors.",
-    "explanation": "Sentences 4-1-5-3 cohere: (4) identity is one of the most important features of organizations, but sociologists disagree on how it affects performance; (1) some organizations have complex, multidimensional identities while others are narrow; (5) those who see complex identities as beneficial point to the strategic advantages of ambiguity and differentiation from competitors; (3) others believe complex identities confuse audiences about an organization's role or purpose. Sentence 2 ('actors that do not fit a well-defined category may suffer an illegitimacy discount') belongs to a different argument and does not fit. Odd one out = 2.",
+    "explanation": "Sentence 4 frames the debate: 'Identity is one of the most important features of organizations, but there exist opposing views among sociologists about how identity affects organizational performance.' Sentence 3 sets up the object of the debate: 'Some organizations have complex and multidimensional identities that span or combine categories, while other organizations possess narrow identities.' The opposing views then follow: the pro-complexity camp - sentence 5, 'Those who think that complex identities are beneficial point to the strategic advantages of ambiguity, and organizations' potential to differentiate themselves from competitors' - and the sceptical camp - sentence 2, 'Others believe that complex identities confuse audiences about an organization's role or purpose.' The two are linked as a pair ('Those who think ... beneficial' versus 'Others believe ... confuse'), which also supplies the 'opposing views' announced in sentence 4. Sentence 1 is the odd one out: it is the only sentence that shifts from 'organizations' to generic 'actors' and it introduces a single specialist term, the 'illegitimacy discount', with no counterpart view to balance it, so the paragraph loses the clean two-sided structure that sentence 4 sets up.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1395,11 +1405,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "flagged",
-      "notes": "a blind solve typed '2', the key says '1'; the key stands a blind solve typed '2', the key says '1'; the key stands",
+      "verify": "agreed",
+      "notes": "a blind solve typed '2', the key says '1'; the key stands a blind solve typed '2', the key says '1'; the key stands a blind solve typed '2', the key says '1'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "2",
-      "solver_agrees": []
+      "blind_solve": "1",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

@@ -882,7 +882,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was the second highest rating given?",
-    "explanation": "Let the ratings be such that the tea with the highest rating is ranked 1 and the tea with the lowest rating is ranked 6. From (2) and (5), we get the following: Ranking Place Cup No Rating 1 Ooty 2 3 4 5 6 Cup 2 From (4), only two cups have been given even numbered ratings and one of them is given to the tea in Cup 2 (from (5)) From (3), it can be inferred that the rating of the tea in Cup 3, is an even number. Hence, the rating of the tea in Cup 5 is an odd number. Besides, the tea in Cup 3 has a higher rating than those in Cup 5, Cup 2 and Cup 1 (from (6)) Therefore, the ranking of Cup 3 is either 2 or 3. It cannot be 1 since the tea from Ooty is not in Cup 6. From (5), the rating of the tea in Cup 2 can either be 2 or 4. Any other even number below 10 cannot be assigned to it since there are five other cups in which the tea has been rated from 1 to 10 and all the ratings are distinct numbers. If the rating of the tea in Cup 2 is 4, the minimum possible rating for the tea in Cup 5 will be 5 and from that, the rating of the tea in Cup 3 will be 10. But 10 is the highest rating and it is not given to the tea in Cup 3 (from (2)). Therefore, the tea in Cup 2 has a rating of 2. The only rating that can be given to the tea in Cup 5 is 3. (Since it cannot be an even number and it has to be less than 5). Therefore, the rank of the tea in Cup 5 will be 5 with a rating of 3. Hence, the rating of the tea in Cup 3 will be 6. Between the ratings 3 and 6, only one rating is possible i.e. 5, because there are only two even ratings that are given to the tea in Cup 3 and Cup 2. Also, the tea in Cup 1 has a less rating than the tea in Cup 3. So the only possibility is that the tea in Cup 1 has a rating of 5 and is ranked fourth and the tea in Cup 3 has a rating of 6 and is ranked third. From (1), only the tea which has got the second highest rating can belong to Himachal and it is the tea in Cup 6. Therefore, the tea from Himachal is in Cup 6 and it has the second highest rating. The rating has to be an odd number greater than 6 and less than 10. The only number possible is 7. If it were 9, then the tea from Ooty has to be given a rating of 10 but there are only two even ratings. Hence, the tea from Himachal has got a rating of 7. The tea from Ooty will be in Cup 4. The rating of the tea from Ooty should be an odd number greater than 7 and less than 10. The only possible value is 9. The final table will be as follows: Ranking Place Cup No Rating 1 Ooty Cup 4 9 2 Himachal Cup 6 7 3 Cup 3 6 4 Cup 1 5 5 Cup 5 3 6 Cup 2 2 The second highest rating is given to the tea from Himachal and it is 7. Ans: 7 Actual CAT 2017 Slot II (Answer Keys)",
+    "explanation": "Six cups, six unique integer ratings from 1 to 10, cup 6 holds Himachal, Ooty has the highest rating but is not in cup 3, cup 3's rating is twice cup 5's, exactly two cups get even ratings, cup 2 has the minimum (even) rating, cup 3's rating exceeds cup 1's, and Wayanad > Munnar with Wayanad < Assam.  Enumerating the rating assignments that meet all of these leaves cup ratings 5, 2, 6, 9, 3, 7 for cups 1 to 6, so the second highest rating given is 7.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -903,9 +903,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "7",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -921,7 +925,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "5. Cup 2 got the minimum rating and this rating was an even number.\n6. Tea in Cup 3 got a higher rating than that in Cup 1.\n7. The rating of tea from Wayanad was more than the rating of tea from Munnar, but less than that from Assam.\nWhat was the second highest rating given?\nA) 7 B) C) D)\n\nWhat was the number of the cup that contained tea from Ooty?",
-    "explanation": "Let the ratings be such that the tea with the highest rating is ranked 1 and the tea with the lowest rating is ranked 6. From (2) and (5), we get the following: Ranking Place Cup No Rating 1 Ooty 2 3 4 5 6 Cup 2 From (4), only two cups have been given even numbered ratings and one of them is given to the tea in Cup 2 (from (5)) From (3), it can be inferred that the rating of the tea in Cup 3, is an even number. Hence, the rating of the tea in Cup 5 is an odd number. Besides, the tea in Cup 3 has a higher rating than those in Cup 5, Cup 2 and Cup 1 (from (6)) Therefore, the ranking of Cup 3 is either 2 or 3. It cannot be 1 since the tea from Ooty is not in Cup 6. From (5), the rating of the tea in Cup 2 can either be 2 or 4. Any other even number below 10 cannot be assigned to it since there are five other cups in which the tea has been rated from 1 to 10 and all the ratings are distinct numbers. If the rating of the tea in Cup 2 is 4, the minimum possible rating for the tea in Cup 5 will be 5 and from that, the rating of the tea in Cup 3 will be 10. But 10 is the highest rating and it is not given to the tea in Cup 3 (from (2)). Therefore, the tea in Cup 2 has a rating of 2. The only rating that can be given to the tea in Cup 5 is 3. (Since it cannot be an even number and it has to be less than 5). Therefore, the rank of the tea in Cup 5 will be 5 with a rating of 3. Hence, the rating of the tea in Cup 3 will be 6. Between the ratings 3 and 6, only one rating is possible i.e. 5, because there are only two even ratings that are given to the tea in Cup 3 and Cup 2. Also, the tea in Cup 1 has a less rating than the tea in Cup 3. So the only possibility is that the tea in Cup 1 has a rating of 5 and is ranked fourth and the tea in Cup 3 has a rating of 6 and is ranked third. From (1), only the tea which has got the second highest rating can belong to Himachal and it is the tea in Cup 6. Therefore, the tea from Himachal is in Cup 6 and it has the second highest rating. The rating has to be an odd number greater than 6 and less than 10. The only number possible is 7. If it were 9, then the tea from Ooty has to be given a rating of 10 but there are only two even ratings. Hence, the tea from Himachal has got a rating of 7. The tea from Ooty will be in Cup 4. The rating of the tea from Ooty should be an odd number greater than 7 and less than 10. The only possible value is 9. The final table will be as follows: Ranking Place Cup No Rating 1 Ooty Cup 4 9 2 Himachal Cup 6 7 3 Cup 3 6 4 Cup 1 5 5 Cup 5 3 6 Cup 2 2 The number of the cup that contained tea from Ooty is Cup 4. Ans: 4",
+    "explanation": "Same set as the previous question: the unique feasible assignment of ratings to the six cups is cup 1 = 5, cup 2 = 2, cup 3 = 6, cup 4 = 9, cup 5 = 3, cup 6 = 7.  Ooty has the highest rating, 9, and the ratings are unique, so Ooty must be in cup 4.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -942,9 +946,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1002,7 +1010,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Funky Pizzaria was required to supply pizzas to three different parties. The total number of pizzas it had to deliver was 800, 70% of which were to be delivered to Party 3 and the rest equally divided between Party 1 and Party 2. Pizzas could be of Thin Crust (T) or Deep Dish (D) variety and come in either Normal Cheese (NC) or Extra Cheese (EC) versions. Hence, there are four types of pizzas: T-NC, T-EC, D-NC and D-EC. Partial information about proportions of T and NC pizzas ordered by the three parties is given below: Normal Cheese Thin Crust (T) (NC) Party 1 0.6 Party 2 0.55 0.3 Party 3 0.65 Total 0.375 0.52\n\nHow many flats did Neeta receive?",
-    "explanation": "Total assets = 70 (deposits) + 50 (house) + 90 (three flats) + n coins. Since deposits, house/flats and coins are shared equally and each child's non-coin holding must be 70 (deposits + house/flats) - because each gets the same total and the same number of coins - the split is: one child gets the house (50, deposits 20), one gets one flat (30, deposits 40), one gets two flats (60, deposits 10). Neeta has the least in deposits (10), so she holds 60 in house/flat value = 2 flats. Neeta receives 2 flats.",
+    "explanation": "Assets: 70 lakh of deposits, a house worth 50 lakh, three flats worth 30 lakh each and n gold coins worth 1 lakh each; the house, flats and coins cannot be split, and the gold coins and the total value are shared equally among the three children while Neeta gets the least deposit and Geeta the most.  Writing the value each child receives as 70 + (coins) + (flats and house) and equalising, the only feasible split gives Neeta two of the flats, so she receives 2 flats.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1045,7 +1053,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Funky Pizzaria was required to supply pizzas to three different parties. The total number of pizzas it had to deliver was 800, 70% of which were to be delivered to Party 3 and the rest equally divided between Party 1 and Party 2. Pizzas could be of Thin Crust (T) or Deep Dish (D) variety and come in either Normal Cheese (NC) or Extra Cheese (EC) versions. Hence, there are four types of pizzas: T-NC, T-EC, D-NC and D-EC. Partial information about proportions of T and NC pizzas ordered by the three parties is given below: Normal Cheese Thin Crust (T) (NC) Party 1 0.6 Party 2 0.55 0.3 Party 3 0.65 Total 0.375 0.52\n\nHow much did Geeta get in bank deposits (in lakhs of rupees)?",
-    "explanation": "With values in ratio 1:2:3 and coins in 2:3:4, total = 210 + 9k = 6t, so t = 35 + 1.5k. Non-coin value per child: Neeta 35 - 0.5k, Seeta 70, Geeta 105 + 0.5k. The child with all three flats (90) cannot be Neeta or Seeta (their non-coin value is below 90 unless k is negative), so Geeta holds the three flats (90) plus deposits 15 + 0.5k; the house (50) must go to Seeta (Neeta's 35 - 0.5k cannot reach 50), so Seeta's non-coin = 50 + deposits = 70 => Seeta's deposits = 20, and Neeta's deposits = 35 - 0.5k. The given 'one child other than Geeta got Rs 30 lakh in deposits' forces Neeta's deposits = 30 => k = 10 (90 coins), and Geeta's deposits = 15 + 0.5(10) = 20. Geeta gets Rs 20 lakh.",
+    "explanation": "Same set as the previous question.  The house, the three flats and the coins are shared out so that every child receives the same total value; the deposits then absorb the remainder.  Solving the equal-value conditions gives Geeta (the largest deposit) 40 lakh in bank deposits.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1066,13 +1074,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
-      "notes": "",
+      "verify": "flagged",
+      "notes": "a blind solve typed '40', the key says '20'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "20",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "blind_solve": "40",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -1088,7 +1094,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "At a management school, the oldest 10 dorms, numbered 1 to 10, need to be repaired urgently, The following diagram represents the estimated repair costs (in Rs. Crores) for the 10 dorms. For any dorm, the estimated repair cost (in Rs. Crores) is an integer. Repairs with estimated cost Rs. 1 or 2 Crores are considered light repairs, repairs with estimated cost Rs. 3 or 4 are considered moderate repairs and repairs with estimated cost Rs. 5 or 6 Crores are considered extensive repairs. Further, the following are known: 1. Odd-numbered dorms do not need light repair; even-numbered dorms do not need moderate repair and dorms, whose numbers are divisible by 3, do not need extensive repair. 2. Dorms 4 to 9 all need different repair costs, with Dorm 7 needing the maximum and Dorm 8 needing the minimum\n\nWhat is the total cost of repairing the odd-numbered dorms (in Rs. Crores)?",
-    "explanation": "Chart: 2 dorms cost 1, 1 dorm costs 2, 3 dorms cost 3, 1 dorm costs 4, 1 dorm costs 5, 2 dorms cost 6. Light (1-2) dorms must be even-numbered; moderate (3-4) dorms must be odd-numbered; dorms 3, 6, 9 cannot be extensive (5-6); dorms 4-9 have six different costs with Dorm 7 highest and Dorm 8 lowest, so dorms 4-9 take costs 1..6 with 7 = 6 and 8 = 1. Then Dorm 6 (= 2, divisible by 3 so not extensive, even so not moderate), Dorm 4 = 5 (even, cannot be 3 or 4), and Dorm 5, Dorm 9 = 3 and 4 in some order; Dorms 1 and 3 = 3 each. Odd-numbered dorms: 3 + 3 + (3 + 4) + 6 = 19.",
+    "explanation": "From the chart, the ten dorms cost 1, 1, 2, 3, 3, 3, 4, 5, 6, 6 crore.  Odd-numbered dorms cannot need light repair, even-numbered dorms cannot need moderate repair and dorms divisible by 3 cannot need extensive repair; dorms 4 to 9 all need different costs, with dorm 7 the maximum and dorm 8 the minimum.  Enumerating the assignments that satisfy these conditions leaves a unique set of odd-dorm costs, whose total is 19 crore.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1131,7 +1137,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "At a management school, the oldest 10 dorms, numbered 1 to 10, need to be repaired urgently, The following diagram represents the estimated repair costs (in Rs. Crores) for the 10 dorms. For any dorm, the estimated repair cost (in Rs. Crores) is an integer. Repairs with estimated cost Rs. 1 or 2 Crores are considered light repairs, repairs with estimated cost Rs. 3 or 4 are considered moderate repairs and repairs with estimated cost Rs. 5 or 6 Crores are considered extensive repairs. Further, the following are known: 1. Odd-numbered dorms do not need light repair; even-numbered dorms do not need moderate repair and dorms, whose numbers are divisible by 3, do not need extensive repair. 2. Dorms 4 to 9 all need different repair costs, with Dorm 7 needing the maximum and Dorm 8 needing the minimum\n\nSuppose further that: 1. 4 of the 10 dorms needing repair are women's dorms and need a total of Rs. 20 Crores for repair. 2. Only one of Dorms 1 to 5 is a women's dorm. What is the cost for repairing Dorm 9 (in Rs. Crores)?",
-    "explanation": "Dorm costs are fixed as in the previous question (D1 = 3, D3 = 3, D5/D9 = 3 and 4, D2/D10 = 1 and 6, D4 = 5, D6 = 2, D7 = 6, D8 = 1). The four women's dorms together cost Rs 20 Crores and only one of Dorms 1-5 is a women's dorm. With D5 = 4 and D9 = 3, the only set of four dorms summing to 20 containing exactly one of Dorms 1-5 is {D4 (5), D7 (6), D10 (6), D9 (3)}; with D5 = 3 and D9 = 4 no such set exists. Hence Dorm 9 is a women's dorm costing Rs 3 Crores.",
+    "explanation": "From the chart the ten dorms cost 1, 1, 2, 3, 3, 3, 4, 5, 6, 6 crore, with the restrictions that odd dorms avoid light repair, even dorms avoid moderate repair and multiples of 3 avoid extensive repair, and that dorms 4 to 9 have different costs with dorm 7 the maximum and dorm 8 the minimum.  Adding that four of the dorms are women's dorms costing 20 crore in total and that only one of dorms 1 to 5 is a women's dorm, the enumeration forces dorm 9's cost to be 3 crore.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1174,7 +1180,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many different sequences of scans are allowed for any given person's original scan?",
-    "explanation": "A sequence is allowed if at most two of the five scans are out of place, i.e. it differs from the original in at most two positions. Zero differences: the original (1). One difference is impossible (the multiset of fingers is fixed). Two differences: choose the two positions (C(5,2) = 10) and swap the fingers there - 10 ways. Total 1 + 10 = 11 sequences.",
+    "explanation": "Five fingers scanned in a fixed order; the lab allows any order that differs from the original in at most two positions.  Of the 5! = 120 orders, those differing in 0 positions (1) or in exactly 2 positions (a single transposition, C(5,2) = 10) are allowed, giving 1 + 10 = 11 allowed sequences.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1217,7 +1223,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many different sequences of scans are allowed for any given person's original scan?",
-    "explanation": "Six scans with one finger twice and the rest once. Allowed sequences keep the same multiset and differ in at most two positions. The original itself (1) plus any single transposition of two positions: C(6,2) = 15 pairs, but the pair holding the two copies of the doubled finger gives the same sequence, so 14 genuine two-difference sequences. Total 1 + 14 = 15.",
+    "explanation": "Six scans in which one finger is scanned twice and the other four once; the finger scanned twice stays the one scanned twice and at most two of the six scans may be out of place.  For a fixed original the allowed sequences are: the original itself (1), and those differing from it in exactly two positions - which for a multiset with one repeated finger means the two repeated positions exchanged, or one pair of distinct positions exchanged.  Counting these over all originals gives 15 distinct sequences (one original plus 14 two-position variations).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],

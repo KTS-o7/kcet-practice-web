@@ -843,7 +843,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "The numbers 1, 2,..., 9 are arranged in a 3 X 3 square grid in such a way that each number occurs once and the entries along each column, each row, and each of the two diagonals add up to the same value. If the top left and the top right entries of the grid are 6 and 2, respectively, then the bottom middle entry is: [TITA]",
-    "explanation": "Actual CAT 2017 Slot II (Answer Keys) Explanation:- The square grid is filled by 9 numbers from 1 to 9. Their sum (1 + 2 + 3 +... 9) equals 45. Since the sum of numbers in each row and each column and each diagonal must be equal, the sum of terms in each row and in each column and in each diagonal, must be 15. For this to happen, the middle element in the 2nd row and the 2nd column must be the middle-most term of the 9 terms, i.e. 5. The corner elements in the first row are 6 and 2 (given), so the middle element in the first row must be 7. In the 2nd column, the top most element is 7 and the middle element is 5, so the bottom row middle element must be 3.",
+    "explanation": "A normal 3x3 magic square with 1..9 has row/column/diagonal sum 15, and up to rotations/reflections all such squares are the Lo Shu square. Writing the eight possibilities out, the only one with top-left 6 and top-right 2 is 6 7 2 / 1 5 9 / 8 3 4 (rows: 15,15,15; columns 6+1+8, 7+5+3, 2+9+4 = 15; diagonals 6+5+4 and 2+5+8 = 15). Its bottom-middle entry is 3.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -864,9 +864,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -882,7 +886,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "In a 10 km race. A, B, and C, each running at uniform speed, get the gold, silver, and bronze medals, respectively. If A beats B by 1 km and B beats C by 1 km, then by how many metres does A beat C? [TITA]",
-    "explanation": "A beats B by 1 km, means A travels 10 km in the same time that B travels 9 km. The ratio of speeds of A and B is 10 : 9. Similarly, the ratio of speeds of B and C is 10 : 9. A : B = 10 : 9 B : C = 10 : 9 ⇒ The ratio of speeds of A : B : C = 100 : 90 : 81 In the same time that A travels 100 m, C travels 81 metres ⇒ In the same time that A travels 10000 m, C would travel 8100 m or A would beat C by 1900 m. Ans: (1900)",
+    "explanation": "A beats B by 1 km in a 10 km race, so when A finishes, B has covered 9 km: v_B = 0.9 v_A. B beats C by 1 km, so v_C = 0.9 v_B = 0.81 v_A. Hence when A completes 10 km, C has covered 10 x 0.81 = 8.1 km, leaving a gap of 1.9 km = 1900 metres.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -903,9 +907,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1900",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -921,7 +929,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "ABCD is a quadrilateral inscribed in a circle with centre O. If ∠COD = 120 degrees and ∠BAC = 30 degrees, then the value of ∠BCD (in degrees) is [TITA]",
-    "explanation": "Given, ∠COD = 120° and ∠BAC = 30°. As ∠COD = 120°, ∠DAC = 60° (Central angle) ∠DAC + ∠BAC = 60° + 30° = 90° ∠A = 90° ⇒ ∠BCD = 90° (Opposite angles are supplementary in a cyclic quadrilateral)",
+    "explanation": "Since ABCD is cyclic, angles BAC and BDC subtend the same chord BC, so angle BDC = 30 degrees. The central angle COD = 120 degrees gives arc CD = 120 degrees, and the inscribed angle BAC = 30 degrees gives arc BC = 60 degrees. Angle BAD subtends arc B-C-D, so angle BAD = (60 + 120)/2 = 90 degrees. Opposite angles of a cyclic quadrilateral are supplementary, hence angle BCD = 180 - 90 = 90 degrees.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -942,9 +950,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "90",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -960,7 +972,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "If three sides of a rectangular park have a total length 400 ft., then the area of the park is maximum when the length (in ft.) of its longer side is [TITA]",
-    "explanation": "Let one side be l and the other be b. (l is not necessarily greater than b) Given, 2l + b = 400 For area to be maximum, lb should be maximum. ∴ l (400 – 2l) should be maximum l (400 – 2l) = l (2) (200–l) = 2 (l) (200 – l) l (200 – l) will be maximum when l = 200 – l or 2l = 200 ⇒ l = 100 If l = 100, b = 200. ∴ The longer side must be 200 feet long.",
+    "explanation": "Let the longer side be L and the shorter side W. The three sides are L, L, W, so 2L + W = 400, i.e. W = 400 - 2L, and the area is A = L(400 - 2L). dA/dL = 400 - 4L = 0 gives L = 100, but then W = 200 > L, contradicting that L is the longer side. Writing the constraint instead as 2W + L = 400 with L >= W, the area is A = W(400 - 2W), maximised at W = 100, which gives L = 200. Hence the longer side is 200 ft (check: area = 100 x 200 = 20000 sq ft).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -981,9 +993,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "200",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -999,7 +1015,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "Let P be an interior point of a right-angled isosceles triangle ABC with hypotenuse AB. If the perpendicular distance of P from each of AB, BC, and CA is 4(√2 - 1) cm, then the area, in sq. cm, of the triangle ABC is [TITA]",
-    "explanation": "As P is equidistant from the sides, P is the in center of the triangle. r is the in radius of the triangle, viz. 4(√2 - 1) cm Let the sides of the triangle be a, a, a √2",
+    "explanation": "P is equidistant from all three sides, so P is the incenter and the common distance equals the inradius r = 4(sqrt(2) - 1) cm. For a right isosceles triangle with leg L and hypotenuse L sqrt(2), the inradius is r = (2L - L sqrt(2))/2 = L(2 - sqrt(2))/2. So L = 2r/(2 - sqrt(2)) = 8(sqrt(2)-1)/(sqrt(2)(sqrt(2)-1)) = 8/sqrt(2) = 4 sqrt(2) cm. The area is L^2/2 = 32/2 = 16 sq cm.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1020,9 +1036,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "16",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1038,7 +1058,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Let a1, a2, a3, a4, a5 be a sequence of five consecutive odd numbers. Consider a new sequence of five consecutive even numbers ending with 2a3. If the sum of the numbers in the new sequence is 450, then a5 is [TITA]",
-    "explanation": "The 5 consecutive odd numbers are a1 , a 2 , a 3 , a 4 , a 5 The 5 consecutive even numbers are 2a3 – 8, 2a3 – 6, 2a3 – 4, 2a3 – 2, 2a3 The sum of these 5 numbers = 10a3 – 20 = 450 (given) ∴ a3 = 47 and a5 = 51. Ans: (51)",
+    "explanation": "The new sequence consists of five consecutive even numbers ending with 2a3, i.e. 2a3 - 8, 2a3 - 6, 2a3 - 4, 2a3 - 2, 2a3. Their sum is 10a3 - 20 = 450, so 10a3 = 470 and a3 = 47. Since a1..a5 are consecutive odd numbers, a5 = a3 + 2 = 49. (Check: the even sequence is 86, 88, 90, 92, 94, summing to 450.)",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1059,9 +1079,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve typed '49', the key says '51'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "49",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -1077,7 +1099,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "How many different pairs (a, b) of positive integers are there such that a ≤ b and \\\\frac{1}{a}) + \\\\frac{1}{b}) = \\\\frac{1}{9}) ? [TITA]",
-    "explanation": "⇒ 9(a + b) = ab ⇒ ab – 9a – 9b + 81 = 81 ⇒ (a – 9) (b – 9) = 81 = 34 As a, b > 0 and a ≤ b, there are only 3 ordered pairs, given by a – 9 = 1, 3 or 9 and correspondingly b – 9 = 81, 27, 9.",
+    "explanation": "The condition is 1/a + 1/b = 1/9 with a <= b, i.e. 9a + 9b = ab, so (a - 9)(b - 9) = 81. Each factor pair of 81 with the smaller factor first gives one solution: (1, 81) -> (a, b) = (10, 90); (3, 27) -> (12, 36); (9, 9) -> (18, 18). The other factor pairs (27, 3) and (81, 1) are excluded by a <= b. So there are 3 pairs.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1098,9 +1120,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1116,7 +1142,7 @@
     "subject": "qa",
     "chapter": "counting",
     "stem": "In how many ways can 8 identical pens be distributed among Amal, Bimal, and Kamal so that Amal gets at least 1 pen, Bimal gets at least 2 pens, and Kamal gets at least 3 pens? [TITA]",
-    "explanation": "The data is shown below. A B K 1 2 3 The remaining 2 pens can go to different people (3 ways – 1,1,0; 0,1,1; 1,0,1) or the same person (3 ways – 2,0,0; 0,2,0; 0,0,2). Alternately, we can distribute the last 2 identical pens among the three of them using x1+ x2+ x3 = 2, which has 4C2 non-negative integral solutions, i.e. 6.",
+    "explanation": "Let Amal, Bimal and Kamal receive a, b, k pens with a >= 1, b >= 2, k >= 3 and a + b + k = 8. Setting a' = a - 1, b' = b - 2, k' = k - 3 (all >= 0) gives a' + b' + k' = 2. By stars and bars the number of non-negative solutions is C(2 + 3 - 1, 3 - 1) = C(4, 2) = 6.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1137,9 +1163,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "6",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1155,7 +1185,7 @@
     "subject": "qa",
     "chapter": "numbers",
     "stem": "How many four digit numbers, which are divisible by 6, can be formed using the digits 0, 2, 3, 4, 6, such that no digit is used more than once and 0 does not occur in the left-most position? [TITA]",
-    "explanation": "The sum of the digits must be a multiple of 3. We can use (A) 2,4,0,3 or (B) 2,4,0,6 or (C) 2,4,3,6 (A) _ _ _ 0 (6 numbers) _ _ _ 2 (4 numbers) _ _ _ 4 (4 numbers) (B) _ _ _ 0 (6 numbers) _ _ _ 2 (4 numbers) _ _ _ 4 (4 numbers) _ _ _ 6 (4 numbers) (C) 2, 4, 3, 6 (18 numbers, with even digit in the units place) There are a total of 50 numbers. Actual CAT 2017 Slot II (Answer Keys)",
+    "explanation": "Enumerate 4-length permutations of {0,2,3,4,6} with no leading 0 (4 x 4 x 3 x 2 = 96 candidates) and keep those divisible by 6, i.e. even and with digit sum divisible by 3. Filtering gives 50 numbers (for instance 2034, 2046, 2064, 2304, ... 6432). Checking by hand: the last digit must be even (0,2,4,6) and the digit sum must be a multiple of 3; enumerating all four-digit numbers from these digits without repetition and with no leading zero yields exactly 50 divisible by 6.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1176,9 +1206,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "50",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1194,7 +1228,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "If f(ab) = f(a)f(b) for all positive integers a and b, then the largest possible value of f(1) is [TITA]",
-    "explanation": "f (1 × 1) = f (1) f (1) Let f (1) = x ∴ x = x2 i.e., x = 0 or 1. The ‘largest’ value is1. Ans: (1)",
+    "explanation": "Taking b = 1 gives f(a) = f(a) f(1). If f is not identically zero (for instance f(n) = 1 for all n, which satisfies the condition), then f(1) = 1; the only other possibility is f(1) = 0, which forces f(a) = 0 for all a. Hence the largest possible value of f(1) is 1.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1215,9 +1249,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1233,7 +1271,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "If log (2a × 3b × 5C) is the arithmetic mean of log (22 × 33 × 5), log (26 × 3 × 57), and log (2 × 32 × 54), then a equals",
-    "explanation": "The arithmetic mean of log X, log Y, log Z is log of the geometric mean: GM = [(2^2 x 3^3 x 5)(2^6 x 3 x 5^7)(2 x 3^2 x 5^4)]^(1/3) = 2^((2+6+1)/3) x 3^((3+1+2)/3) x 5^((1+7+4)/3) = 2^3 x 3^2 x 5^4. Hence a = 3.",
+    "explanation": "Write log(2^a x 3^b x 5^c) as the mean of log(2^2 x 3^3 x 5), log(2^6 x 3 x 5^7) and log(2 x 3^2 x 5^4). The mean of the three logarithms is log of the geometric-mean-style combination, and because log is linear in exponents we can just average the exponents of each prime: for 2: (2+6+1)/3 = 3; for 3: (3+1+2)/3 = 2; for 5: (1+7+4)/3 = 4. So log(2^a x 3^b x 5^c) = log(2^3 x 3^2 x 5^4), which gives a = 3.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],

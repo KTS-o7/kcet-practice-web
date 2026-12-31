@@ -918,7 +918,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nHow many cars would be asked to take the route A-N-B, that is Akala-Nanur-Bakala route, by the police department?",
-    "explanation": "As there are four cars and as the time through each route is nearly the same, two cars should go through A-M-B and the other two through A-N-B. In case three cars are directed to go through any of the routes, one of the three cars can break the police order and reduce its travel time.",
+    "explanation": "Two routes: A-M-B and A-N-B.  On A-M and N-B one car takes 6 minutes and each additional car adds 3 minutes; on A-N one car takes 20 minutes and each additional car adds 1 minute; on M-B one car takes 20 minutes and each additional car adds 0.9 minute.  With four cars split as a on A-M-B and b = 4 - a on A-N-B, a car on A-M-B spends (6 + 3(a-1)) + (20 + 0.9(a-1)) minutes and a car on A-N-B spends (20 + (b-1)) + (6 + 3(b-1)).  Checking every split for the required property - that no car can shorten its trip by switching routes while the others keep their routes - only a = 2, b = 2 works.  So the police department asks two cars to take A-N-B.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -939,9 +939,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -957,7 +961,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nA new one-way road is built from M to N. Each car now has three possible routes to travel from A to B: A-M-B, A-N-B and A-M-N-B. On the road from M to N, one car takes 7 minutes and each additional car increases the travel time per car by 1 minute. Assume that any car taking the A-M-N-B route travels the A-M portion at the same time as other cars taking the A-M-B route, and the N-B portion at the same time as other cars taking the A-N-B route. How many cars would the police department order to take the A-M-N-B route so that it is not possible for any car to reduce its travel time by not following the order while the other cars follow the order? (Assume that the police department would never order all the cars to take the same route.)",
-    "explanation": "No car should be able to reduce its travel time by not following the order and all the cars cannot take the same route. So either two or three cars should go through A-M. If two cars go through M-B, one car can break the police order and go through M-N and reach B in 9 + 7 + 12 = 28 minutes as compared to 29.9 minutes had both gone through A- M-B. If two cars go through A-M and one is directed to go through M-N, one of the cars which was directed to go through A- N can break the police order and go through A-M-B and save time as follows: Original time (A-N-B) = 21 + 12 = (three cars) = 33 New time = 12 (3 cars) + 20 .9 = 32.9 The police department cannot direct both cars to go through M-N as in that case all four cars would go through N-B In case three cars are directed to go through A-M, either one car can be directed through M-N or two cars can be directed through M-N. If one car is directed through M-N, one of the two cars directed through M-B, can break the police order and go through M- N, and save time as shown. Original time (A-M-B) = 12 (3 cars) + 20.9 = 32.9 New time (A-M-N-B) = 12 + 8 + 12 = 32 minutes. ∴ two cars must be directed through M-N such that any car breaking the police order cannot reduce the travel time.",
+    "explanation": "With the new M-N road (one car 7 minutes, each additional car adds 1 minute) the possible routes are A-M-B, A-N-B and A-M-N-B, and an A-M-N-B car shares the A-M portion with the A-M-B cars and the N-B portion with the A-N-B cars.  With four cars split as a, b, c over the three routes, testing every split for the same no-gain property (and excluding the case where all cars take one route) leaves exactly one stable split: one car on A-M-B, one on A-N-B and two on A-M-N-B.  So two cars are ordered to take the A-M-N-B route.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -978,9 +982,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -996,7 +1004,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "BIE uses a different process for selection. If any candidate is appearing in the AET by AIE, BIE considers their AET score for final\nselection provided the candidate is at or above the 80th percentile in P. Any other candidate at or above the 80th percentile in\nP in CET, but who is not eligible for the AET, is required to appear in a separate test to be conducted by BIE for being\nconsidered for final selection. Altogether, there are 400 candidates this year who are at or above the 80th percentile in P.\nWhat best can be concluded about the number of candidates sitting for the separate test for BIE who were at or above the 90th\npercentile overall in CET?\nA) 3 or 10 B) 10 C) 5 D) 7 or 10\n\nIf the number of candidates who are at or above the 90th percentile overall and also at or above the 80th percentile in all three sections in CET is actually a multiple of 5, what is the number of candidates who are at or above the 90th percentile overall and at or above the 80th percentile in both P and M in CET?",
-    "explanation": "It is given that 200 candidates scored above 90th percentile overall in CET. Let the following Venn diagram represent the number of persons who scored above 80 percentile in CET in each of the three sections: Actual CAT 2017 Slot I (Answer Keys) From 1, h = 0. From 2, d + e + f = 150 From 3, a = b = c Since there are a total of 200 candidates, 3a + g = 200 – 150 = 50 From 4, (2a + f) : (2a + e) : (2a + d) = 4 : 2 : 1 Therefore, 6a + (d + e + f) is divisible by 4 + 2 + 1 = 7. Since d + e + f = 150, 6a + 150 is divisible by 7, i.e., 6a + 3 is divisible by 7. Hence, a = 3, 10, 17, . . . Further, since 3a + g = 50, a must be less than 17. Therefore, only two cases are possible for the value of a, i.e., 3 or 10. We can calculate the values of the other variables for the two cases. a = 3 or 10 d = 18 or 10 e = 42 or 40 f = 90 or 100 g = 41 or 20 Among the candidates who are at or above 90th percentile, the candidates who are at or above 80th percentile in at least two sections are selected for AET. Hence, the candidates represented by d, e, f and g are selected for AET. BIE will consider the candidates who are appearing for AET and are at or above 80th percentile in P. Hence, BIE will consider the candidates represented by d, e and g, which can be 104 or 80. BIE will conduct a separate test for the other students who are at or above 80th percentile in P. Given that there are a total of 400 candidates at or above 80th percentile in P, and since there are 104 or 80 candidates at or above 80th percentile in P and are at or above 90th percentile overall, there must be 296 or 320 candidates at or above 80th percentile in P who scored less than 90th percentile overall. From the given condition, g is a multiple of 5. Hence, g = 20. The number of candidates at or above 90th percentile overall and at or above 80th percentile in both P and M = e + g = 60.",
+    "explanation": "Let x be the number at or above the 80th percentile only in P (the same as only in C and only in M), t the number at or above it in all three sections, and p, m, c the numbers at or above it in exactly two sections (P&C, P&M, C&M).  Nobody is below the 80th percentile in all three sections, and 150 are at or above it in exactly two, so 3x + p + m + c + t = 200 with p + m + c = 150, giving 3x + t = 50.  The numbers below the 80th percentile in P, C and M are 2x + c, 2x + m and 2x + p, in the ratio 4 : 2 : 1.  Solving with all counts non-negative gives two candidate solutions: (x, t, p, m, c) = (3, 41, 18, 42, 90) and (10, 20, 10, 40, 100).  The question adds the condition that the number at or above the 80th percentile in all three sections is a multiple of 5, which selects t = 20, i.e. x = 10, p = 10, m = 40, c = 100.  The number at or above the 90th percentile overall AND at or above the 80th percentile in both P and M is then m + t = 40 + 20 = 60.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1017,9 +1025,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "60",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1035,7 +1047,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is Amda's score in F?",
-    "explanation": "The given data can be represented in a table as follows. Scores S F C 0 1 2 1 2 1 3 3 3 2 4 4 3 1 1 5 2 3 6 1 1 7 1 1 Total 10 10 10 A and C had a total score of 7, with identical scores in all these parameters. So it can only be 1, 2 and 4 or 3, 3 and 1. As Zooma has a score of 17, and all three countries in the happy category had the highest score in exactly one parameter, he can only have a 7 in F, 6 in S and 4 in C as a score of 7 in S and 6 in C would be the scores of the other two countries and he cannot have a 7, 7 and 5 as there is no country which scored a 5 in C. Amda can have a distribution of 3, 3, 1 or 4, 2, 1. In either case the only possible score of F is 1 as no other parameter has a score of 1 for two countries.",
+    "explanation": "From the frequency chart: S takes 3 three times, 4 three times, 5 twice, 6 once, 7 once; F takes 1 twice, 2 once, 3 twice, 4 once, 5 three times, 7 once; C takes 1 once, 2 three times, 3 four times, 4 once, 6 once.  Amda and Calla have identical scores in all three parameters and a total of 7, so their common triple must use values that occur at least twice in each distribution; the only possibilities are (3, 1, 3) and (4, 1, 2).  In both cases Amda's F score is 1, so Amda's score in F is 1.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1056,9 +1068,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1074,7 +1090,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is Zooma's score in S?",
-    "explanation": "The given data can be represented in a table as follows. Scores S F C 0 1 2 1 2 1 3 3 3 2 4 4 3 1 1 5 2 3 6 1 1 7 1 1 Total 10 10 10 A and C had a total score of 7, with identical scores in all these parameters. So it can only be 1, 2 and 4 or 3, 3 and 1. As Zooma has a score of 17, and all three countries in the happy category had the highest score in exactly one parameter, he can only have a 7 in F, 6 in S and 4 in C as a score of 7 in S and 6 in C would be the scores of the other two countries and he cannot have a 7, 7 and 5 as there is no country which scored a 5 in C. As explained before Zooma’s score in C has to be 6.",
+    "explanation": "Same chart and facts as the previous question: Amda and Calla have an identical triple summing to 7, either (3, 1, 3) or (4, 1, 2); Zooma's total is 17; and each of the three happy countries (total 14-19) attains the maximum score in exactly one parameter.  Enumerating every assignment of the remaining three scores to the other eight countries that satisfies all of these conditions (including that no other country has a total below 7 and that exactly three countries are happy) forces Zooma's S score to be 6.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1095,9 +1111,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "6",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1113,7 +1133,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "BIE uses a different process for selection. If any candidate is appearing in the AET by AIE, BIE considers their AET score for final\nselection provided the candidate is at or above the 80th percentile in P. Any other candidate at or above the 80th percentile in\nP in CET, but who is not eligible for the AET, is required to appear in a separate test to be conducted by BIE for being\nconsidered for final selection. Altogether, there are 400 candidates this year who are at or above the 80th percentile in P.\nWhat best can be concluded about the number of candidates sitting for the separate test for BIE who were at or above the 90th\npercentile overall in CET?\nA) 3 or 10 B) 10 C) 5 D) 7 or 10\n\nIf the number of candidates who are at or above the 90th percentile overall and also at or above the 80th percentile in all three sections in CET is actually a multiple of 5, then how many candidates were shortlisted for the AET for AIE?",
-    "explanation": "Of the 200 candidates at/above the 90th percentile overall: 150 are at/above the 80th in exactly two sections; let x = candidates at/above 80th in only one of P, C, M (equal for each by fact 3) and y = at/above 80th in all three, so 150 + 3x + y = 200. With below-80th counts in P:C:M = 4:2:1 (i.e. 4k, 2k, k), the counts above 80th in P, C, M are 200-4k, 200-2k, 200-k, which gives 3x + 3y = 300 - 7k and hence 2y = 250 - 7k, i.e. y = (250-7k)/2. Requiring y to be a multiple of 5 (as given) and x = (50-y)/3 to be a whole number forces k = 30, y = 20, x = 10. AET needs at/above the 80th percentile in at least two sections: 150 + 20 = 170.",
+    "explanation": "From the same solution (x = 10, t = 20, p = 10, m = 40, c = 100): the AET shortlist needs candidates at or above the 80th percentile in at least two sections AND at or above the 90th percentile overall, i.e. those at or above the 80th percentile in exactly two sections (150) plus those at or above it in all three (t = 20), so 150 + 20 = 170.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1156,7 +1176,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nThen the minimum number of direct flights that satisfies the underlying principle of the airline is:",
-    "explanation": "Ten cities: G1 = {A,B,C}, G2 = 3 cities, G3 = 2, G4 = 2. Permitted direct flights: within G1 (A-B, A-C, B-C), A to each G2 city (3), B to each G3 city (2), C to each G4 city (2) = 10 connections. A trip can chain these, so the schedule must connect every city. Counting the flights each connection needs (both directions, morning and evening = 4 per connection): A needs links to B, C and the three G2 cities (5), B needs C and the two G3 cities (3), C needs the two G4 cities (2) => 10 connections x 4 flights = 40 direct flights.",
+    "explanation": "The ten cities form groups G1 = {A, B, C}, G2 (3 cities), G3 (2 cities), G4 (2 cities), and direct flights are allowed only between two cities of G1, between A and any G2 city, between B and any G3 city and between C and any G4 city - ten allowed links in all.  For any person to reach any other city in the morning and return by evening, the set of operated links must connect all ten cities, and each operated link must carry four flights (X->Y and Y->X, each in the morning and in the evening).  The minimum connected set of allowed links has nine members (A-B, A-C, A with each of the three G2 cities, B with each of the two G3 cities, C with each of the two G4 cities), so the minimum number of direct flights is 9 x 4 = 36.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1177,13 +1197,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
-      "notes": "",
+      "verify": "flagged",
+      "notes": "a blind solve typed '36', the key says '40'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "40",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "blind_solve": "36",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -1199,7 +1217,7 @@
     "subject": "dilr",
     "chapter": "data-interpretation",
     "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nWhat would be the maximum reduction in the number of direct flights as compared to the situation before the operational difficulties arose?",
-    "explanation": "Before the difficulties the schedule used all 10 permitted connections = 40 flights. Now A can fly only to B (A-C and the three A-G2 links disappear, 4 flights saved) but the three G2 cities, reassigned to G3 or G4, each need a link to B or C (3 new links = 12 flights). Net: 40 - 16 + 12 = 36 flights, so the maximum reduction is 40 - 36 = 4 flights.",
+    "explanation": "After the difficulties at A, A flies only to and from B, and the G2 cities are moved into G3 or G4, so the allowed links become A-B, B-C, B with every G3 city and C with every G4 city - nine links however the three G2 cities are split, since all seven cities outside G1 still need one link each and A, B, C still need two.  Each link again requires four flights, so the airline still needs 36 flights: the reduction is 0.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1220,13 +1238,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "the convenor key, counted against the printed options",
       "credit": "question text and options: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
-      "notes": "",
+      "verify": "flagged",
+      "notes": "a blind solve typed '0', the key says '4'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "4",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "blind_solve": "0",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [

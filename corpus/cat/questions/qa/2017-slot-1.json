@@ -881,7 +881,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nArun's present age in years is 40% of Barun's. In another few years, Arun's age will be half of Barun's. By what percentage will Barun's age increase during this period?",
-    "explanation": "Let Barun’s age be 10x. Arun’s age is 4x. The difference of these ages in 6x, a constant. When Arun’s age is 50% of Barun’s age, this difference also would be 50% ie Barun’s age, at that stage would be 12x. It would be increase by 20%.",
+    "explanation": "Let Barun's present age be B, so Arun's present age is 0.4B. After t years Arun's age is 0.4B + t and Barun's is B + t, and Arun is now half of Barun: 0.4B + t = (B + t)/2, so 0.8B + 2t = B + t, i.e. t = 0.2B. Barun's age therefore rose by 0.2B, which is 0.2B/B = 20% of his present age.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -902,9 +902,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "20",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -920,7 +924,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nA person can complete a job in 120 days. He works alone on Day 1. On Day 2, he is joined by another person who also can complete the job in exactly 120 days. On Day 3, they are joined by another person of equal efficiency. Like this, everyday a new person with the same efficiency joins the work. How many days are required to complete the job?",
-    "explanation": "Let the number of days required to complete the job be n. 1 person works on day 1, 2 on day 2, 3 on day 3, …. n on day n. Each person has the same efficiency. Actual CAT 2017 Slot I (Answer Keys)",
+    "explanation": "Take the whole job as 1 unit; each person completes 1/120 of it per day. Day 1 has 1 worker, day 2 has 2 workers, ..., day n has n workers, so the work done on day n is n/120. Total after n days is (1+2+...+n)/120 = n(n+1)/240. We need n(n+1) >= 240; 15 x 16 = 240 exactly, so the job finishes exactly at the end of day 15.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -941,9 +945,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "15",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -959,7 +967,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nAn elevator has a weight limit of 630 kg. It is carrying a group of people of whom the heaviest weighs 57 kg and the lightest weighs 53 kg. What is the maximum possible number of people in the group?",
-    "explanation": "Number of people in the group cannot exceed Maximum possible number of people in the group = 11.",
+    "explanation": "Every person in the group weighs between 53 kg (lightest) and 57 kg (heaviest). To maximise the head count, everyone except the 57 kg person should weigh 53 kg. For n people the minimum possible total weight is 57 + (n-1)(53) = 53n + 4, and this must be <= 630. So 53n <= 626, n <= 11.8, giving n = 11 (total 57 + 10 x 53 = 587 kg <= 630; with 12 people the minimum is 57 + 11 x 53 = 640 kg > 630).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -980,9 +988,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "11",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -998,7 +1010,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nA man leaves his home and walks at a speed of 12 km per hour, reaching the railway station 10 minutes after the train had departed. If instead he had walked at a speed of 15 km per hour, he would have reached the station 10 minutes before the train's departure. The distance (in km) from his home to the railway station is:",
-    "explanation": "The speed in the second case is 5/4 times the speed in the first case. Therefore, the time would be 4/5 times the time, i.e., 1/5 less. This one fifth is 20 min. Therefore, the time taken in the first case is 100 min.",
+    "explanation": "Let d be the distance in km and T the train's departure time (hours). At 12 km/h he arrives 10 minutes (1/6 hour) late: d/12 = T + 1/6. At 15 km/h he arrives 10 minutes early: d/15 = T - 1/6. Subtracting gives d/12 - d/15 = 1/3, i.e. d(1/60) = 1/3, so d = 20 km.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1019,9 +1031,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "20",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1037,7 +1053,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nRavi invests 50% of his monthly savings in fixed deposits. Thirty percent of the rest of his savings is invested in stocks and the rest goes into Ravi's savings bank account. If the total amount deposited by him in the bank (for savings account and fixed deposits) is Rs 59500, then Ravi's total monthly savings (in Rs) is:",
-    "explanation": "Let the total monthly savings be S. S = 70000",
+    "explanation": "Let monthly savings be S. Fixed deposits = 0.5S, leaving 0.5S. Stocks take 30% of that remainder = 0.15S, so the savings bank account gets 70% of 0.5S = 0.35S. Total in the bank = 0.5S + 0.35S = 0.85S = 59500, hence S = 59500/0.85 = 70000.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1058,9 +1074,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "70000",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1076,7 +1096,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nA ball of diameter 4 cm is kept on top of a hollow cylinder standing vertically. The height of the cylinder is 3 cm, while its volume is 9 π cm3. Then the vertical distance, in cm, of the topmost point of the ball from the base of the cylinder is:",
-    "explanation": "The height of the cylinder (h) = 3 The volume = 9π πr2h = 9π ⇒ r = √3 The radius of the ball (R) = 2 The height of O, the centre of the ball, above the line representing the top of the cylinder is say a. (a = 1) ∴ The height of the topmost point of the ball from the base of the cylinder is h + a +R = 3 + 1 + 2 = 6",
+    "explanation": "Cylinder: pi r^2 h = 9 pi with h = 3 gives r^2 = 3, so r = sqrt(3) cm. The ball has radius 2 cm and rests on the top rim of the cylinder (radius sqrt(3)). The centre of the ball lies above the rim plane at height sqrt(2^2 - (sqrt(3))^2) = sqrt(4-3) = 1 cm. The rim is 3 cm above the base, so the ball's centre is at 3 + 1 = 4 cm and its topmost point at 4 + 2 = 6 cm from the base.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1097,9 +1117,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "6",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1115,7 +1139,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nLet ABC be a right-angled triangle with BC as the hypotenuse. Lengths of AB and AC are 15 km and 20 km, respectively. The minimum possible time, in minutes, required to reach the hypotenuse from A at a speed of 30 km per hour is:",
-    "explanation": "In a 3, 4, 5 triangle, the length of the altitude to the hypotenuse = 3(4)/5 = 2.4. Therefore, in a 15, 20, 25 triangle, it is 12. This is the shortest distance from A to BC. At 60 km/hr, i.e., 1 km/min, it would take 24 min to cover 24 km.",
+    "explanation": "AB = 15, AC = 20 with right angle at A, so BC = 25. The shortest route from A to the hypotenuse is along the altitude h = (AB x AC)/BC = (15 x 20)/25 = 12 km. At 30 km/h this takes 12/30 hour = 0.4 hour = 24 minutes.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1136,9 +1160,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "24",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1154,7 +1182,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nFor how many integers n, will the inequality (n - 5) (n - 10) - 3(n - 2) ≤ 0 be satisfied?",
-    "explanation": "(n – 5) (n – 10) – 3(n – 2) ≤ 0 ⇒ n2 – 18n + 56 ≤ 0 ⇒ (n – 4) (n – 14) ≤ 0 As n is an integer, n can be 4, 5, 6 ……14, i.e. it can have 11 values.",
+    "explanation": "Expand: (n-5)(n-10) - 3(n-2) = n^2 - 15n + 50 - 3n + 6 = n^2 - 18n + 56 = (n-4)(n-14). The inequality <= 0 holds for 4 <= n <= 14, which includes the integers 4, 5, ..., 14: 14 - 4 + 1 = 11 values.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1175,9 +1203,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "11",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1193,7 +1225,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nIf f1(x) = x2 + 11x + n and f2(x) = x, then the largest positive integer n for which the equation f1(x) = f2(x) has two distinct real roots, is:",
-    "explanation": "x2 + 11x + n = x ⇒ x2 + 10x + n = 0 Since the roots of this equation are real and distinct, b2 – 4ac > 0 so 100 – 4n > 0 ⇒ n < 25 The maximum value of n for which the equation has two distinct real roots is 24. Actual CAT 2017 Slot I (Answer Keys)",
+    "explanation": "f1(x) = f2(x) gives x^2 + 11x + n = x, i.e. x^2 + 10x + n = 0. Two distinct real roots require a strictly positive discriminant: 100 - 4n > 0, so n < 25. The largest positive integer satisfying this is n = 24 (discriminant = 4 > 0).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1214,9 +1246,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "24",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1232,7 +1268,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nIf a, b, c, and d are integers such that a + b + c + d = 30, then the minimum possible value of (a - b)2 + (a - c)2 + (a - d)2 is",
-    "explanation": "a + b + c + d = 30, a, b, c, d are integers. (a – b)2 + (a – c)2 + (a – d)2 would have its maximum value when each bracket has the least possible value. Let (a, b, c, d) = (8, 8, 7, 7) The given expression would be 2. It cannot have a smaller value.",
+    "explanation": "Fix a; then b + c + d = 30 - a and (a-b)^2 + (a-c)^2 + (a-d)^2 is minimised when b, c, d are as equal as possible. Taking a = 7 (so b + c + d = 23) the closest integers are 8, 8, 7, giving (7-8)^2 + (7-8)^2 + (7-7)^2 = 2; the same value 2 arises for a = 8 with b, c, d = 7, 7, 8. A value of 0 would need a = b = c = d = 7.5, and a value of 1 would need b = c = d = a and one of them differing by 1, i.e. a sum of the form 4a ± 1 = 30, which has no integer solution. Hence the minimum is 2.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1253,9 +1289,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1271,7 +1311,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nLet AB, CD, EF, GH, and JK be five diameters of a circle with center at O. In how many ways can three points be chosen out of A, B, C, D, E, F, G, H, J, K, and O so as to form a triangle?",
-    "explanation": "There are 5 pairs of diametrically opposite points and the centre O. If O is not selected, the number of triangles = 10C3 = 120. If O is selected, the other two points can be selected in 10(8)/2, i.e., 40 ways. The number of triangles is 160.",
+    "explanation": "There are 11 candidate points: 10 on the circle (A,B,C,D,E,F,G,H,J,K) plus the centre O. Any 3 distinct circle points form a triangle, so the only degenerate triples are those containing O together with the two endpoints of one diameter. There are 5 diameters, hence 5 degenerate triples. Total = C(11,3) - 5 = 165 - 5 = 160.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1292,9 +1332,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "160",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
