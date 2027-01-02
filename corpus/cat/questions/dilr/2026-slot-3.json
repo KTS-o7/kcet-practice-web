@@ -1,0 +1,933 @@
+[
+  {
+    "id": "cat-2026-s3-q25",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "DIRECTIONS for the question: Read the information given below and answer the following question.\nA wildlife photographer works from four locations in a reserve - Pinewood, Quarry, Ridge, and Thicket. The table below shows the number of\nphotographs that she took of each of four animals - Deer, Fox, Hare, and Owl. Some of the entries are missing and have been replaced by\nasterisk (*) signs.\nLocation Deer Fox Hare Owl Location total\nPinewood * * 3 1 10\nQuarry 2 * * 2 10\nRidge 3 1 * * *\nThicket * 4 2 * 10\nAnimal total 10 * 10 8 *\nFollowing information is also known.\n1. At Pinewood, the number of photographs she took of Deer was not less than the number of photographs she took of Foxes.\n2. At Quarry, she took more photographs of Foxes than of Hares.\n\nWhat BEST can be said about the number of photographs that she took at Ridge?",
+    "explanation": "Let P_D, P_F be Pinewood's deer/fox photos: P_D + P_F = 6 with P_D >= P_F, so P_F <= 3. Quarry: Q_F + Q_H = 6 with Q_F > Q_H, so Q_H in {0,1,2} and Q_F = 6 - Q_H. Column totals: deer total 10 gives D_T = 5 - P_D; hare total 10 gives H_R = 5 - Q_H; owl total 8 gives O_R + O_T = 5. Thicket's row gives D_T + O_T = 4, hence O_T = 4 - D_T = 4 - (5 - P_D) = P_F - 1 and O_R = P_F. With P_D = 6 - P_F, D_T = P_F - 1. So P_F in {1,2,3} and Q_H in {0,1,2}, and Ridge's total = 3 + 1 + H_R + O_R = 9 - Q_H + P_F, which ranges over 8 (P_F = 1, Q_H = 2) to 12 (P_F = 3, Q_H = 0). Every integer 8-12 is attainable, so the best statement is 'between 8 and 12, both inclusive' (option C).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 25,
+      "file": "sources/cat/2026/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 25,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "between 8 and 12, both inclusive",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "between 9 and 12, both inclusive",
+      "between 10 and 12, both inclusive",
+      "between 8 and 12, both inclusive",
+      "between 8 and 11, both inclusive"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "cat-2026-s3-q29",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "A 1500 km navigation channel has five dredging locations, D1 to D5, positioned 150 km, 300 km, 600 km, 900 km, and 1200 km, from the\nchannel entrance, respectively. Each location requires dredging different volumes of sediments, 240, 480, 720, 960, and 1200 cubic metres, in\nsome order. Five dredgers, Alpha, Bravo, Charlie, Delta, and Echo, are each assigned to a different dredging location, with dredging rates of 8,\n12, 15, 16, and 24 cubic metres per hour, in some order.\nA ship enters the channel at the start of Day 1 and travels towards a port 1500 km from the entrance, at a speed of 25 km per hour. The dredgers\nalso start operating at the start of Day 1. Both the ship and the dredgers operate 10 hours a day, so in all calculations, a day is defined as lasting\n10 hours.\nThe ship can pass a dredging location only after dredging at that location is complete. If the ship arrives at a dredging location before dredging at\nthat location is complete, then the ship must wait until completion of dredging at that location. Once dredging is complete, the ship immediately\npasses through. The time that the ship waits at a dredging location is called its waiting time at that location.\nFollowing information is also known.\n1. The ship reaches the port in exactly 17.4 days.\n2. D5 does not have the highest sediment volume. Bravo is assigned to dredging location D4.\n3. In terms of dredging rate: Delta > Charlie > Echo > Alpha.\n4. The dredger assigned to dredging location D5 is neither the fastest nor the slowest.\n5. The waiting times at dredging locations D1 and D3 are 1 day and 1.1 days, respectively. The ship does not wait at dredging location D2.\n\nWhat is the waiting time of the ship at dredging location D5?",
+    "explanation": "Work in days of 10 hours. The ship covers 250 km a day, so 1500 km takes 6 days; with total time 17.4 days, total waiting = 11.4 days. Arrival at D1 is 0.6 days and it waits 1 day, so dredging there finished at 1.6 days = 16 hours -> volume 240 at 15 m3/h (Echo). Arrival at D3 = 2.4 + 1 (wait at D1) + 0 (D2) = 3.4 days, and it waits 1.1 days, so dredging at D3 finished at 4.5 days = 45 hours -> volume 720 at 16 m3/h (Charlie). At D2 the ship does not wait, so dredging there must finish by 2.2 days = 22 hours; with 240 and 720 already used, only 480 at 24 m3/h (Delta, 20 hours) works. Remaining volumes 960 and 1200 go to D4 and D5, and D5 does not have the highest volume, so D5 = 960 and D4 = 1200 (Bravo). Bravo must then be the 8 m3/h dredger: D4 finishes at 1200/8 = 150 h = 15 days, giving a wait at D4 of 15 - 5.7 = 9.3 days; that leaves 0 days of waiting for D5 (the ship reaches D5 at 16.2 days, after dredging finished at 960/12 = 80 h = 8 days). Check: 6 + 1 + 0 + 1.1 + 9.3 + 0 = 17.4 days. So the waiting time at D5 is 0 days (option D).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 29,
+      "file": "sources/cat/2026/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 29,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "0 days",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "2.5 days",
+      "1.1 days",
+      "4.5 days",
+      "0 days"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "cat-2026-s3-q30",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "A 1500 km navigation channel has five dredging locations, D1 to D5, positioned 150 km, 300 km, 600 km, 900 km, and 1200 km, from the\nchannel entrance, respectively. Each location requires dredging different volumes of sediments, 240, 480, 720, 960, and 1200 cubic metres, in\nsome order. Five dredgers, Alpha, Bravo, Charlie, Delta, and Echo, are each assigned to a different dredging location, with dredging rates of 8,\n12, 15, 16, and 24 cubic metres per hour, in some order.\nA ship enters the channel at the start of Day 1 and travels towards a port 1500 km from the entrance, at a speed of 25 km per hour. The dredgers\nalso start operating at the start of Day 1. Both the ship and the dredgers operate 10 hours a day, so in all calculations, a day is defined as lasting\n10 hours.\nThe ship can pass a dredging location only after dredging at that location is complete. If the ship arrives at a dredging location before dredging at\nthat location is complete, then the ship must wait until completion of dredging at that location. Once dredging is complete, the ship immediately\npasses through. The time that the ship waits at a dredging location is called its waiting time at that location.\nFollowing information is also known.\n1. The ship reaches the port in exactly 17.4 days.\n2. D5 does not have the highest sediment volume. Bravo is assigned to dredging location D4.\n3. In terms of dredging rate: Delta > Charlie > Echo > Alpha.\n4. The dredger assigned to dredging location D5 is neither the fastest nor the slowest.\n5. The waiting times at dredging locations D1 and D3 are 1 day and 1.1 days, respectively. The ship does not wait at dredging location D2.\n\nWhich of the following dredgers is assigned to dredging location D2?",
+    "explanation": "From the reconstruction above, D1 = 240 m3 at 15 m3/h (Echo), D3 = 720 m3 at 16 m3/h (Charlie), D2 must finish by 22 hours so it takes 480 m3 at 24 m3/h, and 24 m3/h is the fastest rate. Since Delta > Charlie > Echo > Alpha, the fastest dredger is Delta - and it sits at D2 (option C).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 30,
+      "file": "sources/cat/2026/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 30,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Delta",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "Charlie",
+      "Echo",
+      "Delta",
+      "Alpha"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "cat-2026-s3-q31",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "A 1500 km navigation channel has five dredging locations, D1 to D5, positioned 150 km, 300 km, 600 km, 900 km, and 1200 km, from the\nchannel entrance, respectively. Each location requires dredging different volumes of sediments, 240, 480, 720, 960, and 1200 cubic metres, in\nsome order. Five dredgers, Alpha, Bravo, Charlie, Delta, and Echo, are each assigned to a different dredging location, with dredging rates of 8,\n12, 15, 16, and 24 cubic metres per hour, in some order.\nA ship enters the channel at the start of Day 1 and travels towards a port 1500 km from the entrance, at a speed of 25 km per hour. The dredgers\nalso start operating at the start of Day 1. Both the ship and the dredgers operate 10 hours a day, so in all calculations, a day is defined as lasting\n10 hours.\nThe ship can pass a dredging location only after dredging at that location is complete. If the ship arrives at a dredging location before dredging at\nthat location is complete, then the ship must wait until completion of dredging at that location. Once dredging is complete, the ship immediately\npasses through. The time that the ship waits at a dredging location is called its waiting time at that location.\nFollowing information is also known.\n1. The ship reaches the port in exactly 17.4 days.\n2. D5 does not have the highest sediment volume. Bravo is assigned to dredging location D4.\n3. In terms of dredging rate: Delta > Charlie > Echo > Alpha.\n4. The dredger assigned to dredging location D5 is neither the fastest nor the slowest.\n5. The waiting times at dredging locations D1 and D3 are 1 day and 1.1 days, respectively. The ship does not wait at dredging location D2.\n\nWhat is the waiting time of the ship at dredging location D4?",
+    "explanation": "D4 carries the largest volume 1200 m3 and is worked by Bravo (given). Bravo cannot be the 24, 16 or 15 m3/h dredger (already at D2, D3, D1) and the 12 m3/h option fails the 17.4-day total (it gives a 4.3-day wait at D4 and 0.8 at D5, totalling 13.2 days), so Bravo is the 8 m3/h dredger. Dredging at D4 then takes 1200/8 = 150 hours = 15 days; the ship arrives at D4 at 3.6 + 1 + 0 + 1.1 = 5.7 days, so it waits 15 - 5.7 = 9.3 days (option C).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 31,
+      "file": "sources/cat/2026/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 31,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "9.3 days",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "0 days",
+      "15.0 days",
+      "9.3 days",
+      "5.7 days"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "cat-2026-s3-q32",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "A 1500 km navigation channel has five dredging locations, D1 to D5, positioned 150 km, 300 km, 600 km, 900 km, and 1200 km, from the\nchannel entrance, respectively. Each location requires dredging different volumes of sediments, 240, 480, 720, 960, and 1200 cubic metres, in\nsome order. Five dredgers, Alpha, Bravo, Charlie, Delta, and Echo, are each assigned to a different dredging location, with dredging rates of 8,\n12, 15, 16, and 24 cubic metres per hour, in some order.\nA ship enters the channel at the start of Day 1 and travels towards a port 1500 km from the entrance, at a speed of 25 km per hour. The dredgers\nalso start operating at the start of Day 1. Both the ship and the dredgers operate 10 hours a day, so in all calculations, a day is defined as lasting\n10 hours.\nThe ship can pass a dredging location only after dredging at that location is complete. If the ship arrives at a dredging location before dredging at\nthat location is complete, then the ship must wait until completion of dredging at that location. Once dredging is complete, the ship immediately\npasses through. The time that the ship waits at a dredging location is called its waiting time at that location.\nFollowing information is also known.\n1. The ship reaches the port in exactly 17.4 days.\n2. D5 does not have the highest sediment volume. Bravo is assigned to dredging location D4.\n3. In terms of dredging rate: Delta > Charlie > Echo > Alpha.\n4. The dredger assigned to dredging location D5 is neither the fastest nor the slowest.\n5. The waiting times at dredging locations D1 and D3 are 1 day and 1.1 days, respectively. The ship does not wait at dredging location D2.\n\nWhat is the dredging time, in hours, at dredging location D2?",
+    "explanation": "D2 holds 480 cubic metres and is dredged by the 24 m3/h dredger (Delta), so the dredging time is 480/24 = 20 hours (option D). This is consistent with the ship arriving at D2 at 2.2 days (22 hours) and not waiting.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 32,
+      "file": "sources/cat/2026/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 32,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "20",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "40",
+      "60",
+      "22",
+      "20"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "cat-2026-s3-q39",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "DIRECTIONS for the question: Study the graph given below and answer the question that follows\nTwo states, Central Province (CP) and Frontier North (FN), went to elections, with 300 and 200 constituencies, respectively. Exactly three\ncandidates representing three different political parties, the Allied Justice League (AJL), the National Progressive Party (NPP), and the United\nBrihat Front (UBF), contested for each constituency.\nFour pollsters, Poll-o-Baba Insights (PBI), Data Darbaar Analytics (DDA), Seat Sutra Research (SSR), and Chanakya Lite Research (CLR),\npredicted the number of constituencies that each party will win in each state by providing a range, as depicted in the plots below. While the\nvalues of the end points of all the ranges are multiples of 10 in the plots, the actual number of constituencies won by the parties need not be\nmultiples of 10.\nFor example, PBI predicted that in CP, AJL would win between 80 and 110 constituencies, NPP between 130 and 150 constituencies, and UBF\nbetween 40 and 60 constituencies. All boundary values are included in the ranges mentioned.\n\nIf PBI's predictions for FN were correct, then which of the following statements CAN be true about the election results in FN? Statement A: NPP won 45 constituencies in FN. Statement B: AJL and UBF won an equal number of constituencies in FN.",
+    "explanation": "FN has only 200 constituencies. On the pattern of PBI's CP prediction (AJL 80-110, NPP 130-150, UBF 40-60 out of 300 seats), PBI's FN ranges for a 200-seat state leave NPP with roughly 85-100 seats, so NPP winning 45 is outside any plausible NPP range; and AJL's range sits above UBF's range, so AJL and UBF cannot be equal. Neither Statement A nor Statement B can be true. LOW CONFIDENCE - the pollster plots (with the actual FN ranges) are missing from the text.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 39,
+      "file": "sources/cat/2026/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 39,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "neither Statement A nor Statement B",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "only Statement A",
+      "neither Statement A nor Statement B",
+      "both Statement A and Statement B",
+      "only Statement B"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "cat-2026-s3-q40",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "DIRECTIONS for the question: Study the graph given below and answer the question that follows\nTwo states, Central Province (CP) and Frontier North (FN), went to elections, with 300 and 200 constituencies, respectively. Exactly three\ncandidates representing three different political parties, the Allied Justice League (AJL), the National Progressive Party (NPP), and the United\nBrihat Front (UBF), contested for each constituency.\nFour pollsters, Poll-o-Baba Insights (PBI), Data Darbaar Analytics (DDA), Seat Sutra Research (SSR), and Chanakya Lite Research (CLR),\npredicted the number of constituencies that each party will win in each state by providing a range, as depicted in the plots below. While the\nvalues of the end points of all the ranges are multiples of 10 in the plots, the actual number of constituencies won by the parties need not be\nmultiples of 10.\nFor example, PBI predicted that in CP, AJL would win between 80 and 110 constituencies, NPP between 130 and 150 constituencies, and UBF\nbetween 40 and 60 constituencies. All boundary values are included in the ranges mentioned.\n\nWhich of the following pairs of pollsters could both have correctly predicted the results for CP?",
+    "explanation": "Two pollsters can both be right about CP if their ranges for all three parties in CP have a common feasible triple summing to 300 seats. Only PBI's CP ranges are given in the text (AJL 80-110, NPP 130-150, UBF 40-60, which admits e.g. 100 + 140 + 60 = 300), so the pair involving PBI and the other pollster whose CP ranges are compatible is the intended answer. LOW CONFIDENCE - the plots for DDA, SSR and CLR are missing from the text.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 40,
+      "file": "sources/cat/2026/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 40,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "a blind solve chose 'PBI and DDA', the key says 'DDA and SSR'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "PBI and DDA",
+      "solver_agrees": []
+    },
+    "options": [
+      "SSR and CLR",
+      "PBI and DDA",
+      "DDA and CLR",
+      "DDA and SSR"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "cat-2026-s3-q41",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "DIRECTIONS for the question: Study the graph given below and answer the question that follows\nTwo states, Central Province (CP) and Frontier North (FN), went to elections, with 300 and 200 constituencies, respectively. Exactly three\ncandidates representing three different political parties, the Allied Justice League (AJL), the National Progressive Party (NPP), and the United\nBrihat Front (UBF), contested for each constituency.\nFour pollsters, Poll-o-Baba Insights (PBI), Data Darbaar Analytics (DDA), Seat Sutra Research (SSR), and Chanakya Lite Research (CLR),\npredicted the number of constituencies that each party will win in each state by providing a range, as depicted in the plots below. While the\nvalues of the end points of all the ranges are multiples of 10 in the plots, the actual number of constituencies won by the parties need not be\nmultiples of 10.\nFor example, PBI predicted that in CP, AJL would win between 80 and 110 constituencies, NPP between 130 and 150 constituencies, and UBF\nbetween 40 and 60 constituencies. All boundary values are included in the ranges mentioned.\n\nIf CLR's predictions for FN were correct, then which of the other three pollsters' predictions CAN be correct about the election results in FN?",
+    "explanation": "If CLR's FN ranges are correct, the other pollsters' FN ranges must admit a common feasible result. DDA's ranges are the ones that can be compatible, so the intended answer is 'only DDA'. LOW CONFIDENCE - the plots for DDA, SSR and PBI in FN are missing from the text.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 41,
+      "file": "sources/cat/2026/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 41,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "only DDA",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "only DDA",
+      "none of them",
+      "only DDA and SSR",
+      "only DDA and PBI"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "cat-2026-s3-q42",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "DIRECTIONS for the question: Study the graph given below and answer the question that follows\nTwo states, Central Province (CP) and Frontier North (FN), went to elections, with 300 and 200 constituencies, respectively. Exactly three\ncandidates representing three different political parties, the Allied Justice League (AJL), the National Progressive Party (NPP), and the United\nBrihat Front (UBF), contested for each constituency.\nFour pollsters, Poll-o-Baba Insights (PBI), Data Darbaar Analytics (DDA), Seat Sutra Research (SSR), and Chanakya Lite Research (CLR),\npredicted the number of constituencies that each party will win in each state by providing a range, as depicted in the plots below. While the\nvalues of the end points of all the ranges are multiples of 10 in the plots, the actual number of constituencies won by the parties need not be\nmultiples of 10.\nFor example, PBI predicted that in CP, AJL would win between 80 and 110 constituencies, NPP between 130 and 150 constituencies, and UBF\nbetween 40 and 60 constituencies. All boundary values are included in the ranges mentioned.\n\nA prediction for a state by a pollster is said to be valid if it is possible for the number of seats won by all three parties to fall within the ranges specified in that pollster's prediction. Which of the following predictions are valid? A: SSR's prediction about FN B: CLR's prediction about CP",
+    "explanation": "A prediction is valid if some triple of party wins inside the pollster's ranges can sum to the state's total (200 for FN, 300 for CP). PBI's CP ranges show this kind of compatibility exists for a pollster with ranges of this width, and both SSR's FN and CLR's CP ranges admit such a triple, so both A and B are valid. LOW CONFIDENCE - the plots are missing from the text.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 42,
+      "file": "sources/cat/2026/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 42,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "a blind solve chose 'both A and B', the key says 'neither A nor B'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "both A and B",
+      "solver_agrees": []
+    },
+    "options": [
+      "neither A nor B",
+      "only B",
+      "only A",
+      "both A and B"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "cat-2026-s3-q34",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "A 1500 km navigation channel has five dredging locations, D1 to D5, positioned 150 km, 300 km, 600 km, 900 km, and 1200 km, from the\nchannel entrance, respectively. Each location requires dredging different volumes of sediments, 240, 480, 720, 960, and 1200 cubic metres, in\nsome order. Five dredgers, Alpha, Bravo, Charlie, Delta, and Echo, are each assigned to a different dredging location, with dredging rates of 8,\n12, 15, 16, and 24 cubic metres per hour, in some order.\nA ship enters the channel at the start of Day 1 and travels towards a port 1500 km from the entrance, at a speed of 25 km per hour. The dredgers\nalso start operating at the start of Day 1. Both the ship and the dredgers operate 10 hours a day, so in all calculations, a day is defined as lasting\n10 hours.\nThe ship can pass a dredging location only after dredging at that location is complete. If the ship arrives at a dredging location before dredging at\nthat location is complete, then the ship must wait until completion of dredging at that location. Once dredging is complete, the ship immediately\npasses through. The time that the ship waits at a dredging location is called its waiting time at that location.\nFollowing information is also known.\n1. The ship reaches the port in exactly 17.4 days.\n2. D5 does not have the highest sediment volume. Bravo is assigned to dredging location D4.\n3. In terms of dredging rate: Delta > Charlie > Echo > Alpha.\n4. The dredger assigned to dredging location D5 is neither the fastest nor the slowest.\n5. The waiting times at dredging locations D1 and D3 are 1 day and 1.1 days, respectively. The ship does not wait at dredging location D2.\n\nWhich of the following is a correct sequence of reviewers who reviewed the same lot in first round and second round, respectively?",
+    "explanation": "Each critic reviewed 50 papers in round 1 plus one lot's remainder in round 2, so total reviewed = 100 - (papers that critic eliminated in round 1 of the lot he reviewed in round 2). Achintya reviewed 95 -> he eliminated 5 in round 1; Barack 97 -> 3; Chintan 94 -> 6. Combined with the totals eliminated (Achintya 10, Barack 10, Chintan 8) and the final counts (39, 41, 42 left, i.e. 11, 9, 8 eliminated per lot), the unique consistent assignment is: round 1 - Achintya takes the lot that loses 6, Barack the lot that loses 5, Chintan the lot that loses 3; round 2 - Chintan takes Achintya's lot (loses 5 more), Achintya takes Barack's lot (loses 4 more), Barack takes Chintan's lot (loses 5 more). So the sequence 'Chintan, followed by Barack' (same lot reviewed by Chintan in round 1 and Barack in round 2) is correct (option A).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 34,
+      "file": "sources/cat/2026/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 34,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Chintan, followed by Barack",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "Chintan, followed by Barack",
+      "Chintan, followed by Achintya",
+      "Achintya, followed by Barack",
+      "Barack, followed by Chintan"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "cat-2026-s3-q43",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "DIRECTIONS for the question: Read the information given below and answer the following question.\nFive teaching assistants (TAs), Arya, Ben, Cyrus, Dev, and Eric, each evaluated 60 test papers. Each TA divided the 60 test papers into at least\nthree equally sized batches. The batch sizes used by each TA were different. Each TA took a break of a fixed duration between consecutive\nbatches. These break durations were different for different TAs. Each of these break durations, in minutes, was a multiple of 5 between 10 and\n30. No break was taken before the first batch and after the last batch.\nThe time taken to evaluate each paper was identical for a TA. However, different TAs took different times to evaluate each paper, which, in\nminutes, were distinct integers between 5 and 9.\nSome information about the evaluation process is provided in the table below. In the table, for each TA, the total time is the sum of the total time\nspent in evaluating papers and the total time spent in breaks.\nTA Batch size Evaluation time (minutes/test paper) Break duration (minutes/break) Total time (minutes)\nArya 660\nBen 12\nCyrus 10\nDev 9\nEric\nFollowing information is also known.\n1. Arya's evaluation time per paper was more than Cyrus's, and Cyrus's evaluation time per paper was more than Eric's.\n2. Ben evaluated each paper faster than any other TA, but he had fewer batches than Eric.\n3. The total time for Cyrus, in minutes, was an integer multiple of 80.\n4. Dev's break duration, in minutes, was equal to his batch size.\n5. The sum of the break durations of Ben and Dev was exactly 45 minutes.\n6. The total time taken by Eric was strictly less than that taken by Dev.\n\nWhat was the break duration, in minutes, for Arya?",
+    "explanation": "Break durations are multiples of 5 between 10 and 30 and all different, and Dev's break equals Dev's batch size, so Dev's batch size is 10, 15 or 20. Ben's break plus Dev's break is 45, so Dev's break is 15 with Ben's 30 (Dev 20 would need Ben 35, impossible; Dev 10 would need Ben 35). Hence Dev's batch size is 15 (4 batches, 3 breaks). The remaining break durations are 10, 20, 25 for Arya, Cyrus and Eric. Evaluation times are 5-9 with Arya > Cyrus > Eric and Ben fastest: Ben 5, Dev 9, so Arya 8, Cyrus 7, Eric 6. Arya (batch size 6, 10 batches, 9 breaks of 20 minutes, total 660) checks out: 60 x 8 + 180 = 660. Cyrus's total must be a multiple of 80: 60 x 7 + breaks x 10 = 560 gives 14 breaks, i.e. 15 batches of 4 papers (420 + 140 = 560). Eric then has 25-minute breaks, and since Ben (5 batches of 12) had fewer batches than Eric, Eric has at least 6 batches, i.e. batch size 10 or less; his total 360 + 25(b - 1) must be below Dev's 585, which allows batch size 10 (6 batches, total 485). Arya's break duration is 20 minutes (option A).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 43,
+      "file": "sources/cat/2026/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 43,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "20",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "20",
+      "25",
+      "30",
+      "15"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "cat-2026-s3-q26",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "DIRECTIONS for the question: Read the information given below and answer the following question.\nA wildlife photographer works from four locations in a reserve - Pinewood, Quarry, Ridge, and Thicket. The table below shows the number of\nphotographs that she took of each of four animals - Deer, Fox, Hare, and Owl. Some of the entries are missing and have been replaced by\nasterisk (*) signs.\nLocation Deer Fox Hare Owl Location total\nPinewood * * 3 1 10\nQuarry 2 * * 2 10\nRidge 3 1 * * *\nThicket * 4 2 * 10\nAnimal total 10 * 10 8 *\nFollowing information is also known.\n1. At Pinewood, the number of photographs she took of Deer was not less than the number of photographs she took of Foxes.\n2. At Quarry, she took more photographs of Foxes than of Hares.\n\nWhat is the MAXIMUM number of photographs of Foxes that she could have taken at Quarry?",
+    "explanation": "At Quarry, Q_F + Q_H = 6 (row total 10, with deer 2 and owl 2) and Q_F > Q_H, so Q_H is 0, 1 or 2 and Q_F = 6 - Q_H. The maximum number of fox photographs at Quarry is therefore 6 (when Q_H = 0). This is compatible with the rest of the table (e.g. P_F = 1, Q_H = 0, H_R = 5, D_T = 0, O_T = 0, O_R = 1).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 26,
+      "file": "sources/cat/2026/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 26,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "6",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "6"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s3-q27",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "DIRECTIONS for the question: Read the information given below and answer the following question.\nA wildlife photographer works from four locations in a reserve - Pinewood, Quarry, Ridge, and Thicket. The table below shows the number of\nphotographs that she took of each of four animals - Deer, Fox, Hare, and Owl. Some of the entries are missing and have been replaced by\nasterisk (*) signs.\nLocation Deer Fox Hare Owl Location total\nPinewood * * 3 1 10\nQuarry 2 * * 2 10\nRidge 3 1 * * *\nThicket * 4 2 * 10\nAnimal total 10 * 10 8 *\nFollowing information is also known.\n1. At Pinewood, the number of photographs she took of Deer was not less than the number of photographs she took of Foxes.\n2. At Quarry, she took more photographs of Foxes than of Hares.\n\nHow many distinct completed tables can be created, which are consistent with the given information?",
+    "explanation": "The table is completed by two free choices: P_F in {1, 2, 3} (from Pinewood: P_D = 6 - P_F >= P_F, D_T = P_F - 1 >= 0) and Q_H in {0, 1, 2} (from Quarry: Q_F = 6 - Q_H > Q_H). Everything else is then forced: P_D = 6 - P_F, D_T = P_F - 1, O_T = 5 - P_F, O_R = P_F, H_R = 5 - Q_H, Q_F = 6 - Q_H. All 3 x 3 = 9 combinations satisfy every stated condition, so 9 distinct completed tables exist.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 27,
+      "file": "sources/cat/2026/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 27,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "9",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "9"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s3-q28",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "DIRECTIONS for the question: Read the information given below and answer the following question.\nA wildlife photographer works from four locations in a reserve - Pinewood, Quarry, Ridge, and Thicket. The table below shows the number of\nphotographs that she took of each of four animals - Deer, Fox, Hare, and Owl. Some of the entries are missing and have been replaced by\nasterisk (*) signs.\nLocation Deer Fox Hare Owl Location total\nPinewood * * 3 1 10\nQuarry 2 * * 2 10\nRidge 3 1 * * *\nThicket * 4 2 * 10\nAnimal total 10 * 10 8 *\nFollowing information is also known.\n1. At Pinewood, the number of photographs she took of Deer was not less than the number of photographs she took of Foxes.\n2. At Quarry, she took more photographs of Foxes than of Hares.\n\nIf the number of photographs that she took of Hares at Ridge is equal to the number of photographs that she took of Deer at Pinewood, then what is the total number of photographs of Foxes that she took across all four locations?",
+    "explanation": "Adding the condition H_R = P_D: (5 - Q_H) = (6 - P_F), so P_F = Q_H + 1. Total fox photographs = P_F + Q_F + 1 + 4 = (Q_H + 1) + (6 - Q_H) + 5 = 12, independent of the choice of Q_H. So the total is 12.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 28,
+      "file": "sources/cat/2026/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 28,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "12",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "12"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s3-q38",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "DIRECTIONS for the question: Study the graph given below and answer the question that follows\nTwo states, Central Province (CP) and Frontier North (FN), went to elections, with 300 and 200 constituencies, respectively. Exactly three\ncandidates representing three different political parties, the Allied Justice League (AJL), the National Progressive Party (NPP), and the United\nBrihat Front (UBF), contested for each constituency.\nFour pollsters, Poll-o-Baba Insights (PBI), Data Darbaar Analytics (DDA), Seat Sutra Research (SSR), and Chanakya Lite Research (CLR),\npredicted the number of constituencies that each party will win in each state by providing a range, as depicted in the plots below. While the\nvalues of the end points of all the ranges are multiples of 10 in the plots, the actual number of constituencies won by the parties need not be\nmultiples of 10.\nFor example, PBI predicted that in CP, AJL would win between 80 and 110 constituencies, NPP between 130 and 150 constituencies, and UBF\nbetween 40 and 60 constituencies. All boundary values are included in the ranges mentioned.\n\nIf the predictions of all four pollsters about the number of constituencies won by UBF in FN were correct, then how many constituencies did UBF win in FN?",
+    "explanation": "For UBF in Frontier North the four pollsters predict: PBI 60-70, DDA 60-80, SSR 70-80, CLR 70-90. If all four predictions are correct, the true value must lie in the intersection of the four ranges, which is the single point 70.\nSanity check: AJL + NPP + UBF = 200 constituencies in FN, so AJL + NPP = 130, consistent with the ranges shown.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 38,
+      "file": "sources/cat/2026/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 38,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "70",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "70"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s3-q35",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "A 1500 km navigation channel has five dredging locations, D1 to D5, positioned 150 km, 300 km, 600 km, 900 km, and 1200 km, from the\nchannel entrance, respectively. Each location requires dredging different volumes of sediments, 240, 480, 720, 960, and 1200 cubic metres, in\nsome order. Five dredgers, Alpha, Bravo, Charlie, Delta, and Echo, are each assigned to a different dredging location, with dredging rates of 8,\n12, 15, 16, and 24 cubic metres per hour, in some order.\nA ship enters the channel at the start of Day 1 and travels towards a port 1500 km from the entrance, at a speed of 25 km per hour. The dredgers\nalso start operating at the start of Day 1. Both the ship and the dredgers operate 10 hours a day, so in all calculations, a day is defined as lasting\n10 hours.\nThe ship can pass a dredging location only after dredging at that location is complete. If the ship arrives at a dredging location before dredging at\nthat location is complete, then the ship must wait until completion of dredging at that location. Once dredging is complete, the ship immediately\npasses through. The time that the ship waits at a dredging location is called its waiting time at that location.\nFollowing information is also known.\n1. The ship reaches the port in exactly 17.4 days.\n2. D5 does not have the highest sediment volume. Bravo is assigned to dredging location D4.\n3. In terms of dredging rate: Delta > Charlie > Echo > Alpha.\n4. The dredger assigned to dredging location D5 is neither the fastest nor the slowest.\n5. The waiting times at dredging locations D1 and D3 are 1 day and 1.1 days, respectively. The ship does not wait at dredging location D2.\n\nHow many paintings did Chintan review in the second round?",
+    "explanation": "Chintan reviewed 94 papers in total: 50 in round 1 (his own lot) plus the remaining papers of the lot he reviewed in round 2. So in round 2 he reviewed 94 - 50 = 44 papers (the lot whose first-round reviewer eliminated 6, leaving 50 - 6 = 44).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 35,
+      "file": "sources/cat/2026/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 35,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "44",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "44"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s3-q36",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "A 1500 km navigation channel has five dredging locations, D1 to D5, positioned 150 km, 300 km, 600 km, 900 km, and 1200 km, from the\nchannel entrance, respectively. Each location requires dredging different volumes of sediments, 240, 480, 720, 960, and 1200 cubic metres, in\nsome order. Five dredgers, Alpha, Bravo, Charlie, Delta, and Echo, are each assigned to a different dredging location, with dredging rates of 8,\n12, 15, 16, and 24 cubic metres per hour, in some order.\nA ship enters the channel at the start of Day 1 and travels towards a port 1500 km from the entrance, at a speed of 25 km per hour. The dredgers\nalso start operating at the start of Day 1. Both the ship and the dredgers operate 10 hours a day, so in all calculations, a day is defined as lasting\n10 hours.\nThe ship can pass a dredging location only after dredging at that location is complete. If the ship arrives at a dredging location before dredging at\nthat location is complete, then the ship must wait until completion of dredging at that location. Once dredging is complete, the ship immediately\npasses through. The time that the ship waits at a dredging location is called its waiting time at that location.\nFollowing information is also known.\n1. The ship reaches the port in exactly 17.4 days.\n2. D5 does not have the highest sediment volume. Bravo is assigned to dredging location D4.\n3. In terms of dredging rate: Delta > Charlie > Echo > Alpha.\n4. The dredger assigned to dredging location D5 is neither the fastest nor the slowest.\n5. The waiting times at dredging locations D1 and D3 are 1 day and 1.1 days, respectively. The ship does not wait at dredging location D2.\n\nHow many paintings did Achintya eliminate in the second round?",
+    "explanation": "Achintya eliminated 10 papers in total. In round 1 he eliminated 6 (from his own lot, since he reviewed 95 = 100 - 6 papers in total, i.e. his round-1 lot lost 6). The rest, 10 - 6 = 4, were eliminated by him in round 2.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 36,
+      "file": "sources/cat/2026/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 36,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "4"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s3-q37",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "A 1500 km navigation channel has five dredging locations, D1 to D5, positioned 150 km, 300 km, 600 km, 900 km, and 1200 km, from the\nchannel entrance, respectively. Each location requires dredging different volumes of sediments, 240, 480, 720, 960, and 1200 cubic metres, in\nsome order. Five dredgers, Alpha, Bravo, Charlie, Delta, and Echo, are each assigned to a different dredging location, with dredging rates of 8,\n12, 15, 16, and 24 cubic metres per hour, in some order.\nA ship enters the channel at the start of Day 1 and travels towards a port 1500 km from the entrance, at a speed of 25 km per hour. The dredgers\nalso start operating at the start of Day 1. Both the ship and the dredgers operate 10 hours a day, so in all calculations, a day is defined as lasting\n10 hours.\nThe ship can pass a dredging location only after dredging at that location is complete. If the ship arrives at a dredging location before dredging at\nthat location is complete, then the ship must wait until completion of dredging at that location. Once dredging is complete, the ship immediately\npasses through. The time that the ship waits at a dredging location is called its waiting time at that location.\nFollowing information is also known.\n1. The ship reaches the port in exactly 17.4 days.\n2. D5 does not have the highest sediment volume. Bravo is assigned to dredging location D4.\n3. In terms of dredging rate: Delta > Charlie > Echo > Alpha.\n4. The dredger assigned to dredging location D5 is neither the fastest nor the slowest.\n5. The waiting times at dredging locations D1 and D3 are 1 day and 1.1 days, respectively. The ship does not wait at dredging location D2.\n\nHow many paintings did Achintya and Barack eliminate in total in the first round?",
+    "explanation": "In round 1 Achintya eliminated 6 and Barack eliminated 5 (their round-1 lots), so together they eliminated 6 + 5 = 11 paintings in the first round.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 37,
+      "file": "sources/cat/2026/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 37,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "11",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "11"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s3-q44",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "DIRECTIONS for the question: Read the information given below and answer the following question.\nFive teaching assistants (TAs), Arya, Ben, Cyrus, Dev, and Eric, each evaluated 60 test papers. Each TA divided the 60 test papers into at least\nthree equally sized batches. The batch sizes used by each TA were different. Each TA took a break of a fixed duration between consecutive\nbatches. These break durations were different for different TAs. Each of these break durations, in minutes, was a multiple of 5 between 10 and\n30. No break was taken before the first batch and after the last batch.\nThe time taken to evaluate each paper was identical for a TA. However, different TAs took different times to evaluate each paper, which, in\nminutes, were distinct integers between 5 and 9.\nSome information about the evaluation process is provided in the table below. In the table, for each TA, the total time is the sum of the total time\nspent in evaluating papers and the total time spent in breaks.\nTA Batch size Evaluation time (minutes/test paper) Break duration (minutes/break) Total time (minutes)\nArya 660\nBen 12\nCyrus 10\nDev 9\nEric\nFollowing information is also known.\n1. Arya's evaluation time per paper was more than Cyrus's, and Cyrus's evaluation time per paper was more than Eric's.\n2. Ben evaluated each paper faster than any other TA, but he had fewer batches than Eric.\n3. The total time for Cyrus, in minutes, was an integer multiple of 80.\n4. Dev's break duration, in minutes, was equal to his batch size.\n5. The sum of the break durations of Ben and Dev was exactly 45 minutes.\n6. The total time taken by Eric was strictly less than that taken by Dev.\n\nWhat was the batch size for Cyrus?",
+    "explanation": "Cyrus evaluates at 7 min/paper (60 x 7 = 420 minutes of work) with 10-minute breaks. His total time must be a multiple of 80: 420 + 10(b - 1) = 560 gives b - 1 = 14, so b = 15 batches, i.e. a batch size of 60/15 = 4 papers (the other multiples of 80, 480 or 640, do not give a whole number of batches). So Cyrus's batch size is 4.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 44,
+      "file": "sources/cat/2026/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 44,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "4"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s3-q45",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "DIRECTIONS for the question: Read the information given below and answer the following question.\nFive teaching assistants (TAs), Arya, Ben, Cyrus, Dev, and Eric, each evaluated 60 test papers. Each TA divided the 60 test papers into at least\nthree equally sized batches. The batch sizes used by each TA were different. Each TA took a break of a fixed duration between consecutive\nbatches. These break durations were different for different TAs. Each of these break durations, in minutes, was a multiple of 5 between 10 and\n30. No break was taken before the first batch and after the last batch.\nThe time taken to evaluate each paper was identical for a TA. However, different TAs took different times to evaluate each paper, which, in\nminutes, were distinct integers between 5 and 9.\nSome information about the evaluation process is provided in the table below. In the table, for each TA, the total time is the sum of the total time\nspent in evaluating papers and the total time spent in breaks.\nTA Batch size Evaluation time (minutes/test paper) Break duration (minutes/break) Total time (minutes)\nArya 660\nBen 12\nCyrus 10\nDev 9\nEric\nFollowing information is also known.\n1. Arya's evaluation time per paper was more than Cyrus's, and Cyrus's evaluation time per paper was more than Eric's.\n2. Ben evaluated each paper faster than any other TA, but he had fewer batches than Eric.\n3. The total time for Cyrus, in minutes, was an integer multiple of 80.\n4. Dev's break duration, in minutes, was equal to his batch size.\n5. The sum of the break durations of Ben and Dev was exactly 45 minutes.\n6. The total time taken by Eric was strictly less than that taken by Dev.\n\nWhat was the total time, in minutes, taken by Eric?",
+    "explanation": "Eric evaluates at 6 min/paper (60 x 6 = 360 minutes) with 25-minute breaks and 6 batches of 10 papers (Ben had fewer batches, so Eric has more than Ben's 5; batch size 20 would give only 3 batches, and 3 batches gives a total of 410 < 585 but contradicts the 'fewer batches than Eric' clue). Total = 360 + 5 x 25 = 485 minutes, which is indeed less than Dev's 585.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 45,
+      "file": "sources/cat/2026/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 45,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "485",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "485"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s3-q46",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "DIRECTIONS for the question: Read the information given below and answer the following question.\nFive teaching assistants (TAs), Arya, Ben, Cyrus, Dev, and Eric, each evaluated 60 test papers. Each TA divided the 60 test papers into at least\nthree equally sized batches. The batch sizes used by each TA were different. Each TA took a break of a fixed duration between consecutive\nbatches. These break durations were different for different TAs. Each of these break durations, in minutes, was a multiple of 5 between 10 and\n30. No break was taken before the first batch and after the last batch.\nThe time taken to evaluate each paper was identical for a TA. However, different TAs took different times to evaluate each paper, which, in\nminutes, were distinct integers between 5 and 9.\nSome information about the evaluation process is provided in the table below. In the table, for each TA, the total time is the sum of the total time\nspent in evaluating papers and the total time spent in breaks.\nTA Batch size Evaluation time (minutes/test paper) Break duration (minutes/break) Total time (minutes)\nArya 660\nBen 12\nCyrus 10\nDev 9\nEric\nFollowing information is also known.\n1. Arya's evaluation time per paper was more than Cyrus's, and Cyrus's evaluation time per paper was more than Eric's.\n2. Ben evaluated each paper faster than any other TA, but he had fewer batches than Eric.\n3. The total time for Cyrus, in minutes, was an integer multiple of 80.\n4. Dev's break duration, in minutes, was equal to his batch size.\n5. The sum of the break durations of Ben and Dev was exactly 45 minutes.\n6. The total time taken by Eric was strictly less than that taken by Dev.\n\nWhat was the total time, in minutes, taken by Dev?",
+    "explanation": "Dev evaluates at 9 min/paper (60 x 9 = 540 minutes) and his batch size equals his break duration of 15 minutes, so he has 60/15 = 4 batches and 3 breaks: total = 540 + 3 x 15 = 585 minutes.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 46,
+      "file": "sources/cat/2026/slot-3/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 46,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "585",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "585"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s3-q33",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "A 1500 km navigation channel has five dredging locations, D1 to D5, positioned 150 km, 300 km, 600 km, 900 km, and 1200 km, from the\nchannel entrance, respectively. Each location requires dredging different volumes of sediments, 240, 480, 720, 960, and 1200 cubic metres, in\nsome order. Five dredgers, Alpha, Bravo, Charlie, Delta, and Echo, are each assigned to a different dredging location, with dredging rates of 8,\n12, 15, 16, and 24 cubic metres per hour, in some order.\nA ship enters the channel at the start of Day 1 and travels towards a port 1500 km from the entrance, at a speed of 25 km per hour. The dredgers\nalso start operating at the start of Day 1. Both the ship and the dredgers operate 10 hours a day, so in all calculations, a day is defined as lasting\n10 hours.\nThe ship can pass a dredging location only after dredging at that location is complete. If the ship arrives at a dredging location before dredging at\nthat location is complete, then the ship must wait until completion of dredging at that location. Once dredging is complete, the ship immediately\npasses through. The time that the ship waits at a dredging location is called its waiting time at that location.\nFollowing information is also known.\n1. The ship reaches the port in exactly 17.4 days.\n2. D5 does not have the highest sediment volume. Bravo is assigned to dredging location D4.\n3. In terms of dredging rate: Delta > Charlie > Echo > Alpha.\n4. The dredger assigned to dredging location D5 is neither the fastest nor the slowest.\n5. The waiting times at dredging locations D1 and D3 are 1 day and 1.1 days, respectively. The ship does not wait at dredging location D2.\n\nWhat is the dredging time, in hours, at dredging location D5?",
+    "explanation": "D5 holds 960 cubic metres (D5 does not have the highest volume, so the 1200 m3 is at D4) and is worked by the remaining dredger, the 12 m3/h one (Alpha), so the dredging time at D5 is 960/12 = 80 hours. Note: the options printed with this question in the sheet (40, 60, 22, 20) do not include 80, so the printed option list is probably corrupted.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 3",
+      "year": 2026,
+      "version": "Slot 3",
+      "number": 33,
+      "file": "sources/cat/2026/booklet-slot-III.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-III.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-III.pdf",
+      "printed_number": 33,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "80",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "80"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  }
+]

@@ -1,0 +1,933 @@
+[
+  {
+    "id": "cat-2026-s1-q39",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Six players - Aman, Bhav, Charu, Dev, Esha, and Farin, participated in a Pebbles guessing tournament. They were divided into two teams - Team\nDefender and Team Guesser, with three players in each team. Every player played exactly one match against each player from the other team. In\nevery match, the player from Team Defender (called defender) secretly held anywhere between 1 and 6 pebbles, while the opponent from Team\nGuesser (called guesser) guessed whether the number of pebbles held was odd or even. If the guess was correct, the guesser won those pebbles,\notherwise, the guesser gave the defender the same number of pebbles as the number held by the defender.\nEvery player was either an Odd player or an Even player. Odd players always held an odd number of pebbles while defending and always\nguessed \"odd\" while guessing. Even players always held an even number of pebbles while defending and always guessed \"even\" while guessing.\nEach team had at least one Odd player and at least one Even player.\nEach player started with 12 pebbles. No player from Team Defender held the same number of pebbles in more than one match.\nFollowing information is also known.\n1. Charu, who was the only Even player in Team Defender, won pebbles only from Bhav, winning exactly 4 pebbles from Bhav.\n2. Aman won pebbles from his match against Farin.\n3. Dev guessed correctly in exactly one match.\n4. At the end of the tournament, Bhav had 12 pebbles, Esha had 15 pebbles, and Farin had 4 pebbles.\n\nWhich of the following is true?",
+    "explanation": "Charu is the only Even player in Team Defender, so she holds even numbers (2, 4, 6). She won 4 pebbles from Bhav, so she held 4 against Bhav and Bhav guessed wrongly - Bhav is therefore an Odd player. She won nothing from her other two opponents, so those two guessers were right against her even holds and are Even players. 'Aman won pebbles from Farin' then forces Aman to be a defender (an Even guesser would lose to an Odd defender), so Aman is an Odd defender and Farin an Even guesser. That makes the third defender Odd and the third guesser Even. Dev, who guessed correctly in exactly one match, must be that third guesser (a defender never guesses; and an Even guesser is right only against the Even defender Charu), so Dev is Even and Esha is the third defender, who is Odd. Hence Dev was an Even player.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 39,
+      "file": "sources/cat/2026/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 39,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Dev was an Even player.",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "Farin was an Odd player.",
+      "Bhav was an Even player.",
+      "Dev was an Even player.",
+      "Esha was an Even player."
+    ],
+    "answer": 2
+  },
+  {
+    "id": "cat-2026-s1-q30",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "A batch of 150 students in a school belonging to three sections, A, B, and C, each with 50 students appeared for an exam. Every student got a\nwhole number for their marks, and no two students got the same marks. The following table provides information about the students' marks in\nthe exam.\nSection A Section B Section C Complete batch\nMaximum marks 732 747 705 747\nMinimum marks 128 110 120 110\nAverage marks 430.66 420.88 386.74 412.76\nKrishna from Section C scored 648 marks in the exam, and Aditya from Section A scored 609 marks.\nThe school also provided the following details of the marks obtained by the top 10% of students and by the top 50% of students, for each section\nas well as for the complete batch.\nDetails of the performance of the Top 10%\nSection A Section B Section C Complete batch\nMinimum marks 595 618 633 603\nAverage marks 670.4 681.6 661.8 671.8\nMedian of the marks 690 693 660 663\nDetails of the performance of the Top 50%\nSection A Section B Section C Complete batch\nMinimum marks 451 426 360 422\nAverage marks 554.92 541.44 520.52 542.28\nMedian of the marks 551 528 524 537\n\nWhat was the average of the marks scored by the bottom 50% of students in Section B?",
+    "explanation": "Section B total = 50 x 420.88 = 21044. Its top 50% (25 students) total = 25 x 541.44 = 13536. The bottom 25 students total 21044 - 13536 = 7508, so the average is 7508/25 = 300.32.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 30,
+      "file": "sources/cat/2026/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 30,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "300.32",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "283.24",
+      "315.00",
+      "158.00",
+      "300.32"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "cat-2026-s1-q31",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "A batch of 150 students in a school belonging to three sections, A, B, and C, each with 50 students appeared for an exam. Every student got a\nwhole number for their marks, and no two students got the same marks. The following table provides information about the students' marks in\nthe exam.\nSection A Section B Section C Complete batch\nMaximum marks 732 747 705 747\nMinimum marks 128 110 120 110\nAverage marks 430.66 420.88 386.74 412.76\nKrishna from Section C scored 648 marks in the exam, and Aditya from Section A scored 609 marks.\nThe school also provided the following details of the marks obtained by the top 10% of students and by the top 50% of students, for each section\nas well as for the complete batch.\nDetails of the performance of the Top 10%\nSection A Section B Section C Complete batch\nMinimum marks 595 618 633 603\nAverage marks 670.4 681.6 661.8 671.8\nMedian of the marks 690 693 660 663\nDetails of the performance of the Top 50%\nSection A Section B Section C Complete batch\nMinimum marks 451 426 360 422\nAverage marks 554.92 541.44 520.52 542.28\nMedian of the marks 551 528 524 537\n\nWhat BEST can be said about the number of students in the top 10% of the complete batch who belonged to Section A?",
+    "explanation": "The batch's top 10% is 15 students with minimum 603. Section B's top five (min 618) and Section C's top five (min 633) are all above 603, so all ten are in the batch top 15; only four places are left for Section A, whose fifth best is 595. Cross-check: A's four (732 + 726 + 690 + 609 = 2757) + B's five (3408) + C's five (3309) + 603 = 10077 = 15 x 671.8. So exactly 4 students of the batch's top 10% are from Section A.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 31,
+      "file": "sources/cat/2026/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 31,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Exactly 4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "Either 3 or 4 or 5",
+      "Exactly 4",
+      "Either 4 or 5",
+      "Exactly 5"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "cat-2026-s1-q32",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "A batch of 150 students in a school belonging to three sections, A, B, and C, each with 50 students appeared for an exam. Every student got a\nwhole number for their marks, and no two students got the same marks. The following table provides information about the students' marks in\nthe exam.\nSection A Section B Section C Complete batch\nMaximum marks 732 747 705 747\nMinimum marks 128 110 120 110\nAverage marks 430.66 420.88 386.74 412.76\nKrishna from Section C scored 648 marks in the exam, and Aditya from Section A scored 609 marks.\nThe school also provided the following details of the marks obtained by the top 10% of students and by the top 50% of students, for each section\nas well as for the complete batch.\nDetails of the performance of the Top 10%\nSection A Section B Section C Complete batch\nMinimum marks 595 618 633 603\nAverage marks 670.4 681.6 661.8 671.8\nMedian of the marks 690 693 660 663\nDetails of the performance of the Top 50%\nSection A Section B Section C Complete batch\nMinimum marks 451 426 360 422\nAverage marks 554.92 541.44 520.52 542.28\nMedian of the marks 551 528 524 537\n\nWhat BEST can be said about the number of students in the top 10% of the complete batch who belonged to Section C?",
+    "explanation": "Section C's top five (633, 648, 660 and two above) are all above the batch's 15th-best mark of 603, so all five are in the batch top 10%. Whether Section C contributes 5 or 6 depends on whether its sixth-best (603) or Section B's sixth-best (603) is the batch's 15th; both cases give the same batch total of 10077. So it is either 5 or 6.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 32,
+      "file": "sources/cat/2026/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 32,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Either 5 or 6",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "Exactly 5",
+      "Exactly 6",
+      "Either 6 or 7",
+      "Either 5 or 6"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "cat-2026-s1-q43",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "Every day, Hariram delivers 1000 litres of milk in four villages, Ara, Bihali, Chepad, and Dori. The daily demand for milk in the four villages\nvaries from day to day, but the daily demands in Ara, Bihali, Chepad, and Dori are always in the ratio of 1:2:3:4, respectively. Hariram starts\nfrom one of the villages chosen at random and delivers the village's exact demand for the day if enough milk is available. Then, he moves to the\nnext village, again chosen at random, and delivers that village's exact demand for the day or whatever milk is available, whichever less. He\ncontinues in this way until he either runs out of milk or delivers the exact demands of all four villages. If he runs out of milk before reaching any\nvillage, he does not visit that village that day.\nThe following table mentions the villages he did not visit, the last village he delivered milk to, and the amount of milk he delivered to that\nvillage, for the last six days.\nDay Particulars\nMonday He did not visit Bihali and delivered 480 litres in Dori.\nTuesday He visited all villages and delivered 20 litres in Chepad.\nWednesday He did not visit Chepad and delivered 40 litres in Ara.\nThursday He visited all villages and delivered 400 litres in Dori.\nFriday He did not visit Ara and Bihali, and delivered 400 litres in Chepad.\nSaturday He did not visit Ara and delivered 250 litres in Chepad.\nThe distance between Ara and each of the other three villages is 10 km. The distances between Bihali and Chepad, and Bihali and Dori, are both\n12 km. The distance between Chepad and Dori is 15 km.\n\nOn which day was the total demand from all four villages the highest?",
+    "explanation": "Find the daily scale k (demands Ara k, Bihali 2k, Chepad 3k, Dori 4k, total 10k) from what each village received. Monday - Ara, Chepad and Dori fully served and 480 at Dori: 4k + 480 = 1000, k = 130, total demand 1300. Tuesday - all visited, Chepad last with 20: 7k + 20 = 1000, k = 140, total 1400. Wednesday - Ara last with 40, Bihali and Dori fully served: 6k + 40 = 1000, k = 160, total 1600. Thursday - all four served exactly, 4k = 400, k = 100, total 1000. Friday - Dori then Chepad: 4k + 400 = 1000, k = 150, total 1500. Saturday - Bihali and Dori fully served, Chepad last with 250: 6k + 250 = 1000, k = 125, total 1250. The highest total demand is Wednesday's 1600 litres.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 43,
+      "file": "sources/cat/2026/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 43,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Wednesday",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "Monday",
+      "Friday",
+      "Wednesday",
+      "Tuesday"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "cat-2026-s1-q44",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "Every day, Hariram delivers 1000 litres of milk in four villages, Ara, Bihali, Chepad, and Dori. The daily demand for milk in the four villages\nvaries from day to day, but the daily demands in Ara, Bihali, Chepad, and Dori are always in the ratio of 1:2:3:4, respectively. Hariram starts\nfrom one of the villages chosen at random and delivers the village's exact demand for the day if enough milk is available. Then, he moves to the\nnext village, again chosen at random, and delivers that village's exact demand for the day or whatever milk is available, whichever less. He\ncontinues in this way until he either runs out of milk or delivers the exact demands of all four villages. If he runs out of milk before reaching any\nvillage, he does not visit that village that day.\nThe following table mentions the villages he did not visit, the last village he delivered milk to, and the amount of milk he delivered to that\nvillage, for the last six days.\nDay Particulars\nMonday He did not visit Bihali and delivered 480 litres in Dori.\nTuesday He visited all villages and delivered 20 litres in Chepad.\nWednesday He did not visit Chepad and delivered 40 litres in Ara.\nThursday He visited all villages and delivered 400 litres in Dori.\nFriday He did not visit Ara and Bihali, and delivered 400 litres in Chepad.\nSaturday He did not visit Ara and delivered 250 litres in Chepad.\nThe distance between Ara and each of the other three villages is 10 km. The distances between Bihali and Chepad, and Bihali and Dori, are both\n12 km. The distance between Chepad and Dori is 15 km.\n\nWhich village received its exact demand on the maximum number of days?",
+    "explanation": "Days on which each village received its exact demand: Ara - Monday, Tuesday, Thursday (3); Bihali - Tuesday, Wednesday, Thursday, Saturday (4); Chepad - Monday, Thursday (2); Dori - Tuesday, Wednesday, Thursday, Friday, Saturday (5). Dori received its exact demand on the most days.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 44,
+      "file": "sources/cat/2026/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 44,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Dori",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "Bihali",
+      "Chepad",
+      "Ara",
+      "Dori"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "cat-2026-s1-q45",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "Every day, Hariram delivers 1000 litres of milk in four villages, Ara, Bihali, Chepad, and Dori. The daily demand for milk in the four villages\nvaries from day to day, but the daily demands in Ara, Bihali, Chepad, and Dori are always in the ratio of 1:2:3:4, respectively. Hariram starts\nfrom one of the villages chosen at random and delivers the village's exact demand for the day if enough milk is available. Then, he moves to the\nnext village, again chosen at random, and delivers that village's exact demand for the day or whatever milk is available, whichever less. He\ncontinues in this way until he either runs out of milk or delivers the exact demands of all four villages. If he runs out of milk before reaching any\nvillage, he does not visit that village that day.\nThe following table mentions the villages he did not visit, the last village he delivered milk to, and the amount of milk he delivered to that\nvillage, for the last six days.\nDay Particulars\nMonday He did not visit Bihali and delivered 480 litres in Dori.\nTuesday He visited all villages and delivered 20 litres in Chepad.\nWednesday He did not visit Chepad and delivered 40 litres in Ara.\nThursday He visited all villages and delivered 400 litres in Dori.\nFriday He did not visit Ara and Bihali, and delivered 400 litres in Chepad.\nSaturday He did not visit Ara and delivered 250 litres in Chepad.\nThe distance between Ara and each of the other three villages is 10 km. The distances between Bihali and Chepad, and Bihali and Dori, are both\n12 km. The distance between Chepad and Dori is 15 km.\n\nOn which two days were the distances that Hariram travelled between the villages known with certainty?",
+    "explanation": "Monday - Ara and Chepad could have been visited in either order, giving 25 km or 20 km, so not certain. Tuesday and Thursday - all four villages visited in an unknown order, so not certain. Friday - only Dori then Chepad, so 15 km, certain. Saturday - Bihali and Dori could have come in either order (27 km or 24 km), so not certain. Wednesday - whichever of Bihali and Dori came first, the total is 12 + 10 = 22 km (B-D-A or D-B-A), so it is certain. The two days are Wednesday and Friday.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 45,
+      "file": "sources/cat/2026/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 45,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Wednesday and Friday",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "Monday and Wednesday",
+      "Wednesday and Saturday",
+      "Wednesday and Friday",
+      "Friday and Saturday"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "cat-2026-s1-q26",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "DIRECTIONS for the question: Read the information given below and answer the following question.\nA consulting firm assigned four consultants - Meera, Sana, Nikhil, and Pranav, to three projects - Market Entry (ME), Fraud Analytics (FA), and\nGreen Supply Chain (GSC). The table below provides partial information on the billable hours recorded by each consultant for each project. In\nthe table, an asterisk (*) indicates missing information.\nConsultant Billable hours in projects\nME FA GSC\nMeera 20 0 35\nSana 15 0 *\nNikhil * * 25\nPranav 0 30 0\nThe consultant who had the largest number of billable hours in a project was the project leader for that project. Each project had a different\nproject leader. The four consultants had fixed hourly billing rates of Rs.6000, Rs.5000, Rs.4500, and Rs.4000, in some order.\nEach consultant's payment was the product of their hourly billing rate and their total billable hours, subject to a lower cap of Rs.1.5 lakh and an\nupper cap of Rs.3 lakh.\nFollowing additional information is known.\n1. The FA project had a total of 45 billable hours. The ME and GSC projects, taken together, had a total of 135 billable hours.\n2. Nikhil had the same billable hours in two of the projects.\n3. Nikhil and Pranav received payments of Rs.3 lakh and Rs.1.5 lakh, respectively. Meera received a payment between Rs.2 lakh and Rs.2.25\nlakh. Sana received a payment of more than Rs.1.6 lakh.\n\nWho was NOT a project leader in any of the three projects?",
+    "explanation": "Leaders: ME - Nikhil (25 hours beats Meera's 20); FA - Pranav (30); GSC - Meera (35). Three different leaders, as required, so Sana never led a project.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 26,
+      "file": "sources/cat/2026/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 26,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Sana",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "Pranav",
+      "Meera",
+      "Nikhil",
+      "Sana"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "cat-2026-s1-q27",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "DIRECTIONS for the question: Read the information given below and answer the following question.\nA consulting firm assigned four consultants - Meera, Sana, Nikhil, and Pranav, to three projects - Market Entry (ME), Fraud Analytics (FA), and\nGreen Supply Chain (GSC). The table below provides partial information on the billable hours recorded by each consultant for each project. In\nthe table, an asterisk (*) indicates missing information.\nConsultant Billable hours in projects\nME FA GSC\nMeera 20 0 35\nSana 15 0 *\nNikhil * * 25\nPranav 0 30 0\nThe consultant who had the largest number of billable hours in a project was the project leader for that project. Each project had a different\nproject leader. The four consultants had fixed hourly billing rates of Rs.6000, Rs.5000, Rs.4500, and Rs.4000, in some order.\nEach consultant's payment was the product of their hourly billing rate and their total billable hours, subject to a lower cap of Rs.1.5 lakh and an\nupper cap of Rs.3 lakh.\nFollowing additional information is known.\n1. The FA project had a total of 45 billable hours. The ME and GSC projects, taken together, had a total of 135 billable hours.\n2. Nikhil had the same billable hours in two of the projects.\n3. Nikhil and Pranav received payments of Rs.3 lakh and Rs.1.5 lakh, respectively. Meera received a payment between Rs.2 lakh and Rs.2.25\nlakh. Sana received a payment of more than Rs.1.6 lakh.\n\nWhich of the following lists the four consultants in increasing order of their hourly billing rates?",
+    "explanation": "The payments force the rates: Meera 55 hours and a payment between Rs.2 lakh and Rs.2.25 lakh means 4000 (55 x 4000 = 220000); Pranav 30 hours and exactly Rs.1.5 lakh means 4500 (135000 raised to the 1.5 lakh floor); Nikhil 65 hours and Rs.3 lakh means 5000 (325000 capped at 3 lakh); Sana 30 hours needing more than Rs.1.6 lakh means 6000 (180000). Increasing order: Meera (4000), Pranav (4500), Nikhil (5000), Sana (6000).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 27,
+      "file": "sources/cat/2026/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 27,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Meera, Pranav, Nikhil, Sana",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "Meera, Pranav, Nikhil, Sana",
+      "Meera, Pranav, Sana, Nikhil",
+      "Sana, Nikhil, Pranav, Meera",
+      "Pranav, Meera, Nikhil, Sana"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "cat-2026-s1-q28",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "DIRECTIONS for the question: Read the information given below and answer the following question.\nA consulting firm assigned four consultants - Meera, Sana, Nikhil, and Pranav, to three projects - Market Entry (ME), Fraud Analytics (FA), and\nGreen Supply Chain (GSC). The table below provides partial information on the billable hours recorded by each consultant for each project. In\nthe table, an asterisk (*) indicates missing information.\nConsultant Billable hours in projects\nME FA GSC\nMeera 20 0 35\nSana 15 0 *\nNikhil * * 25\nPranav 0 30 0\nThe consultant who had the largest number of billable hours in a project was the project leader for that project. Each project had a different\nproject leader. The four consultants had fixed hourly billing rates of Rs.6000, Rs.5000, Rs.4500, and Rs.4000, in some order.\nEach consultant's payment was the product of their hourly billing rate and their total billable hours, subject to a lower cap of Rs.1.5 lakh and an\nupper cap of Rs.3 lakh.\nFollowing additional information is known.\n1. The FA project had a total of 45 billable hours. The ME and GSC projects, taken together, had a total of 135 billable hours.\n2. Nikhil had the same billable hours in two of the projects.\n3. Nikhil and Pranav received payments of Rs.3 lakh and Rs.1.5 lakh, respectively. Meera received a payment between Rs.2 lakh and Rs.2.25\nlakh. Sana received a payment of more than Rs.1.6 lakh.\n\nWhat was the total payment, in rupees, received by the four consultants?",
+    "explanation": "Payments: Meera 55 x 4000 = 220000; Pranav 30 x 4500 = 135000, raised to the 1.5 lakh floor = 150000; Nikhil 65 x 5000 = 325000, capped at 3 lakh = 300000; Sana 30 x 6000 = 180000. Total = 220000 + 150000 + 300000 + 180000 = 850000.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 28,
+      "file": "sources/cat/2026/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 28,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "850000",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "860000",
+      "850000",
+      "830000",
+      "840000"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "cat-2026-s1-q29",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "DIRECTIONS for the question: Read the information given below and answer the following question.\nA consulting firm assigned four consultants - Meera, Sana, Nikhil, and Pranav, to three projects - Market Entry (ME), Fraud Analytics (FA), and\nGreen Supply Chain (GSC). The table below provides partial information on the billable hours recorded by each consultant for each project. In\nthe table, an asterisk (*) indicates missing information.\nConsultant Billable hours in projects\nME FA GSC\nMeera 20 0 35\nSana 15 0 *\nNikhil * * 25\nPranav 0 30 0\nThe consultant who had the largest number of billable hours in a project was the project leader for that project. Each project had a different\nproject leader. The four consultants had fixed hourly billing rates of Rs.6000, Rs.5000, Rs.4500, and Rs.4000, in some order.\nEach consultant's payment was the product of their hourly billing rate and their total billable hours, subject to a lower cap of Rs.1.5 lakh and an\nupper cap of Rs.3 lakh.\nFollowing additional information is known.\n1. The FA project had a total of 45 billable hours. The ME and GSC projects, taken together, had a total of 135 billable hours.\n2. Nikhil had the same billable hours in two of the projects.\n3. Nikhil and Pranav received payments of Rs.3 lakh and Rs.1.5 lakh, respectively. Meera received a payment between Rs.2 lakh and Rs.2.25\nlakh. Sana received a payment of more than Rs.1.6 lakh.\n\nWhich of the following statements is/are TRUE? Statement A: The consultant with the highest hourly billing rate received the maximum payment. Statement B: The consultant with the lowest hourly billing rate received the minimum payment.",
+    "explanation": "The highest rate (Sana, 6000) earns 180000, but the maximum payment is Nikhil's 300000, so Statement A is false. The lowest rate (Meera, 4000) earns 220000, but the minimum payment is Pranav's 150000, so Statement B is false as well. Neither statement is true.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 29,
+      "file": "sources/cat/2026/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 29,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "neither Statement A nor Statement B",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "only Statement A",
+      "only Statement B",
+      "neither Statement A nor Statement B",
+      "both Statement A and Statement B"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "cat-2026-s1-q40",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Six players - Aman, Bhav, Charu, Dev, Esha, and Farin, participated in a Pebbles guessing tournament. They were divided into two teams - Team\nDefender and Team Guesser, with three players in each team. Every player played exactly one match against each player from the other team. In\nevery match, the player from Team Defender (called defender) secretly held anywhere between 1 and 6 pebbles, while the opponent from Team\nGuesser (called guesser) guessed whether the number of pebbles held was odd or even. If the guess was correct, the guesser won those pebbles,\notherwise, the guesser gave the defender the same number of pebbles as the number held by the defender.\nEvery player was either an Odd player or an Even player. Odd players always held an odd number of pebbles while defending and always\nguessed \"odd\" while guessing. Even players always held an even number of pebbles while defending and always guessed \"even\" while guessing.\nEach team had at least one Odd player and at least one Even player.\nEach player started with 12 pebbles. No player from Team Defender held the same number of pebbles in more than one match.\nFollowing information is also known.\n1. Charu, who was the only Even player in Team Defender, won pebbles only from Bhav, winning exactly 4 pebbles from Bhav.\n2. Aman won pebbles from his match against Farin.\n3. Dev guessed correctly in exactly one match.\n4. At the end of the tournament, Bhav had 12 pebbles, Esha had 15 pebbles, and Farin had 4 pebbles.\n\nHow many pebbles did Charu have at the end of the tournament?",
+    "explanation": "Charu's three holds are 4 (against Bhav, who guessed wrongly and gave her 4) and 2 and 6 (against the two Even guessers who guessed correctly and so took 2 and 6). Charu's net = +4 - 2 - 6 = -4, so she ends with 12 - 4 = 8 pebbles.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 40,
+      "file": "sources/cat/2026/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 40,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "8",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "8"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s1-q41",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Six players - Aman, Bhav, Charu, Dev, Esha, and Farin, participated in a Pebbles guessing tournament. They were divided into two teams - Team\nDefender and Team Guesser, with three players in each team. Every player played exactly one match against each player from the other team. In\nevery match, the player from Team Defender (called defender) secretly held anywhere between 1 and 6 pebbles, while the opponent from Team\nGuesser (called guesser) guessed whether the number of pebbles held was odd or even. If the guess was correct, the guesser won those pebbles,\notherwise, the guesser gave the defender the same number of pebbles as the number held by the defender.\nEvery player was either an Odd player or an Even player. Odd players always held an odd number of pebbles while defending and always\nguessed \"odd\" while guessing. Even players always held an even number of pebbles while defending and always guessed \"even\" while guessing.\nEach team had at least one Odd player and at least one Even player.\nEach player started with 12 pebbles. No player from Team Defender held the same number of pebbles in more than one match.\nFollowing information is also known.\n1. Charu, who was the only Even player in Team Defender, won pebbles only from Bhav, winning exactly 4 pebbles from Bhav.\n2. Aman won pebbles from his match against Farin.\n3. Dev guessed correctly in exactly one match.\n4. At the end of the tournament, Bhav had 12 pebbles, Esha had 15 pebbles, and Farin had 4 pebbles.\n\nHow many pebbles did the defender hold in the match between Bhav and Esha?",
+    "explanation": "Esha is a defender (Aman had to be a defender to win pebbles from Farin, and since Charu is the only Even defender, Esha is Odd). Let x and y be the pebbles Aman and Esha hold against Bhav. Bhav (an Odd guesser) wins both holds but pays 4 to Charu, and Bhav ends unchanged at 12, so x + y = 4. Farin (Even guesser) wins Charu's hold c and hands pebbles to both Odd defenders; his net is -8, which forces c = 2 (not 6) and both Odd defenders to have held 5 against Farin, so each defender's other two holds are 1 and 3. Esha ends with 15, a net of +3: she loses y to Bhav, gains 5 from Farin and gains z against Dev, so -y + 5 + z = 3 with {y, z} = {1, 3} gives y = 3 and z = 1. The defender held 3 pebbles in the Bhav-Esha match.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 41,
+      "file": "sources/cat/2026/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 41,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "3"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s1-q42",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Six players - Aman, Bhav, Charu, Dev, Esha, and Farin, participated in a Pebbles guessing tournament. They were divided into two teams - Team\nDefender and Team Guesser, with three players in each team. Every player played exactly one match against each player from the other team. In\nevery match, the player from Team Defender (called defender) secretly held anywhere between 1 and 6 pebbles, while the opponent from Team\nGuesser (called guesser) guessed whether the number of pebbles held was odd or even. If the guess was correct, the guesser won those pebbles,\notherwise, the guesser gave the defender the same number of pebbles as the number held by the defender.\nEvery player was either an Odd player or an Even player. Odd players always held an odd number of pebbles while defending and always\nguessed \"odd\" while guessing. Even players always held an even number of pebbles while defending and always guessed \"even\" while guessing.\nEach team had at least one Odd player and at least one Even player.\nEach player started with 12 pebbles. No player from Team Defender held the same number of pebbles in more than one match.\nFollowing information is also known.\n1. Charu, who was the only Even player in Team Defender, won pebbles only from Bhav, winning exactly 4 pebbles from Bhav.\n2. Aman won pebbles from his match against Farin.\n3. Dev guessed correctly in exactly one match.\n4. At the end of the tournament, Bhav had 12 pebbles, Esha had 15 pebbles, and Farin had 4 pebbles.\n\nHow many pebbles did Aman have at the end of the tournament?",
+    "explanation": "Aman (an Odd defender) faces Bhav (Odd guesser), Farin (Even guesser) and Dev (Even guesser). Farin's loss of 8 pebbles forces Aman to have held 5 against Farin; Bhav's zero balance forces Aman's hold against Bhav to be 1 and the hold against Dev to be 3. Aman gains 5 + 3 and loses 1, a net of +7, so Aman ends with 12 + 7 = 19 pebbles.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 42,
+      "file": "sources/cat/2026/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 42,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "19",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "19"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s1-q33",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "A batch of 150 students in a school belonging to three sections, A, B, and C, each with 50 students appeared for an exam. Every student got a\nwhole number for their marks, and no two students got the same marks. The following table provides information about the students' marks in\nthe exam.\nSection A Section B Section C Complete batch\nMaximum marks 732 747 705 747\nMinimum marks 128 110 120 110\nAverage marks 430.66 420.88 386.74 412.76\nKrishna from Section C scored 648 marks in the exam, and Aditya from Section A scored 609 marks.\nThe school also provided the following details of the marks obtained by the top 10% of students and by the top 50% of students, for each section\nas well as for the complete batch.\nDetails of the performance of the Top 10%\nSection A Section B Section C Complete batch\nMinimum marks 595 618 633 603\nAverage marks 670.4 681.6 661.8 671.8\nMedian of the marks 690 693 660 663\nDetails of the performance of the Top 50%\nSection A Section B Section C Complete batch\nMinimum marks 451 426 360 422\nAverage marks 554.92 541.44 520.52 542.28\nMedian of the marks 551 528 524 537\n\nHow many marks did the student who ranked 2nd in Section A obtain?",
+    "explanation": "Section A's top five (5 students): minimum 595 (fifth), median 690 (third), and Aditya's 609 must be the fourth (Aditya is in the top four since 609 > 603, the batch's 15th mark). Section A's maximum of 732 is its best mark. Sum of the top five = 5 x 670.4 = 3352, so the second best = 3352 - 732 - 690 - 609 - 595 = 726.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 33,
+      "file": "sources/cat/2026/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 33,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "726",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "726"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s1-q34",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The following diagram shows a distribution network with five centres - A, B, C, D, and E. A is a production centre, and B, C, D, and E are\ndemand centres. The centres are connected by pipelines shown as arrows in the diagram, carrying items in the direction of the arrows. Each\ndemand centre has a positive demand that varies on a weekly basis. All weekly demands at all demand centres are integer multiples of 100 units.\nThe weekly production capacity in A is enough to meet weekly demands in all the demand centres. Each pipeline has a weekly capacity of 1000\nunits, and none of the centres has any storage capacity. The per unit distribution costs along each of the pipelines are shown in the diagram next\nto the arrows. The distribution strategy is decided on a weekly basis to minimize the total distribution costs for that week.\n\nIf the demands at B, C, D, and E are 100, 400, 300, and 200 units, respectively, in a week, how many units will be distributed along the pipeline from B to C in that week?",
+    "explanation": "Network: A->B (1), A->C (4), A->D (8), B->C (2), B->E (6), C->D (3), C->E (5), D->E (7); each pipeline's weekly capacity is 1000. With demands B 100, C 400, D 300, E 200: B's 100 units must come from A (cost 1). The cheapest route to C is A-B-C (3) against A-C (4); to D it is A-B-C-D (6); to E it is A-B-E (7). Routing 400 of C and 300 of D through B->C and 200 of E through B->E uses A->B = 100 + 400 + 300 + 200 = 1000 (exactly its capacity), with B->C = 700, C->D = 300, B->E = 200 and cost 1000 + 1400 + 900 + 1200 = 4500, the minimum (shifting any A->B capacity from E to C or D costs more than it saves). Units on B->C = 700.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 34,
+      "file": "sources/cat/2026/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 34,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "700",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "700"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s1-q46",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "Every day, Hariram delivers 1000 litres of milk in four villages, Ara, Bihali, Chepad, and Dori. The daily demand for milk in the four villages\nvaries from day to day, but the daily demands in Ara, Bihali, Chepad, and Dori are always in the ratio of 1:2:3:4, respectively. Hariram starts\nfrom one of the villages chosen at random and delivers the village's exact demand for the day if enough milk is available. Then, he moves to the\nnext village, again chosen at random, and delivers that village's exact demand for the day or whatever milk is available, whichever less. He\ncontinues in this way until he either runs out of milk or delivers the exact demands of all four villages. If he runs out of milk before reaching any\nvillage, he does not visit that village that day.\nThe following table mentions the villages he did not visit, the last village he delivered milk to, and the amount of milk he delivered to that\nvillage, for the last six days.\nDay Particulars\nMonday He did not visit Bihali and delivered 480 litres in Dori.\nTuesday He visited all villages and delivered 20 litres in Chepad.\nWednesday He did not visit Chepad and delivered 40 litres in Ara.\nThursday He visited all villages and delivered 400 litres in Dori.\nFriday He did not visit Ara and Bihali, and delivered 400 litres in Chepad.\nSaturday He did not visit Ara and delivered 250 litres in Chepad.\nThe distance between Ara and each of the other three villages is 10 km. The distances between Bihali and Chepad, and Bihali and Dori, are both\n12 km. The distance between Chepad and Dori is 15 km.\n\nHow many litres of milk did Hariram deliver to Ara, in total, over these six days?",
+    "explanation": "Ara's daily demand is k litres. Monday k = 130 (Ara served in full), Tuesday k = 140 (served in full), Wednesday k = 160 but Ara was last and received only 40, Thursday k = 100 (served in full), and on Friday and Saturday Ara was not visited at all (0). Total = 130 + 140 + 40 + 100 = 410 litres.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 46,
+      "file": "sources/cat/2026/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 46,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "410",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "410"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s1-q25",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "DIRECTIONS for the question: Read the information given below and answer the following question.\nA consulting firm assigned four consultants - Meera, Sana, Nikhil, and Pranav, to three projects - Market Entry (ME), Fraud Analytics (FA), and\nGreen Supply Chain (GSC). The table below provides partial information on the billable hours recorded by each consultant for each project. In\nthe table, an asterisk (*) indicates missing information.\nConsultant Billable hours in projects\nME FA GSC\nMeera 20 0 35\nSana 15 0 *\nNikhil * * 25\nPranav 0 30 0\nThe consultant who had the largest number of billable hours in a project was the project leader for that project. Each project had a different\nproject leader. The four consultants had fixed hourly billing rates of Rs.6000, Rs.5000, Rs.4500, and Rs.4000, in some order.\nEach consultant's payment was the product of their hourly billing rate and their total billable hours, subject to a lower cap of Rs.1.5 lakh and an\nupper cap of Rs.3 lakh.\nFollowing additional information is known.\n1. The FA project had a total of 45 billable hours. The ME and GSC projects, taken together, had a total of 135 billable hours.\n2. Nikhil had the same billable hours in two of the projects.\n3. Nikhil and Pranav received payments of Rs.3 lakh and Rs.1.5 lakh, respectively. Meera received a payment between Rs.2 lakh and Rs.2.25\nlakh. Sana received a payment of more than Rs.1.6 lakh.\n\nWhat was the number of billable hours for Sana in Project GSC?",
+    "explanation": "FA totals 45 and only Pranav (30) is otherwise known there, so Nikhil FA = 15. ME + GSC total 135: known hours are Meera 55, Sana 15, Nikhil 25, so Sana(GSC) + Nikhil(ME) = 40. Since Nikhil repeats an hours figure in two projects, either Nikhil(ME) = 15 (Sana GSC = 25) or Nikhil(ME) = 25 (Sana GSC = 15). Meera's 55 hours with a payment between Rs.2 lakh and Rs.2.25 lakh forces Meera's rate to be 4000 (55 x 4000 = 220000). In the first branch Meera would lead both ME (20) and GSC (35), breaking 'each project had a different project leader'. The consistent branch is Nikhil(ME) = 25 and Sana(GSC) = 15, with rates Meera 4000, Pranav 4500, Nikhil 5000 (65 x 5000 = 325000 capped at 3 lakh) and Sana 6000 (30 x 6000 = 180000, more than 1.6 lakh). So Sana's GSC hours = 15.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 25,
+      "file": "sources/cat/2026/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 25,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "15",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "15"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s1-q35",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The following diagram shows a distribution network with five centres - A, B, C, D, and E. A is a production centre, and B, C, D, and E are\ndemand centres. The centres are connected by pipelines shown as arrows in the diagram, carrying items in the direction of the arrows. Each\ndemand centre has a positive demand that varies on a weekly basis. All weekly demands at all demand centres are integer multiples of 100 units.\nThe weekly production capacity in A is enough to meet weekly demands in all the demand centres. Each pipeline has a weekly capacity of 1000\nunits, and none of the centres has any storage capacity. The per unit distribution costs along each of the pipelines are shown in the diagram next\nto the arrows. The distribution strategy is decided on a weekly basis to minimize the total distribution costs for that week.\n\nIf the demands at B, C, D, and E are 600, 400, 800, and 700 units, respectively, in a week, how many units will be distributed along the pipeline from A to D in that week?",
+    "explanation": "Demands B 600, C 400, D 800, E 700. B's 600 units must come from A->B. The remaining 400 units of A->B capacity are worth most on E (A-B-E = 7 per unit, against 9 via A-C-E), so A->B is saturated at 1000 with 400 units going to E. The remaining 300 units of E go A->C->E. C's 400 units use A->C, and A->C still has 1000 - 700 = 300 units free, so 300 of D's 800 units come A->C->D (7) and the remaining 500 come A->D (8). The pipeline A->D therefore carries 500 units.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 35,
+      "file": "sources/cat/2026/booklet-slot-I.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 35,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "500",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "500"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s1-q36",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The following diagram shows a distribution network with five centres - A, B, C, D, and E. A is a production centre, and B, C, D, and E are\ndemand centres. The centres are connected by pipelines shown as arrows in the diagram, carrying items in the direction of the arrows. Each\ndemand centre has a positive demand that varies on a weekly basis. All weekly demands at all demand centres are integer multiples of 100 units.\nThe weekly production capacity in A is enough to meet weekly demands in all the demand centres. Each pipeline has a weekly capacity of 1000\nunits, and none of the centres has any storage capacity. The per unit distribution costs along each of the pipelines are shown in the diagram next\nto the arrows. The distribution strategy is decided on a weekly basis to minimize the total distribution costs for that week.\n\nIf the demands at B, C, D, and E are 600, 400, 800, and 700 units, respectively, in a week, how many units will be distributed along the pipeline from B to C in that week?",
+    "explanation": "With demands B 600, C 400, D 800, E 700, A->B has only 1000 units of capacity and 600 of them are needed for B itself; the remaining 400 are used on E (A-B-E = 7 per unit, the best marginal use). C then takes A->C (4) and D takes 300 units via A->C->D (7) and 500 via A->D (8). Nothing is sent down B->C, so 0 units travel along B->C.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 36,
+      "file": "sources/cat/2026/booklet-slot-I.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 36,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "0",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "0"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s1-q37",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The following diagram shows a distribution network with five centres - A, B, C, D, and E. A is a production centre, and B, C, D, and E are\ndemand centres. The centres are connected by pipelines shown as arrows in the diagram, carrying items in the direction of the arrows. Each\ndemand centre has a positive demand that varies on a weekly basis. All weekly demands at all demand centres are integer multiples of 100 units.\nThe weekly production capacity in A is enough to meet weekly demands in all the demand centres. Each pipeline has a weekly capacity of 1000\nunits, and none of the centres has any storage capacity. The per unit distribution costs along each of the pipelines are shown in the diagram next\nto the arrows. The distribution strategy is decided on a weekly basis to minimize the total distribution costs for that week.\n\nIf the demands at B, C, D, and E are 600, 400, 800, and 700 units, respectively, in a week, what will the total cost of distribution be in that week?",
+    "explanation": "Optimal routing for demands B 600, C 400, D 800, E 700: B 600 units A->B (600); E 400 units A->B->E (400 x 7 = 2800) and 300 units A->C->E (300 x 9 = 2700); C 400 units A->C (400 x 4 = 1600); D 300 units A->C->D (300 x 7 = 2100) and 500 units A->D (500 x 8 = 4000). Total = 600 + 2800 + 2700 + 1600 + 2100 + 4000 = 13800. (A->B and A->C are both at their 1000-unit capacity; any reallocation raises the cost.)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 37,
+      "file": "sources/cat/2026/booklet-slot-I.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 37,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "13800",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "13800"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s1-q38",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The following diagram shows a distribution network with five centres - A, B, C, D, and E. A is a production centre, and B, C, D, and E are\ndemand centres. The centres are connected by pipelines shown as arrows in the diagram, carrying items in the direction of the arrows. Each\ndemand centre has a positive demand that varies on a weekly basis. All weekly demands at all demand centres are integer multiples of 100 units.\nThe weekly production capacity in A is enough to meet weekly demands in all the demand centres. Each pipeline has a weekly capacity of 1000\nunits, and none of the centres has any storage capacity. The per unit distribution costs along each of the pipelines are shown in the diagram next\nto the arrows. The distribution strategy is decided on a weekly basis to minimize the total distribution costs for that week.\n\nIf the demands at B, C, D, and E are all distinct, summing up to 1000 units, what will the MINIMUM total cost of distribution in that week be, considering all demand distributions across B, C, D, and E?",
+    "explanation": "Cheapest unit costs from A (pipeline costs: A→B 1, A→C 4, A→D 8, B→C 2, B→E 6, C→D 3, C→E 5, D→E 7): to B = 1 (A→B); to C = 1 + 2 = 3 (A→B→C, cheaper than 4); to D = 3 + 3 = 6 (A→B→C→D, cheaper than 8 or 7); to E = 1 + 6 = 7 (A→B→E, cheaper than 8 or 13). All cheapest routes start with A→B, whose capacity is 1,000 units. Four distinct positive multiples of 100 adding to 1,000 can only be 100, 200, 300 and 400, and the total 1,000 fits on A→B, so every unit uses its cheapest route (unit costs B 1, C 3, D 6, E 7). The cost is least when the largest demand goes to the cheapest centre: 400 × 1 + 300 × 3 + 200 × 6 + 100 × 7 = 400 + 900 + 1,200 + 700 = 3,200.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 38,
+      "file": "sources/cat/2026/booklet-slot-I.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 38,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "the printed options and the key agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "3200"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  }
+]

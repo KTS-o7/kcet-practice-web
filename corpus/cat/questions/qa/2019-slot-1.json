@@ -3,7 +3,7 @@
     "id": "cat-2019-s1-q69",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "If (5.55)^x = (0.555)^y = 1000, then the value of 1/x - 1/y is",
+    "stem": "If (5.55)x = (0.555)y = 1000, then the value of \\\\frac{1}{x}) - \\\\frac{1}{y}) is",
     "explanation": "1/x - 1/y = [log(5.55) - log(0.555)]/log(1000) = log(10)/log(1000) = 1/3.",
     "status": "verified",
     "in_syllabus": true,
@@ -255,7 +255,7 @@
     "id": "cat-2019-s1-q81",
     "subject": "qa",
     "chapter": "numbers",
-    "stem": "The product of two positive numbers is 616. If the ratio of the difference of their cubes to the cube of their difference is 157:3, then the sum of the two numbers is",
+    "stem": "The product of two positive numbers is 616. If the ratio of the difference of their cubes to the cube of their difference is 157 : 3, then the sum of the two numbers is",
     "explanation": "(a2+ab+b2)/(a-b)2 = 157/3 with ab = 616 gives (a+b)/(a-b) = 25/3, then (a+b)2-(a-b)2 = 4ab = 2464 gives a+b = 50.",
     "status": "verified",
     "in_syllabus": true,
@@ -423,7 +423,7 @@
     "id": "cat-2019-s1-q86",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "The number of the real roots of the equation 2cos (x(x + 1)) = 2^x + 2^-x is",
+    "stem": "The number of the real roots of the equation 2cos(x(x + 1)) = 2x + 2-x is",
     "explanation": "2^x + 2^-x >= 2 with equality only at x = 0, and 2cos(x(x+1)) <= 2, so x = 0 is the only solution.",
     "status": "verified",
     "in_syllabus": true,
@@ -502,6 +502,47 @@
       "32"
     ],
     "answer": 2
+  },
+  {
+    "id": "cat-2019-s1-q92",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "If a1, a2, ......... are in A.P , \\\\frac{1}{\\sqrt{a_1} + \\sqrt{a_2}}) + \\\\frac{1}{\\sqrt{a_2} + \\sqrt{a_3}}) + ......... + \\\\frac{1}{\\sqrt{a_n} + \\sqrt{a_{n+1}}}) then , is equal to",
+    "explanation": "Since the square roots are in an arithmetic progression with common difference r, 1/(sqrt(a_i) + sqrt(a_(i+1))) = (sqrt(a_(i+1)) - sqrt(a_i))/r, and the sum telescopes to (sqrt(a_(n+1)) - sqrt(a_1))/r. With r = (sqrt(a_(n+1)) - sqrt(a_1))/n this equals n/(sqrt(a_1) + sqrt(a_(n+1))). Option D.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 1",
+      "year": 2019,
+      "version": "Slot 1",
+      "number": 92,
+      "file": "sources/cat/2019/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 92,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "n/(√a1 + √a(n+1))",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "(n - 1)/(√a1 + √an)",
+      "n/(√a1 - √a(n+1))",
+      "(n - 1)/(√a1 + √a(n-1))",
+      "n/(√a1 + √a(n+1))"
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2019-s1-q88",
@@ -632,8 +673,8 @@
   {
     "id": "cat-2019-s1-q99",
     "subject": "qa",
-    "chapter": "algebra",
-    "stem": "If m and n are integers such that (√2)^19 × 3^4 × 4^2 × 9^m × 8^n = 3^n × 16^m × (4th root of 64) then m is",
+    "chapter": "arithmetic",
+    "stem": "If m and n are integers such that (\\\\sqrt{2}))19 34 42 9m 8n = 3n 16m (∜64) then m is",
     "explanation": "Matching powers of 2 and 3 gives n = 4 + 2m and 12 + 3n = 4m, so m = -12.",
     "status": "verified",
     "in_syllabus": true,
@@ -717,7 +758,7 @@
     "id": "cat-2019-s1-q79",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "Let x and y be positive real numbers such that log5 (x + y) + log5 (x − y) = 3, and log2 y − log2 x = 1 − log2 3. Then xy equals",
+    "stem": "Let x and y be positive real numbers such that log5(x + y) + log5(x - y) = 3, and log2y - log2x = 1 - log23. Then xy equals",
     "explanation": "(x+y)(x-y)=125 and y/x=2/3 give x=15, y=10, hence xy=150.",
     "status": "verified",
     "in_syllabus": true,
@@ -759,7 +800,7 @@
     "id": "cat-2019-s1-q78",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "If the rectangular faces of a brick have their diagonals in the ratio 3 : 2√3 : √15, then the ratio of the length of the shortest edge of the brick to that of its longest edge is",
+    "stem": "If the rectangular faces of a brick have their diagonals in the ratio 3 : 2 \\\\sqrt{3}) : \\\\sqrt{15}), then the ratio of the length of the shortest edge of the brick to that of its longest edge is",
     "explanation": "Squaring the ratio 3 : 2sqrt3 : sqrt15 gives 9 : 12 : 15 for the face diagonals, i.e. a2+b2=9, b2+c2=12, a2+c2=15; so b2=3, a2=6, c2=9 and shortest:longest = sqrt3:3 = 1:sqrt3.",
     "status": "verified",
     "in_syllabus": true,
@@ -801,7 +842,7 @@
     "id": "cat-2019-s1-q85",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "The product of the distinct roots of |x^2 - x - 6| = x + 2 is",
+    "stem": "The product of the distinct roots of |x2 - x - 6| = x + 2 is",
     "explanation": "|x2-x-6| = x+2 gives x = 4 and x = -2 (the negative branch yields nothing extra), so the product of the distinct roots is -8.",
     "status": "verified",
     "in_syllabus": true,
@@ -824,7 +865,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve chose '-8', the key says '-16'; the key stands a blind solve chose '-8', the key says '-16'; the key stands a blind solve chose '-8', the key says '-16'; the key stands a blind solve chose '-8', the key says '-16'; the key stands a blind solve chose '-8', the key says '-16'; the key stands a blind solve chose '-8', the key says '-16'; the key stands a blind solve chose '-8', the key says '-16'; the key stands a blind solve chose '-8', the key says '-16'; the key stands a blind solve chose '-8', the key says '-16'; the key stands a blind solve chose '-8', the key says '-16'; the key stands a blind solve chose '-8', the key says '-16'; the key stands",
+      "notes": "a blind solve chose '-8', the key says '-16'; the key stands",
       "explanation_source": "publisher's write-up in the answer key",
       "blind_solve": "-8",
       "solver_agrees": []
@@ -926,7 +967,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "In a class, 60% of the students are girls and the rest are boys. There are 30 more girls than boys. If 68% of the students, including 30 boys,pass an examination, the percentage of the girls who do not pass is [TITA]",
-    "explanation": "Let the boys are x. So girls are x + 30 Total students = 2x + 30 Given that (2x + 30) × 0.6 = x + 30 ⇒ 1.2x + 18 = x + 30 ⇒ 0.2x = 12 ⇒ x = 60 ∴ Boys = 60 and girls = 90 ∴ Total students = 150 Students who passed the exam = 68% of 150 = 102 ∴ Girls passed the exam = 102 - 30 = 72 ∴ Girls who failed = 90 - 72 = 18",
+    "explanation": "Let the total number of students be T. Girls are 60% and boys 40%, and girls - boys = 30, so 0.2T = 30 and T = 150. Hence girls = 90 and boys = 60. Total pass: 68% of 150 = 102. Since 30 of these are boys, girls passing = 102 - 30 = 72. Girls not passing = 90 - 72 = 18, so the percentage of girls who do not pass = 18/90 * 100 = 20%.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -947,9 +988,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "20",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -965,7 +1010,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "With rectangular axes of coordinates, the number of paths from (1,1) to (8,10) via (4,6), where each step from any point (x,y) is either to (x,y+1) or to (x+1,y) is [TITA]",
-    "explanation": "We want to go to (1, 1) to (8, 10) through (4, 6) So, first we will go to (1, 1) to (4, 6) and then (4, 6) to (8, 10) And from (4, 6) to (8, 10) we have 4 + 4 = 8 ways So, total 56 × 70 = 3920 ways",
+    "explanation": "Paths from (1,1) to (4,6) need 3 steps right and 5 steps up, i.e. C(8,3) = 56 paths. Paths from (4,6) to (8,10) need 4 steps right and 4 steps up, i.e. C(8,4) = 70 paths. The total number of paths via (4,6) is 56 * 70 = 3920.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -986,9 +1031,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3920",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1004,7 +1053,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "Let T be the triangle formed by the straight line 3x + 5y - 45 = 0 and the coordinate axes. Let the circumcircle of T have radius of length L, measured in the same unit as the coordinate axes. Then, the integer closest to L is [TITA]",
-    "explanation": "Plotting the equation of given line, 3x + 5y - 45 = 0 At x = 0, y = 9 and at y = 0, x = 15 => A (0, 9) and B (15, 0) are points lying on coordinate axes where the line cuts the coordinate axes Length of the hypotenuse AB = √(152 + 92) ≈ 17.5 Hence, Circumradius = 1/2 × hypotenuse (AB) = 1/2 × 17.5 = 8.75 ≈ 9",
+    "explanation": "The line 3x + 5y - 45 = 0 meets the x-axis at (15, 0) and the y-axis at (0, 9). So T is a right triangle with legs 15 and 9 and hypotenuse sqrt(15^2 + 9^2) = sqrt(225 + 81) = sqrt(306) ~ 17.4929. The circumradius of a right triangle is half its hypotenuse, so L = sqrt(306)/2 ~ 8.7464. The integer closest to L is 9.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1025,9 +1074,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "9",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1043,7 +1096,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "For any positive integer n, let f(n) = n(n + 1) if n is even, and f(n) = n + 3 if n is odd. If m is a positive integer such that 8f(m + 1) - f(m) = 2, then m equals [TITA]",
-    "explanation": "Case I: If 'm' is odd :- m + 1 is even ∴ 8 f(m+1) - f(m) = 2 ⇒ 8 (m+1) (m+2) - (m + 3) = 2 ⇒ 8(m2 + 3m + 2) - m - 5 = 0 ⇒ 8m2 + 24m +16 - m - 5 = 0 ⇒ 8m2 + 23m + 11 = 0 Its discriminant = (23)2 - 4 × 8 × 11 = 529 - 352 = 177 As the discriminant is not a perfect square, so we will not get integral values of 'm'. Case II: If 'm' is even :- m +1 is odd ∴ 8 f(m+1) - f(m) = 2 ⇒ 8(m+4) - m(m+1) = 2 ⇒ 8m + 32 - m2 - m = 2 ⇒ m2 - 7m - 30 = 0 ⇒ (m -10) (m+3) = 0 ⇒ m = 10, -3 A 'm' is +ve integer ⇒ m = 10 Actual CAT 2019 Slot I (Answer Keys)",
+    "explanation": "If m is even, f(m) = m(m+1) and m+1 is odd so f(m+1) = (m+1)+3 = m+4. Then 8(m+4) - m(m+1) = 2 gives 8m + 32 - m^2 - m = 2, i.e. m^2 - 7m - 30 = 0, so (m-10)(m+3) = 0 and m = 10 (the positive even solution). If m were odd, f(m) = m+3 and f(m+1) = (m+1)(m+2), giving 8(m+1)(m+2) - (m+3) = 2, i.e. 8m^2 + 23m + 11 = 0, whose discriminant 23^2 - 4*8*11 = 177 is not a perfect square, so no odd solution exists. Check m = 10: f(11) = 14, f(10) = 110, and 8*14 - 110 = 2. So m = 10.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1064,9 +1117,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "10",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1082,7 +1139,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A person invested a total amount of Rs 15 lakh. A part of it was invested in a fixed deposit earning 6% annual interest, and the remaining amount was invested in two other deposits in the ratio 2 : 1, earning annual interest at the rates of 4% and 3%, respectively. If the total annual interest income is Rs 76000 then the amount (in Rs lakh) invested in the fixed deposit was [TITA]",
-    "explanation": "Total = 15 lakh Let the amount invested in fixed deposit be = x at 6% SI Remaining amount = 15-x… which was invested in 2:1 at rates 4% and 3% per annum. So amount invested at 4% pa = 2/3 (15-x) Amount invested at 3% pa = 1/3 (15-x) Total interest after 1 year = 76000 = 0.76 lakh So, (x×6×1)/100 + [2/3(15-x)×4×1]/100 + [1/3(15-x)×3×1]/100 = 0.76 x = 9 lakh So 9 lakh will be the answer.",
+    "explanation": "Let x be the amount (in Rs lakh) in the fixed deposit at 6%. The remaining (15 - x) is split in the ratio 2:1 between the 4% and 3% deposits, so the 4% deposit has (2/3)(15 - x) and the 3% deposit has (1/3)(15 - x). Total interest in Rs lakh is 0.76, so: 0.06x + 0.04*(2/3)(15 - x) + 0.03*(1/3)(15 - x) = 0.76. Multiplying by 3: 0.18x + 0.08(15 - x) + 0.03(15 - x) = 2.28, i.e. 0.18x + 11(15 - x)/100 = 2.28. Multiplying by 100: 18x + 11(15 - x) = 228, so 18x + 165 - 11x = 228, giving 7x = 63 and x = 9. So Rs 9 lakh was in the fixed deposit.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1103,9 +1160,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "9",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1121,7 +1182,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "If a1 + a2 + a3 + ... + an = 3(2n+1 - 2), then a11 equals [TITA]",
-    "explanation": "a1 = 6 a1 + a2 = 18 a2 = 12 a1 + a2 + a3 = 42 a3 = 24 a1 + a2 + a3 + a4 = 90 a4 = 48 So a1, a2, a3, a4…an are in GP with ratio 2. So a11 = 6 (210) = 6(1024) = 6144",
+    "explanation": "With S(n) = a1 + ... + an = 3*(2^(n+1) - 2), the nth term is a_n = S(n) - S(n-1) = 3*(2^(n+1) - 2) - 3*(2^n - 2) = 3*2^n. Hence a_11 = 3*2^11 = 3*2048 = 6144.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1142,9 +1203,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "6144",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1160,7 +1225,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "In a race of three horses, the first beat the second by 11 metres and the third by 90 metres. If the second beat the third by 80 metres, what was the length, in metres, of the racecourse? [TITA]",
-    "explanation": "Actual CAT 2019 Slot I (Answer Keys) Explanation:- A beat B by 11 and A beat C by 90m. That means B is already 79 m ahead of C. Now B will beat C by 80m and B is already 79m ahead so B will gain 1m lead in next 11m. So lead of 80m will be in the span of 80 × 11 = 880m",
+    "explanation": "Let the course length be L metres, and let the speeds of the three horses be v1, v2, v3. When horse 1 finishes (covers L), horse 2 has covered L - 11 and horse 3 has covered L - 90, so v2/v1 = (L-11)/L and v3/v1 = (L-90)/L. When horse 2 covers L, horse 3 has covered L - 80, so v3/v2 = (L-80)/L. Combining: (L-90)/L = [(L-11)/L]*[(L-80)/L], i.e. (L-90)L = (L-11)(L-80) = L^2 - 91L + 880. That gives L^2 - 90L = L^2 - 91L + 880, so L = 880. The racecourse was 880 metres long.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1181,9 +1246,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "880",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1199,7 +1268,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "Let S be the set of all points (x,y) in the x-y plane such that |x| + |y| ≤ 2 and |x| ≥ 1. Then, the area, in square units, of the region represented by S equals [TITA]",
-    "explanation": "Actual CAT 2019 Slot I (Answer Keys) Explanation:- Here we have required area shaded in blue where we have 4 triangle having height = 1 and base = 1 So total area = 4 × (1/2 × 1 × 1) = 2 units",
+    "explanation": "The region |x| + |y| <= 2 is a diamond with vertices (+-2, 0), (0, +-2). Imposing |x| >= 1 cuts off the left and right tips and keeps two congruent triangles: for x between 1 and 2 we need |y| <= 2 - x, giving a triangle with vertices (1, -1), (1, 1), (2, 0), of area (1/2)*2*1 = 1. The mirror triangle for x between -2 and -1 also has area 1. Total area = 1 + 1 = 2 square units.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1220,9 +1289,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1238,7 +1311,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Three men and eight machines can finish a job in half the time taken by three machines and eight men to finish the same job. If two machines can finish the job in 13 days, then how many men can finish the job in 13 days? [TITA]",
-    "explanation": "It is given that (3M + 8MC) × x = (8M + 3MC) × 2x ⇒ 3M + 8MC = 16M + 6MC ⇒ 13M = 2MC 2 Machines can do the work in 13 days ⇒ 1 Machine can do it in 26 days So 13/2 Men can do the work in 26 days ⇒ 13 Men can do it in 13 days",
+    "explanation": "Let one man's rate be m jobs/day and one machine's rate be k jobs/day. Time for 3 men + 8 machines is 1/(3m + 8k) and for 3 machines + 8 men it is 1/(3k + 8m). The first is half the second: 1/(3m+8k) = (1/2)*(1/(3k+8m)), so 2(3k + 8m) = 3m + 8k, giving 6k + 16m = 3m + 8k, hence 13m = 2k and k = 6.5m. Two machines finish the job in 13 days, so the job size is 2k*13 = 26k. If x men finish it in 13 days, x*m*13 = 26k = 26*6.5m, so x = 169/13 = 13 men.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1259,13 +1332,103 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "13",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
       "13"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s1-q71",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Consider a function f satisfying f(x + y) = f(x) f(y) where x, y are positive integers, and f(1) = 2. If f(a+1) + f(a+2) +…….+ f(a+n) = 16 (2^n - 1) then a is equal to (type in box)",
+    "explanation": "f(x + y) = f(x)f(y) with f(1) = 2 makes f a completely multiplicative function on positive integers, so f(n) = f(1)^n = 2^n. Then f(a+1) + f(a+2) + ... + f(a+n) = 2^(a+1) + 2^(a+2) + ... + 2^(a+n) = 2^(a+1)(2^n - 1). Equating with 16(2^n - 1) and cancelling (2^n - 1) gives 2^(a+1) = 16 = 2^4, so a + 1 = 4 and a = 3.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 1",
+      "year": 2019,
+      "version": "Slot 1",
+      "number": 71,
+      "file": "sources/cat/2019/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 71,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "3"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s1-q76",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "The number of solution to the equation |x|(6x^2 + 1) = 5x^2 is (type in box)",
+    "explanation": "Solve |x|(6x^2 + 1) = 5x^2. x = 0 satisfies both sides (0 = 0), giving one solution. For x > 0, divide by x: 6x^2 + 1 = 5x, i.e. 6x^2 - 5x + 1 = 0 = (3x - 1)(2x - 1), so x = 1/3 and x = 1/2. For x < 0, |x| = -x, so 6x^2 + 1 = -5x, i.e. 6x^2 + 5x + 1 = 0 = (3x + 1)(2x + 1), so x = -1/3 and x = -1/2. The solution set is {0, 1/3, 1/2, -1/3, -1/2}, giving 5 solutions.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 1",
+      "year": 2019,
+      "version": "Slot 1",
+      "number": 76,
+      "file": "sources/cat/2019/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 76,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "5",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "5"
     ],
     "scoring": {
       "correct": 3,

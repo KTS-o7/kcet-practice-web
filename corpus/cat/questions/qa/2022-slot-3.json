@@ -3,7 +3,7 @@
     "id": "cat-2022-s3-q58",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "Suppose k is any integer such that the equation 2x2 + kx + 5 = 0 has no real roots and the equation x2 + (k - 5) x + 1 = 0 has two distinct real roots for x. Then, the number of possible values of k is",
+    "stem": "Suppose $k$ is any integer such that the equation $2 x^2+k x+5=0$ has no real roots and the equation $x^2+(k-5) x+1=0$ has two distinct real roots for $x$. Then, the number of possible values of $k$ is",
     "explanation": "2x^2 + kx + 5 = 0 has no real roots => k^2 - 4*2*5 < 0 => k^2 < 40 => k = -6 ... 6 (integers). x^2 + (k-5)x + 1 = 0 has two distinct real roots => (k-5)^2 - 4 > 0 => |k - 5| > 2 => k < 3 or k > 7. Intersecting with -6 <= k <= 6: k = -6, -5, -4, -3, -2, -1, 0, 1, 2 - nine values (the k > 7 branch is empty).",
     "status": "verified",
     "in_syllabus": true,
@@ -85,7 +85,7 @@
     "id": "cat-2022-s3-q66",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "Nitu has an initial capital of Rs. 20,000. Out of this, she invests Rs. 8,000 at 5.5% in bank A, Rs. 5,000 at 5.6% in bank B and the remaining amount at x% in bank C, each rate being simple interest per annum. Her combined annual interest income from these investments is equal to 5% of the initial capital. If she had invested her entire initial capital in back C alone, then her annual interest income, in rupees, would have been",
+    "stem": "Nitu has an initial capital of $₹ 20,000$. Out of this, she invests $₹ 8,000$ at $5.5 \\%$ in bank $A, ₹ 5,000$ at $5.6 \\%$ in bank $B$ and the remaining amount at $x \\%$ in bank $\\mathrm{C}$, each rate being simple interest per annum. Her combined annual interest income from these investments is equal to $5 \\%$ of the initial capital. If she had invested her entire initial capital in bank C alone, then her annual interest income, in rupees, would have been",
     "explanation": "Interest from bank A = 8000 * 5.5% = 440; from bank B = 5000 * 5.6% = 280. Combined interest equals 5% of the initial 20000 = 1000, so the remaining 7000 in bank C must earn 1000 - 440 - 280 = 280, i.e. 7000 * x% = 280 => x = 4%. Had the entire 20000 been in bank C, the annual interest would be 20000 * 4% = 800.",
     "status": "verified",
     "in_syllabus": true,
@@ -205,10 +205,92 @@
     "answer": 0
   },
   {
+    "id": "cat-2022-s3-q65",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "If $(3+2 \\sqrt{2})$ is a root of the equation $a x^2+b x+c=0$, and $(4+2 \\sqrt{3})$ is a root of the equation $a y^2+m y+n=0$, where $a, b, c, m$ and $n$ are integers, then the value of $\\left(\\frac{b}{m}+\\frac{c-2 b}{n}\\right)$ is",
+    "explanation": "With (3 + 2sqrt2) a root of ax^2 + bx + c = 0 and integer coefficients, 3 - 2sqrt2 is the other root, so b = -6a and c = a. Likewise (4 + 2sqrt3) being a root of ay^2 + my + n = 0 gives m = -8a and n = 4a. Then b/m = 3/4 and (c - 2b)/n = 13/4, so the value asked for is 3/4 + 13/4 = 4.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 3",
+      "year": 2022,
+      "version": "Slot 3",
+      "number": 65,
+      "file": "sources/cat/2022/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 65,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "1",
+      "3",
+      "0",
+      "4"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "cat-2022-s3-q63",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "If $c=\\frac{16 x}{y}+\\frac{49 y}{x}$ for some non-zero real numbers $x$ and $y$, then $c$ cannot take the value",
+    "explanation": "Writing t = x/y (non-zero), c = 16t + 49/t. For t > 0 the minimum is 2*sqrt(16*49) = 56, and for t < 0 the maximum is -56; so c always lies outside (-56, 56). Of the choices -70, 60 and -60 are attainable, but -50 lies in the excluded range, so c cannot be -50.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 3",
+      "year": 2022,
+      "version": "Slot 3",
+      "number": 63,
+      "file": "sources/cat/2022/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 63,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "-50",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "-70",
+      "60",
+      "-50",
+      "-60"
+    ],
+    "answer": 2
+  },
+  {
     "id": "cat-2022-s3-q45",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "A group of N people worked on a project. They finished 35% of the project by working 7 hours a day for 10 days. Thereafter, 10 people left the group and the remaining people finished the rest of the project in 14 days by working 10 hours a day. Then the value of N is",
+    "stem": "A group of $N$ people worked on a project. They finished $35 \\%$ of the project by working 7 hours a day for 10 days. Thereafter, 10 people left the group and the remaining people finished the rest of the project in 14 days by working 10 hours a day. Then the value of $N$ is",
     "explanation": "Take total work = 100 units. First phase: N people x 7 hours x 10 days = 70N person-hours does 35 units, so 1 unit = 2N person-hours. Second phase: (N - 10) people x 10 hours x 14 days = 140(N - 10) person-hours must do the remaining 65 units = 130N person-hours. So 140N - 1400 = 130N => 10N = 1400 => N = 140.",
     "status": "verified",
     "in_syllabus": true,
@@ -249,7 +331,7 @@
     "id": "cat-2022-s3-q54",
     "subject": "qa",
     "chapter": "geometry",
-    "stem": "In a triangle ABC, AB = AC = 8cm. A circle drawn with BC as diameter passes through A. Another circle drawn with center at A passes through B and C. Then the area, in sq. cm, of the overlapping region between the two circles is",
+    "stem": "In a triangle $\\mathrm{ABC}, \\mathrm{AB}=\\mathrm{AC}=8 \\mathrm{cm}$. A circle drawn with $\\mathrm{BC}$ as diameter passes through $\\mathrm{A}$. Another circle drawn with center at A passes through B and $\\mathrm{C}$. Then the area, in sq. $\\mathrm{cm}$, of the overlapping region between the two circles is",
     "explanation": "The circle with BC as diameter passes through A, so angle BAC = 90 degrees (Thales). With AB = AC = 8, BC = 8*sqrt(2), so the first circle has centre O (midpoint of BC) and radius r = 4*sqrt(2); the second circle is centred at A with radius R = 8. The distance AO is the altitude to the hypotenuse = (8*8)/(8*sqrt(2)) = 4*sqrt(2), which equals r. Applying the two-circle overlap formula with d = 4*sqrt(2), R = 8, r = 4*sqrt(2): the half-angle terms are cos^-1((d^2 + R^2 - r^2)/(2dR)) = cos^-1(0) = 90 degrees and cos^-1((d^2 + r^2 - R^2)/(2dr)) = cos^-1(1/sqrt(2)) = 45 degrees, and the triangle term is (1/2)*sqrt((-d+R+r)(d+R-r)(d-R+r)(d+R+r)) = (1/2)*sqrt(8*8*(8sqrt(2)-8)(8sqrt(2)+8)) = (1/2)*sqrt(64*64) = 32. Overlap = 64*(pi/4) + 32*(pi/2) - 32 = 16pi + 16pi - 32 = 32pi - 32 = 32(pi - 1) sq cm.",
     "status": "verified",
     "in_syllabus": true,
@@ -367,5 +449,299 @@
       "3 x 2  6x  10"
     ],
     "answer": 1
+  },
+  {
+    "id": "cat-2022-s3-q52",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Bob can finish a job in 40 days, if he works alone. Alex is twice as fast as Bob and thrice as fast as Cole in the same job. Suppose Alex and Bob work together on the first day, Bob and Cole work together on the second day, Cole and Alex work together on the third day, and then, they continue the work by repeating this three-day roster, with Alex and Bob working together on the fourth day, and so on. Then, the total number of days Alex would have worked when the job gets finished, is",
+    "explanation": "Rates: Bob 1/40, Alex 1/20, Cole 1/60. One 3-day cycle (Alex+Bob, Bob+Cole, Cole+Alex) = 3/40+1/24+1/15 = 11/60; after 15 days 110/120 is done, day 16 adds 9/120 leaving 1/120, so the job ends on day 17 (a Bob+Cole day). Alex works on days 1,3,4,6,7,9,10,12,13,15,16 = 11 days.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 3",
+      "year": 2022,
+      "version": "Slot 3",
+      "number": 52,
+      "file": "sources/cat/2022/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 52,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "11",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "11"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2022-s3-q57",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "In an examination, the average marks of students in sections A and B are 32 and 60, respectively. The number of students in section A is 10 less than that in section B. If the average marks of all the students across both the sections combined is an integer, then the difference between the maximum and minimum possible number of students in section A is",
+    "explanation": "Combined average = (92n+600)/(2n+10) = 46 + 70/(n+5), an integer only when n+5 divides 70, giving n = 2, 5, 9, 30, 65. Max n = 65, min n = 2, difference = 63.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 3",
+      "year": 2022,
+      "version": "Slot 3",
+      "number": 57,
+      "file": "sources/cat/2022/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 57,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "63",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "63"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2022-s3-q51",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "Suppose the medians BD and CE of a triangle ABC intersect at a point O. If area of triangle ABC is 108 sq. cm., then, the area of the triangle EOD, in sq. cm., is",
+    "explanation": "D and E are midpoints of AC and AB and O is the centroid; with A=(0,0), B=(2,0), C=(0,2) the area of EOD is 1/6 while ABC is 2, i.e. 1/12 of ABC. So area EOD = 108/12 = 9.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 3",
+      "year": 2022,
+      "version": "Slot 3",
+      "number": 51,
+      "file": "sources/cat/2022/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 51,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "9",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "9"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2022-s3-q48",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Moody takes 30 seconds to finish riding an escalator if he walks on it at his normal speed in the same direction. He takes 20 seconds to finish riding the escalator if he walks at twice his normal speed in the same direction. If Moody decides to stand still on the escalator, then the time, in seconds, needed to finish riding the escalator is",
+    "explanation": "L = 30(v+e) and L = 20(2v+e) give e = v; then L = 60v, so standing still on the escalator takes L/e = 60 seconds.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 3",
+      "year": 2022,
+      "version": "Slot 3",
+      "number": 48,
+      "file": "sources/cat/2022/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 48,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "60",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "60"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2022-s3-q64",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "The average of all 3-digit terms in the arithmetic progression 38, 55, 72, ..., is",
+    "explanation": "The AP has d = 17; its 3-digit terms run from 106 (k=4) to 990 (k=56), i.e. 53 terms, whose average = (106+990)/2 = 548.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 3",
+      "year": 2022,
+      "version": "Slot 3",
+      "number": 64,
+      "file": "sources/cat/2022/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 64,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "548",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "548"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2022-s3-q60",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "A school has less than 5000 students and if the students are divided equally into teams of either 9 or 10 or 12 or 25 each, exactly 4 are always left out. However, if they are divided into teams of 11 each, no one is left out. The maximum number of teams of 12 each that can be formed out of the students in the school is",
+    "explanation": "N must be 4 mod 9, 10, 12 and 25, so N = 4 mod 900, and divisible by 11; below 5000 the only fit is N = 1804. Teams of 12 = (1804-4)/12 = 150.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 3",
+      "year": 2022,
+      "version": "Slot 3",
+      "number": 60,
+      "file": "sources/cat/2022/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 60,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "150",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "150"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2022-s3-q46",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "A donation box can receive only cheques of ₹100, ₹250, and ₹500. On one good day, the donation box was found to contain exactly 100 cheques amounting to a total sum of ₹15250. Then, the maximum possible number of cheques of ₹500 that the donation box may have contained, is",
+    "explanation": "Let x, y, z = cheques of 100, 250, 500. x+y+z = 100 and 2x+5y+10z = 305 give 3y+8z = 105, so z <= 12 (z = 13 would need y = 1/3). z = 12, y = 3, x = 85 works, so the maximum number of Rs.500 cheques is 12.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 3",
+      "year": 2022,
+      "version": "Slot 3",
+      "number": 46,
+      "file": "sources/cat/2022/slot-3/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 46,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "12",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "12"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
   }
 ]

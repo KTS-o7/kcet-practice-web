@@ -2,8 +2,8 @@
   {
     "id": "cat-2018-s1-q39",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "Which of the following statements MUST be true? 1. Jatin's composite score was more than that of Danish. 2. Indu scored less than Chetna in DI. 3. Jatin scored more than Indu in GA.",
+    "chapter": "data-interpretation",
+    "stem": "A company administers a written test comprising of three sections of 20 marks each – Data Interpretation (DI), Written English (WE) and General Awareness (GA), for recruitment. A composite score for a candidate (out of 80) is calculated by doubling her marks in DI and adding it to the sum of her marks in the other two sections. Candidates who score less than 70% marks in two or more sections are disqualified. From among the rest, the four with the highest composite scores are recruited. If four or less candidates qualify, all who qualify are recruited. Ten candidates appeared for the written test. Their marks in the test are given in the table below. Some marks in the table are missing, but the following facts are known: 1. No two candidates had the same composite score. 2. Ajay was the unique highest scorer in WE. 3. Among the four recruited, Geeta had the lowest composite score. 4. Indu was recruited.\n\nWhich of the following statements MUST be true? 1.Jatin's composite score was more than that of Danish. 2.Indu scored less than Chetna in DI. 3.Jatin scored more than Indu in GA.",
     "explanation": "Jatin and Indu scored 100% in exactly one section, So Jatin must have scored 20 in DI. Composite score of Jatin = 20(2) + 16 + 14 = 70 and he will be recruited as he scores more than Indu and it is given that Indu is recruited. Indu's score will be 70 – 10 = 60. Indu scored 100% in exactly one section but that cannot be DI because If Indu scores 20 in DI, Indus's score in GA = 60 – 40 – 8 = 12 In this case, Indu will not qualify as she will have two sections with less than 70%. So she must have scored 20 in GA Indu’s score in DI= (60 - 20-8)/2= 16 So Danish, Harini and Indu scored 20 in GA Score of Danish is 2(8) + 15 + 20 = 51 Hence, Score of Ajay is 2(8) + 20 + 16 = 52 because Ajay is unique highest scorer in WE section, so he must have scored 19 or 20 but 19 is not possible because in that case composite score of Ajay would also become 51, which is not possible. Chetna’s composite score = 19(2) + 4 + 12 = 54 but she is not recruited as she scored less than 70% in two sections. Ester’s composite score = 12(2) + 18 + 16 = 58 so Ester also is recruited. Geeta is recruited with lowest composite score, So she must have scored more than Ajay. Maximum possible composite score of Geeta can be 54, but 54 is not possible. So Geeta’s composite score= 14(2) + 19 + 6 = 53 DI WE GA SCORE A 8 20 16 52 B 9 11 Actual CAT 2018 Slot I (Answer Keys) C 19 4 12 54 D 8 15 20 51 E 12 18 16 58 F 15 7 10 47 G 14 19 6 53 H 5 20 I 16 8 20 60 J 20 16 14 70 (Jatin's composite score was more than that of Danish) and (Indu scored less than Chetan in DI).",
     "status": "verified",
     "in_syllabus": true,
@@ -41,7 +41,7 @@
     "id": "cat-2018-s1-q40",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "Which of the following statements MUST be FALSE?",
+    "stem": "5. Danish, Harini, and Indu had scored the same marks the in GA.\n6. Indu and Jatin both scored 100% in exactly one section and Jatin's composite score was 10 more than Indu's.\nMarks out of 20\nCandidate\nDI WE GA\nAjay 8 16\nBala 9 11\nChetna 19 4 12\nDanish 8 15\nEster 12 18 16\nFalak 15 7 10\nGeeta 14 6\nHarini 5\nIndu 8\nJatin 16 14\nWhich of the following statements MUST be true?\n1. Jatin's composite score was more than that of Danish.\n2. Indu scored less than Chetna in DI.\n3. Jatin scored more than Indu in GA.\nA) Both 1 and 2 B) Only 2 C) Both 2 and 3 D) Only 1\n\nWhich of the following statements MUST be FALSE?",
     "explanation": "Jatin and Indu scored 100% in exactly one section, So Jatin must have scored 20 in DI. Composite score of Jatin = 20(2) + 16 + 14 = 70 and he will be recruited as he scores more than Indu and it is given that Indu is recruited. Indu's score will be 70 – 10 = 60. Indu scored 100% in exactly one section but that cannot be DI because If Indu scores 20 in DI, Indus's score in GA = 60 – 40 – 8 = 12 In this case, Indu will not qualify as she will have two sections with less than 70%. So she must have scored 20 in GA Indu’s score in DI= (60 - 20-8)/2= 16 So Danish, Harini and Indu scored 20 in GA Score of Danish is 2(8) + 15 + 20 = 51 Hence, Score of Ajay is 2(8) + 20 + 16 = 52 because Ajay is unique highest scorer in WE section, so he must have scored 19 or 20 but 19 is not possible because in that case composite score of Ajay would also become 51, which is not possible. Chetna’s composite score = 19(2) + 4 + 12 = 54 but she is not recruited as she scored less than 70% in two sections. Ester’s composite score = 12(2) + 18 + 16 = 58 so Ester also is recruited. Geeta is recruited with lowest composite score, So she must have scored more than Ajay. Maximum possible composite score of Geeta can be 54, but 54 is not possible. So Geeta’s composite score= 14(2) + 19 + 6 = 53 DI WE GA SCORE A 8 20 16 52 B 9 11 C 19 4 12 54 D 8 15 20 51 E 12 18 16 58 F 15 7 10 47 G 14 19 6 53 H 5 20 I 16 8 20 60 J 20 16 14 70 Bala scored same as Jatin in DI must be false because if Bala scores 20 in DI then composite score of Bala will be = 20(2)+9+11= 60 which will be same as that of Indu.",
     "status": "verified",
     "in_syllabus": true,
@@ -79,7 +79,7 @@
     "id": "cat-2018-s1-q51",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "What best can be said about the number of satellites serving C?",
+    "stem": "5. The number of pumps where high contamination levels were recorded was twice the number of pumps where low\ncontamination levels were recorded.\nIf contamination level at P15 was recorded as medium, then which of the following MUST be FALSE?\nA) Contamination levels at P13 and P17 were recorded as the same\nB) Contamination levels at P11 and P16 were recorded as the same\nC) Contamination levels at P10 and P14 were recorded as the same\nD) Contamination level at P14 was recorded to be higher than that at P15\n\nWhat best can be said about the number of satellites serving C?",
     "explanation": "It is given that the satellites serving either B, C or S do not serve O. From (1), let the number of satellites serving B, C and S be 2K, K, K respectively. Let the number of satellites exclusively serving B be x. From (3), the number of satellites exclusively serving C and exclusively serving S will each be 0.3x From (4), the number of satellites serving O is same as the number of satellites serving only C and S. Let that number be y. Since the number of satellites serving C is same as the number of satellites serving S, we can say that (number of satellites serving only B and C) + 0.3x + 100 + y = (number of satellites serving only B and S) + 0.3x + 100 + y ∴ Let the number of satellites serving only B and C = the number of satellites serving only B and S = z Therefore, the venn diagram will be as follows Given that there are a total of 1600 satellites ⇒x + z + 0.3x + z + 100 + y + 0.3x + y = 1600 1.6x + 2y + 2z = 1500 --------------- (1) Also K = 0.3x + z + y +100 Satellites serving B = 2K = x + 2z + 100 Actual CAT 2018 Slot I (Answer Keys) ⇒2(0.3x + z + y + 100) = x + 2z + 100 0.4x = 2y + 100 x = 5y + 250 -----------(2) Substituting (2) in (1), we will get 1.6 (5y + 250) + 2y + 2z = 1500 10y + 2z = 1100 z = 550 – 5y ------------ (3) The number of satellites serving C = z + 0.3x + 100 + y = (550 – 5y) + 0.3(5y + 250) + 100 + y = 725 – 2.5y This number will be maximum when y is minimum. Minimum value of y is 0. ∴ The maximum number of satellites serving C will be 725. From (3), z = 550 – 5y Since the number of satellites cannot be negative, z ≥ 0 550 – 5y ≥ 0 y ≤ 110. ∴ Maximum value of y is 110. When y = 110, the number of satellites serving C will be 725 – 2.5 × 110 = 450. This will be the minimum number of satellites serving C. The number of satellites serving C must be between 450 and 725.",
     "status": "verified",
     "in_syllabus": true,
@@ -117,7 +117,7 @@
     "id": "cat-2018-s1-q52",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "What is the minimum possible number of satellites serving B exclusively?",
+    "stem": "5. The number of pumps where high contamination levels were recorded was twice the number of pumps where low\ncontamination levels were recorded.\nIf contamination level at P15 was recorded as medium, then which of the following MUST be FALSE?\nA) Contamination levels at P13 and P17 were recorded as the same\nB) Contamination levels at P11 and P16 were recorded as the same\nC) Contamination levels at P10 and P14 were recorded as the same\nD) Contamination level at P14 was recorded to be higher than that at P15\n\nWhat is the minimum possible number of satellites serving B exclusively?",
     "explanation": "It is given that the satellites serving either B, C or S do not serve O. From (1), let the number of satellites serving B, C and S be 2K, K, K respectively. Let the number of satellites exclusively serving B be x. From (3), the number of satellites exclusively serving C and exclusively serving S will each be 0.3x From (4), the number of satellites serving O is same as the number of satellites serving only C and S. Let that number be y. Since the number of satellites serving C is same as the number of satellites serving S, we can say that (number of satellites serving only B and C) + 0.3x + 100 + y = (number of satellites serving only B and S) + 0.3x + 100 + y ∴ Let the number of satellites serving only B and C = the number of satellites serving only B and S = z Therefore, the venn diagram will be as follows Given that there are a total of 1600 satellites ⇒x + z + 0.3x + z + 100 + y + 0.3x + y = 1600 1.6x + 2y + 2z = 1500 --------------- (1) Also K = 0.3x + z + y +100 Satellites serving B = 2K = x + 2z + 100 ⇒2(0.3x + z + y + 100) = x + 2z + 100 0.4x = 2y + 100 x = 5y + 250 -----------(2) Substituting (2) in (1), we will get 1.6 (5y + 250) + 2y + 2z = 1500 10y + 2z = 1100 z = 550 – 5y ------------ (3) From 2, the number of satellites serving B exclusively is x = 5y + 250 This is minimum when y is minimum. Actual CAT 2018 Slot I (Answer Keys) Minimum value of y = 0. ∴ The minimum number of satellites serving B exclusively = 5 × 0 + 250 = 250.",
     "status": "verified",
     "in_syllabus": true,
@@ -155,7 +155,7 @@
     "id": "cat-2018-s1-q53",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "If at least 100 of the 1600 satellites were serving O, what can be said about the number of satellites serving S?",
+    "stem": "5. The number of pumps where high contamination levels were recorded was twice the number of pumps where low\ncontamination levels were recorded.\nIf contamination level at P15 was recorded as medium, then which of the following MUST be FALSE?\nA) Contamination levels at P13 and P17 were recorded as the same\nB) Contamination levels at P11 and P16 were recorded as the same\nC) Contamination levels at P10 and P14 were recorded as the same\nD) Contamination level at P14 was recorded to be higher than that at P15\n\nIf at least 100 of the 1600 satellites were serving O, what can be said about the number of satellites serving S?",
     "explanation": "It is given that the satellites serving either B, C or S do not serve O. From (1), let the number of satellites serving B, C and S be 2K, K, K respectively. Let the number of satellites exclusively serving B be x. From (3), the number of satellites exclusively serving C and exclusively serving S will each be 0.3x From (4), the number of satellites serving O is same as the number of satellites serving only C and S. Let that number be y. Since the number of satellites serving C is same as the number of satellites serving S, we can say that (number of satellites serving only B and C) + 0.3x + 100 + y = (number of satellites serving only B and S) + 0.3x + 100 + y ∴ Let the number of satellites serving only B and C = the number of satellites serving only B and S = z Therefore, the venn diagram will be as follows Given that there are a total of 1600 satellites ⇒x + z + 0.3x + z + 100 + y + 0.3x + y = 1600 1.6x + 2y + 2z = 1500 --------------- (1) Also K = 0.3x + z + y +100 Satellites serving B = 2K = x + 2z + 100 ⇒2(0.3x + z + y + 100) = x + 2z + 100 0.4x = 2y + 100 x = 5y + 250 -----------(2) Substituting (2) in (1), we will get 1.6 (5y + 250) + 2y + 2z = 1500 10y + 2z = 1100 z = 550 – 5y ------------ (3) Given that at least 100 satellites serve 0; we can say in this case that y ≥ 100. Number of satellites serving s = 0.3x + z +100 + y. = 725 – 2.5y……..(4) This is minimum when y is maximum, i.e. 110, (from (3)) Minimum number of satellites serving = 725 – 2.5 × 110 = 450. (4) is maximum when y is minimum, i.e., 100 in this case. Maximum number of satellites serving = 725 – 2.5 × 100 = 475 Therefore, the number of satellites serving S is at most 475",
     "status": "verified",
     "in_syllabus": true,
@@ -193,7 +193,7 @@
     "id": "cat-2018-s1-q54",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "If the number of satellites serving at least two among B, C, and S is 1200, which of the following MUST be FALSE?",
+    "stem": "5. The number of pumps where high contamination levels were recorded was twice the number of pumps where low\ncontamination levels were recorded.\nIf contamination level at P15 was recorded as medium, then which of the following MUST be FALSE?\nA) Contamination levels at P13 and P17 were recorded as the same\nB) Contamination levels at P11 and P16 were recorded as the same\nC) Contamination levels at P10 and P14 were recorded as the same\nD) Contamination level at P14 was recorded to be higher than that at P15\n\nIf the number of satellites serving at least two among B, C, and S is 1200, which of the following MUST be FALSE?",
     "explanation": "It is given that the satellites serving either B, C or S do not serve O. From (1), let the number of satellites serving B, C and S be 2K, K, K respectively. Let the number of satellites exclusively serving B be x. From (3), the number of satellites exclusively serving C and exclusively serving S will each be 0.3x From (4), the number of satellites serving O is same as the number of satellites serving only C and S. Let that number be y. Since the number of satellites serving C is same as the number of satellites serving S, we can say that (number of satellites serving only B and C) + 0.3x + 100 + y = (number of satellites serving only B and S) + 0.3x + 100 + y ∴ Let the number of satellites serving only B and C = the number of satellites serving only B and S = z Therefore, the venn diagram will be as follows Actual CAT 2018 Slot I (Answer Keys) Given that there are a total of 1600 satellites ⇒x + z + 0.3x + z + 100 + y + 0.3x + y = 1600 1.6x + 2y + 2z = 1500 --------------- (1) Also K = 0.3x + z + y +100 Satellites serving B = 2K = x + 2z + 100 ⇒2(0.3x + z + y + 100) = x + 2z + 100 0.4x = 2y + 100 x = 5y + 250 -----------(2) Substituting (2) in (1), we will get 1.6 (5y + 250) + 2y + 2z = 1500 10y + 2z = 1100 z = 550 – 5y ------------ (3) The number of satellites serving at least two of B, C or S = number of satellites serving exactly two of B, C or S + Number of satellites serving all the three = z + z + y + 100 = 2(550 – 5y) + y + 100 = 1200 – 9y. Given that this is equal to 1200 1200 – 9y = 1200 ⇒y=0 If y = 0, x = 5y + 250 = 250 z = 550 – 5y = 550 No. of satellites serving C = K = z + 0.3x + 100 + y = 550 + 0.3 × 250 + 100 + 0 = 725 No. of satellites serving B = 2k = 2 × 725 = 1450. The number of satellites serving B exclusively = x = 250 Also the value of y = 0 ⇒ All 1600 satellites serve B or C or S. As the number of satellites serving C can be found uniquely, so option (4) is false.",
     "status": "verified",
     "in_syllabus": true,
@@ -231,7 +231,7 @@
     "id": "cat-2018-s1-q37",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "Suppose you are allowed to make one mistake, that is, one pair of adjacent cells can have the same numeral. What is the minimum number of different numerals required to fill a 5×5 matrix?",
+    "stem": "Suppose you are allowed to make one mistake, that is, one pair of adjacent cells can have the same numeral. What is the minimum number of different numerals required to ﬁll a 5×5 matrix?",
     "explanation": "Given that n × n square matrix to be filled with numerals so that no two adjacent cells have the same numeral. Also, two cells are called adjacent if they touch each other horizontally, vertically or diagonally. As per the given information, in the following matrix, the cells adjacent to A11 are A12,A21 and A22 i.e. 3 adjacent cells for corner cell and A11,A21,A22,A23,A13 are adjacent to A12 A11 A12 A13 A21 A22 A23 A31 A32 A33 As one mistake is allowed therefore let 1 be placed in cell A12 , we can easily see that even after one mistake we need minimum of 4 different numerals to fill 5 x 5 square matrix . 1 1 1 2 1 4 3 4 3 4 1 2 1 2 1 4 3 4 3 4 Actual CAT 2018 Slot I (Answer Keys) 1 2 1 2 1",
     "status": "verified",
     "in_syllabus": true,
@@ -306,8 +306,8 @@
   {
     "id": "cat-2018-s1-q43",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "What is the percentage increase in sales in December 2017 as compared to the sales in December 2016?",
+    "chapter": "data-interpretation",
+    "stem": "The multi-layered pie-chart below shows the sales of LED television sets for a big retail electronics outlet during 2016 and 2017. The outer layer shows the monthly sales during this period, with each label showing the month followed by sales figure of that month. For some months, the sales figures are not given in the chart. The middle-layer shows quarter-wise aggregate sales figures (in some cases, aggregate quarter-wise sales numbers are not given next to the quarter). The innermost layer shows annual sales. It is known that the sales figures during the three months of the second quarter (April, May, June) of 2016 form an arithmetic progression, as do the three monthly sales figures in the fourth quarter (October, November, December) of that year.\n\nWhat is the percentage increase in sales in December 2017 as compared to the sales in December 2016?",
     "explanation": "It is given that the sales figures during the three months of the second quarter (April, May, June) of 2016 form an arithmetic progression. So 40 + (40 + x) + (40 + 2x) = 150 x = 10 April 2016 = 40 May 2016 = 50 June 2016 = 60 Also, the same case holds for October, November, December of 2016. 100 + (100 + x) ++ (100 + 2x) = 360 x = 20 October 2016 = 100 November 2016 = 120 December 2016 = 140 In case of December 2017, The total aggregate for the last quarter is 2017 is 500. October + November + December = 500 150 + 170 + Dec =500 Dec = 500 – 320 = 180. 2016 2017 Quarter Month Sales Figures Quarter Month Sales Figures January 80 January 120 Q1(240) February 60 Q1(380) February 100 March 100 March 160 April 40 April 60 May 50 May 75 Q2(150) Q2(200) June 60 June 65 July 75 July 60 August 120 August 90 Q3(250) Q3(220) September 55 September 70 October 100 October 150 Q4(360) November 120 Q4(500) November 170 December 140 December 180 Sales in December 2017 = 180 Sales in December 2016 = 140",
     "status": "verified",
     "in_syllabus": true,
@@ -344,8 +344,8 @@
   {
     "id": "cat-2018-s1-q44",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "In which quarter of 2017 was the percentage increase in sales from the same quarter of 2016 the highest?",
+    "chapter": "data-interpretation",
+    "stem": "The multi-layered pie-chart below shows the sales of LED television sets for a big retail electronics outlet during 2016 and 2017. The outer layer shows the monthly sales during this period, with each label showing the month followed by sales figure of that month. For some months, the sales figures are not given in the chart. The middle-layer shows quarter-wise aggregate sales figures (in some cases, aggregate quarter-wise sales numbers are not given next to the quarter). The innermost layer shows annual sales. It is known that the sales figures during the three months of the second quarter (April, May, June) of 2016 form an arithmetic progression, as do the three monthly sales figures in the fourth quarter (October, November, December) of that year.\n\nIn which quarter of 2017 was the percentage increase in sales from the same quarter of 2016 the highest?",
     "explanation": "It is given that the sales figures during the three months of the second quarter (April, May, June) of 2016 form an arithmetic progression. So 40 + (40 + x) + (40 + 2x) = 150 x = 10 April 2016 = 40 May 2016 = 50 June 2016 = 60 Actual CAT 2018 Slot I (Answer Keys) Also, the same case holds for October, November, December of 2016. 100 + (100 + x) ++ (100 + 2x) = 360 x = 20 October 2016 = 100 November 2016 = 120 December 2016 = 140 In case of December 2017, The total aggregate for the last quarter is 2017 is 500. October + November + December = 500 150 + 170 + Dec =500 Dec = 500 – 320 = 180. 2016 2017 Quarter Month Sales Figures Quarter Month Sales Figures January 80 January 120 February 60 February 100 Q1(240) Q1(380) March 100 March 160 April 40 April 60 Q2(150) May 50 Q2(200) May 75 June 60 June 65 July 75 July 60 August 120 August 90 Q3(250) Q3(220) September 55 September 70 October 100 October 150 November 120 November 170 Q4(360) Q4(500) December 140 December 180 So the percentage increase in the sales is highest for Q1.",
     "status": "verified",
     "in_syllabus": true,
@@ -382,8 +382,8 @@
   {
     "id": "cat-2018-s1-q45",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "During which quarter was the percentage decrease in sales from the previous quarter's sales the highest?",
+    "chapter": "data-interpretation",
+    "stem": "The multi-layered pie-chart below shows the sales of LED television sets for a big retail electronics outlet during 2016 and 2017. The outer layer shows the monthly sales during this period, with each label showing the month followed by sales figure of that month. For some months, the sales figures are not given in the chart. The middle-layer shows quarter-wise aggregate sales figures (in some cases, aggregate quarter-wise sales numbers are not given next to the quarter). The innermost layer shows annual sales. It is known that the sales figures during the three months of the second quarter (April, May, June) of 2016 form an arithmetic progression, as do the three monthly sales figures in the fourth quarter (October, November, December) of that year.\n\nDuring which quarter was the percentage decrease in sales from the previous quarter's sales the highest?",
     "explanation": "It is given that the sales figures during the three months of the second quarter (April, May, June) of 2016 form an arithmetic progression. So 40 + (40 + x) + (40 + 2x) = 150 x = 10 April 2016 = 40 May 2016 = 50 June 2016 = 60 Also, the same case holds for October, November, December of 2016. 100 + (100 + x) ++ (100 + 2x) = 360 x = 20 October 2016 = 100 November 2016 = 120 December 2016 = 140 Actual CAT 2018 Slot I (Answer Keys) In case of December 2017, The total aggregate for the last quarter is 2017 is 500. October + November + December = 500 150 + 170 + Dec =500 Dec = 500 – 320 = 180. 2016 2017 Quarter Month Sales Figures Quarter Month Sales Figures January 80 January 120 February 60 February 100 Q1(240) Q1(380) March 100 March 160 April 40 April 60 May 50 May 75 Q2(150) Q2(200) June 60 June 65 July 75 July 60 August 120 August 90 Q3(250) Q3(220) September 55 September 70 October 100 October 150 Q4(360) November 120 Q4(500) November 170 December 140 December 180 Q2 of 2017 with compared with Q1 of 2017 = (200-380)/380 × 100 = - 47.36 or 47.36% decrease Q1 of 2017 compared with Q4 of 2016. = (380 – 360)/360 × 100 = 5.55% increase. Q2 of 2016 compared with Q1 of 2016 = (150-240)/240 × 100 = –37.5% increase or 37.5% decrease Q4 of 2017 with compared with Q3 of 2017 There is an increase from 220 to 500. So, sales of Q2 of 2017, had the highest percentage decrease compared with Q1 of 2017.",
     "status": "verified",
     "in_syllabus": true,
@@ -420,8 +420,8 @@
   {
     "id": "cat-2018-s1-q46",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "During which month was the percentage increase in sales from the previous month's sales the highest?",
+    "chapter": "data-interpretation",
+    "stem": "The multi-layered pie-chart below shows the sales of LED television sets for a big retail electronics outlet during 2016 and 2017. The outer layer shows the monthly sales during this period, with each label showing the month followed by sales figure of that month. For some months, the sales figures are not given in the chart. The middle-layer shows quarter-wise aggregate sales figures (in some cases, aggregate quarter-wise sales numbers are not given next to the quarter). The innermost layer shows annual sales. It is known that the sales figures during the three months of the second quarter (April, May, June) of 2016 form an arithmetic progression, as do the three monthly sales figures in the fourth quarter (October, November, December) of that year.\n\nDuring which month was the percentage increase in sales from the previous month's sales the highest?",
     "explanation": "It is given that the sales figures during the three months of the second quarter (April, May, June) of 2016 form an arithmetic progression. So 40 + (40 + x) + (40 + 2x) = 150 x = 10 April 2016 = 40 May 2016 = 50 June 2016 = 60 Also, the same case holds for October, November, December of 2016. 100 + (100 + x) ++ (100 + 2x) = 360 x = 20 October 2016 = 100 November 2016 = 120 December 2016 = 140 In case of December 2017, The total aggregate for the last quarter is 2017 is 500. October + November + December = 500 150 + 170 + Dec =500 Dec = 500 – 320 = 180. 2016 2017 Actual CAT 2018 Slot I (Answer Keys) Quarter Month Sales Figures Quarter Month Sales Figures January 80 January 120 Q1(240) February 60 Q1(380) February 100 March 100 March 160 April 40 April 60 May 50 May 75 Q2(150) Q2(200) June 60 June 65 July 75 July 60 August 120 August 90 Q3(250) Q3(220) September 55 September 70 October 100 October 150 November 120 November 170 Q4(360) Q4(500) December 140 December 180 ∴ The highest percentage increase in this case is from September 2017 to October 2017.",
     "status": "verified",
     "in_syllabus": true,
@@ -687,7 +687,7 @@
     "id": "cat-2018-s1-q64",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "Which subject does Deb minor in?",
+    "stem": "5. Adriana and Deb are from the same institute. Daisy and Amit are from the same institute.\n6. Barun is from Y and majors in Operations. Chetan is from X and majors in Finance.\n7. Daisy minors in Operations.\nWho are the students from the institute Z?\nA) Chitra and Daisy B) Adriana and Daisy C) Bandita and Chitra D) Adriana and Bandita\n\nWhich subject does Deb minor in?",
     "explanation": "Name Gender Institute Major Minor Adriana F M Bandita F Z M Chitra F Z M Daisy F O Amit M Barun M Y O Chetan M X F Deb M Actual CAT 2018 Slot I (Answer Keys) Daisy minors in operations (O), so other three must have minored in Marketing (M). As Adriana and Deb are from the same institute and Daisy and Amit are from same institute, so Bandita and Chitra must be from Z as only two females are from Z. Female student from Y majors in operations, So Daisy cannot be from Y. Hence Daisy is from X, so is Amit. So Adriana and Deb are from Y. Gender Institute Major Minor Adriana F Y O M Bandita F Z F/O M Chitra F Z F/O M Daisy F X F/M O Amit M X F O/M Barun M Y O F Chetan M X F O/M Deb M Y M F Deb minors in Finance",
     "status": "verified",
     "in_syllabus": true,
@@ -725,7 +725,7 @@
     "id": "cat-2018-s1-q65",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "Which subject does Amit major in?",
+    "stem": "5. Adriana and Deb are from the same institute. Daisy and Amit are from the same institute.\n6. Barun is from Y and majors in Operations. Chetan is from X and majors in Finance.\n7. Daisy minors in Operations.\nWho are the students from the institute Z?\nA) Chitra and Daisy B) Adriana and Daisy C) Bandita and Chitra D) Adriana and Bandita\n\nWhich subject does Amit major in?",
     "explanation": "Name Gender Institute Major Minor Adriana F M Bandita F Z M Chitra F Z M Daisy F O Amit M Barun M Y O Chetan M X F Deb M Daisy minors in operations (O), so other three must have minored in Marketing (M). As Adriana and Deb are from the same institute and Daisy and Amit are from same institute, so Bandita and Chitra must be from Z as only two females are from Z. Female student from Y majors in operations, So Daisy cannot be from Y. Hence Daisy is from X, so is Amit. So Adriana and Deb are from Y. Gender Institute Major Minor Adriana F Y O M Bandita F Z F/O M Chitra F Z F/O M Daisy F X F/M O Amit M X F O/M Barun M Y O F Chetan M X F O/M Deb M Y M F Amit majors in Finance.",
     "status": "verified",
     "in_syllabus": true,
@@ -763,7 +763,7 @@
     "id": "cat-2018-s1-q66",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "If Chitra majors in Finance, which subject does Bandita major in?",
+    "stem": "5. Adriana and Deb are from the same institute. Daisy and Amit are from the same institute.\n6. Barun is from Y and majors in Operations. Chetan is from X and majors in Finance.\n7. Daisy minors in Operations.\nWho are the students from the institute Z?\nA) Chitra and Daisy B) Adriana and Daisy C) Bandita and Chitra D) Adriana and Bandita\n\nIf Chitra majors in Finance, which subject does Bandita major in?",
     "explanation": "Name Gender Institute Major Minor Adriana F M Bandita F Z M Chitra F Z M Daisy F O Actual CAT 2018 Slot I (Answer Keys) Amit M Barun M Y O Chetan M X F Deb M Daisy minors in operations (O), so other three must have minored in Marketing (M). As Adriana and Deb are from the same institute and Daisy and Amit are from same institute, so Bandita and Chitra must be from Z as only two females are from Z. Female student from Y majors in operations, So Daisy cannot be from Y. Hence Daisy is from X, so is Amit. So Adriana and Deb are from Y. Gender Institute Major Minor Adriana F Y O M Bandita F Z F/O M Chitra F Z F/O M Daisy F X F/M O Amit M X F O/M Barun M Y O F Chetan M X F O/M Deb M Y M F Given one female student majors in finance. If Chitra majors in finance, Bandita majors in Operations. Section : Quantitative Ability",
     "status": "verified",
     "in_syllabus": true,
@@ -878,7 +878,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is the minimum number of different numerals needed to ﬁll a 3×3 square matrix?",
-    "explanation": "Given that n × n square matrix to be filled with numerals so that no two adjacent cells have the same numeral. Also, two cells are called adjacent if they touch each other horizontally, vertically or diagonally. As per the given information, in the following matrix, the cells adjacent to A11 are A12,A21 and A22 i.e. 3 adjacent cells for corner cell and A11,A21,A22,A23,A13 are adjacent to A12 A11 A12 A13 A21 A22 A23 A31 A32 A33 For minimum number of different numerals, to fill 3 x 3 matrix, we can fill the matrix in following manner, if we put 1 in A11, A31, A13, A33, then 1 cannot be put in any other cell. Again now put 2 in A12 and A32, so 2 cannot be put anywhere else. Similarly put 3 in A21 and A23 and put 4 in A22 1 2 1 3 4 3 Actual CAT 2018 Slot I (Answer Keys) 1 2 1 So, we require minimum 4 different numerals to fill 3 x 3 square matrix.",
+    "explanation": "Lower bound: take any 2x2 block of the matrix. Its four cells touch each other horizontally, vertically and diagonally, so all four must carry different numerals; hence at least 4 numerals are needed. Construction: number the rows and columns 1..3 and give cell (i,j) the numeral indexed by the pair (i mod 2, j mod 2) - e.g. row 1: 1 2 1 / row 2: 3 4 3 / row 3: 1 2 1. Any two cells that touch differ in row parity or column parity (or both), so they never share a numeral. This uses exactly 4 numerals, so the minimum for a 3x3 matrix is 4.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -899,9 +899,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -917,7 +921,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "If the ATM could serve only 10 customers with a stock of fifty 500 rupee notes and a sufficient number of notes of other denominations, what is the maximum number of customers among these 10 who could have given 500 rupee notes as their preferences?",
-    "explanation": "Since there are 10 customers. To serve the maximum number of customers with 500 rupee notes as Actual CAT 2018 Slot I (Answer Keys) preference, we need to minimize the number of 500 rupee notes that can be served to any customers. From the above table, minimum number of 500 rupee notes that the ATM can dispense to any person with 500 rupee notes as his/her preference is 8. Hence with fifty 500 rupee notes, a total of 6 persons can be served. Answer is 6.",
+    "explanation": "A customer who prefers 500-rupee notes gets a notes of 500, b of 200 and c of 100 with 5a + 2b + c = 50 and a > b + c. Since b + c <= a - 1, we get 50 = 5a + 2b + c <= 5a + 2(b + c) <= 5a + 2(a - 1) = 7a - 2, so a >= 52/7, i.e. at least 8 notes of 500 per such customer (8 is attainable: 8, 3, 4). The other customers, who prefer 100 or 200 rupee notes, need no 500-rupee notes at all. With a stock of fifty 500-rupee notes, at most floor(50/8) = 6 of the ten customers can prefer 500-rupee notes (and 6 is achievable: six customers taking 8 notes each = 48 notes, the other four customers taking 100/200 rupee notes). So the maximum is 6.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -938,9 +942,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "6",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -956,7 +964,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is the number of bureaucrats in the administration committee?",
-    "explanation": "Research Teaching Administration Bureaucrats 3x 3x 4x Educationalist m>n N o Politicians Y Y 3y Total = 24 Bureaucrats are in the ratio 3 : 3 : 4 only value will be 3, 3, 4. So x = 1 Educationalist n < m < o m = Politicians are in ratio 1 : 1 : 3 only value will be 1, 1, 3. Possible value of m, n, o are 3, 2, 4 and 3, 1, 5. Case (i) Case (ii) R T A R T A B 3 3 4 10 B 3 3 4 10 E 3 2 4 9 E 3 1 5 9 P 1 1 3 5 P 1 1 3 5 7 6 11 24 7 5 12 24 There are 4 bureaucrats in the administration committee",
+    "explanation": "Let the committees be Research (R), Teaching (T) and Administration (A). Politicians: 60% are in A and 20% in T, so if there are 5p politicians, A has 3p, T has p and R has p. Bureaucrats: R and T have the same number b, and b is 75% of A's, so b = 3m in R and T and 4m in A. Educationalists: let T have t, R have r and A have a; r = (a + t)/2 so a = 2r - t, and t < r. The committee sizes are then 3m + r + p, 3m + t + p and 4m + (2r - t) + 3p, and they must sum to 24: 10m + 3r + 5p = 24 with m >= 1, p >= 1, r >= 2, t >= 1. The only solutions are m = 1, p = 1, r = 3 (with t = 1 or 2), giving committee sizes 7, 5, 12 or 7, 6, 11 - all different, as required. The number of bureaucrats in the administration committee is 4m = 4.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -977,9 +985,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -995,7 +1007,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is the number of educationalists in the research committee?",
-    "explanation": "Research Teaching Administration Bureaucrats 3x 3x 4x Educationalist m>n N o Politicians Y Y 3y Total = 24 Bureaucrats are in the ratio 3 : 3 : 4 only value will be 3, 3, 4. So x = 1 Educationalist n < m < o m = Politicians are in ratio 1 : 1 : 3 only value will be 1, 1, 3. Possible value of m, n, o are 3, 2, 4 and 3, 1, 5. Case (i) Case (ii) R T A R T A B 3 3 4 10 B 3 3 4 10 E 3 2 4 9 E 3 1 5 9 P 1 1 3 5 P 1 1 3 5 7 6 11 24 7 5 12 24 There are 3 educationalists in the research committee.",
+    "explanation": "With politicians at 5p (A: 3p, T: p, R: p) and bureaucrats at 3m in Research and Teaching and 4m in Administration, and educationalists t in T, r in R, 2r - t in A (r is the average of the other two, t < r), the sizes sum to 10m + 3r + 5p = 24 with m, p >= 1 and r >= 2. The only integer solutions are m = 1, p = 1, r = 3 (t = 1 or 2), which give sizes (7, 5, 12) or (7, 6, 11) - distinct in each case and each committee containing all three types. So the number of educationalists in the research committee is r = 3.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1016,13 +1028,231 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
       "3"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s1-q36",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What is the minimum number of different numerals needed to fill a 5×5 square matrix?",
+    "explanation": "Lower bound: the four cells of any 2x2 block all touch one another (even diagonally), so they need four different numerals - at least 4 numerals are necessary. Construction: colour cell (i,j) by the pair (i mod 2, j mod 2); this uses exactly 4 numerals and any two touching cells differ in at least one of the two parities, so the colouring is valid for a 5x5 matrix as well (and for any n x n matrix). Hence the minimum number of different numerals for a 5x5 matrix is 4.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 36,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 36,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "4"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s1-q41",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "5. Danish, Harini, and Indu had scored the same marks the in GA.\n6. Indu and Jatin both scored 100% in exactly one section and Jatin's composite score was 10 more than Indu's.\nMarks out of 20\nCandidate\nDI WE GA\nAjay 8 16\nBala 9 11\nChetna 19 4 12\nDanish 8 15\nEster 12 18 16\nFalak 15 7 10\nGeeta 14 6\nHarini 5\nIndu 8\nJatin 16 14\nWhich of the following statements MUST be true?\n1. Jatin's composite score was more than that of Danish.\n2. Indu scored less than Chetna in DI.\n3. Jatin scored more than Indu in GA.\nA) Both 1 and 2 B) Only 2 C) Both 2 and 3 D) Only 1\n\nIf all the candidates except Ajay and Danish had different marks in DI, and Bala's composite score was less than Chetna's composite score, then what is the maximum marks that Bala could have scored in DI?",
+    "explanation": "Table (DI/WE/GA, blanks unknown): Ajay 8/-/16, Bala -/9/11, Chetna 19/4/12, Danish 8/15/-, Ester 12/18/16, Falak 15/7/10, Geeta 14/-/6, Harini 5/-/-, Indu -/8/-, Jatin -/16/14.  Jatin's DI must be 20 (the only 100% section) so Jatin's composite is 2*20+16+14 = 70 and Indu's is 60; Indu then has either DI 20 and GA 12 or DI 16 and GA 20, and Danish, Harini and Indu share that GA.  Brute force over the remaining blanks (Ajay's WE, Bala's DI, Geeta's WE, Harini's WE) with the six facts, the 70% disqualification rule (a mark below 14 in two or more sections) and the recruitment rule leaves Bala's DI in {0,1,2,3,4,6,7,8,9,10,11,13}; with the extra condition that Bala's composite is below Chetna's, and that the other eight candidates all have different DI marks, the largest possible Bala DI is 13.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 41,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 41,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "13",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "13"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s1-q42",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "5. Danish, Harini, and Indu had scored the same marks the in GA.\n6. Indu and Jatin both scored 100% in exactly one section and Jatin's composite score was 10 more than Indu's.\nMarks out of 20\nCandidate\nDI WE GA\nAjay 8 16\nBala 9 11\nChetna 19 4 12\nDanish 8 15\nEster 12 18 16\nFalak 15 7 10\nGeeta 14 6\nHarini 5\nIndu 8\nJatin 16 14\nWhich of the following statements MUST be true?\n1. Jatin's composite score was more than that of Danish.\n2. Indu scored less than Chetna in DI.\n3. Jatin scored more than Indu in GA.\nA) Both 1 and 2 B) Only 2 C) Both 2 and 3 D) Only 1\n\nIf all the candidates scored different marks in WE then what is the maximum marks that Harini could have scored in WE?",
+    "explanation": "Same table and facts as the previous question.  Jatin's DI must be 20, so Jatin's composite is 70 and Indu's is 60, and the rest follows as before.  With the extra condition that every candidate has a different WE mark, a full brute force over the remaining blanks leaves Harini's WE in {0,1,2,3,5,6,10,11,12,13,14}.  Note that Harini's DI is 5, so with a WE of 15 or more Harini would have two sections below 70% of 20 and would be disqualified, and Ajay must then be the unique WE leader with 20 - checking all the remaining constraints leaves a maximum of 14.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 42,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 42,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "14",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "14"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s1-q49",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If the contamination level at P11 was recorded as low, then which of the following MUST be true?",
+    "explanation": "With P11 low, the 20 pumps split into P11 low plus the remaining 19. P16-P20 cannot be high and must alternate, so they are either L,M,L,M,L (3 lows) or M,L,M,L,M (2 lows). The first option would need H = 2L = 10 highs, impossible (at most 3 in P1-P5, 2 in P7-P8, 1 in P9-P10 and 2 in P12-P15 = 8). So P16-P20 = M,L,M,L,M, giving L = 4 (P6, P11, P17, P19), H = 8 and M = 8. Then P7 = P8 = high, one of P9/P10 is high, and P12-P15 must alternate with two highs and two mediums; since P15 cannot be medium (P16 is medium) and no further lows are possible, P15 = high, hence P12 = medium, P13 = high, P14 = medium. So the contamination at P14 was recorded as medium.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 49,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 49,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "the wording and the options are read from the printed booklet",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "The contamination level at P14 was recorded as medium",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "The contamination level at P15 was recorded as medium",
+      "The contamination level at P18 was recorded as low",
+      "The contamination level at P12 was recorded as high",
+      "The contamination level at P14 was recorded as medium"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "cat-2018-s1-q55",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "In how many different ways can the ATM serve a customer who gives 500 rupee notes as her preference?",
+    "explanation": "Write the withdrawal as a 500-rupee notes, b 200-rupee notes, c 100-rupee notes: 500a + 200b + 100c = 5000, i.e. 5a + 2b + c = 50, and the preference rule for 500 notes says a > b + c. Enumerating all non-negative solutions of 5a + 2b + c = 50 (there are 146 in total) and keeping those with a > b + c leaves exactly: (a,b,c) = (8,3,4), (8,4,2), (8,5,0), (9,0,5), (9,1,3), (9,2,1), (10,0,0). For instance (8,3,4) means 8 notes of 500, 3 of 200 and 4 of 100 (4000 + 600 + 400 = 5000, and 8 > 3 + 4). So the ATM can serve a customer who prefers 500-rupee notes in 7 different ways.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 55,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 55,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "7",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "7"
     ],
     "scoring": {
       "correct": 3,

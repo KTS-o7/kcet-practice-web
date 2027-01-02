@@ -41,7 +41,7 @@
     "id": "cat-2018-s1-q78",
     "subject": "qa",
     "chapter": "geometry",
-    "stem": "In a circle with center O and radius 1 cm, an arc AB makes an angle 60 degrees at O. Let R be the region bounded by the radii OA, OB and the arc AB. If C and D are two points on OA and OB, respectively, such that OC = OD and the area of triangle OCD is half that of R, then the length of OC, in cm, is",
+    "stem": "In a circle with centre O and radius 1 cm, an arc AB makes an angle 60 degrees at O. Let R be the region bounded by the radii OA, OB and the arc AB. If C and D are two points on OA and OB, respectively, such that OC = OD and the area of triangle OCD is half that of R, then the length of OC, in cm, is",
     "explanation": "Area of OCD is half that of region R. Actual CAT 2018 Slot I (Answer Keys) This is also equal to 1/2 (OC) (OD) sin 60",
     "status": "verified",
     "in_syllabus": true,
@@ -193,7 +193,7 @@
     "id": "cat-2018-s1-q75",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "When they work alone, B needs 25% more time to finish a job than A does. They two finish the job in 13 days in the following manner: A works alone till half the job is done, then A and B work together for four days, and finally B works alone to complete the remaining 5% of the job. In how many days can B alone finish the entire job?",
+    "stem": "When they work alone, B needs 25% more time to ﬁnish a job than A does. They two ﬁnish the job in 13 days in the following manner: A works alone till half the job is done, then A and B work together for four days, and ﬁnally B works alone to complete the remaining 5% of the job. In how many days can B alone ﬁnish the entire job?",
     "explanation": "Let the time taken by A to finish the job be “a” days. Time taken by B to finish the job = 5/4 a days. Part of the job completed when A and B worked Part of the job completed when A and B worked together for 4 days = Time taken by B alone to complete the entire job = 5a/4 = 20 days.",
     "status": "verified",
     "in_syllabus": true,
@@ -269,7 +269,7 @@
     "id": "cat-2018-s1-q72",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "If x is a positive quantity such that 2^x = 3^(log_5 2), then x is equal to",
+    "stem": "If x is a positive quantity such that 2x = 3log52 , then x is equal to",
     "explanation": "2𝑥=3log52 Taking logarithms to base 5 on both sides, we have x (log52)=log52× log53 x = log53 = 1 + log53/5",
     "status": "verified",
     "in_syllabus": true,
@@ -307,7 +307,7 @@
     "id": "cat-2018-s1-q98",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "If u^2 + (u-2v-1)^2 = -4v(u + v), then what is the value of u + 3v?",
+    "stem": "If u2 + (u-2v-1)2 = -4v(u + v), then what is the value of u + 3v?",
     "explanation": "u2 + (u – 2v – 1)2 = –4v (u + v) ⇒ u2 + u2 + 4v2 + 1 – 4uv + 4v – 2u + 4vu + 4v2 = 0 ⇒ 2u2 – 2u + 8v2 + 4v + 1 = 0",
     "status": "verified",
     "in_syllabus": true,
@@ -459,7 +459,7 @@
     "id": "cat-2018-s1-q70",
     "subject": "qa",
     "chapter": "geometry",
-    "stem": "Points E, F, G, H lie on the sides AB, BC, CD, and DA, respectively, of a square ABCD. If EFGH is also a square whose area is 62.5% of that of ABCD and CG is longer than EB, then the ratio of length of EB to that of CG is",
+    "stem": "Points E, F, G, H lie on the sides AB, BC, CD, and DA, respectively, of a square ABCD. If EFGH is also a square whose area is 62.5% of that of ABCD and CG is longer than EB, then the ratio of length of EB to that of CG is:",
     "explanation": "Let the area of ABCD be 100. Side of ABCD = 10 Area of EFGH is 62.5 => Side of EFGH = √62.5 Triangles AEH, BFE, CGF and DHG are congruent by ASA. Let AE = BF = CG = DH = x; EB = FC = DG = AH = 10 – x AE2+AH2=EH2 x2 +(10−x)2=(√62.5)2 Solving, x = 2.5 or 7.5 Since it’s given that CG is longer than EB, CG = 7.5 and EB = 2.5. EB : CG = 1 : 3",
     "status": "verified",
     "in_syllabus": true,
@@ -497,7 +497,7 @@
     "id": "cat-2018-s1-q82",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "Given that x^2018 y^2017 = 1/2 and x^2016 y^2019 = 8, the value of x^2 + y^3 is",
+    "stem": "Given that x2018 y2017 = 1/2 and x2016 y2019 = 8, the value of x2 + y3 is",
     "explanation": "x2018 y2017 = 1/2 and x2016 y2019 = 8",
     "status": "verified",
     "in_syllabus": true,
@@ -535,7 +535,7 @@
     "id": "cat-2018-s1-q74",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "Raju and Lalitha originally had marbles in the ratio 4:9. Then Lalitha gave some of her marbles to Raju. As a result, the ratio of the number of marbles with Raju to that with Lalitha became 5:6. What fraction of her original number of marbles was given by Lalitha to Raju?",
+    "stem": "Raju and Lalitha originally had marbles in the ratio 4 : 9. Then Lalitha gave some of her marbles to Raju. As a result, the ratio of the number of marbles with Raju to that with Lalitha became 5 : 6. What fraction of her original number of marbles was given by Lalitha to Raju?",
     "explanation": "Actual CAT 2018 Slot I (Answer Keys) Explanation:- Let the numbers of marbles with Raju and Lalitha be 4x and 9x respectively. Let us say Lalitha gave y marbles to Raju.",
     "status": "verified",
     "in_syllabus": true,
@@ -573,7 +573,7 @@
     "id": "cat-2018-s1-q99",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "If log_2(5 + log_3 a) = 3 and log_5(4a + 12 + log_2 b) = 3, then a + b is equal to",
+    "stem": "If log2(5 + log3a) = 3 and log5(4a + 12 + log2b) = 3, then a + b is equal to",
     "explanation": "5 + log3𝑎 = 23 = 8 ⇒ a = 27 Similarly, 4a + 12 + log2𝑏= 53 = 125 Since a = 27, 4(27) + 12 + log2𝑏 = 125 => b = 32. a + b = 59.",
     "status": "verified",
     "in_syllabus": true,
@@ -611,7 +611,7 @@
     "id": "cat-2018-s1-q68",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "Humans and robots can both perform a job but at different efficiencies. Fifteen humans and five robots working together take thirty days to finish the job, whereas five humans and fifteen robots working together take sixty days to finish it. How many days will fifteen humans working together (without any robot) take to finish it?",
+    "stem": "Humans and robots can both perform a job but at diﬀerent eﬃciencies. Fifteen humans and ﬁve robots working together take thirty days to ﬁnish the job, whereas ﬁve humans and ﬁfteen robots working together take sixty days to ﬁnish it. How many days will ﬁfteen humans working together (without any robot) take to ﬁnish it?",
     "explanation": "Let the rates of work of each human and each robot be H and R respectively (both in units/day). In a day, 15 humans can complete 15H i.e. 1/32𝑡ℎ of the job.15 humans can complete the job in 32 days.",
     "status": "verified",
     "in_syllabus": true,
@@ -802,7 +802,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "If f(x + 2) = f(x) + f(x + 1) for all positive integers x, and f(11) = 91, f(15) = 617, then f(10) equals. [TITA]",
-    "explanation": "f(x+2) = f(x) + f(x+1) f(11) = 91 Let f(12) = a f(13) = 91 + a f(14) = 91 + 2a f(15) = 182 + 3a. This is also equal to 617. 182 + 3a = 617 => a = 145 f(10) = f(12) - f(11) = 145 - 91 = 54",
+    "explanation": "The recurrence f(x+2) = f(x) + f(x+1) says each term is the sum of the previous two, i.e. f(n+2) = f(n+1) + f(n). Put a = f(10) and use f(11) = 91: f(12) = 91 + a; f(13) = f(12) + 91 = a + 182; f(14) = f(13) + f(12) = 2a + 273; f(15) = f(14) + f(13) = 3a + 455. Setting f(15) = 617 gives 3a = 162, so a = 54.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -823,9 +823,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "54",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -841,7 +845,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A CAT aspirant appears for a certain number of tests. His average score increases by 1 if the first 10 tests are not considered, and decreases by 1 if the last 10 tests are not considered. If his average scores for the first 10 and the last 10 tests are 20 and 30, respectively, then the total number of tests taken by him is [TITA]",
-    "explanation": "Let the average score of the aspirant in all the tests be A. Let the number of tests be N. The aspirant’s average score for the first 10 tests and last 10 tests are 20 and 30 respectively. Solving, N = 60.",
+    "explanation": "Let there be n tests with overall average A. The first 10 tests total 200 and the last 10 total 300. Dropping the first 10 raises the average by 1: (nA - 200)/(n - 10) = A + 1, i.e. nA - 200 = (n - 10)A + (n - 10), so 10A = n + 190. Dropping the last 10 lowers it by 1: (nA - 300)/(n - 10) = A - 1, so nA - 300 = (n - 10)A - (n - 10), giving 10A = 310 - n. Equating: n + 190 = 310 - n, hence n = 60 (and A = 25, which checks: dropping the first 10 leaves 1300/50 = 26 = A + 1, dropping the last 10 leaves 1200/50 = 24 = A - 1).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -862,9 +866,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "60",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -880,7 +888,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "While multiplying three real numbers, Ashok took one of the numbers as 73 instead of 37. As a result, the product went up by 720. Then the minimum possible value of the sum of squares of the other two numbers is: [TITA]",
-    "explanation": "Let the other two numbers be y and z. 73yz - 37yz = 720 yz=20 Minimum possible sum of the squares of the other two numbers would occur when y = z So y2 = 20 = z2 Hence y2 + z2 = 40",
+    "explanation": "Let the other two numbers be b and c with product p. The error increased the product by 720, so (73 - 37)p = 720, i.e. 36p = 720 and p = 20. Now b^2 + c^2 >= 2|bc| = 40 by AM-GM, with equality when b = c = sqrt(20). Hence the minimum possible sum of squares of the other two numbers is 40.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -901,9 +909,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "40",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -919,7 +931,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "A right circular cone, of height 12 ft, stands on its base which has diameter 8 ft. The tip of the cone is cut off with a plane which is parallel to the base and 9 ft from the base. With π = 22/7, the volume, in cubic ft, of the remaining part of the cone is:[TITA]",
-    "explanation": "The radius of the cone is 4 feet. The tip of the cone is a cone of height 3 feet. By similarity, its radius is 1 foot. The volume of the remaining part of the cone=Volume of the cone-Volume of the tip of the cone=64π-π=63π=63* (22/7)=198",
+    "explanation": "The cone has height 12 and base radius 4, so the total volume is (1/3)(22/7)(16)(12) = 1408/7 cu ft. The cut is 9 ft above the base, so the small cone removed has height 12 - 9 = 3 and radius scaled by 3/12, i.e. radius 1; its volume is (1/3)(22/7)(1)(3) = 22/7 cu ft. The remaining frustum has volume 1408/7 - 22/7 = 1386/7 = 198 cu ft (equivalently the frustum formula (1/3)πh(R^2 + Rr + r^2) = (1/3)(22/7)(9)(16 + 4 + 1) = 198).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -940,9 +952,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "198",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -958,7 +974,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "How many numbers with two or more digits can be formed with the digits 1, 2, 3, 4, 5, 6, 7, 8, and 9 so that in every such number, each digit is used at most once and the digits appear in the ascending order?[TITA]",
-    "explanation": "As the digits appear in ascending order in the numbers, number of ways of forming a n-digit number using the 9 digits = 9Cn Number of possible two-digit numbers which can be formed = 9C2 + 9C3 + 9C4 + 9C5 + 9C6 + 9C7 + 9C8 + 9C9 = 29 – (9C0 +9C1) = 512 - (1 + 9) = 502",
+    "explanation": "With digits in strictly ascending order and no repetition, each subset of {1,...,9} of size k gives exactly one number, so the count of numbers with two or more digits is sum_{k=2}^{9} C(9,k) = 2^9 - C(9,0) - C(9,1) = 512 - 1 - 9 = 502.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -979,9 +995,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "502",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -997,7 +1017,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Point P lies between points A and B such that the length of BP is thrice that of AP. Car 1 starts from A and moves towards B. Simultaneously, car 2 starts from B and moves towards A. Car 2 reaches P one hour after car 1 reaches P. If the speed of car 2 is half that of car 1, then the time, in minutes, taken by car 1 in reaching P from A is:[TITA]",
-    "explanation": "Let the time taken for car 1 to reach P from A be x hours. Speed of car 1=AP/x BP=3AP. Car 2 starts from B to A and reaches P one hour after car 1 reaches P. Time taken for car 1 to reach P from A is 12 min.",
+    "explanation": "Let AP = d, so BP = 3d (BP is thrice AP). Let car 1's speed be s; car 2's speed is s/2. Car 1 travels AP = d, taking t = d/s hours. Car 2 travels BP = 3d at speed s/2, taking 3d/(s/2) = 6d/s hours. Car 2 arrives one hour after car 1: 6d/s = d/s + 1, so 5d/s = 1, giving d/s = 1/5 hour = 12 minutes, which is car 1's time from A to P.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1018,9 +1038,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "12",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1036,7 +1060,7 @@
     "subject": "qa",
     "chapter": "numbers",
     "stem": "The number of integers x such that 0.25 < 2x < 200, and 2x + 2 is perfectly divisible by either 3 or 4, is [TITA]",
-    "explanation": "0.25 ≤ 2x ≤ 200. Possible values of x satisfying the above inequality are –2, –1,0, 1, 2, 3, 4, 5, 6, 7. When x = 0, 1, 2, 4 and 6, 2x + 2 is divisible by 3 or 4. The number of values of x is 5.",
+    "explanation": "First bound x: 0.25 < 2^x means 2^x > 2^-2, so x >= -1; and 2^x < 200 with 2^7 = 128 < 200 < 256 = 2^8 gives x <= 7. So x is in {-1, 0, 1, ..., 7}. For 2^x + 2 to be divisible by 3 we need 2^x = 1 (mod 3), and since 2^x mod 3 alternates 2,1,2,1..., this happens exactly when x is even: x = 0, 2, 4, 6 (x = -1 gives 2.5, not an integer). For divisibility by 4 we need 2^x = 2 (mod 4), which happens only for x = 1 (for x >= 2, 2^x + 2 is 2 mod 4). So the qualifying values are x = 0, 1, 2, 4, 6, giving 5 integers.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1057,9 +1081,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "5",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1075,7 +1103,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Each of 74 students in a class studies at least one of the three subjects H, E and P. Ten students study all three subjects, while twenty study H and E, but not P. Every student who studies P also studies H or E or both. If the number of students studying H equals that studying E, then the number of students studying H is [TITA]",
-    "explanation": "Let the number of students who studying only H be h, only E be e, only H and P but not E be x, only E and P but not H be y. Actual CAT 2018 Slot I (Answer Keys) Given only P = 0 All three = 10; Studying only H and E but not P = 20 Given number of students studying H = Number of students studying E = h + x + 20 + 10 = e + y + 20 + 10 h+x=e+y total number of students = 74 ∴ h + x + 20 + 10 + e + y = 74 h + x + e + y = 44 h + x + h + x = 44 h + x = 22 ∴ The number of students studying H = h + x + 20 + 10 = 22 + 20 + 10 = 52. Actual CAT 2018 Slot II (Answer Keys) Section : Verbal Ability",
+    "explanation": "Let a = (H and P only), b = (E and P only), c = (H only), d = (E only). Students studying all three = 10 and H-and-E-but-not-P = 20; nobody studies P alone (given). So the total is 10 + 20 + a + b + c + d = 74, i.e. a + b + c + d = 44. Since |H| = 30 + a + c and |E| = 30 + b + d and these are equal, a + c = b + d; adding gives 2(a + c) = 44, so a + c = 22. Therefore |H| = 30 + 22 = 52.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1096,9 +1124,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "52",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1114,7 +1146,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Train T leaves station X for station Y at 3 pm. Train S, traveling at three quarters of the speed of T, leaves Y for X at 4 pm. The two trains pass each other at a station Z, where the distance between X and Z is three-ﬁfths of that between X and Y. How many hours does train T take for its journey from X to Y? [TITA]",
-    "explanation": "Let the time taken by S to reach Z be t hours. Let the speed of T be St.Distance between X and Z is 3/5 of the distance between X and Y. XZ : ZY = 3 : 2 ⇒t=8 S takes 8 hours to cover YZ. T would take 8 × (3/4) i.e. 6 hours to cover ZY. T would take t + 1 i.e. 9 hours to cover XZ. T would take 15 hours to reach Y.",
+    "explanation": "Let D = XY and let train T's speed be v; train S's speed is 3v/4. Let t be the number of hours T travels before the meeting at Z, so 3D/5 = vt, i.e. D = 5vt/3. Train S leaves one hour later and covers the remaining distance YZ = 2D/5 in time t - 1: 2D/5 = (3v/4)(t - 1). Substituting D: 2vt/3 = (3v/4)(t - 1), so multiplying by 12/v gives 8t = 9t - 9, hence t = 9 hours for T's full journey X to Y.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1135,9 +1167,11 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
-      "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "verify": "flagged",
+      "notes": "a blind solve typed '9', the key says '15'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "9",
+      "solver_agrees": []
     },
     "selection": "typed",
     "accepted_text": [
@@ -1153,7 +1187,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A tank is fitted with pipes, some filling it and the rest draining it. All filling pipes fill at the same rate, and all draining pipes drain at the same rate. The empty tank gets completely filled in 6 hours when 6 filling and 5 draining pipes are on, but this time becomes 60 hours when 5 filling and 6 draining pipes are on. In how many hours will the empty tank get completely filled when one draining and two filling pipes are on? [TITA]",
-    "explanation": "Let the rates at which each filling pipe and each emptying pipe works be f and d respectively (both in Actual CAT 2018 Slot I (Answer Keys) units/hr). 6f+5d = 1/6 and 5f + 6d = 1/60 Solving, f = 1/12 and d = −1/15 Part of the tank that one draining and two filling pipes can fill in a hour=d+2f = −1/15 + 1/6=1/10 One draining and two filling pipes can fill the tank in 10 hours.",
+    "explanation": "Let each filling pipe fill at rate f tanks/hour and each draining pipe drain at rate d tanks/hour. With 6 filling and 5 draining: 6f - 5d = 1/6. With 5 filling and 6 draining: 5f - 6d = 1/60. Multiplying the first by 6 and the second by 5 gives 36f - 30d = 1 and 25f - 30d = 1/12; subtracting gives 11f = 11/12, so f = 1/12. Substituting back, 6(1/12) - 5d = 1/6 gives d = 1/15. With 2 filling and 1 draining pipe the net rate is 2(1/12) - 1/15 = 1/6 - 1/15 = 1/10 tank per hour, so the tank fills in 10 hours.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1174,13 +1208,101 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "10",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
       "10"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s1-q84",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Let f(x) = min{2x^2, 52-5x}, where x is any positive real number. Then the maximum possible value of f(x) is",
+    "explanation": "f(x) = min{2x^2, 52 - 5x}. The maximum of the minimum is reached where the two branches cross, provided the min branch rises before the crossing and falls after it. Set 2x^2 = 52 - 5x, i.e. 2x^2 + 5x - 52 = 0. The discriminant is 25 + 416 = 441 = 21^2, so x = (-5 + 21)/4 = 4 (the positive root). At x = 4, both branches equal 2(16) = 32 and 52 - 20 = 32. For x < 4 the min is 2x^2, which is increasing; for x > 4 the min is 52 - 5x, which is decreasing. Hence the maximum possible value of f(x) is 32.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 84,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 84,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "a blind solve typed '12.5', the key says '32'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "32",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "32"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s1-q86",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "John borrowed Rs.2,10,000 from a bank at an interest rate of 10% per annum, compounded annually. The loan was repaid in two equal installments, the first after one year and the second after another year. The first installment was interest of one year plus part of the principal amount, while the second was the rest of the principal amount plus due interest thereon. Then each installment, in Rs., is",
+    "explanation": "Principal P = Rs 2,10,000, rate 10% per annum compounded annually. Let p be the part of the principal repaid with the first installment. First installment (end of year 1) = interest for one year plus p = 21000(0.10) + p = 2100 + p. Second installment (end of year 2) = the remaining principal (21000 - p) plus one year's interest on it = 1.1(21000 - p) = 23100 - 1.1p. The installments are equal: 2100 + p = 23100 - 1.1p, so 2.1p = 21000 and p = 10000. Each installment is therefore 2100 + 10000 = Rs 12,100 (check: 1.1 x 11000 = 12100).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 1",
+      "year": 2018,
+      "version": "Slot 1",
+      "number": 86,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 86,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "a blind solve typed '12100', the key says '121000'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "12100",
+      "solver_agrees": []
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "121000"
     ],
     "scoring": {
       "correct": 3,

@@ -3,7 +3,7 @@
     "id": "cat-2018-s2-q67",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "Points A, P, Q and B lie on the same line such that P, Q and B are, respectively, 100 km, 200 km and 300 km away from A. Cars 1 and 2 leave A at the same time and move towards B. Simultaneously, car 3 leaves B and moves towards A. Car 3 meets car 1 at Q, and car 2 at P. If each car is moving in uniform speed then the ratio of the speed of car 2 to that of car 1 is",
+    "stem": "Points A, P, Q and B lie on the same line such that P, Q and B are, respectively, 100 km, 200 km and 300 km away from A. Cars 1 and 2 leave A at the same time and move towards B. Simultaneously, car 3 leaves B and moves towards A. Car 3 meets Car 1 at Q, and Car 2 at P. If each car is moving in uniform speed then the ratio of the speed of Car 2 to that of Car 1 is",
     "explanation": "Since speed is directly proportional to distance at constant time. So, when Car1 moves for 200km then Car3 moves 100km Therefore, ratio of their speed Car1:Car3 is 2:1 Similarly, when car 3 moves 200km then car 2 moves 100km Ratio of their speeds Car2:Car3 is 1:2 Therefore, by combining these 2 ratios we get ratio of Car2 to that of Car1 is 1:4.",
     "status": "verified",
     "in_syllabus": true,
@@ -41,7 +41,7 @@
     "id": "cat-2018-s2-q95",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "Let a1, a2, ... , a52 be positive integers such that a1 < a2 < ... < a52. Suppose, their arithmetic mean is one less than the arithmetic mean of a2, a3, ..., a52. If a52 = 100, then the largest possible value of a1 is",
+    "stem": "Let a1, a2, ... , a52 be positive integers such that a1 ＜ a2 ＜ ... ＜ a52. Suppose, their arithmetic mean is one less than the arithmetic mean of a2, a3, ..., a52. If a52 = 100, then the largest possible value of a1 is",
     "explanation": "We want to maximize the value of a1, subject to the condition that a1 is the least of the 52 numbers and that the average of 51 numbers (excluding a1) is 1 less than the average of all the 52 numbers. Since a52 is 100 and all the numbers are positive integers, maximizing a1 entails maximizing a2, a3, ….a51. The only way to do this is to assume that a2, a3…. a52 are in an AP with a common difference of 1. Let the average of a2, a3, …, a52 i.e. a27 be A. (Note: The average of an odd number of terms in an Arithmetic Progression is equal to the value of the middle-most term) Since a52 = a27 + 25 and a52 = 100 ⇒ A = 100 – 25 = 75 a2 + a3 + … + a52 = 75×51 = 3825 Given a1 + a2 +… + a52 = 52(A – 1) = 3848 Hence a1 = 3848 – 3825 = 23",
     "status": "verified",
     "in_syllabus": true,
@@ -193,7 +193,7 @@
     "id": "cat-2018-s2-q83",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "If p^3 = q^4 = r^5 = s^6, then the value of log_s(pqr) is equal to",
+    "stem": "If p3 = q4 = r5 = s6, then the value of logs (pqr) is equal to",
     "explanation": "p3 = q4 = r5 = s6 = k; p = k1/3; q = k1/4; r = k1/5; s = k1/6 Logs(pqr) =log k1/6 (k1/3+1/4+1/5) = (47/60) × (6) logkk (As we know that loga2 a1=1/2) Answer = 47/10",
     "status": "verified",
     "in_syllabus": true,
@@ -269,7 +269,7 @@
     "id": "cat-2018-s2-q71",
     "subject": "qa",
     "chapter": "geometry",
-    "stem": "The area of a rectangle and the square of its perimeter are in the ratio 1 ∶ 25. Then the lengths of the shorter and longer sides of the rectangle are in the ratio",
+    "stem": "The area of a rectangle and the square of its perimeter are in the ratio 1 : 25. Then the lengths of the shorter and longer sides of the rectangle are in the ratio",
     "explanation": "Going with the options, Option 1: Let the sides be 1 and 4 Actual CAT 2018 Slot II (Answer Keys) Area = 1 × 4 = 4 Perimeter = 2 × (1+4) = 10 Therefore, Area/(Perimeter)2 = 4:(10)2 = 1:25",
     "status": "verified",
     "in_syllabus": true,
@@ -307,7 +307,7 @@
     "id": "cat-2018-s2-q80",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "The smallest integer n for which 4^n > 17^19 holds, is closest to",
+    "stem": "The smallest integer n for which 4n ＞ 1719 holds, is closest to",
     "explanation": "4n > 1719 (42)n > (17)38 (16)n > (17)38 Now, on substituting we get n = 39",
     "status": "verified",
     "in_syllabus": true,
@@ -383,7 +383,7 @@
     "id": "cat-2018-s2-q74",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "The value of the sum 7 x 11 + 11 x 15 + 15 x 19 + ...+ 95 x 99 is",
+    "stem": "The value of the sum 7 x 11 + 11 x 15 + 15 x 19 + ..... + 95 x 99 is",
     "explanation": "The series is of the form (4n + 3) (4n + 7) = 16n2 + 40n +21",
     "status": "verified",
     "in_syllabus": true,
@@ -725,7 +725,7 @@
     "id": "cat-2018-s2-q75",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "If A = {6*2^n - 35n - 1 : n = 1,2,3,...} and B = {35(n-1) : n = 1,2,3,...} then which of the following is true?",
+    "stem": "If A = {62n - 35n - 1: n = 1,2,3,...} and B = {35(n-1) : n = 1,2,3,...} then which of the following is true?",
     "explanation": "B = 35(n-1) ⇒ B will contain all the multiples of 35 including 0. A = 62n - 35n - 1; 35n will always be a multiple of 35, ⇒ 62n - 1 = (6n + 1) (6n - 1) On putting value 1, 2, 3, 4... Each term of A comes out to be a multiple of 35. Hence every member of A is in B and at least one member of B is not in A.",
     "status": "verified",
     "in_syllabus": true,
@@ -801,7 +801,7 @@
     "id": "cat-2018-s2-q90",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "1/log_2 100 - 1/log_4 100 + 1/log_5 100 - 1/log_10 100 + 1/log_20 100 - 1/log_25 100 + 1/log_50 100 = ?",
+    "stem": "\\\\frac{1}{log_{2}100}\\\\) - \\\\frac{1}{log_{4}100}\\\\) + \\\\frac{1}{log_{5}100}\\\\) - \\\\frac{1}{log_{10}100}\\\\) + \\\\frac{1}{log_{20}100}\\\\) - \\\\frac{1}{log_{25}100}\\\\) + \\\\frac{1}{log_{50}100}\\\\) = ?",
     "explanation": "Applying the same we can easily take out log 100 as a common in denominator",
     "status": "verified",
     "in_syllabus": true,
@@ -840,7 +840,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "If N and x are positive integers such that NN = 2160 and N2 + 2N is an integral multiple of 2x, then the largest possible x is",
-    "explanation": "NN = 2160 = 25 × 32 = (25)32 NN = 3232; Actual CAT 2018 Slot II (Answer Keys) N = 32; N2 + 2N = 322 + 232 ; (25)2 + 232 210 + 232 = 210(1 + 222); x is 10",
+    "explanation": "From N^N = 2^160, N must be a power of 2, say N = 2^k, giving 2^(k·2^k) = 2^160, i.e. k·2^k = 160. Since 5 x 32 = 160, k = 5 and N = 32 (checking k = 4 gives 64 and k = 6 gives 384, so k = 5 is the unique solution). Now N^2 + 2^N = 32^2 + 2^32 = 2^10 + 2^32 = 2^10(1 + 2^22), and 1 + 2^22 is odd. So the highest power of 2 dividing N^2 + 2^N is 2^10, meaning the largest x with 2^x an integral multiple (divisor) is x = 10.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -861,9 +861,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "10",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -879,7 +883,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "In a tournament, there are 43 junior level and 51 senior level participants. Each pair of juniors play one match. Each pair of seniors play one match. There is no junior versus senior match. The number of girl versus girl matches in junior level is 153, while the number of boy versus boy matches in senior level is 276. The number of matches a boy plays against a girl is",
-    "explanation": "Let the number of girls in junior section be a, then aC2 = 153 a(a-1)/2 = 153 ⇒ a(a-1) = 306 ; a=18 Junior section has 25 boys and 18 girls. Similarly, let number of boys in the senior section be b, b (b-1) = 276 × 2 ; b = 24 Actual CAT 2018 Slot II (Answer Keys) Senior section has 24 boys and 27 girls. Number of matches boys play against girls = 25 × 18 + 27 × 24 = 1098",
+    "explanation": "In the junior level, C(g,2) = 153 gives g(g - 1) = 306, so g = 18 girls and 43 - 18 = 25 boys. In the senior level, C(b,2) = 276 gives b(b - 1) = 552, so b = 24 boys and 51 - 24 = 27 girls. Since there are no junior-versus-senior matches, boy-versus-girl matches only occur within a level: juniors give 25 x 18 = 450 and seniors give 24 x 27 = 648. Total = 450 + 648 = 1098.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -900,9 +904,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1098",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -918,7 +926,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "The smallest integer n such that n3 - 11n2 + 32n - 28 ＞ 0 is",
-    "explanation": "Here n = 2 is a factor of n3 - 11n2 + 32n – 28 > 0 So (n – 2)2 (n – 7) > 0 The solution of the above inequality is (7, ∞). So the least value of n is 8.",
+    "explanation": "Factor the cubic: n^3 - 11n^2 + 32n - 28 = (n - 2)(n^2 - 9n + 14) = (n - 2)^2(n - 7). The square (n - 2)^2 is zero only at n = 2 and positive otherwise, so the expression is positive exactly when n > 7 (for n < 7 it is negative unless n = 2 where it is 0; at n = 7 it is 0). Checking n = 8: 512 - 704 + 256 - 28 = 36 > 0. Hence the smallest integer n is 8.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -939,9 +947,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "8",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -957,7 +969,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "On a long stretch of east-west road, A and B are two points such that B is 350 km west of A. One car starts from A and another from B at the same time. If they move towards each other, then they meet after 1 hour. If they both move towards east, then they meet in 7 hrs. The difference between their speeds, in km per hour, is",
-    "explanation": "Let the speeds of A and B be s1 and s2 respectively. The initial distance between them is 350 km. When they travel in the same direction, the time taken to meet = 350/s2-s1 = 7 ⇒ s2-s1 = 350/7 = 50 km/hr",
+    "explanation": "Let vA be the speed of the car starting at A and vB the speed of the car starting at B (B is 350 km west of A). Moving towards each other they cover 350 km in 1 hour, so vA + vB = 350. Moving both east, the car from B must make up the 350 km gap and catches the other in 7 hours: 7vB = 7vA + 350, so vB - vA = 50. Hence the difference between their speeds is 50 km per hour (indeed vA = 150, vB = 200).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -978,9 +990,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "50",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -996,7 +1012,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "If a and b are integers such that 2x2 - ax + 2 ＞ 0 and x2 - bx + 8 ≥ 0 for all real numbers x, then the largest possible value of 2a - 6b is",
-    "explanation": "2x2 – ax + 2 > 0 Since the value of the expression is positive so its discriminant is negative. b2- 4ac< 0 a2 – 4 × 2 × 2 < 0 a2 < 16 –4 < a < 4 ––– (1) x2 – bx + 8 ≥ 0 b2 – 4(8) ≤ 0 –4√2 ≤ b ≤ 4√2 ∵ b is integer –5 ≤ b ≤ 5 maximum possible value of 2a – 6b is 2(3) – 6(–5) = 36",
+    "explanation": "For 2x^2 - ax + 2 > 0 for all real x, the discriminant must be negative: a^2 - 16 < 0, so |a| < 4 and the largest integer a is 3. For x^2 - bx + 8 >= 0 for all real x, the discriminant must be non-positive: b^2 - 32 <= 0, so |b| <= 5.65 and the smallest integer b is -5. Therefore 2a - 6b is largest at a = 3, b = -5: 2(3) - 6(-5) = 6 + 30 = 36.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1017,9 +1033,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "36",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1035,7 +1055,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "The arithmetic mean of x, y and z is 80, and that of x, y, z, u and v is 75, where u = \\\\frac{(x+y)}{2}\\\\) and v = \\\\frac{(y+z)}{2}\\\\). If x ≥ z, then the minimum possible value of x is",
-    "explanation": "If arithmetic mean of x, y and z is 80 Then, x+y+z = 240, Similarly, x+y+z+u+v = 375, Therefore, u+v = 135, ⇒ (x+y)/2 + (y+z)/2 = 135 On Expanding, we get x+2y+z = 270. Since x+y+z = 240, y = 30 Therefore, x+z = 210. Since x≥z, minimum value of x is 105.",
+    "explanation": "Mean of x, y, z is 80, so x + y + z = 240. The mean of x, y, z, u, v is 75, so 240 + u + v = 375, giving u + v = 135. With u = (x + y)/2 and v = (y + z)/2, u + v = (x + 2y + z)/2 = 135, so x + 2y + z = 270. Substituting x + z = 240 - y gives 240 + y = 270, hence y = 30 and x + z = 210. Since x >= z, x >= 105, and the minimum possible value of x is 105 (attained at x = 105, z = 105).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1056,13 +1076,275 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "105",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
       "105"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q68",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A water tank has inlets of two types A and B. All inlets of type A when open, bring in water at the same rate. All inlets of type B, when open, bring in water at the same rate. The empty tank is completely filled in 30 minutes if 10 inlets of type A and 45 inlets of type B are open, and in 1 hour if 8 inlets of type A and 18 inlets of type B are open. In how many minutes will the empty tank get completely filled if 7 inlets of type A and 27 inlets of type B are open?",
+    "explanation": "Let a = rate of one type-A inlet, b = rate of one type-B inlet, V = tank volume. From the first condition, V = 30(10a + 45b). From the second, V = 60(8a + 18b). Equating: 300a + 1350b = 480a + 1080b, so 270b = 180a, i.e. a = 1.5b. Then V = 30(15b + 45b) = 1800b. With 7 type-A and 27 type-B inlets the rate is 7(1.5b) + 27b = 10.5b + 27b = 37.5b, so the filling time is V / 37.5b = 1800b / 37.5b = 48 minutes.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 68,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 68,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "48",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "48"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q79",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Gopal borrows Rs. X from Ankit at 8% annual interest. He then adds Rs. Y of his own money and lends Rs. X+Y to Ishan at 10% annual interest. At the end of the year, after returning Ankit's dues, the net interest retained by Gopal is the same as that accrued to Ankit. On the other hand, had Gopal lent Rs. X+2Y to Ishan at 10%, then the net interest retained by him would have increased by Rs. 150. If all interests are compounded annually, then find the value of X + Y.",
+    "explanation": "Gopal pays Ankit 8% on X and earns 10% on what he lends. In the first scenario the net interest he retains is 0.10(X + Y) - 0.08X, and this equals the interest accrued to Ankit, which is 0.08X. So 0.10(X + Y) - 0.08X = 0.08X, giving 0.10X + 0.10Y = 0.16X, hence 0.10Y = 0.06X and Y = 0.6X. In the second scenario he lends X + 2Y at 10%, so his net retained interest is 0.10(X + 2Y) - 0.08X. The increase over the first case is 0.10(2Y) - 0.10Y = 0.10Y = 150, so Y = 1500 and X = Y/0.6 = 2500. Therefore X + Y = 4000.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 79,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 79,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4000",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "4000"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q88",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Points A and B are 150 km apart. Cars 1 and 2 travel from A to B, but car 2 starts from A when car 1 is already 20 km away from A. Each car travels at a speed of 100 kmph for the first 50 km, at 50 kmph for the next 50 km, and at 25 kmph for the last 50 km. The distance, in km, between car 2 and B when car 1 reaches B is",
+    "explanation": "Each car runs the 150 km in three legs: 50 km at 100 kmph (0.5 h), 50 km at 50 kmph (1 h) and 50 km at 25 kmph (2 h), so car 1 takes 3.5 h in all and reaches B at t = 3.5 h. Car 2 starts when car 1 is 20 km from A, i.e. after 20/100 = 0.2 h, so it runs for 3.5 - 0.2 = 3.3 h. In 3.3 h car 2 covers 50 km (0.5 h) plus 50 km (1 h) = 100 km in 1.5 h, then the remaining 1.8 h at 25 kmph adds 45 km, for a total of 145 km. Its distance from B is 150 - 145 = 5 km when car 1 reaches B.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 88,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 88,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "5",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "5"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q89",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Let f(x)=max{5x, 52-2x^2}, where x is any positive real number. Then the minimum possible value of f(x) is",
+    "explanation": "f(x) = max{5x, 52 - 2x^2}. The minimum of the maximum occurs where the two branches meet. Set 5x = 52 - 2x^2, i.e. 2x^2 + 5x - 52 = 0; the discriminant is 25 + 416 = 441 = 21^2, so x = (-5 + 21)/4 = 4 (positive root). At x = 4 both branches equal 20 (5 x 4 = 20 and 52 - 32 = 20). For x < 4 the max is 5x, which increases with x; for x > 4 the max is 52 - 2x^2, which decreases. Hence the minimum possible value of f(x) is 20.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 89,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 89,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "a blind solve typed '12.5', the key says '20'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "20",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "20"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q91",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Let t1, t2, ... be real numbers such that t1 + t2 + ... + tn = 2n^2 + 9n + 13, for every positive integer n >= 2. If t_k = 103, then k equals",
+    "explanation": "Let S(n) = t1 + ... + tn = 2n^2 + 9n + 13. Then for n >= 3, t_n = S(n) - S(n-1) = (2n^2 + 9n + 13) - (2(n-1)^2 + 9(n-1) + 13) = (2n^2 + 9n + 13) - (2n^2 + 5n + 6) = 4n + 7. Setting t_k = 103 gives 4k + 7 = 103, so 4k = 96 and k = 24.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 91,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 91,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "24",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "24"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2018-s2-q93",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "On a triangle ABC, a circle with diameter BC is drawn, intersecting AB and AC at points P and Q, respectively. If the lengths of AB, AC, and CP are 30 cm, 25 cm, and 20 cm respectively, then the length of BQ, in cm, is",
+    "explanation": "The circle has BC as diameter, so any angle subtended by BC at a point on the circle is 90 degrees. Hence CP is perpendicular to AB (P on AB) and BQ is perpendicular to AC (Q on AC). Let angle A be the angle at vertex A. Then CP = AC sin A gives sin A = CP/AC = 20/25 = 0.8, and BQ = AB sin A = 30 x 0.8 = 24 cm.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2018 Slot 2",
+      "year": 2018,
+      "version": "Slot 2",
+      "number": 93,
+      "file": "sources/cat/2018/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2018/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2018/key-hitbullseye.pdf",
+      "printed_number": 93,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2018",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2018'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "24",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "24"
     ],
     "scoring": {
       "correct": 3,

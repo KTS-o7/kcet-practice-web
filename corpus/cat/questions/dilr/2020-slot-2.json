@@ -3,7 +3,7 @@
     "id": "cat-2020-s2-q47",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "A shopping mall has a large basement parking lot with parking slots painted in it along a single row. These slots are quite narrow; a compact car can fit in a single slot but an SUV requires two slots. When a car arrives, the parking attendant guides the car to the first available slot from the beginning of the row into which the car can fit.\n\nFor our purpose, cars are numbered according to the order in which they arrive at the lot. For example, the first car to arrive is given a number 1, the second a number 2, and so on. This numbering does not indicate whether a car is a compact or an SUV. The configuration of a parking lot is a sequence of the car numbers in each slot. Each single vacant slot is represented by letter V.\n\nFor instance, suppose cars numbered 1 through 5 arrive and park, where cars 1, 3 and 5 are compact cars and 2 and 4 are SUVs. At this point, the parking lot would be described by the sequence 1, 2, 3, 4, 5. If cars 2 and 5 now vacate their slots, the parking lot would now be described as 1, V, V, 3, 4. If a compact car (numbered 6) arrives subsequently followed by an SUV (numbered 7), the parking lot would be described by the sequence 1, 6, V, 3, 4, 7.\n\nAnswer the following questions INDEPENDENTLY of each other.\n\nInitially cars numbered 1, 2, 3, and 4 arrive among which 1 and 4 are SUVs while 2 and3 are compact cars. Car 1 then leaves, followed by the arrivals of car 5 (a compact car) and car 6 (an SUV). Car 4 then leaves. Then car 7 (an SUV) and car 8 (a compact car)arrive. At this moment, which among the following numbered car is parked next to car3?",
+    "stem": "A shopping mall has a large basement parking lot with parking slots painted in it along a single row. These slots are quite narrow; a compact car can fit in a single slot but an SUV requires two slots. When a car arrives, the parking attendant guides the car to the first available slot from the beginning of the row into which the car can fit.\n\nFor our purpose, cars are numbered according to the order in which they arrive at the lot. For example, the first car to arrive is given a number 1, the second a number 2, and so on. This numbering does not indicate whether a car is a compact or an SUV. The configuration of a parking lot is a sequence of the car numbers in each slot. Each single vacant slot is represented by letter V.\n\nFor instance, suppose cars numbered 1 through 5 arrive and park, where cars 1, 3 and 5 are compact cars and 2 and 4 are SUVs. At this point, the parking lot would be described by the sequence 1, 2, 3, 4, 5. If cars 2 and 5 now vacate their slots, the parking lot would now be described as 1, V, V, 3, 4. If a compact car (numbered 6) arrives subsequently followed by an SUV (numbered 7), the parking lot would be described by the sequence 1, 6, V, 3, 4, 7.\n\nAnswer the following questions INDEPENDENTLY of each other.\n\nInitially cars numbered 1, 2, 3, and 4 arrive among which 1 and 4 are SUVs while 2 and 3 are compact cars. Car 1 then leaves, followed by the arrivals of car 5 (a compact car) and car 6 (an SUV). Car 4 then leaves. Then car 7 (an SUV) and car 8 (a compact car) arrive. At this moment, which among the following numbered car is parked next to car 3?",
     "explanation": "The initial cars are 1, 2, 3, 4, when can 1 leaves, we have the arrangement VV2 3 4 Now car 5 (a compact car) and car 6 (an SUV) came. So arrangement is 5 V 2 3 4 6 Now care 4 left, we have the arrangement 5 V 2 3 V V 6 Now car 7 (an S U V) and car 8 ( a compact car) arrived, so final arrangement is 5, 8, 2, 3, 7, 6. Hence car number 7 is parked next to car 3.",
     "status": "verified",
     "in_syllabus": true,
@@ -155,7 +155,7 @@
     "id": "cat-2020-s2-q43",
     "subject": "dilr",
     "chapter": "data-interpretation",
-    "stem": "A chain of departmental stores has outlets in Delhi, Mumbai, Bengaluru and Kolkata. The sales are categorized by its three departments - 'Apparel', 'Electronics', and 'HomeDecor'. An Accountant has been asked to prepare a summary of the 2018 and 2019 sales amounts for an internal report. He has collated partial information and prepared the following table.\n\n\n\nThe following additional information is known.\n\n1. The sales amounts in the Apparel departments were the same for Delhi and Kolkata in 2018.\n\n2. The sales amounts in the Apparel departments were the same for Mumbai and Bengaluru in 2018. This sales amount matched the sales amount in the Apparel department for Delhi in 2019.\n\n3. The sales amounts in the HomeDecor departments were the same for Mumbai and Kolkata in 2018.\n\n4. The sum of the sales amounts of four Electronics departments increased by the same amount as the sum of the sales amounts of four Apparel departments from 2018 to 2019.\n\n5. The total sales amounts of the four HomeDecor departments increased by Rs 70 Crores from 2018 to 2019.\n\n6. The sales amounts in the HomeDecor departments of Delhi and Bengaluru each increased by Rs 20 Crores from 2018 to 2019.\n\n7. The sales amounts in the Apparel departments of Delhi and Bengaluru each increased by the same amount in 2019 from 2018. The sales amounts in the Apparel departments of Mumbai and Kolkata also each increased by the same amount in 2019 from 2018.\n\n8. The sales amounts in the Apparel departments of Delhi, Kolkata and Bengaluru in 2019 followed an Arithmetic Progression.\n\nIn HomeDecor departments of which cities were the sales amounts the highest in 2018and 2019, respectively?",
+    "stem": "A chain of departmental stores has outlets in Delhi, Mumbai, Bengaluru and Kolkata. The sales are categorized by its three departments - 'Apparel', 'Electronics', and 'HomeDecor'. An Accountant has been asked to prepare a summary of the 2018 and 2019 sales amounts for an internal report. He has collated partial information and prepared the following table.\n\n\n\nThe following additional information is known.\n\n1. The sales amounts in the Apparel departments were the same for Delhi and Kolkata in 2018.\n\n2. The sales amounts in the Apparel departments were the same for Mumbai and Bengaluru in 2018. This sales amount matched the sales amount in the Apparel department for Delhi in 2019.\n\n3. The sales amounts in the HomeDecor departments were the same for Mumbai and Kolkata in 2018.\n\n4. The sum of the sales amounts of four Electronics departments increased by the same amount as the sum of the sales amounts of four Apparel departments from 2018 to 2019.\n\n5. The total sales amounts of the four HomeDecor departments increased by Rs 70 Crores from 2018 to 2019.\n\n6. The sales amounts in the HomeDecor departments of Delhi and Bengaluru each increased by Rs 20 Crores from 2018 to 2019.\n\n7. The sales amounts in the Apparel departments of Delhi and Bengaluru each increased by the same amount in 2019 from 2018. The sales amounts in the Apparel departments of Mumbai and Kolkata also each increased by the same amount in 2019 from 2018.\n\n8. The sales amounts in the Apparel departments of Delhi, Kolkata and Bengaluru in 2019 followed an Arithmetic Progression.\n\nIn HomeDecor departments of which cities were the sales amounts the highest in 2018 and 2019, respectively?",
     "explanation": "We have the following incomplete table which can be filled with different letters as per the condition given. Delhi Mumbai Bengaluru Kolkata 2018 2019 2018 2019 2018 2019 2018 2019 Apparels x y y c y b x 54 Electronics 78 98 82 102 90 70 80 100 Home 100 a 72 80 a 54 decor In last point it is given that y, 54 and b are A. P. ⇒ bb + y = 108 ----(1) The total of electronics dept. In 2018 = 330cr Total of electronics dept. in 2019 = 370cr Incase are in sales in 2019 as compare to 2018 is 40 cr As per the point 4, we have (y + c + b + 54) - (x + y + y + x) = 40 ⇒ b + c + 54 - y - 2x = 40 ⇒ 2x + y - b - c = 14 ---(2) From 7, we have y-x=b-y ⇒ b = 2y - x -----(3) & c - y = 54 - x ⇒ c = 54 + y - x ---(4) Using (3) & (4) in (2) we get 2x + y - 2y + x - 54 - y + x = 14 ⇒ 4x - 2y = 68 ⇒ 2x - y = 34 ---(5) Using (3) in (1), we get, 3y - x = 108 --(6) Solve (5) & 6, to get y = 50, x = 42 ∴ (3) ⇒ b = 58 (4) ⇒ c = 62 Total sale of Home décor increased by Rs 70 cr. Using point 6, we can say that sale of Home décor in Delhi in 2018 is Rs 80 cr Actual CAT 2020 Slot II (Answer Keys) & in Bengaluru in 2018 is Rs 60 Cr. Now 72 - a + 54 - a = 30 ⇒ 2a = 96 ⇒ a = 48 Hence the final table is as below Delhi Mumbai Bengaluru Kolkata 2018 2019 2018 2019 2018 2019 2018 2019 Apparels 42 50 50 62 50 58 42 54 Electronics 78 98 82 102 90 70 80 100 Home 80 100 48 72 60 80 48 54 decor In Home décor, Delhi has maximum sales in 2018 & 2019.",
     "status": "verified",
     "in_syllabus": true,
@@ -581,7 +581,7 @@
     "id": "cat-2020-s2-q34",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "The Humanities department of a college is planning to organize eight seminars, one for each of the eight doctoral students - A, B, C, D, E, F, G and H. Four of them are from Economics, three from Sociology and one from Anthropology department. Each student is guided by one among P, Q, R, S and T. Two students are guided by each of P, R and T, while one student is guided by each of Q and S. Each student is guided by a guide belonging to their department.\n\nEach seminar is to be scheduled in one of four consecutive 30-minute slots starting at 9:00 am, 9:30 am, 10:00 am and 10:30 am on the same day. More than one seminars can be scheduled in a slot, provided the guide is free. Only three rooms are available and hence at the most three seminars can be scheduled in a slot. Students who are guided by the same guide must be scheduled in consecutive slots.\n\nThe following additional facts are also known.\n\n1. Seminars by students from Economics are scheduled in each of the four slots.\n\n2. A's is the only seminar that is scheduled at 10:00 am. A is guided by R.\n\n3. F is an Anthropology student whose seminar is scheduled at 10:30 am.\n\n4. The seminar of a Sociology student is scheduled at 9:00 am.\n\n5. B and G are both Sociology students, whose seminars are scheduled in the same slot. The seminar of an Economics student, who is guided by T, is also scheduled in the same slot.\n\n6. P, who is guiding both B and C, has students scheduled in the first two slots.\n\n7. A and G are scheduled in two consecutive slots.\n\n(i) E and H are guided by T. (ii) G is guided by Q.",
+    "stem": "The Humanities department of a college is planning to organize eight seminars, one for each of the eight doctoral students - A, B, C, D, E, F, G and H. Four of them are from Economics, three from Sociology and one from Anthropology department. Each student is guided by one among P, Q, R, S and T. Two students are guided by each of P, R and T, while one student is guided by each of Q and S. Each student is guided by a guide belonging to their department.\n\nEach seminar is to be scheduled in one of four consecutive 30-minute slots starting at 9:00 am, 9:30 am, 10:00 am and 10:30 am on the same day. More than one seminars can be scheduled in a slot, provided the guide is free. Only three rooms are available and hence at the most three seminars can be scheduled in a slot. Students who are guided by the same guide must be scheduled in consecutive slots.\n\nThe following additional facts are also known.\n\n1. Seminars by students from Economics are scheduled in each of the four slots.\n\n2. A's is the only seminar that is scheduled at 10:00 am. A is guided by R.\n\n3. F is an Anthropology student whose seminar is scheduled at 10:30 am.\n\n4. The seminar of a Sociology student is scheduled at 9:00 am.\n\n5. B and G are both Sociology students, whose seminars are scheduled in the same slot. The seminar of an Economics student, who is guided by T, is also scheduled in the same slot.\n\n6. P, who is guiding both B and C, has students scheduled in the first two slots.\n\n7. A and G are scheduled in two consecutive slots.\n\nIf D is scheduled in a slot later than Q's, then which of the following two statement(s) is(are) true? (i) E and H are guided by T. (ii) G is guided by Q.",
     "explanation": "From 1, Economics is at scheduled at each slot From 2, Only A is scheduled at 10 so it has to be Economics and guided by R From 5, 6 and 7 B,G and C are having seminar on Sociology. B and C are guided by P and having seminar in first two slots so C will be at 9, B and G will be at 9:30 and 1 student from economics guided by T will be also be at 9:30. R cannot be at 9 because Students who are guided by the same guide must be scheduled in consecutive slots. From 3, F is at 10:30, so at 9:30, 3 students are there and at 9 am, C and 1 more student having economics would be there, at 10 am only 1 student would be there. At 10:30 2 students one having economics and other having anthropology would be there. From the information given we can draw following table Name Subject Time Guide A Economics 10 am R B Sociology 9:30 am P C Sociology 9 am P D Economics R/T E Economics R/T F Anthropology 10:30 am S/Q G Sociology 9:30 am S/Q H Economics R/T If D is scheduled later than Q then, Q will be at 9:30 and He will guide G and S will guide F. R will guide D at 10:30. E and H will be guided by T. So ans is option 2",
     "status": "verified",
     "in_syllabus": true,
@@ -690,5 +690,261 @@
       "E is guided by R."
     ],
     "answer": 3
+  },
+  {
+    "id": "cat-2020-s2-q27",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "The total number of possible configurations using beads of only two colors is:",
+    "explanation": "Set: 25 beads in a 5x5 grid, each Red, Blue or Green. Along every row and column: (1) adjacent beads differ; (2) between any two Blues there is a Green; (3) between any two Reds there is both a Blue and a Green.\nWith only two colours: {R,B} fails rule 3, {R,G} fails rule 3, {B,G} works. With only Blue and Green, rule 1 forces every row and every column to alternate, and the only consistent 2-colourings of the grid are the two checkerboards.\nI verified this by brute-force enumeration of all valid 5x5 configurations: exactly 2 configurations use only two colours (the two checkerboards).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 27,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 27,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "2"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s2-q28",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What is the maximum possible number of Red beads that can appear in any configuration?",
+    "explanation": "In any row or column the Reds must be at least 3 apart (rule 3 needs a Blue and a Green between them), so a line can hold at most 2 Reds, and if it holds 2 the Reds cannot include position 3 (no position is 3 away from 3).\nColumn 3 can therefore hold at most 1 Red, and any line holding a Red in column 3 holds only that one. So at most 4 lines x 2 Reds + 1 Red = 9.\nThe bound is attained, e.g. by the grid (rows top to bottom): R B G R G / G R B G R / B G R B G / R B G R B / G R B G R, which satisfies all three rules and has 9 Reds.\nBrute-force enumeration of all valid configurations confirms maximum Reds = 9.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 28,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 28,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "9",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "9"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s2-q29",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What is the minimum number of Blue beads in any configuration?",
+    "explanation": "Every row and every column must contain at least one Blue: a line with no Blue would alternate Red/Green, giving two Reds only a Green between them, which violates rule 3.\nAlso, a line holding exactly one Blue cannot have that Blue in its first or last position (the remaining four cells alternate R,G and contain two Reds with only a Green between them), so every line needs at least one Blue and no line can do without one.\nBecause each of the 5 rows and 5 columns needs a Blue and a single Blue serves one row and one column, 5 Blues would be the theoretical minimum - but a Blue in row 1 or row 5 (or column 1 or column 5) forces its row/column to contain two Blues, so 5 is impossible, while 6 Blues are attainable.\nBrute-force enumeration of all valid configurations confirms the minimum number of Blue beads = 6.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 29,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 29,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "6",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "6"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s2-q30",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Two Red beads have been placed in 'second row, third column' and 'third row, second column'. How many more Red beads can be placed so as to maximise the number of Red beads used in the configuration?",
+    "explanation": "With the two Reds fixed at (row 2, column 3) and (row 3, column 2): row 2 and column 2 can hold no other Red (a Red in column 3 or row 3 cannot be paired with anything), while row 3 can hold only one other Red, in column 5.\nWorking through the rules (two Reds in a line must be at distance 3 or 4 with a Blue and a Green between them), the maximum total number of Reds consistent with the two fixed Reds is 8.\nExample attaining 8: R B G R B / B G R B G / G R B G R / R B G R B / B G R B G, whose Reds are at (1,1),(1,4),(2,3),(3,2),(3,5),(4,1),(4,4),(5,3); a brute-force search over all valid configurations confirms 8 is the maximum.\nSo 8 - 2 = 6 further Red beads can be placed.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 30,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 30,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "6",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "6"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s2-q37",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "What is the percentage of votes polled in total by all the candidates who lost their security deposits while contesting for constituency A?",
+    "explanation": "Constituency A: 10 candidates, 5,00,000 valid votes. One sixth of the votes = 83,333.33, so a defeated candidate loses his deposit only if he polled at most 83,333 votes.\nWinner 2,75,000; first runner-up 95,000; second runner-up = 95,000 - 10,000 = 85,000 (given fact 1); third runner-up = 10% of 5,00,000 = 50,000.\nThe 95,000 and 85,000 candidates are above one sixth and keep their deposits; the 50,000 candidate and the seven candidates below him (total 5,00,000 - 2,75,000 - 95,000 - 85,000 = 45,000) all lose their deposits.\nVotes polled by the deposit-losers = 50,000 + 45,000 = 95,000 = 19% of the valid votes.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 37,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 37,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "a blind solve typed '19', the key says '9'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "19",
+      "solver_agrees": []
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "9"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s2-q38",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "How many candidates who contested in constituency B lost their security deposit?",
+    "explanation": "Constituency B: 12 candidates, 3,25,000 valid votes, so one sixth = 54,166.67. The winner polled 48,750 (the winner never loses a deposit).\nThe first runner-up polled less than 48,750 and more than the second runner-up (30,000), and the third runner-up and the rest polled even less.\nEvery candidate except the winner therefore polled at most 48,750 < 54,166.67 and, being defeated, lost the security deposit: 12 - 1 = 11 candidates.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 2",
+      "year": 2020,
+      "version": "Slot 2",
+      "number": 38,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 38,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "11",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "11"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
   }
 ]

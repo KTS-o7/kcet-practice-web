@@ -41,7 +41,7 @@
     "id": "cat-2019-s2-q91",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "Let a, b, x, y be real number such that a2 + b2 = 25, x2 + y2 = 169, and ax + by = 65. If k = ay – bx, then",
+    "stem": "Let a, b, x, y be real numbers such that a2 + b2 = 25 , x2 + y2 = 169 and ax + by = 65. If k = ay - bx, then",
     "explanation": "Hit and trial approach: Take a = 5 then b = 0, x = 13 and y = 0. So, k = ay-bx = 0 The only option that works here is 1st option. Technical approach: ax + by = 65 and –bx + ay = k , solving these two equations for x and y , we get , x = (65a – kb ) / 25 and y = ( 65b + ak ) / 25 By substituting these values in x2 + y2 = 169, we get k = 0.",
     "status": "verified",
     "in_syllabus": true,
@@ -117,7 +117,7 @@
     "id": "cat-2019-s2-q76",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "Let a1, a2, ….. be integers such that a1 – a2 + a3 – a4 + … + (-1)^(n-1) a_n = n, for all n ≥ 1. Then a51 + a52 + …+ a1023 equals",
+    "stem": "Let a1 , a2 be integers such that a1 - a2 + a3 - a4 + ........ +(-1)n-1 an = n , for n ≥ 1. Then a51 + a52 + ........ + a1023 equals",
     "explanation": "a1 = 1 a1 – a2 = 2 ⇒ a2 = -1 a1 – a2 + a3 = 3 ⇒ a3 = 1 a1 – a2 + a3 – a4 = 4 ⇒ a4 = -1 Similarly, a5 =1, a6= -1, a7= 1,…….. a odd = 1, a even = -1 a51+a52+________+ a1023 1 – 1 + 1 – 1 _________+ 1 =1",
     "status": "verified",
     "in_syllabus": true,
@@ -193,7 +193,7 @@
     "id": "cat-2019-s2-q71",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "What is the largest positive integer such that (n^2 + 7n + 12)/(n^2 - n - 12) is also a positive integer?",
+    "stem": "What is the largest positive integer such that \\\\frac{n^2+7n+12}{n^2-n-12}) is also positive integer?",
     "explanation": "Taking the largest option 16, we get which in not an integer. Next, we can try n = 12 which gives = 2 which in an integer. So 3rd option.",
     "status": "verified",
     "in_syllabus": true,
@@ -231,7 +231,7 @@
     "id": "cat-2019-s2-q93",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "In 2010, a library contained a total of 11500 books in two categories - fiction and non- fiction. In 2015, the library contained a total of 12760 books in these two categories. During this period, there was 10% increase in the fiction category while there was 12% increase in the non-fiction category. How many fiction books were in the library in 2015?",
+    "stem": "In 2010, a library contained a total of 11500 books in two categories - fiction and non-fiction. In 2015, the library contained a total of 12760 books in these two categories. During this period, there was 10% increase in the fiction category while there was 12% increase in the non-fiction category. How many fiction books were in the library in 2015?",
     "explanation": "Let the number of Fiction books = x and the number of Non-fiction books = y Given that, x+y = 11500 1.1x+1.12y = 12760 Solving the above two equations by multiplying the first one by 1.1 and then subtracting from the second equation: we get .02 y = 110 So y = 5500 and x = 6000 So, 1.1 x = 6000 × 1.1= 6600",
     "status": "verified",
     "in_syllabus": true,
@@ -269,7 +269,7 @@
     "id": "cat-2019-s2-q78",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "A cyclist leaves A at 10 am and reaches B at 11 am. Starting from 10:01 am, every minute a motor cycle leaves A and moves towards B. Forty-five such motor cycles reach B by 11 am. All motor cycles have the same speed. If the cyclist had doubled his speed, how many motor cycles would have reached B by the time the cyclist reached B?",
+    "stem": "A cyclist leaves A at 10 am and reaches B at 11 am. Starting from 10:01 am, every minute a motorcycle leaves A and moves towards B. Forty-five such motorcycles reach B by 11 am. All motorcycles have the same speed. If the cyclist had doubled his speed, how many motorcycles would have reached B by the time the cyclist reached B?",
     "explanation": "Since cyclist takes one hour to reach from A to B and 45 motor cycles starting from 10:01,10:02,----------,10:45 am leave from A to reach B by 11 am, So the last motorcycle takes 15 min to reach from A to B. Hence every motorcycle takes 15 min to reach from A to B. If the cyclist doubles his speed then he will reach B at 10:30 am and hence the last motorcyclist who will reach B at 10:30 am has to leave from A at 10:15. Therefore 15 motorcycles will reach B in the given time. Answer= 15",
     "status": "verified",
     "in_syllabus": true,
@@ -307,7 +307,7 @@
     "id": "cat-2019-s2-q72",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "Let A be a real number. Then the roots of the equation x^2 - 4x - log₂A = 0 are real and distinct if and only if",
+    "stem": "Let A be a real number. Then the roots of the equation x2 - 4x - log2A = 0 are real and distinct if and only if",
     "explanation": "X2-4x-log2 A = 0 For real and distinct roots the quadratic ax2+bx+c = 0 must have, b2-4a c > 0 ⇒ 16 + 4 log2 A > 0 ⇒ log2 A > - 4 ⇒ A > 2-4 Actual CAT 2019 Slot II (Answer Keys) (3rd option)",
     "status": "verified",
     "in_syllabus": true,
@@ -459,7 +459,7 @@
     "id": "cat-2019-s2-q83",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "If x is a real number, then √(log_e((4x - x^2)/3)) is a real number if and only if",
+    "stem": "If x is a real number ,then \\\\sqrt{log_{e}\\frac{4x - x^2}{3}}) is a real number if and only if",
     "explanation": "4x - x2 ≥ 3 ⇒ x2-4x+3 ≤ 0 ⇒ (x-3)(x-1) ≤ 0 Which is true for 1 ≤ x ≤ 3",
     "status": "verified",
     "in_syllabus": true,
@@ -573,7 +573,7 @@
     "id": "cat-2019-s2-q95",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "The salaries of Ramesh, Ganesh and Rajesh were in the ratio 6:5:7 in 2010, and in the ratio 3:4:3 in 2015. If Ramesh's salary increased by 25% during 2010-2015, then the percentage increase in Rajesh's salary during this period is closest to:",
+    "stem": "The salaries of Ramesh, Ganesh and Rajesh were in the ratio 6:5:7 in 2010, and in the ratio 3:4:3 in 2015. If Ramesh's salary increased by 25% during 2010-2015, then the percentage increase in Rajesh's salary during this period is closest to",
     "explanation": "Let the salaries of Ramesh , Ganesh and Rajesh were 6x,5x,7x respectively in 2010. Let the salaries of Ramesh , Ganesh and Rajesh were 3y,4y,3y respectively in 2015. Salary of Ramesh in 2010 = 6x Salary of Ramesh in 2015 = 3y = 6x × 1.25 = 7.5x So y = 2.5 x Salary of Rajesh in 2010 = 7x and that in 2015 = 3y = 7.5 x Actual CAT 2019 Slot II (Answer Keys) ≈ 7%",
     "status": "verified",
     "in_syllabus": true,
@@ -649,7 +649,7 @@
     "id": "cat-2019-s2-q68",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "The quadratic equation x^2 + bx + c = 0 has two roots 4a and 3a, where a is an integer. Which of the following is a possible value of b^2 + c?",
+    "stem": "The quadratic equation x2 + bx + c = 0 has two roots 4a and 3a, where a is an integer. Which of the following is a possible value of b2 + c?",
     "explanation": "Actual CAT 2019 Slot II (Answer Keys) Explanation:- 7a = - b ⇒ b2 = 49a2 12a2 = c So, b2 + c = 61 a2 So, option ÷ 61 has to be a perfect square . Trying options (iii) Not a multiple of 61 (So option B is Correct)",
     "status": "verified",
     "in_syllabus": true,
@@ -725,7 +725,7 @@
     "id": "cat-2019-s2-q92",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "The number of common terms in the two sequences: 15, 19, 23, 27,……., 415 and 14, 19, 24, 29,……..,464 is",
+    "stem": "The number of common terms in the two sequences: 15, 19, 23, 27, ...... , 415 and 14, 19, 24, 29, ...... , 464 is",
     "explanation": "15,19,23,27,--------415 A.P. with common difference = 4 14,19,24,29,----------- 464 A.P. with common difference = 5 LCM of 4 & 5 = 20 which has to be the common difference in the sequence of common terms. So, Common terms are : 19 , 39, 59 ----- 415 19 + 20(n-1) ≤ 415 20(n-1) ≤ 396 n ≤ 20.8 So, n = 20",
     "status": "verified",
     "in_syllabus": true,
@@ -801,7 +801,7 @@
     "id": "cat-2019-s2-q100",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "A shopkeeper sells two tables, each procured at cost price p, to Amal and Asim at a profit of 20% and at a loss of 20%, respectively. Amal sells his table to Bimal at a profit of 30%, while Asim sells his table to Barun at a loss of 30%. If the amounts paid by Bimal and Barun are x and y, respectively, then (x −y) / p equals",
+    "stem": "A shopkeeper sells two tables, each procured at cost price p, to Amal and Asim at a profit of 20% and at a loss of 20%, respectively. Amal sells his table to Bimal at a profit of 30%, while Asim sells his table to Barun at a loss of 30%. If the amounts paid by Bimal and Barun are x and y, respectively, then (x - y) / p equals",
     "explanation": "The amount paid by Bimal = x = p × 1.2 × 1.3 = 1.56 p The amount paid by Barun = y = p × 0.8 × 0.7 = .56p",
     "status": "verified",
     "in_syllabus": true,
@@ -840,7 +840,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "Let f be a function such that f (mn) = f (m) f (n) for every positive integers m and n. If f (1), f (2) and f (3) are positive integers, f (1) < f (2), and f (24) = 54, then f (18) equals [TITA]",
-    "explanation": "f (1×2) = f(1) f(2) f (2) = f(1) f(2) ⇒ f (1) = 1 Also, f(2) > f(1) Let f(2) = a, f(3)=b. f(4) = f(2) × f(2) = a2 f(6) = f(2) × f(3) = ab f(24) = a3 b = 54 ⇒ a = 3, b=2 So f (18) = f(3) ×f(6) = ab2 = 12.",
+    "explanation": "From f(1) = f(1)*f(1) with f(1) a positive integer, f(1) = 1; since f(1) < f(2), f(2) >= 2. Now 24 = 2^3 * 3, so f(24) = f(2)^3 * f(3) = 54. The only cube dividing 54 is 27 (since 2^3 = 8 does not divide 54), so f(2) = 3 and f(3) = 54/27 = 2. Then 18 = 2 * 3^2, so f(18) = f(2)*f(3)^2 = 3 * 4 = 12.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -861,9 +861,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "12",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -879,7 +883,7 @@
     "subject": "qa",
     "chapter": "geometry",
     "stem": "Let A and B be two regular polygons having a and b sides, respectively. If b = 2a and each interior angle of B is 3/2 times each interior angle of A, then each interior angle, in degrees, of a regular polygon with a + b sides is [TITA]",
-    "explanation": "Using the formula : each interior angle for a regular polygon having n sides = Given that, ⇒ 3a-6=2a-2 ⇒a = 4 and b = 8 ⇒a + b = 12 Then each interior angle (in degrees)for a regular polygon having 12 sides",
+    "explanation": "The interior angle of a regular n-gon is 180(n-2)/n degrees. With b = 2a and angle(B) = (3/2) angle(A): 180(b-2)/b = (3/2)*180(a-2)/a. Substituting b = 2a: (2a-2)/(2a) = (3/2)(a-2)/a, so (a-1)/a = (3/2)(a-2)/a, giving a - 1 = 1.5a - 3, hence 0.5a = 2 and a = 4, so b = 8 and a + b = 12. The interior angle of a regular 12-gon is 180(12-2)/12 = 1800/12 = 150 degrees.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -900,9 +904,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "150",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -918,7 +926,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "John jogs on track A at 6 kmph and Mary jogs on track B at 7.5 kmph. The total length of tracks A and B is 325 metres. While John makes 9 rounds of track A, Mary makes 5 rounds of track B. In how many seconds will Mary make one round of track A? [TITA]",
-    "explanation": "Let the length of track A = x m and that of track B = y m x +y = 325 Mary will complete one round of A which is of length 100m with a speed of 7.5 kmph Actual CAT 2019 Slot II (Answer Keys) = 48 sec.",
+    "explanation": "Let track A have length a and track B have length b metres, with a + b = 325. John at 6 kmph makes 9 rounds of A and Mary at 7.5 kmph makes 5 rounds of B over the same time, so 9a/6 = 5b/7.5, giving 1.5a = (2/3)b, i.e. b = 2.25a. Then 3.25a = 325, so a = 100 m (and b = 225 m). Mary running 100 m at 7.5 kmph = 7500 m/hour takes 100/7500 hour = 1/75 hour = 48 seconds.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -939,9 +947,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "48",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -957,7 +969,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "In an examination, the score of A was 10% less than that of B, the score of B was 25% more than that of C, and the score of C was 20% less than that of D. If A scored 72, then the score of D was [TITA]",
-    "explanation": "Let the score of D = 100 Then Score of C = 80 ⇒ Score of B = 100 ⇒ Score of A = 90 So if A scores 90 then D scores 100 ⇒ if A scores 72 then D scores 80 (Answer = 80)",
+    "explanation": "A = 72 is 10% less than B, so B = 72/0.9 = 80. B is 25% more than C, so C = 80/1.25 = 64. C is 20% less than D, so D = 64/0.8 = 80. Hence D scored 80.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -978,9 +990,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "80",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -996,7 +1012,7 @@
     "subject": "qa",
     "chapter": "algebra",
     "stem": "In a six-digit number, the sixth, that is, the rightmost, digit is the sum of the first three digits, the fifth digit is the sum of first two digits, the third digit is equal to the first digit, the second digit is twice the first digit and the fourth digit is the sum of fifth and sixth digits. Then, the largest possible value of the fourth digit is [TITA]",
-    "explanation": "Let the six digit number be 100000a + 10000b+1000c+100d+10e+f Where a,b,c,d,e and f are digits. Given that, f= a+b+c ⇒f = a+2a+a=4a e = a+b ⇒ e = a+2a=3a c=a ⇒d = 7a b = 2a d= e+f ⇒ largest value possible for d is 7",
+    "explanation": "Let the digits be d1 d2 d3 d4 d5 d6. Then d3 = d1, d2 = 2d1, d5 = d1 + d2 = 3d1, d6 = d1 + d2 + d3 = 4d1, and d4 = d5 + d6 = 7d1. Since each is a digit (at most 9), 4d1 <= 9 and 7d1 <= 9 force d1 = 1 (d1 must be at least 1 for a six-digit number). Then d4 = 7. So the largest possible value of the fourth digit is 7.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1017,9 +1033,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "7",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1035,7 +1055,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "If 5x - 3y = 13438 and 5x-1 + 3y+1 = 9686 , then x+y equals [TITA]",
-    "explanation": "5x-3y = 13438 ⇒ 5x-1 × 51 – 3y = 13438 ________1 ⇒ 5x-1 + 3y+1= 9686 ⇒ 5x-1 + 3y × 31 = 9686 ________2 Actual CAT 2019 Slot II (Answer Keys) Let 5x-1 = a & 3y = b Then 5a-b = 13438 and a+3b = 9686 ⇒ a = 3125, b = 2187 ⇒ 5 x-1 =3125 ⇒ x = 6 ⇒ 3y = 2187 ⇒ y = 7 Answer = 13",
+    "explanation": "Trying x = 6, y = 7: 5^6 - 3^7 = 15625 - 2187 = 13438, which matches the first equation. Then 5^(x-1) + 3^(y+1) = 5^5 + 3^8 = 3125 + 6561 = 9686, which matches the second equation. Both equations are satisfied, so x + y = 6 + 7 = 13.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1056,9 +1076,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "13",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1074,7 +1098,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "Amal invests Rs 12000 at 8% interest, compounded annually, and Rs 10000 at 6% interest, compounded semi-annually, both investments being for one year. Bimal invests his money at 7.5% simple interest for one year. If Amal and Bimal get the same amount of interest, then the amount, in Rupees, invested by Bimal is [TITA]",
-    "explanation": "Let the amount invested by Bimal is x Rs The interest earned by Amal = 8% of 12,000 + 10,000 ( 1 + 6/200)2 – 10,000 = 960+609 = 1569 The interest earned by Bimal = Since both got the same amount of interest So, x = 20920",
+    "explanation": "Amal's interest: on Rs 12000 at 8% compounded annually for one year it is 12000*0.08 = 960; on Rs 10000 at 6% compounded semi-annually for one year it is 10000*((1.03)^2 - 1) = 10000*0.0609 = 609. Total interest = 960 + 609 = 1569. Bimal's simple interest at 7.5% for one year on principal P is 0.075P, so 0.075P = 1569 and P = 1569/0.075 = 20920.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1095,9 +1119,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "20920",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1113,7 +1141,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "John gets Rs 57 per hour of regular work and Rs 114 per hour of overtime work. He works altogether 172 hours and his income from overtime hours is 15% of his income from regular hours. Then, for how many hours did he work overtime? [TITA]",
-    "explanation": "Let number of regular working hours = x hours and number of overtime working hours = y hours. x+y = 172 15% of 57x = 114 y 57 × 15 % of (172 –y ) = 114 y ⇒ y = 12",
+    "explanation": "Let r be regular hours and o be overtime hours, with r + o = 172. Overtime income is 114o and regular income is 57r; the condition 114o = 0.15 * 57r gives 2o = 0.15r, i.e. o = 0.075r. Then r + 0.075r = 172, so r = 160 and o = 12. He worked 12 hours of overtime.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1134,13 +1162,146 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "12",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
       "12"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s2-q81",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "How many pairs (m, n) of positive integers satisfy the equation m2 + 105 = n2 ? (type in box)",
+    "explanation": "m^2 + 105 = n^2 gives (n - m)(n + m) = 105. Since 105 is odd, both factors are odd, so every factor pair gives integers n = ((n-m) + (n+m))/2 and m = ((n+m) - (n-m))/2. The positive factor pairs of 105 with the smaller factor first are (1,105), (3,35), (5,21) and (7,15), giving respectively (m,n) = (52,53), (16,19), (8,13) and (4,11). All four have m > 0, and no other pair works since m and n are positive with n > m. So there are 4 pairs.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 81,
+      "file": "sources/cat/2019/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 81,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "4"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s2-q89",
+    "subject": "qa",
+    "chapter": "numbers",
+    "stem": "How many factors of 2^4 x 3^5 x 10^4 are perfect squares which are greater than 1? (type in box)",
+    "explanation": "2^4 x 3^5 x 10^4 = 2^4 x 3^5 x (2 x 5)^4 = 2^8 x 3^5 x 5^4. A divisor is a perfect square exactly when all its prime exponents are even. The exponent of 2 can be 0, 2, 4, 6 or 8 (5 choices), the exponent of 3 can be 0, 2 or 4 (3 choices), and the exponent of 5 can be 0, 2 or 4 (3 choices). That gives 5 x 3 x 3 = 45 square divisors, of which one is the number 1 itself. Excluding it leaves 45 - 1 = 44 perfect squares greater than 1.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 89,
+      "file": "sources/cat/2019/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 89,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "44",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "44"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2019-s2-q96",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "If (2n + 1) + (2n + 3) + (2n + 5) + …. + (2n + 47) = 5280, then what is the value of 1 + 2 + 3 + …+ n? (type in box)",
+    "explanation": "The series (2n + 1) + (2n + 3) + ... + (2n + 47) is an arithmetic progression with first term 2n + 1, last term 2n + 47 and common difference 2, so it has (47 - 1)/2 + 1 = 24 terms. Its sum is 24/2 x [(2n + 1) + (2n + 47)] = 12 x (4n + 48) = 48n + 576. Setting this equal to 5280 gives 48n = 4704, so n = 98. Then 1 + 2 + ... + n = n(n + 1)/2 = 98 x 99/2 = 4851.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 96,
+      "file": "sources/cat/2019/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 96,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4851",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "4851"
     ],
     "scoring": {
       "correct": 3,

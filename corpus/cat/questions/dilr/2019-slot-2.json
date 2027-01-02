@@ -2,8 +2,8 @@
   {
     "id": "cat-2019-s2-q47",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "Who among the following four is not a member of Team 2?",
+    "chapter": "data-interpretation",
+    "stem": "In the table below the check marks indicate all languages spoken by five people: Paula, Quentin, Robert, Sally and Terence. For example, Paula speaks only Chinese and English. Arabic Basque Chinese Dutch English French Paula √ √ Quentin √ √ Robert √ √ Sally √ √ Terence √ √ These five people form three teams, Team 1, Team 2 and Team 3. Each team has either 2 or 3 members. A team is said to speak a particular language if at least one of its members speak that language. The following facts are known. (1) Each team speaks exactly four languages and has the same number of members. (2) English and Chinese are spoken by all three teams, Basque and French by exactly two teams and the other languages by exactly one team. (3) None of the teams include both Quentin and Robert. (4) Paula and Sally are together in exactly two teams. (5) Robert is in Team 1 and Quentin is in Team 3.\n\nWho among the following four is not a member of Team 2?",
     "explanation": "After analyzing the information following teams are made Members Languages spoken Arabic, French, Chinese, Team 1 Robert, Paula, Terence English French, Basque, Team 2 Paula, Sally, Terence Chinese, English Dutch, Basque, Chinese, Team 3 Quentin ,Paula, Sally English AS Shown above Quentin is not a member of Team 2.",
     "status": "verified",
     "in_syllabus": true,
@@ -40,8 +40,8 @@
   {
     "id": "cat-2019-s2-q48",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "Who among the following four people is a part of exactly two teams?",
+    "chapter": "data-interpretation",
+    "stem": "In the table below the check marks indicate all languages spoken by five people: Paula, Quentin, Robert, Sally and Terence. For example, Paula speaks only Chinese and English. Arabic Basque Chinese Dutch English French Paula √ √ Quentin √ √ Robert √ √ Sally √ √ Terence √ √ These five people form three teams, Team 1, Team 2 and Team 3. Each team has either 2 or 3 members. A team is said to speak a particular language if at least one of its members speak that language. The following facts are known. (1) Each team speaks exactly four languages and has the same number of members. (2) English and Chinese are spoken by all three teams, Basque and French by exactly two teams and the other languages by exactly one team. (3) None of the teams include both Quentin and Robert. (4) Paula and Sally are together in exactly two teams. (5) Robert is in Team 1 and Quentin is in Team 3.\n\nWho among the following four people is a part of exactly two teams?",
     "explanation": "After analyzing the information following teams are made Members Languages spoken T Arabic, French, Chinese, Robert, Paula, Terence am 1 English French, Basque, Team 2 Paula, Sally, Terence Chinese, English Dutch, Basque, Chinese, Team 3 Quentin ,Paula, Sally English AS Shown above among the given four people Sally is a part of exactly two teams.",
     "status": "verified",
     "in_syllabus": true,
@@ -78,8 +78,8 @@
   {
     "id": "cat-2019-s2-q49",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "Who among the five people is a member of all teams?",
+    "chapter": "data-interpretation",
+    "stem": "In the table below the check marks indicate all languages spoken by five people: Paula, Quentin, Robert, Sally and Terence. For example, Paula speaks only Chinese and English. Arabic Basque Chinese Dutch English French Paula √ √ Quentin √ √ Robert √ √ Sally √ √ Terence √ √ These five people form three teams, Team 1, Team 2 and Team 3. Each team has either 2 or 3 members. A team is said to speak a particular language if at least one of its members speak that language. The following facts are known. (1) Each team speaks exactly four languages and has the same number of members. (2) English and Chinese are spoken by all three teams, Basque and French by exactly two teams and the other languages by exactly one team. (3) None of the teams include both Quentin and Robert. (4) Paula and Sally are together in exactly two teams. (5) Robert is in Team 1 and Quentin is in Team 3.\n\nWho among the five people is a member of all teams?",
     "explanation": "After analyzing the information following teams are made Members Languages spoken T Arabic, French, Chinese, Robert, Paula, Terence am 1 English French, Basque, Team 2 Paula, Sally, Terence Chinese, English Dutch, Basque, Chinese, Team 3 Quentin ,Paula, Sally English AS Shown above Paula is a member of all teams",
     "status": "verified",
     "in_syllabus": true,
@@ -116,8 +116,8 @@
   {
     "id": "cat-2019-s2-q50",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "Apart from Chinese and English, which languages are spoken by Team 1?",
+    "chapter": "data-interpretation",
+    "stem": "In the table below the check marks indicate all languages spoken by five people: Paula, Quentin, Robert, Sally and Terence. For example, Paula speaks only Chinese and English. Arabic Basque Chinese Dutch English French Paula √ √ Quentin √ √ Robert √ √ Sally √ √ Terence √ √ These five people form three teams, Team 1, Team 2 and Team 3. Each team has either 2 or 3 members. A team is said to speak a particular language if at least one of its members speak that language. The following facts are known. (1) Each team speaks exactly four languages and has the same number of members. (2) English and Chinese are spoken by all three teams, Basque and French by exactly two teams and the other languages by exactly one team. (3) None of the teams include both Quentin and Robert. (4) Paula and Sally are together in exactly two teams. (5) Robert is in Team 1 and Quentin is in Team 3.\n\nApart from Chinese and English, which languages are spoken by Team 1?",
     "explanation": "After analyzing the information following teams are made Members Languages spoken T Arabic, French, Chinese, Robert, Paula, Terence am 1 English Actual CAT 2019 Slot II (Answer Keys) French, Basque, Team 2 Paula, Sally, Terence Chinese, English Dutch, Basque, Chinese, Team 3 Quentin ,Paula, Sally English AS Shown above Apart from Chinese and English ,Arabic and French languages are spoken by Team 1.",
     "status": "verified",
     "in_syllabus": true,
@@ -193,7 +193,7 @@
     "id": "cat-2019-s2-q56",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "If a 'Low Monsoon State' is defined as a state with actual rainfall from June-August, 2019 of 750 mm or less, then what is the median 'deviation from LPA' (as defined in the Y-axis of the figure) of 'Low Monsoon States'?",
+    "stem": "If a 'Heavy Monsoon State' is defined as a state with actual rainfall from June-August, 2019 of 900 mm or more, then approximately what\npercentage of 'Heavy Monsoon States' have a negative deviation from respective LPAs in 2019?\nA) 57.14 B) 14.29 C) 75.00 D) 42.86\n\nIf a 'Low Monsoon State' is defined as a state with actual rainfall from June-August, 2019 of 750 mm or less, then what is the median 'deviation from LPA' (as defined in the Y-axis of the figure) of 'Low Monsoon States'?",
     "explanation": "There are nine states(Gujarat , Karnataka, Rajasthan , MP, Assam, WN, Jharkhand, Delhi and Manipur) which are under ‘Low Monsoon State’ as per given criterion and their respective ‘deviation from LPA’ are 30,20,15,10,-10,-30,-35,-40 and -60 res. Hence required median is -10. Actual CAT 2019 Slot II (Answer Keys)",
     "status": "verified",
     "in_syllabus": true,
@@ -231,7 +231,7 @@
     "id": "cat-2019-s2-q57",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "What is the average rainfall of all states that have actual rainfall of 600 mm or less in 2019 and have a negative deviation from LPA?",
+    "stem": "If a 'Heavy Monsoon State' is defined as a state with actual rainfall from June-August, 2019 of 900 mm or more, then approximately what\npercentage of 'Heavy Monsoon States' have a negative deviation from respective LPAs in 2019?\nA) 57.14 B) 14.29 C) 75.00 D) 42.86\n\nWhat is the average rainfall of all states that have actual rainfall of 600 mm or less in 2019 and have a negative deviation from LPA?",
     "explanation": "states that have actual rainfall of 600 mm or less in 2019 and have a negative deviation from LPA are Assam, WB, Jharkhand, Delhi and Manipur and their respective rainfall are 600,600,400,300 and 400 Hence Required average",
     "status": "verified",
     "in_syllabus": true,
@@ -266,10 +266,49 @@
     "answer": 1
   },
   {
+    "id": "cat-2019-s2-q58",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "If a 'Heavy Monsoon State' is defined as a state with actual rainfall from June-August, 2019 of 900 mm or more, then approximately what\npercentage of 'Heavy Monsoon States' have a negative deviation from respective LPAs in 2019?\nA) 57.14 B) 14.29 C) 75.00 D) 42.86\n\nThe LPA of a state for a year is defined as the average rainfall in the preceding 10 years considering the period of June-August. For example, LPA in 2018 is the average rainfall during 2009-2018 and LPA in 2019 is the average rainfall during 2010-2019. It is also observed that the actual rainfall in Gujarat in 2019 is 20% more than the rainfall in 2009. The LPA of Gujarat in 2019 is closest to",
+    "explanation": "From the chart, Gujarat's actual June-August 2019 rainfall is 600 mm with a deviation of +25% from its LPA, so its LPA is 600/1.25 = 480 mm. (Consistency check: with the given 20% relation, rainfall in 2009 would be 500 mm, and LPA 2019 = LPA 2018 + (600 - 500)/10, which is consistent with 480.) The closest option is 475 mm.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2019 Slot 2",
+      "year": 2019,
+      "version": "Slot 2",
+      "number": 58,
+      "file": "sources/cat/2019/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2019/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2019/key-hitbullseye.pdf",
+      "printed_number": 58,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "a blind solve chose '475 mm', the key says '490 mm'; the key stands",
+      "blind_solve": "475 mm",
+      "solver_agrees": []
+    },
+    "options": [
+      "490 mm",
+      "505 mm",
+      "525 mm",
+      "475 mm"
+    ],
+    "answer": 0
+  },
+  {
     "id": "cat-2019-s2-q45",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "What percentage of the students surveyed who supported both proposals A and B preferred Sunita as student union president?",
+    "stem": "5. 40% of those who did not support proposal B preferred Ragini.\n6. Every student who preferred Sunita and supported proposal B also supported proposal A.\n7. Among those who preferred Ragini, 20% did not support any of the proposals.\nAmong the students surveyed who supported proposal A, what percentage preferred Sunita for student union president? (type in box)\n\nWhat percentage of the students surveyed who supported both proposals A and B preferred Sunita as student union president?",
     "explanation": "Actual CAT 2019 Slot II (Answer Keys) Explanation:- From second point we have d + e = 160 --(1) From third point we have a + b = 90 --(2) From fourth point we have e + f = 50 --(3) From fifth point we have (150 + a +x)2/5 = a + x ⇒ 300 + 2a + 2x = 5a+ 5x ⇒ 100 = a + x ............(4) From point six, we have, f = 0 From point seven, we have x = 20% of 300 = 60 Now as f = 0, (3) ⇒ e = 50 ∴ (1) ⇒ d = 110 ⇒ y = 200 - (110 + 50) = 40 From (4), we get 100 = a + 60 ⇒ a = 40 From (2) we get b = 50 ∴ c = 300 - (40 + 50 + 60) = 150 So we have Students who supported both proposals = 50 + 50 = 100 ∴ required %age",
     "status": "verified",
     "in_syllabus": true,
@@ -307,7 +346,7 @@
     "id": "cat-2019-s2-q46",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "How many of the students surveyed supported proposal B, did not support proposal A and preferred Ragini as student union president?",
+    "stem": "5. 40% of those who did not support proposal B preferred Ragini.\n6. Every student who preferred Sunita and supported proposal B also supported proposal A.\n7. Among those who preferred Ragini, 20% did not support any of the proposals.\nAmong the students surveyed who supported proposal A, what percentage preferred Sunita for student union president? (type in box)\n\nHow many of the students surveyed supported proposal B, did not support proposal A and preferred Ragini as student union president?",
     "explanation": "From second point we have d + e = 160 --(1) From third point we have a + b = 90 --(2) From fourth point we have e + f = 50 --(3) From fifth point we have (150 + a +x)2/5 = a + x ⇒ 300 + 2a + 2x = 5a+ 5x ⇒ 100 = a + x ............(4) From point six, we have, f = 0 From point seven, we have x = 20% of 300 = 60 Now as f = 0, (3) ⇒ e = 50 ∴ (1) ⇒ d = 110 ⇒ y = 200 - (110 + 50) = 40 From (4), we get 100 = a + 60 ⇒ a = 40 From (2) we get b = 50 ∴ c = 300 - (40 + 50 + 60) = 150 Actual CAT 2019 Slot II (Answer Keys) So we have Students who supported both proposals = 50 + 50 = 100 150 students supported proposal B only supported Ragini",
     "status": "verified",
     "in_syllabus": true,
@@ -344,8 +383,8 @@
   {
     "id": "cat-2019-s2-q51",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "What is the maximum number of patients that the clinic can cater to on any single day?",
+    "chapter": "data-interpretation",
+    "stem": "In the table below the check marks indicate all languages spoken by five people: Paula, Quentin, Robert, Sally and Terence. For example, Paula speaks only Chinese and English. Arabic Basque Chinese Dutch English French Paula √ √ Quentin √ √ Robert √ √ Sally √ √ Terence √ √ These five people form three teams, Team 1, Team 2 and Team 3. Each team has either 2 or 3 members. A team is said to speak a particular language if at least one of its members speak that language. The following facts are known. (1) Each team speaks exactly four languages and has the same number of members. (2) English and Chinese are spoken by all three teams, Basque and French by exactly two teams and the other languages by exactly one team. (3) None of the teams include both Quentin and Robert. (4) Paula and Sally are together in exactly two teams. (5) Robert is in Team 1 and Quentin is in Team 3.\n\nWhat is the maximum number of patients that the clinic can cater to on any single day?",
     "explanation": "Maximum number of patients can be catered on single day when The queue is never empty and all doctors work to full capacity. The clinic is open from 9 a.m. to 11.30 a.m i.e. for 150 minutes every day. Maximum number of patients that can be seen by Dr. Ben are 150/10=15 Maximum number of patients that can be seen by Dr. Kane are 150/15=10 Maximum number of patients that can be seen by Dr. Dr. Wayne are 150/25=6 So the maximum number of patients that the clinic can cater to on any single day are=15+10+6=31",
     "status": "verified",
     "in_syllabus": true,
@@ -382,8 +421,8 @@
   {
     "id": "cat-2019-s2-q52",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "The queue is never empty on one particular Saturday. Which of the three doctors would earn the maximum amount in consultation charges on that day?",
+    "chapter": "data-interpretation",
+    "stem": "In the table below the check marks indicate all languages spoken by five people: Paula, Quentin, Robert, Sally and Terence. For example, Paula speaks only Chinese and English. Arabic Basque Chinese Dutch English French Paula √ √ Quentin √ √ Robert √ √ Sally √ √ Terence √ √ These five people form three teams, Team 1, Team 2 and Team 3. Each team has either 2 or 3 members. A team is said to speak a particular language if at least one of its members speak that language. The following facts are known. (1) Each team speaks exactly four languages and has the same number of members. (2) English and Chinese are spoken by all three teams, Basque and French by exactly two teams and the other languages by exactly one team. (3) None of the teams include both Quentin and Robert. (4) Paula and Sally are together in exactly two teams. (5) Robert is in Team 1 and Quentin is in Team 3.\n\nThe queue is never empty on one particular Saturday. Which of the three doctors would earn the maximum amount in consultation charges on that day?",
     "explanation": "The queue is never empty on one particular Saturday it means all the doctor are working to their full capacity. (i) Maximum number of patients that can be seen by Dr. Ben are 150/10=15. As charges of of Dr. Ben are 100/- So maximum amount in consultation charges earned by Dr. Ben are 15×100 =1500/- (ii) Maximum number of patients that can be seen by Dr. Kane are 150/15=10 As charges of of Dr. Kane are 200/- So maximum amount in consultation charges earned by Dr. Kane are 10×200=2000/- (iii)Maximum number of patients that can be seen by Dr. Dr. Wayne are 150/25=6 As charges of of Dr. Wayne are 300/- So maximum amount in consultation charges earned by Dr. Ben are 6×300 =1800/- Hence among three doctors Dr. Kane would earn the maximum amount in consultation charges on Saturday.",
     "status": "verified",
     "in_syllabus": true,
@@ -420,8 +459,8 @@
   {
     "id": "cat-2019-s2-q53",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "Mr. Singh visited the clinic on Monday, Wednesday, and Friday of a particular week, arriving at 8:50 a.m. on each of the three days. His token number was 13 on all three days. On which day was he at the clinic for the maximum duration?",
+    "chapter": "data-interpretation",
+    "stem": "In the table below the check marks indicate all languages spoken by five people: Paula, Quentin, Robert, Sally and Terence. For example, Paula speaks only Chinese and English. Arabic Basque Chinese Dutch English French Paula √ √ Quentin √ √ Robert √ √ Sally √ √ Terence √ √ These five people form three teams, Team 1, Team 2 and Team 3. Each team has either 2 or 3 members. A team is said to speak a particular language if at least one of its members speak that language. The following facts are known. (1) Each team speaks exactly four languages and has the same number of members. (2) English and Chinese are spoken by all three teams, Basque and French by exactly two teams and the other languages by exactly one team. (3) None of the teams include both Quentin and Robert. (4) Paula and Sally are together in exactly two teams. (5) Robert is in Team 1 and Quentin is in Team 3.\n\nMr. Singh visited the clinic on Monday, Wednesday, and Friday of a particular week, arriving at 8:50 a.m. on each of the three days. His token number was 13 on all three days. On which day was he at the clinic for the maximum duration?",
     "explanation": "Mr. Singh who is having token no 13 will be in clinic for the maximum duration on the on which he will be attended by Dr. Wayne The movement of patients having token number number 1-13 on each given day is shown below Movement of patients having token number 1-13 on Monday Ben Kane Wayne Token no Time Token no Time Token no Time 1 9:00-9:10 2 9:00-9:15 3 9:00-9:25 4 9:10-9:20 5 9:15-9:30 7 9:25-9:50 6 9:20-9:30 8. 9:30-9:40 9 9:30-9:45 10. 9:40-9:50 11 9:45:10:00 9:50- 9:50- 12 13 10:00 10:15 Movement of patients having token number 1-13 on Wednesday Kane Wayne Ben Token no Time Token no Time Token no Time 1 9:00-9:25 2 9:00-9:10 3 9:00-9:15 4 9:10-9:20 5 9:15-9:30 6 9:20:9:30 7 9:25:9:50 8 9:30-9:40 9 9:30-9;45 Actual CAT 2019 Slot II (Answer Keys) 9:45- 10 9:40-9:50 11 10;00 9:50- 9:50- 12 13 10:15 10:00 movement of patients having token number 1-13 on Friday Kane Wayne Ben Token Token Token no Time Time Time no no 1 9:00-9:15 2 9:00-9:25 3 9:00-9:10 5 9:15-9:30 4 9:10:9:20 6 9:20-9:30 7 9:25-9:50 8 9:30-9:45 9 9:30-9:40 10 9:40-9:50 9:50- 11 9:45:10:00 12 9:50 -10:15 13 10;00 As shown above Mr. Singh will be in clinic for maximum duration on Monday",
     "status": "verified",
     "in_syllabus": true,
@@ -458,8 +497,8 @@
   {
     "id": "cat-2019-s2-q54",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "On a slow Thursday, only two patients are waiting at 9 a.m. After that two patients keep arriving at exact 15 minute intervals starting at 9:15 a.m. -- i.e. at 9:15 a.m., 9:30 a.m., 9:45 a.m. etc. Then the total duration in minutes when all three doctors are simultaneously free is",
+    "chapter": "data-interpretation",
+    "stem": "In the table below the check marks indicate all languages spoken by five people: Paula, Quentin, Robert, Sally and Terence. For example, Paula speaks only Chinese and English. Arabic Basque Chinese Dutch English French Paula √ √ Quentin √ √ Robert √ √ Sally √ √ Terence √ √ These five people form three teams, Team 1, Team 2 and Team 3. Each team has either 2 or 3 members. A team is said to speak a particular language if at least one of its members speak that language. The following facts are known. (1) Each team speaks exactly four languages and has the same number of members. (2) English and Chinese are spoken by all three teams, Basque and French by exactly two teams and the other languages by exactly one team. (3) None of the teams include both Quentin and Robert. (4) Paula and Sally are together in exactly two teams. (5) Robert is in Team 1 and Quentin is in Team 3.\n\nOn a slow Thursday, only two patients are waiting at 9 a.m. After that two patients keep arriving at exact 15 minute intervals starting at 9:15 a.m. -- i.e. at 9:15 a.m., 9:30 a.m., 9:45 a.m. etc. Then the total duration in minutes when all three doctors are simultaneously free is",
     "explanation": "movement on Thursday as per condition Kane Wayne Ben Token no Time Token no Time Token no Time 1 9:00-9:25 2 9:00-9:10 3 9:10-9:20 4 9:15-9:30 5 9:30-9:55 6 9:30-9:40 9:45- 7 9:45-9:55 8 10:00 10:00- 10:00- 9 10 10:25 10:10 As shown above token number 11,12 will have same movement as of token number 3 and 4 and the same sequence will follow between 10:11 and between 11:0-11;30. Hence there is no time duration in which all the three doctors are simultaneously free.",
     "status": "verified",
     "in_syllabus": true,
@@ -496,8 +535,8 @@
   {
     "id": "cat-2019-s2-q59",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "The second question in ET was prepared by:",
+    "chapter": "data-interpretation",
+    "stem": "In the table below the check marks indicate all languages spoken by five people: Paula, Quentin, Robert, Sally and Terence. For example, Paula speaks only Chinese and English. Arabic Basque Chinese Dutch English French Paula √ √ Quentin √ √ Robert √ √ Sally √ √ Terence √ √ These five people form three teams, Team 1, Team 2 and Team 3. Each team has either 2 or 3 members. A team is said to speak a particular language if at least one of its members speak that language. The following facts are known. (1) Each team speaks exactly four languages and has the same number of members. (2) English and Chinese are spoken by all three teams, Basque and French by exactly two teams and the other languages by exactly one team. (3) None of the teams include both Quentin and Robert. (4) Paula and Sally are together in exactly two teams. (5) Robert is in Team 1 and Quentin is in Team 3.\n\nThe second question in ET was prepared by:",
     "explanation": "If we broadly see the block two important tasks are to be done (i)to find the number of questions in each categories of 5 marks ,10 marks and 15 marks For both MT and ET i. To allot each question number the faculty that has made that question for both ET and MT As minimum the number of questions in each categories of 5 marks ,10 marks and 15 marks for both MT and ET are given. Also ET contained more questions than MT. Now considering all these facts total number of questions categories wise for both MT and ET are given below: ET Number of Marks for Total marks questions each question 8 5 40 3 10 30 2 15 30 Total 13 100 For MT there are two possible cases Case1 MT Number of Marks for Total marks questions each question 5 5 25 3 10 30 3 15 45 Total 11 100 Case2 MT Number of Marks for Total marks questions each question 4 5 20 5 10 50 2 15 30 Total 11 100 Further it is given that Annie prepared one question for MT. Every other faculty member prepared more than one questions Actual CAT 2019 Slot II (Answer Keys) for MT ,Also considering MT and ET together, each faculty member prepared the same number of questions Total number of questions are 13+11=24 so each faculty made 4 questions. So keeping in mind all this fact following table gives us the number of question made by each faculty in MT and ET are MT ET Annie 1 3 Beti 2 2 Chetan 2 2 Dave 2 2 Esha 2 2 Fakir 2 2 11 13 Now the information given is “All questions prepared by a faculty member appeared consecutively in MT as well as ET.” This information will help us to narrow down the cases. Fakir prepared the first question of MT so he will also solve the second one Chetan prepared the third question in both MT and ET. So considering MT he will solve the forth one. Annie prepared the fifth question for both MT and ET. For MT, this question carried 5 marks.it means ist five questions in MT are of 5 marks this eliminates the second possible case for MT. now filling the faculty name consecutively we come to the conclusion as follws: MT Q no faculty ET 1 Fakir Q no faculty 2 Fakir 1 Dave 3 Chetan 2 Dave 4 Chetan 3 Chetan 5 Annie 4 Chetan 6 Beti 5 Annie 7 Beti 6 Annie 8 Esha 7 Annie 9 Esha 8 Esha 10 Dave 9 Esha 11 Dave 10 Beti 11 Beti 12 Fakir 13 Fakir The second question in ET was prepared by Dave",
     "status": "verified",
     "in_syllabus": true,
@@ -534,8 +573,8 @@
   {
     "id": "cat-2019-s2-q60",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "How many 5‐mark questions were there in MT and ET combined?",
+    "chapter": "data-interpretation",
+    "stem": "In the table below the check marks indicate all languages spoken by five people: Paula, Quentin, Robert, Sally and Terence. For example, Paula speaks only Chinese and English. Arabic Basque Chinese Dutch English French Paula √ √ Quentin √ √ Robert √ √ Sally √ √ Terence √ √ These five people form three teams, Team 1, Team 2 and Team 3. Each team has either 2 or 3 members. A team is said to speak a particular language if at least one of its members speak that language. The following facts are known. (1) Each team speaks exactly four languages and has the same number of members. (2) English and Chinese are spoken by all three teams, Basque and French by exactly two teams and the other languages by exactly one team. (3) None of the teams include both Quentin and Robert. (4) Paula and Sally are together in exactly two teams. (5) Robert is in Team 1 and Quentin is in Team 3.\n\nHow many 5‐mark questions were there in MT and ET combined?",
     "explanation": "If we broadly see the block two important tasks are to be done (i)to find the number of questions in each categories of 5 marks ,10 marks and 15 marks For both MT and ET i. To allot each question number the faculty that has made that question for both ET and MT As minimum the number of questions in each categories of 5 marks ,10 marks and 15 marks for both MT and ET are given. Also ET contained more questions than MT. Now considering all these facts total number of questions categories wise for both MT and ET are given below: ET Number of Marks for Total marks questions each question 8 5 40 3 10 30 2 15 30 Total 13 100 Actual CAT 2019 Slot II (Answer Keys) For MT there are two possible cases Case1 MT Number of Marks for Total marks questions each question 5 5 25 3 10 30 3 15 45 Total 11 100 Case2 MT Number of Marks for Total marks questions each question 4 5 20 5 10 50 2 15 30 Total 11 100 Further it is given that Annie prepared one question for MT. Every other faculty member prepared more than one questions for MT ,Also considering MT and ET together, each faculty member prepared the same number of questions Total number of questions are 13+11=24 so each faculty made 4 questions. So keeping in mind all this fact following table gives us the number of question made by each faculty in MT and ET are MT ET Annie 1 3 Beti 2 2 Chetan 2 2 Dave 2 2 Esha 2 2 Fakir 2 2 11 13 Now the information given is “All questions prepared by a faculty member appeared consecutively in MT as well as ET.” This information will help us to narrow down the cases. Fakir prepared the first question of MT so he will also solve the second one Chetan prepared the third question in both MT and ET. So considering MT he will solve the forth one. Annie prepared the fifth question for both MT and ET. For MT, this question carried 5 marks.it means ist five questions in MT are of 5 marks this eliminates the second possible case for MT. now filling the faculty name consecutively we come to the conclusion as follws: MT Q no faculty ET 1 Fakir Q no faculty 2 Fakir 1 Dave 3 Chetan 2 Dave 4 Chetan 3 Chetan 5 Annie 4 Chetan 6 Beti 5 Annie 7 Beti 6 Annie 8 Esha 7 Annie 9 Esha 8 Esha 10 Dave 9 Esha 11 Dave 10 Beti 11 Beti 12 Fakir Actual CAT 2019 Slot II (Answer Keys) 13 Fakir As shown above ,5‐mark questions were there in MT and ET combined were 8+5=13",
     "status": "verified",
     "in_syllabus": true,
@@ -572,8 +611,8 @@
   {
     "id": "cat-2019-s2-q61",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "Who prepared 15-mark questions for MT and ET?",
+    "chapter": "data-interpretation",
+    "stem": "In the table below the check marks indicate all languages spoken by five people: Paula, Quentin, Robert, Sally and Terence. For example, Paula speaks only Chinese and English. Arabic Basque Chinese Dutch English French Paula √ √ Quentin √ √ Robert √ √ Sally √ √ Terence √ √ These five people form three teams, Team 1, Team 2 and Team 3. Each team has either 2 or 3 members. A team is said to speak a particular language if at least one of its members speak that language. The following facts are known. (1) Each team speaks exactly four languages and has the same number of members. (2) English and Chinese are spoken by all three teams, Basque and French by exactly two teams and the other languages by exactly one team. (3) None of the teams include both Quentin and Robert. (4) Paula and Sally are together in exactly two teams. (5) Robert is in Team 1 and Quentin is in Team 3.\n\nWho prepared 15-mark questions for MT and ET?",
     "explanation": "If we broadly see the block two important tasks are to be done (i)to find the number of questions in each categories of 5 marks ,10 marks and 15 marks For both MT and ET i. To allot each question number the faculty that has made that question for both ET and MT As minimum the number of questions in each categories of 5 marks ,10 marks and 15 marks for both MT and ET are given. Also ET contained more questions than MT. Now considering all these facts total number of questions categories wise for both MT and ET are given below: ET Number of Marks for Total marks questions each question 8 5 40 3 10 30 2 15 30 Total 13 100 For MT there are two possible cases Case1 MT Number of Marks for Total marks questions each question 5 5 25 3 10 30 3 15 45 Total 11 100 Case2 MT Number of Marks for Total marks questions each question 4 5 20 5 10 50 2 15 30 Total 11 100 Further it is given that Annie prepared one question for MT. Every other faculty member prepared more than one questions for MT ,Also considering MT and ET together, each faculty member prepared the same number of questions Total number of questions are 13+11=24 so each faculty made 4 questions. So keeping in mind all this fact following table gives us the number of question made by each faculty in MT and ET are MT ET Annie 1 3 Beti 2 2 Chetan 2 2 Dave 2 2 Esha 2 2 Fakir 2 2 11 13 Actual CAT 2019 Slot II (Answer Keys) Now the information given is “All questions prepared by a faculty member appeared consecutively in MT as well as ET.” This information will help us to narrow down the cases. Fakir prepared the first question of MT so he will also solve the second one Chetan prepared the third question in both MT and ET. So considering MT he will solve the forth one. Annie prepared the fifth question for both MT and ET. For MT, this question carried 5 marks.it means ist five questions in MT are of 5 marks this eliminates the second possible case for MT. now filling the faculty name consecutively we come to the conclusion as follws: MT Q no faculty ET 1 Fakir Q no faculty 2 Fakir 1 Dave 3 Chetan 2 Dave 4 Chetan 3 Chetan 5 Annie 4 Chetan 6 Beti 5 Annie 7 Beti 6 Annie 8 Esha 7 Annie 9 Esha 8 Esha 10 Dave 9 Esha 11 Dave 10 Beti 11 Beti 12 Fakir 13 Fakir Only Dave, Esha and Fakir prepared 15-mark questions for MT and ET",
     "status": "verified",
     "in_syllabus": true,
@@ -610,8 +649,8 @@
   {
     "id": "cat-2019-s2-q62",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "Which of the following questions did Beti prepare in ET?",
+    "chapter": "data-interpretation",
+    "stem": "In the table below the check marks indicate all languages spoken by five people: Paula, Quentin, Robert, Sally and Terence. For example, Paula speaks only Chinese and English. Arabic Basque Chinese Dutch English French Paula √ √ Quentin √ √ Robert √ √ Sally √ √ Terence √ √ These five people form three teams, Team 1, Team 2 and Team 3. Each team has either 2 or 3 members. A team is said to speak a particular language if at least one of its members speak that language. The following facts are known. (1) Each team speaks exactly four languages and has the same number of members. (2) English and Chinese are spoken by all three teams, Basque and French by exactly two teams and the other languages by exactly one team. (3) None of the teams include both Quentin and Robert. (4) Paula and Sally are together in exactly two teams. (5) Robert is in Team 1 and Quentin is in Team 3.\n\nWhich of the following questions did Beti prepare in ET?",
     "explanation": "If we broadly see the block two important tasks are to be done (i)to find the number of questions in each categories of 5 marks ,10 marks and 15 marks For both MT and ET i. To allot each question number the faculty that has made that question for both ET and MT As minimum the number of questions in each categories of 5 marks ,10 marks and 15 marks for both MT and ET are given. Also ET contained more questions than MT. Now considering all these facts total number of questions categories wise for both MT and ET are given below: ET Number of Marks for Total marks questions each question 8 5 40 3 10 30 2 15 30 Total 13 100 For MT there are two possible cases Case1 MT Number of Marks for Total marks questions each question 5 5 25 3 10 30 3 15 45 Total 11 100 Case2 MT Actual CAT 2019 Slot II (Answer Keys) Number of Marks for Total marks questions each question 4 5 20 5 10 50 2 15 30 Total 11 100 Further it is given that Annie prepared one question for MT. Every other faculty member prepared more than one questions for MT ,Also considering MT and ET together, each faculty member prepared the same number of questions Total number of questions are 13+11=24 so each faculty made 4 questions. So keeping in mind all this fact following table gives us the number of question made by each faculty in MT and ET are MT ET Annie 1 3 Beti 2 2 Chetan 2 2 Dave 2 2 Esha 2 2 Fakir 2 2 11 13 Now the information given is “All questions prepared by a faculty member appeared consecutively in MT as well as ET.” This information will help us to narrow down the cases. Fakir prepared the first question of MT so he will also solve the second one Chetan prepared the third question in both MT and ET. So considering MT he will solve the forth one. Annie prepared the fifth question for both MT and ET. For MT, this question carried 5 marks.it means ist five questions in MT are of 5 marks this eliminates the second possible case for MT. now filling the faculty name consecutively we come to the conclusion as follws: MT Q no faculty ET 1 Fakir Q no faculty 2 Fakir 1 Dave 3 Chetan 2 Dave 4 Chetan 3 Chetan 5 Annie 4 Chetan 6 Beti 5 Annie 7 Beti 6 Annie 8 Esha 7 Annie 9 Esha 8 Esha 10 Dave 9 Esha 11 Dave 10 Beti 11 Beti 12 Fakir 13 Fakir Among given options Tenth question was prepared by Beti in ET",
     "status": "verified",
     "in_syllabus": true,
@@ -800,8 +839,8 @@
   {
     "id": "cat-2019-s2-q36",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "What was the ratio of revenue generated from the Produce department in 2017 to that in 2018?",
+    "chapter": "data-interpretation",
+    "stem": "In this setup, Profit is computed as (Revenue - Cost) and Percentage Profit as Profit/Cost × 100%.\nIt is known that\n1. The percentage profit for the store in 2016 was 100%.\n2. The store's revenue doubled from 2016 to 2017, and its cost doubled from 2016 to 2018.\n3. There was no profit from the Electronics department in 2017.\n4. In 2018, the revenue from the Clothing department was the same as the cost incurred in the Produce department.\nWhat was the percentage profit of the store in 2018? (type in box)\n\nWhat was the ratio of revenue generated from the Produce department In 2017 to that in 2018?",
     "explanation": "The information in the given triangles is summarized in following table: Revenue Cost Year Electronic Clothing Produce Electronic Clothing Produce 2016 50% 20% 30% 30% 30% 40% 2017 30% 30% 40% 40% 30% 30% 2018 20% 40% 40% 30% 20% 50% As Profit is computed as (Revenue – Cost) and Percentage Profit as Profit/Cost It is known that 1. The percentage profit for the store in 2016 was 100%.it means that half of revenue is cost and half the revenue is profit. Now let revenue in 2016 is 100 so cost in 2016 is 50. 2.store’s revenue doubled from 2016 to 2017, and its cost doubled from 2016 to 2018.so revenue in 2107 is 200 and cost in 2108 is 150. 3.There was no profit from the Electronics department in 2017.from this we can find the cost in 2017 shown below: No profit means revenue and cost are equal . as revenue in the Electronics department in 2017 is 30% of 200 which is equal to cost in the Electronics department in 2017 which further is40% of total cost. 40% of total cost in 2017=30% of 200 =60 So total cost in 2017= 4. In 2018, the revenue from the Clothing department was the same as the cost incurred in the Produce department from this we can find the total revenue in 2018 as shown below as the cost incurred in the Produce department in 2018 is 50% of 100 which is equal to revenue from the Clothing department in2018which further is 40% of total revenue. 40% of total revenue in 2018=50% of 100 =50 So total revenue in 2018= Now whole solution is summarized as below: Revenue Cost Total year Electronics Clothing Produce Total Electronic Clothing Produce 100 2016 50% 20% 30% 50 30% 30% 40% 200 2017 30% 30% 40% 150 40% 30% 30% 125 2018 20% 40% 40% 100 30% 20% 50% Required ratio=40% of 200:40% of 125=80:50=8:5",
     "status": "verified",
     "in_syllabus": true,
@@ -838,8 +877,8 @@
   {
     "id": "cat-2019-s2-q38",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "What was the approximate difference in profit percentages of the store in 2017 and 2018?",
+    "chapter": "data-interpretation",
+    "stem": "In this setup, Profit is computed as (Revenue - Cost) and Percentage Profit as Profit/Cost × 100%.\nIt is known that\n1. The percentage profit for the store in 2016 was 100%.\n2. The store's revenue doubled from 2016 to 2017, and its cost doubled from 2016 to 2018.\n3. There was no profit from the Electronics department in 2017.\n4. In 2018, the revenue from the Clothing department was the same as the cost incurred in the Produce department.\nWhat was the percentage profit of the store in 2018? (type in box)\n\nWhat was the approximate difference in profit percentages of the store in 2017 and 2018?",
     "explanation": "The information in the given triangles is summarized in following table: Revenue Cost Year Electronic Clothing Produce Electronic Clothing Produce 2016 50% 20% 30% 30% 30% 40% 2017 30% 30% 40% 40% 30% 30% 2018 20% 40% 40% 30% 20% 50% As Profit is computed as (Revenue – Cost) and Percentage Profit as Profit/Cost It is known that 1. The percentage profit for the store in 2016 was 100%.it means that half of revenue is cost and half the revenue is profit. Now let revenue in 2016 is 100 so cost in 2016 is 50. 2.store’s revenue doubled from 2016 to 2017, and its cost doubled from 2016 to 2018.so revenue in 2107 is 200 and cost in 2108 is 150. 3.There was no profit from the Electronics department in 2017.from this we can find the cost in 2017 shown below: No profit means revenue and cost are equal . as revenue in the Electronics department in 2017 is 30% of 200 which is equal to cost in the Electronics department in 2017 which further is40% of total cost. 40% of total cost in 2017=30% of 200 =60 So total cost in 2017= 4. In 2018, the revenue from the Clothing department was the same as the cost incurred in the Produce department from this we can find the total revenue in 2018 as shown below as the cost incurred in the Produce department in 2018 is 50% of 100 which is equal to revenue from the Clothing department in2018which further is 40% of total revenue. 40% of total revenue in 2018=50% of 100 =50 So total revenue in 2018= Now whole solution is summarized as below: Revenue Cost Total year Electronics Clothing Produce Total Electronic Clothing Produce 100 2016 50% 20% 30% 50 30% 30% 40% 200 2017 30% 30% 40% 150 40% 30% 30% Actual CAT 2019 Slot II (Answer Keys) 125 2018 20% 40% 40% 100 30% 20% 50% hence required difference=33.33%-25%=8.3",
     "status": "verified",
     "in_syllabus": true,
@@ -878,7 +917,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "Among the students surveyed who supported proposal A, what percentage preferred Sunita for student union president? [TITA]",
-    "explanation": "From second point we have d + e = 160 --(1) From third point we have a + b = 90 --(2) From fourth point we have e + f = 50 --(3) From fifth point we have (150 + a +x)2/5 = a + x ⇒ 300 + 2a + 2x = 5a+ 5x ⇒ 100 = a + x ............(4) From point six, we have, f = 0 From point seven, we have x = 20% of 300 = 60 Now as f = 0, (3) ⇒ e = 50 ∴ (1) ⇒ d = 110 Actual CAT 2019 Slot II (Answer Keys) ⇒ y = 200 - (110 + 50) = 40 From (4), we get 100 = a + 60 ⇒ a = 40 From (2) we get b = 50 ∴ c = 300 - (40 + 50 + 60) = 150 So we have",
+    "explanation": "Of the 500 surveyed students, 200 prefer Sunita and 300 prefer Ragini; 250 support proposal A and 250 support proposal B. Among the Sunita-preferring students 80% (160) support A and among the Ragini-preferring students 30% (90) support A, which accounts for all 250 A-supports. Of the 250 B-supports, 20% (50) prefer Sunita, so the Sunita/B cell is 50 and the Sunita/A cell is 160; since every Sunita-preferring B-supporter also supports A, Sunita/A/B = 10, leaving Sunita/A-only = 150 and Sunita/not-A = 40. Of the 250 students who do not support B, 40% (100) prefer Ragini, and of the 300 Ragini-preferring students 20% (60) support neither proposal, so Ragini/A&B = 50, Ragini/A-only = 40, Ragini/B-only = 150 and Ragini/neither = 60.  Among the students who supported proposal A, the Sunita-preferring ones are the 160 students in the Sunita/A cell (150 with A only plus 10 with both A and B). 160 out of 250 is 64%.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -899,9 +938,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "64",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -916,8 +959,8 @@
     "id": "cat-2019-s2-q44",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "What percentage of the students surveyed who did not support proposal A preferred Ragini as student union president? [TITA]",
-    "explanation": "From second point we have d + e = 160 --(1) From third point we have a + b = 90 --(2) From fourth point we have e + f = 50 --(3) From fifth point we have (150 + a +x)2/5 = a + x ⇒ 300 + 2a + 2x = 5a+ 5x ⇒ 100 = a + x ............(4) From point six, we have, f = 0 From point seven, we have x = 20% of 300 = 60 Now as f = 0, (3) ⇒ e = 50 ∴ (1) ⇒ d = 110 ⇒ y = 200 - (110 + 50) = 40 From (4), we get 100 = a + 60 ⇒ a = 40 From (2) we get b = 50 ∴ c = 300 - (40 + 50 + 60) = 150 So we have Students who did not support A = 150 + 60+40=250",
+    "stem": "5. 40% of those who did not support proposal B preferred Ragini.\n6. Every student who preferred Sunita and supported proposal B also supported proposal A.\n7. Among those who preferred Ragini, 20% did not support any of the proposals.\nAmong the students surveyed who supported proposal A, what percentage preferred Sunita for student union president? (type in box)\n\nWhat percentage of the students surveyed who did not support proposal A preferred Ragini as student union president? [TITA]",
+    "explanation": "Of the 500 surveyed students, 200 prefer Sunita and 300 prefer Ragini; 250 support proposal A and 250 support proposal B. Among the Sunita-preferring students 80% (160) support A and among the Ragini-preferring students 30% (90) support A, which accounts for all 250 A-supports. Of the 250 B-supports, 20% (50) prefer Sunita, so the Sunita/B cell is 50 and the Sunita/A cell is 160; since every Sunita-preferring B-supporter also supports A, Sunita/A/B = 10, leaving Sunita/A-only = 150 and Sunita/not-A = 40. Of the 250 students who do not support B, 40% (100) prefer Ragini, and of the 300 Ragini-preferring students 20% (60) support neither proposal, so Ragini/A&B = 50, Ragini/A-only = 40, Ragini/B-only = 150 and Ragini/neither = 60.  Among the students who did not support proposal A, the Ragini-preferring ones are the 150 with B only plus the 60 with neither proposal, i.e. 210 out of the 250 students who do not support A. 210 / 250 = 84%.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -938,9 +981,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "84",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -956,7 +1003,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is the total amount of money (in rupees) in the three pouches kept in the first column of the second row? [TITA]",
-    "explanation": "Now there were two important points that had to be kept in mind while solving this block were that (i) As it is known that the average amount of money (in rupees) kept in the nine pouches in any column or in any row is an integer. Hence the sum of nine pouches in any row or column should be a multiple of 9. (ii)In any of nine slots of 3 × 3 grid minimum and maximum amount should be kept in mind while placing the amount in third pouch. The minimum and maximum amounts of money (in rupees) among the three pouches in each of the nine slots are given in the table below Column 1 Column 2 Column 3 Row 1 (2, 4) (6, 8) (1, 3) Row 2 (3, 5) (1, 1) (6, 20) Row 3 (1, 2) (1, 2) (2, 5) It is also known that the total amount of money kept in the three pouches in the first column of the third row is Rs. 4.so amount of money kept in the third pouch should have been 1 and also the maximum and minimum amount of money kept in second column of the second row is(1,1) so amount of money kept in the third pouch here should also be 1. Now further money in the first column in seven of nine pouches is 6+8+4=18 .also no pouch is empty and sum of all in pouches any column or row is a multiple of 9 . so in remaining two pouches in colomn 1 the sum should be 9 making total sum as 27 in first colomn. (we cannot make sum 36 or next multiple of 9 as it will violate max and min range given) .so third pouch in colomn 1 of row 1 is 4 and colomn 2 of row 5. Further moving in same way and keeping all condition in mind we get the following solution Column 1 Column 2 Column 3 total (2, 4) ,4 (6, 8),6 (1, 3),2 Row 1 Sum=2+4+4=10 10+20+6=36 Sum=6+8+6=20 Sum=1+3+2=6 (3, 5),5 (6, 20),12 (1, 1),1 Row 2 Sum=3+5+5=13 Sum=6+ 13+3+38=54 Sum=1+1+1=3 20+12=38 (1, 2),1 (1, 2),1 (2, 5),3 Row 3 Sum=1+2+1=4 4+4+10=18 Sum=1+2+1=4 Sum=2+5+3=10 Total 10+13+6=27 20+3+4=27 6+38+10=54 As shown the required sum is 13",
+    "explanation": "The nine slots have the following (minimum, maximum) amounts: row 1 - (2,4), (6,8), (1,3); row 2 - (3,5), (1,1), (6,20); row 3 - (1,2), (1,2), (2,5). Every row and every column of the grid holds nine pouches whose average is an integer, so each row and column total is a multiple of 9. The first column of the third row totals 4, so that slot holds {1,1,2}. Writing the third (unknown) amount of each slot as a, b, c, d, e, f, g, h, i for row 1 columns 1-3, row 2 columns 1-3 and row 3 columns 1-3 (with the row 3 column 1 amount fixed at 1 and row 2 column 2 equal to 1), the row and column conditions give a + b + c = 12, d + f = 17, h + i = 4, a + d = 9, b + h = 7, which forces a = 4, d = 5, f = 12, b = 6, c = 2, h = 1, i = 3. The grid is therefore row 1: (2,4,4), (6,6,8), (1,2,3); row 2: (3,5,5), (1,1,1), (6,12,20); row 3: (1,1,2), (1,1,2), (2,3,5).  The total in the three pouches of the first column of the second row is 3 + 5 + 5 = 13 rupees.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -977,9 +1024,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "13",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -995,7 +1046,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "How many pouches contain exactly one coin? [TITA]",
-    "explanation": "Now there were two important points that had to be kept in mind while solving this block were that (i) As it is known that the average amount of money (in rupees) kept in the nine pouches in any column or in any row is an integer. Hence the sum of nine pouches in any row or column should be a multiple of 9. (ii)In any of nine slots of 3 × 3 grid minimum and maximum amount should be kept in mind while placing the amount in third pouch.. The minimum and maximum amounts of money (in rupees) among the three pouches in each of the nine slots are given in the table below Column 1 Column 2 Column 3 Row 1 (2, 4) (6, 8) (1, 3) Row 2 (3, 5) (1, 1) (6, 20) Actual CAT 2019 Slot II (Answer Keys) Row 3 (1, 2) (1, 2) (2, 5) It is also known that the total amount of money kept in the three pouches in the first column of the third row is Rs. 4.so amount of money kept in the third pouch should have been 1 and also the maximum and minimum amount of money kept in second column of the second row is(1,1) so amount of money kept in the third pouch here should also be 1. Now further money in the first column in seven of nine pouches is 6+8+4=18 .also no pouch is empty and sum of all in pouches any column or row is a multiple of 9 . so in remaining two pouches in column1 the sum should be 9 making total sum as 27 in first column. (we cannot make sum 36 or next multiple of 9 as it will violate max and min range given) .so third pouch in column 1 of row 1 is 4 and column 1 of row 2 is 5 Further moving in same way and keeping all condition in mind we get the following solution Column 1 Column 2 Column 3 total (2, 4) ,4 (6, 8),6 (1, 3),2 Row 1 Sum=2+4+4=10 10+20+6=36 Sum=6+8+6=20 Sum=1+3+2=6 (3, 5),5 (6, 20),12 (1, 1),1 Row 2 Sum=3+5+5=13 Sum=6+ 13+3+38=54 Sum=1+1+1=3 20+12=38 (1, 2),1 (1, 2),1 (2, 5),3 Row 3 Sum=1+2+1=4 4+4+10=18 Sum=1+2+1=4 Sum=2+5+3=10 Total 10+13+6=27 20+3+4=27 6+38+10=54 As shown 8 pouches contain exactly one coin",
+    "explanation": "The nine slots have the following (minimum, maximum) amounts: row 1 - (2,4), (6,8), (1,3); row 2 - (3,5), (1,1), (6,20); row 3 - (1,2), (1,2), (2,5). Every row and every column of the grid holds nine pouches whose average is an integer, so each row and column total is a multiple of 9. The first column of the third row totals 4, so that slot holds {1,1,2}. Writing the third (unknown) amount of each slot as a, b, c, d, e, f, g, h, i for row 1 columns 1-3, row 2 columns 1-3 and row 3 columns 1-3 (with the row 3 column 1 amount fixed at 1 and row 2 column 2 equal to 1), the row and column conditions give a + b + c = 12, d + f = 17, h + i = 4, a + d = 9, b + h = 7, which forces a = 4, d = 5, f = 12, b = 6, c = 2, h = 1, i = 3. The grid is therefore row 1: (2,4,4), (6,6,8), (1,2,3); row 2: (3,5,5), (1,1,1), (6,12,20); row 3: (1,1,2), (1,1,2), (2,3,5).  Pouches holding exactly one coin: one in row 1 column 3 (1), all three in row 2 column 2 (1,1,1), two in row 3 column 1 (1,1,2) and two in row 3 column 2 (1,1,2). That is 1 + 3 + 2 + 2 = 8 pouches.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1016,9 +1067,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "8",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1034,7 +1089,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is the number of slots for which the average amount (in rupees) of its three pouches is an integer? [TITA]",
-    "explanation": "Now there were two important points that had to be kept in mind while solving this block were that (i) As it is known that the average amount of money (in rupees) kept in the nine pouches in any column or in any row is an integer. Hence the sum of nine pouches in any row or column should be a multiple of 9. (ii) In any of nine slots of 3 × 3 grid minimum and maximum amount should be kept in mind while placing the amount in third pouch. The minimum and maximum amounts of money (in rupees) among the three pouches in each of the nine slots are given in the table below Column 1 Column 2 Column 3 Row 1 (2, 4) (6, 8) (1, 3) Row 2 (3, 5) (1, 1) (6, 20) Row 3 (1, 2) (1, 2) (2, 5) It is also known that the total amount of money kept in the three pouches in the first column of the third row is Rs. 4.so amount of money kept in the third pouch should have been 1 and also the maximum and minimum amount of money kept in second column of the second row is(1,1) so amount of money kept in the third pouch here should also be 1. Now further money in the first column in seven of nine pouches is 6+8+4=18 .also no pouch is empty and sum of all in pouches any column or row is a multiple of 9 . so in remaining two pouches in column1 the sum should be 9 making total sum as 27 in first column. (we cannot make sum 36 or next multiple of 9 as it will violate max and min range given) .so third pouch in column1 of row 1 is 4 and column 2 of row 5. Further moving in same way and keeping all condition in mind we get the following solution Column 1 Column 2 Column 3 total (2, 4) ,4 (6, 8),6 (1, 3),2 Row 1 Sum=2+4+4=10 10+20+6=36 Sum=6+8+6=20 Sum=1+3+2=6 (3, 5),5 (6, 20),12 (1, 1),1 Row 2 Sum=3+5+5=13 Sum=6+ 13+3+38=54 Sum=1+1+1=3 20+12=38 (1, 2),1 (1, 2),1 (2, 5),3 Row 3 Sum=1+2+1=4 4+4+10=18 Sum=1+2+1=4 Sum=2+5+3=10 Total 10+13+6=27 20+3+4=27 6+38+10=54 average amount (in rupees) of its three pouches will be an integer in the slot in which sum of amount is multiple of 3 which is Actual CAT 2019 Slot II (Answer Keys) there in two slots i.e.column 3 of row 1where sum is 6 and column two of row two where sum is 3",
+    "explanation": "The nine slots have the following (minimum, maximum) amounts: row 1 - (2,4), (6,8), (1,3); row 2 - (3,5), (1,1), (6,20); row 3 - (1,2), (1,2), (2,5). Every row and every column of the grid holds nine pouches whose average is an integer, so each row and column total is a multiple of 9. The first column of the third row totals 4, so that slot holds {1,1,2}. Writing the third (unknown) amount of each slot as a, b, c, d, e, f, g, h, i for row 1 columns 1-3, row 2 columns 1-3 and row 3 columns 1-3 (with the row 3 column 1 amount fixed at 1 and row 2 column 2 equal to 1), the row and column conditions give a + b + c = 12, d + f = 17, h + i = 4, a + d = 9, b + h = 7, which forces a = 4, d = 5, f = 12, b = 6, c = 2, h = 1, i = 3. The grid is therefore row 1: (2,4,4), (6,6,8), (1,2,3); row 2: (3,5,5), (1,1,1), (6,12,20); row 3: (1,1,2), (1,1,2), (2,3,5).  Slot totals are 10, 20, 6, 13, 3, 38, 4, 4 and 10. Only the row 1 column 3 slot (6, average 2) and the row 2 column 2 slot (3, average 1) have an integral average, so the number of such slots is 2.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1055,9 +1110,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1073,7 +1132,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "The number of slots for which the total amount in its three pouches strictly exceeds Rs. 10 is [TITA]",
-    "explanation": "Now there were two important points that had to be kept in mind while solving this block were that (i)As it is known that the average amount of money (in rupees) kept in the nine pouches in any column or in any row is an integer. Hence the sum of nine pouches in any row or column should be a multiple of 9. (ii) In any of nine slots of 3 × 3 grid minimum and maximum amount should be kept in mind while placing the amount in third pouch.. The minimum and maximum amounts of money (in rupees) among the three pouches in each of the nine slots are given in the table below Column 1 Column 2 Column 3 Row 1 (2, 4) (6, 8) (1, 3) Row 2 (3, 5) (1, 1) (6, 20) Row 3 (1, 2) (1, 2) (2, 5) It is also known that the total amount of money kept in the three pouches in the first column of the third row is Rs. 4.so amount of money kept in the third pouch should have been 1 and also the maximum and minimum amount of money kept in second column of the second row is(1,1) so amount of money kept in the third pouch here should also be 1. Now further money in the first column in seven of nine pouches is 6+8+4=18 .also no pouch is empty and sum of all in pouches any column or row is a multiple of 9 . so in remaining two pouches in colomn 1 the sum should be 9 making total sum as 27 in first colomn. (we cannot make sum 36 or next multiple of 9 as it will violate max and min range given) .so third pouch in colomn 1 of row 1 is 4 and colomn 2 of row 5. Further moving in same way and keeping all condition in mind we get the following solution Column 1 Column 2 Column 3 total (2, 4) ,4 (6, 8),6 (1, 3),2 Row 1 Sum=2+4+4=10 10+20+6=36 Sum=6+8+6=20 Sum=1+3+2=6 (3, 5),5 (6, 20),12 (1, 1),1 Row 2 Sum=3+5+5=13 Sum=6+ 13+3+38=54 Sum=1+1+1=3 20+12=38 (1, 2),1 (1, 2),1 (2, 5),3 Row 3 Sum=1+2+1=4 4+4+10=18 Sum=1+2+1=4 Sum=2+5+3=10 Total 10+13+6=27 20+3+4=27 6+38+10=54 As shown above ,the number of slots for which the total amount in its three pouches strictly exceeds Rs. 10 is 3",
+    "explanation": "The nine slots have the following (minimum, maximum) amounts: row 1 - (2,4), (6,8), (1,3); row 2 - (3,5), (1,1), (6,20); row 3 - (1,2), (1,2), (2,5). Every row and every column of the grid holds nine pouches whose average is an integer, so each row and column total is a multiple of 9. The first column of the third row totals 4, so that slot holds {1,1,2}. Writing the third (unknown) amount of each slot as a, b, c, d, e, f, g, h, i for row 1 columns 1-3, row 2 columns 1-3 and row 3 columns 1-3 (with the row 3 column 1 amount fixed at 1 and row 2 column 2 equal to 1), the row and column conditions give a + b + c = 12, d + f = 17, h + i = 4, a + d = 9, b + h = 7, which forces a = 4, d = 5, f = 12, b = 6, c = 2, h = 1, i = 3. The grid is therefore row 1: (2,4,4), (6,6,8), (1,2,3); row 2: (3,5,5), (1,1,1), (6,12,20); row 3: (1,1,2), (1,1,2), (2,3,5).  Slot totals are 10, 20, 6, 13, 3, 38, 4, 4 and 10. Three of them strictly exceed Rs. 10: 20 (row 1 column 2), 13 (row 2 column 1) and 38 (row 2 column 3).",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1094,9 +1153,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1112,7 +1175,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What was the percentage profit of the store in 2018? [TITA]",
-    "explanation": "The information in the given triangles is summarized in following table: Revenue Cost Year Electronic Clothing Produce Electronic Clothing Produce 2016 50% 20% 30% 30% 30% 40% 2017 30% 30% 40% 40% 30% 30% 2018 20% 40% 40% 30% 20% 50% As Profit is computed as (Revenue – Cost) and Percentage Profit as Profit/Cost It is known that 1. The percentage profit for the store in 2016 was 100%.it means that half of revenue is cost and half the revenue is profit. Now let revenue in 2016 is 100 so cost in 2016 is 50. 2.store’s revenue doubled from 2016 to 2017, and its cost doubled from 2016 to 2018.so revenue in 2107 is 200 and cost in 2108 is 150. 3.There was no profit from the Electronics department in 2017.from this we can find the cost in 2017 shown below: No profit means revenue and cost are equal . as revenue in the Electronics department in 2017 is 30% of 200 which is equal to cost in the Electronics department in 2017 which further is40% of total cost. 40% of total cost in 2017=30% of 200 =60 So total cost in 2017= 4. In 2018, the revenue from the Clothing department was the same as the cost incurred in the Produce department from this we can find the total revenue in 2018 as shown below as the cost incurred in the Produce department in 2018 is 50% of 100 which is equal to revenue from the Clothing department in2018which further is 40% of total revenue. 40% of total revenue in 2018=50% of 100 =50 So total revenue in 2018= Now whole solution is summarized as below: Revenue Cost Total year Electronics Clothing Produce Total Electronic Clothing Produce 100 2016 50% 20% 30% 50 30% 30% 40% 200 2017 30% 30% 40% 150 40% 30% 30% 125 2018 20% 40% 40% 100 30% 20% 50% Actual CAT 2019 Slot II (Answer Keys) Total revenue in 2018 is 125 and total cost =100 Hence % profit= =25%",
+    "explanation": "Reading the two radar charts, each vertex is that department's share of the year's total. Revenue: 2016 - Electronics 50%, Clothing 20%, Produce 30%; 2017 - Electronics 30%, Clothing 30%, Produce 40%; 2018 - Electronics 20%, Clothing 40%, Produce 40%. Cost: 2016 - Electronics 30%, Clothing 30%, Produce 40%; 2017 - Electronics 40%, Clothing 30%, Produce 30%; 2018 - Electronics 30%, Clothing 20%, Produce 50%.  Take 2016 revenue = 100; a 100% profit on 2016 means 2016 cost = 50. Revenue doubled from 2016 to 2017, so 2017 revenue = 200; cost doubled from 2016 to 2018, so 2018 cost = 100. There was no profit from Electronics in 2017: 2017 Electronics revenue is 30% of 200 = 60, and 2017 Electronics cost is 40% of the 2017 total cost, so 2017 total cost = 60 / 0.4 = 150. In 2018 the Clothing revenue equalled the Produce cost: 2018 Produce cost is 50% of the 2018 total cost of 100, i.e. 50, and 2018 Clothing revenue is 40% of the 2018 total revenue, so 2018 total revenue = 50 / 0.4 = 125. Profit in 2018 = 125 - 100 = 25, so the percentage profit = 25/100 = 25%.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1133,9 +1196,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "25",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1149,9 +1216,9 @@
   {
     "id": "cat-2019-s2-q37",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "What percentage of the total profits for the store in 2016 was from the Electronics department? [TITA]",
-    "explanation": "The information in the given triangles is summarized in following table: Revenue Cost Year Electronic Clothing Produce Electronic Clothing Produce 2016 50% 20% 30% 30% 30% 40% 2017 30% 30% 40% 40% 30% 30% 2018 20% 40% 40% 30% 20% 50% As Profit is computed as (Revenue – Cost) and Percentage Profit as Profit/Cost It is known that 1. The percentage profit for the store in 2016 was 100%.it means that half of revenue is cost and half the revenue is profit. Now let revenue in 2016 is 100 so cost in 2016 is 50. 2.store’s revenue doubled from 2016 to 2017, and its cost doubled from 2016 to 2018.so revenue in 2107 is 200 and cost in 2108 is 150. 3.There was no profit from the Electronics department in 2017.from this we can find the cost in 2017 shown below: No profit means revenue and cost are equal . as revenue in the Electronics department in 2017 is 30% of 200 which is equal Actual CAT 2019 Slot II (Answer Keys) to cost in the Electronics department in 2017 which further is40% of total cost. 40% of total cost in 2017=30% of 200 =60 So total cost in 2017= 4. In 2018, the revenue from the Clothing department was the same as the cost incurred in the Produce department from this we can find the total revenue in 2018 as shown below as the cost incurred in the Produce department in 2018 is 50% of 100 which is equal to revenue from the Clothing department in2018which further is 40% of total revenue. 40% of total revenue in 2018=50% of 100 =50 So total revenue in 2018= Now whole solution is summarized as below: Revenue Cost Total year Electronics Clothing Produce Total Electronic Clothing Produce 100 2016 50% 20% 30% 50 30% 30% 40% 200 2017 30% 30% 40% 150 40% 30% 30% 125 2018 20% 40% 40% 100 30% 20% 50% Total profit in 2016=100-50=50 Profit in 2016 from Electronics dept=50% of 100-30% of 50=50-15=35",
+    "chapter": "data-interpretation",
+    "stem": "In this setup, Profit is computed as (Revenue - Cost) and Percentage Profit as Profit/Cost × 100%.\nIt is known that\n1. The percentage profit for the store in 2016 was 100%.\n2. The store's revenue doubled from 2016 to 2017, and its cost doubled from 2016 to 2018.\n3. There was no profit from the Electronics department in 2017.\n4. In 2018, the revenue from the Clothing department was the same as the cost incurred in the Produce department.\nWhat was the percentage profit of the store in 2018? (type in box)\n\nWhat percentage of the total profits for the store in 2016 was from the Electronics department? [TITA]",
+    "explanation": "Reading the two radar charts, each vertex is that department's share of the year's total. Revenue: 2016 - Electronics 50%, Clothing 20%, Produce 30%; 2017 - Electronics 30%, Clothing 30%, Produce 40%; 2018 - Electronics 20%, Clothing 40%, Produce 40%. Cost: 2016 - Electronics 30%, Clothing 30%, Produce 40%; 2017 - Electronics 40%, Clothing 30%, Produce 30%; 2018 - Electronics 30%, Clothing 20%, Produce 50%.  Take 2016 revenue = 100; a 100% profit on 2016 means 2016 cost = 50, so the total profit in 2016 is 50. The Electronics profit in 2016 is 50% of 100 minus 30% of 50, i.e. 50 - 15 = 35. So the share of the 2016 profit coming from Electronics is 35 / 50 = 70%.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1172,9 +1239,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2019",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2019'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "70",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [

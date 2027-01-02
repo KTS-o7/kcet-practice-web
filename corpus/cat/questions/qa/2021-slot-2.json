@@ -45,7 +45,7 @@
     "id": "cat-2021-s2-q46",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "Two trains A and B were moving in opposite DIRECTIONSs, their speeds being in the ratio 5 : 3. The front end of A crossed the\nrear end of B 46 seconds after the front ends of the trains had crossed each other. It took another 69 seconds for the rear ends\nof the trains to cross each other. The ratio of length of train A to that of train B is",
+    "stem": "Two trains A and B were moving in opposite directions, their speeds being in the ratio 5 : 3. The front end of A crossed the rear end of B 46 seconds after the front ends of the trains had crossed each other. It took another 69 seconds for the rear ends of the trains to cross each other. The ratio of length of train A to that of train B is",
     "explanation": "Relative speed is 8v. From the front-crossing to A's front reaching B's rear, B's length is covered: L_B = 8v x 46. From then to rear-crossing, A's length is covered: L_A = 8v x 69. So L_A : L_B = 69 : 46 = 3 : 2.",
     "status": "verified",
     "in_syllabus": true,
@@ -87,7 +87,7 @@
     "id": "cat-2021-s2-q66",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "Anil can paint a house in 60 days while Bimal can paint it in 84 days. Anil starts painting and after 10 days, Bimal and Charu join\nhim. Together, they complete the painting in 14 more days. If they are paid a total of Rs. 21000 for the job, then the share of\nCharu, in INR, proportionate to the work done by him, is",
+    "stem": "Anil can paint a house in 60 days while Bimal can paint it in 84 days. Anil starts painting and after 10 days, Bimal and Charu join him. Together, they complete the painting in 14 more days. If they are paid a total of ₹ 21000 for the job, then the share of Charu, in INR, proportionate to the work done by him, is",
     "explanation": "Work done: Anil 10/60 + 14/60 = 2/5; Bimal 14/84 = 1/6; so Charu did 1 - 2/5 - 1/6 = 13/30. Charu's share = 21000 x 13/30 = 9100.",
     "status": "verified",
     "in_syllabus": true,
@@ -129,7 +129,7 @@
     "id": "cat-2021-s2-q47",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "Anil, Bobby and Chintu jointly invest in a business and agree to share the overall profit in proportion to their investments. Anil’s\nshare of investment is 70%. His share of profit decreases by Rs. 420 if the overall profit goes down from 18% to 15%. Chintu’s\nshare of profit increases by Rs. 80 if the overall profit goes up from 15% to 17%. The amount, in INR, invested by Bobby is",
+    "stem": "Anil, Bobby and Chintu jointly invest in a business and agree to share the overall profit in proportion to their investments. Anil's share of investment is 70%. His share of profit decreases by ₹ 420 if the overall profit goes down from 18% to 15%. Chintu's share of profit increases by ₹ 80 if the overall profit goes up from 15% to 17%. The amount, in INR, invested by Bobby is",
     "explanation": "Anil's profit falls by 70% x 3% x I = 420, so total investment I = 20000 and Anil invested 14000. Chintu's profit rises by (his fraction) x 2% x 20000 = 80, so his fraction = 0.2, i.e. 4000. Bobby invested 20000 - 14000 - 4000 = 2000.",
     "status": "verified",
     "in_syllabus": true,
@@ -213,7 +213,7 @@
     "id": "cat-2021-s2-q51",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "Three positive integers x, y and z are in arithmetic progression. If y − x > 2 and xyz = 5(x + y + z), then z − x equals",
+    "stem": "Three positive integers x, y and z are in arithmetic progression. If y - x > 2 and xyz = 5(x + y + z), then z - x equals",
     "explanation": "With y = x+d, z = x+2d, d>2: xyz = 15y gives xz = 15 (y>0), so (y-d)(y+d) = 15, i.e. (y-d, y+d) = (1,15) giving y = 8, d = 7 (the pair (3,5) gives d = 1, rejected). Hence x = 1, z = 15 and z - x = 14.",
     "status": "verified",
     "in_syllabus": true,
@@ -255,7 +255,7 @@
     "id": "cat-2021-s2-q63",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "For a real number x the condition |3x - 20| + |3x - 40| = 20 necessarily holds if",
+    "stem": "For all real numbers x the condition |3x - 20| + |3x - 40| = 20 necessarily holds if",
     "explanation": "The sum |3x-20| + |3x-40| equals 20 exactly when 3x lies between 20 and 40, i.e. 20/3 < x < 40/3 (6.67 < x < 13.33). Of the options only 7 < x < 12 lies entirely inside that interval.",
     "status": "verified",
     "in_syllabus": true,
@@ -297,7 +297,7 @@
     "id": "cat-2021-s2-q48",
     "subject": "qa",
     "chapter": "geometry",
-    "stem": "The sides AB and CD of a trapezium ABCD are parallel, with AB being the smaller side. P is the midpoint of CD and ABPD is a\nparallelogram. If the difference between the areas of the parallelogram ABPD and the triangle BPC is 10 sq cm, then the area, in\nsq cm, of the trapezium ABCD is",
+    "stem": "The sides AB and CD of a trapezium ABCD are parallel, with AB being the smaller side. P is the midpoint of CD and ABPD is a parallelogram. If the difference between the areas of the parallelogram ABPD and the triangle BPC is 10 sq cm, then the area, in sq cm, of the trapezium ABCD is",
     "explanation": "ABPD being a parallelogram forces AB = PD = CD/2. Parallelogram area = AB x h = CD x h/2; triangle BPC = CD x h/4; their difference is CD x h/4 = 10, so CD x h = 40 and the trapezium area = (AB + CD)h/2 = 3 CD x h / 4 = 30.",
     "status": "verified",
     "in_syllabus": true,
@@ -339,7 +339,7 @@
     "id": "cat-2021-s2-q55",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "Raj invested Rs. 10000 in a fund. At the end of first year, he incurred a loss but his balance was more than Rs. 5000. This\nbalance, when invested for another year, grew and the percentage of growth in the second year was five times the percentage\nof loss in the first year. If the gain of Raj from the initial investment over the two year period is 35%, then the percentage of loss\nin the first year is",
+    "stem": "Raj invested ₹ 10000 in a fund. At the end of first year, he incurred a loss but his balance was more than ₹ 5000. This balance, when invested for another year, grew and the percentage of growth in the second year was five times the percentage of loss in the first year. If the gain of Raj from the initial investment over the two year period is 35%, then the percentage of loss in the first year is",
     "explanation": "(1 - p)(1 + 5p) = 1.35 gives p = 0.1 or 0.7; p = 0.7 would leave only Rs 3000 after year 1, contradicting the balance being above Rs 5000. So the loss was 10% (balance 9000, then +50% = 13500).",
     "status": "verified",
     "in_syllabus": true,
@@ -381,7 +381,7 @@
     "id": "cat-2021-s2-q65",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "Suppose one of the roots of the equation ax2 - bx + c = 0 is where a, b and c are rational numbers and a ≠ 0. If b = c3\nthen |a| equals",
+    "stem": "Suppose one of the roots of the equation a x2 - b x + c = 0 is 2 + √3, where a, b and c are rational numbers and a ≠ 0. If b = c3 then |a| equals",
     "explanation": "The other root must be 2 - sqrt(3), so b/a = 4 and c/a = 1, i.e. b = 4a and c = a. With b = c^3: 4a = a^3, so a^2 = 4 and |a| = 2.",
     "status": "verified",
     "in_syllabus": true,
@@ -423,7 +423,7 @@
     "id": "cat-2021-s2-q61",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "For a sequence of real numbers x1, x2, …… xn, if x1 - x2 + x3 - …. + (-1)n + 1 xn, = n2 + 2n for all natural numbers n, then the sum\nx49 + x50 equals",
+    "stem": "For a sequence of real numbers x1, x2, ..., xn, if x1 - x2 + x3 - ... + (-1)n + 1xn = n2 + 2n for all natural numbers n, then the sum x49 + x50 equals",
     "explanation": "With S_n = n^2 + 2n and S_{n-1} = n^2 - 1, x_n = 2n + 1. So x49 = 99 and x50 = 101, giving 200.",
     "status": "verified",
     "in_syllabus": true,
@@ -465,7 +465,7 @@
     "id": "cat-2021-s2-q56",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "Two pipes A and B are attached to an empty water tank. Pipe A fills the tank while pipe B drains it. If pipe A is opened at 2 pm\nand pipe B is opened at 3 pm, then the tank becomes full at 10 pm. Instead, if pipe A is opened at 2 pm and pipe B is opened\nat 4 pm, then the tank becomes full at 6 pm. If pipe B is not opened at all, then the time, in minutes, taken to fill the tank is",
+    "stem": "Two pipes A and B are attached to an empty water tank. Pipe A fills the tank while pipe B drains it. If pipe A is opened at 2 pm and pipe B is opened at 3 pm, then the tank becomes full at 10 pm. Instead, if pipe A is opened at 2 pm and pipe B is opened at 4 pm, then the tank becomes full at 6 pm. If pipe B is not opened at all, then the time, in minutes, taken to fill the tank is",
     "explanation": "Let a = filling rate and b = draining rate per hour: 8a - 7b = 1 (A from 2pm, B from 3pm, full at 10pm) and 4a - 2b = 1 (A from 2pm, B from 4pm, full at 6pm). Subtraction gives 4a = 5b, so a = 5/12 per hour and A alone fills the tank in 12/5 hours = 144 minutes.",
     "status": "verified",
     "in_syllabus": true,
@@ -507,7 +507,7 @@
     "id": "cat-2021-s2-q49",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "A person buys tea of three different qualities at Rs. 800, Rs. 500, and Rs. 300 per kg, respectively, and the amounts bought are\nin the proportion 2 : 3 : 5. She mixes all the tea and sells one-sixth of the mixture at Rs. 700 per kg. The price, in INR per kg, at\nwhich she should sell the remaining tea, to make an overall profit of 50%, is",
+    "stem": "A person buys tea of three different qualities at ₹ 800, ₹ 500, and ₹ 300 per kg, respectively, and the amounts bought are in the proportion 2 : 3 : 5. She mixes all the tea and sells one-sixth of the mixture at ₹ 700 per kg. The price, in INR per kg, at which she should sell the remaining tea, to make an overall profit of 50%, is",
     "explanation": "Mixing 2 kg at 800, 3 kg at 500 and 5 kg at 300 costs 4600 for 10 kg, so total revenue needed for 50% profit is 6900. One sixth sold at 700 gives 3500/3, leaving 17200/3 for 25/3 kg, i.e. 688 per kg.",
     "status": "verified",
     "in_syllabus": true,
@@ -589,7 +589,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "From a container filled with milk, 9 litres of milk are drawn and replaced with water. Next, from the same container, 9 litres are drawn and again replaced with water. If the volumes of milk and water in the container are now in the ratio of 16 : 9, then the capacity of the container, in litres, is",
-    "explanation": "After drawing 9 litres and refilling with milk, and then repeating, the fraction of milk left is (1 - 9/V)^2, where V is the container's capacity. Milk:water = 16:9 means the milk fraction is 16/25, so (1 - 9/V)^2 = 16/25, 1 - 9/V = 4/5, 9/V = 1/5 and V = 45 litres.",
+    "explanation": "Actual CAT 2021 Slot II (Answer Keys)",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -610,13 +610,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "45",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -632,7 +628,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "A box has 450 balls, each either white or black, there being as many metallic white balls as metallic black balls. If 40% of the white balls and 50% of the black balls are metallic, then the number of non-metallic balls in the box is",
-    "explanation": "Let W white and B black balls with W + B = 450. White balls are 40% metallic and black ones 50% metallic, and the number of metallic balls is the same in both groups, so 0.4W = 0.5B, giving W = 1.25B and B = 200, W = 250. Metallic balls = 0.4(250) + 0.5(200) = 100 + 100 = 200, so non-metallic balls = 450 - 200 = 250.",
+    "explanation": "Let the metallic white and metallic black balls are x each. Now 40% of white balls = x ⇒ white balls = 2.5x & 50% of black balls = x ⇒ Total black balls = 2x Now 2.5x + 2x = 450 ⇒ 4.5x = 450 ⇒ x = 100 ∴ Number of non-metallic white & non metallic black balls = 1.5x + x = 2.5x = 2.5 × 100 = 250",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -653,13 +649,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "250",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -718,7 +710,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "For a 4-digit number, the sum of its digits in the thousands, hundreds and tens places is 14, the sum of its digits in the hundreds, tens and units places is 15, and the tens place digit is 4 more than the units place digit. Then the highest possible 4-digit number satisfying the above conditions is",
-    "explanation": "Digits a b c d with a + b + c = 14, b + c + d = 15 and c = d + 4. Subtracting the first two gives a = d - 1, and b = 15 - c - d = 11 - 2d. d can be 2, 3, 4 or 5 (d = 1 would give a = 0 and d >= 6 gives c > 9), giving the numbers 1762, 2573, 3384 and 4195; the highest is 4195 (4 + 1 + 9 = 14, 1 + 9 + 5 = 15, 9 = 5 + 4).",
+    "explanation": "Let the number is abcd Given the a + b + c = 14 -----(1) b + c + d = 15 -----(2) &c=d+4 -----(3) (2) - (1) ⇒ d - a = 1 ⇒ a = d - 1 -----(4) As highest number is asked ⇒ a should be max. So (4) ⇒ d should be maximum, or (3) ⇒ c should be maximum ⇒ c = 9⇒d=5 ∴ (4) ⇒ a = 4 & (1) ⇒ 4 + b + 9 = 14 ⇒ b = 1 ∴ Number is 4195.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -739,13 +731,9 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
+      "verify": "two sources agree",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "4195",
-      "solver_agrees": [
-        "blind-solve"
-      ]
+      "explanation_source": "publisher's write-up in the answer key"
     },
     "selection": "typed",
     "accepted_text": [
@@ -800,7 +788,7 @@
     "subject": "qa",
     "chapter": "arithmetic",
     "stem": "For all possible integers n satisfying 2.25 ≤ 2 + 2n + 2 ≤ 202, the number of integer values of 3 + 3n + 1 is",
-    "explanation": "The printed text loses the exponents: the question is 2.25 <= 2 + 2^(n+2) <= 202 and asks for the number of integer values of 3 + 3^(n+1). From 2.25 <= 2 + 2^(n+2) we get 2^(n+2) >= 0.25, i.e. n + 2 >= -2, n >= -4; and 2^(n+2) <= 200, i.e. n + 2 <= 7 (2^7 = 128 <= 200 < 256 = 2^8), n <= 5. So n is one of -4, -3, ..., 5. Then 3 + 3^(n+1) is an integer exactly when 3^(n+1) is an integer, i.e. n + 1 >= 0, n >= -1. That gives n = -1, 0, 1, 2, 3, 4, 5 - seven integer values.",
+    "explanation": "Given that 2.25 ≤ 2 + 2n+2 ≤ 202 ⇒ 2 + 0.25 ≤ 2 + 2n+2 ≤ 2 + 128 < 202 ⇒ 2 + 2-2 ≤ 2 + 2n+2 ≤ 2 + 27 ∴-2≤n+2≤7⇒-4≤n≤5 ∴ n = - 4, -3, -2, -1, 0, 1, 2, 3, 4, 5 Now for n = -1, 0, 1, 2, 3, 4, 5, 3 + 3n+1 is an integer. Therefore total ‘7’ values of ‘n’ are possible. Actual CAT 2021 Slot II (Answer Keys)",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -821,17 +809,56 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
+      "verify": "two sources agree",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key"
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "7"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2021-s2-q59",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "If log2 [3 + log3 {4 + log4 (x - 1)}] - 2 = 0, then 4x equals (in numerical value)",
+    "explanation": "log2[3 + log3{4 + log4(x - 1)}] - 2 = 0 gives log2[3 + log3{4 + log4(x - 1)}] = 2, so 3 + log3{4 + log4(x - 1)} = 4, hence log3{4 + log4(x - 1)} = 1, so 4 + log4(x - 1) = 3, giving log4(x - 1) = -1 and x - 1 = 4^-1 = 0.25. So x = 1.25 and 4x = 5.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2021 Slot 2",
+      "year": 2021,
+      "version": "Slot 2",
+      "number": 59,
+      "file": "sources/cat/2021/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2021/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2021/key-hitbullseye.pdf",
+      "printed_number": 59,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2021",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2021'; answer key: IIM Kozhikode convenor key",
       "verify": "agreed",
       "notes": "",
       "explanation_source": "publisher's write-up in the answer key",
-      "blind_solve": "7",
+      "blind_solve": "5",
       "solver_agrees": [
         "blind-solve"
       ]
     },
     "selection": "typed",
     "accepted_text": [
-      "7"
+      "5"
     ],
     "scoring": {
       "correct": 3,

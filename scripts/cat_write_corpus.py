@@ -19,7 +19,7 @@ import sys
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from cat_import import import_slot, same_answer, clean_option  # noqa: E402
+from cat_import import import_slot, same_answer, clean_option, SLOT_LETTER  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IMAGE_DIR = os.path.join(ROOT, "corpus", "cat", "images")
@@ -79,6 +79,15 @@ def fetch_image(year: int, slot: int, section: str, src: str) -> str | None:
     return name
 
 
+def key_file(year: int, slot: int) -> str:
+    """The answer key file of one slot, as it is in the repository."""
+    folder = os.path.join(ROOT, "sources", "cat", str(year))
+    for name in (f"key-slot-{SLOT_LETTER[slot]}.pdf", "key-hitbullseye.pdf"):
+        if os.path.exists(os.path.join(folder, name)):
+            return f"sources/cat/{year}/{name}"
+    return f"sources/cat/{year}/key-hitbullseye.pdf"
+
+
 def build(year: int, slot: int, dry_run: bool = False) -> dict:
     r = import_slot(year, slot)
     section_file = {"VARC": "VARC", "DILR": "DILR", "QA": "Quant"}
@@ -101,6 +110,26 @@ def build(year: int, slot: int, dry_run: bool = False) -> dict:
             if name:
                 pics.append(name)
                 images.add(name)
+        # the wording and the options come from the source pages, or from the printed
+        # booklet when those pages do not carry the question
+        from_booklet = bool(row.get("from_booklet"))
+        if from_booklet:
+            letter = SLOT_LETTER[slot]
+            booklet = os.path.join(ROOT, "sources", "cat", str(year), f"booklet-slot-{letter}.pdf")
+            if not os.path.exists(booklet):
+                booklet = os.path.join(ROOT, "sources", "cat", str(year), "booklet-hitbullseye.pdf")
+            source_file = os.path.relpath(booklet, ROOT)
+            answer_source = "the convenor key, counted against the printed options"
+            credit = ("question text and options: hitbullseye booklet 'Actual CAT %d'; "
+                      "answer key: IIM Kozhikode convenor key" % year)
+            verify = "the printed options and the key agree"
+        else:
+            source_file = f"sources/cat/{year}/slot-{slot}/2iim-{section_file[section]}.html"
+            answer_source = ("convenor key (hitbullseye) and 2IIM agree on the number" if typed else
+                             "convenor key (hitbullseye) and 2IIM agree on the option")
+            credit = ("question text and options: 2IIM Online CAT Coaching; printed numbering and option order: "
+                      "hitbullseye booklet 'Actual CAT %d'; answer key: IIM Kozhikode convenor key" % year)
+            verify = "two sources agree"
         out[section].append({
             "id": f"cat-{year}-s{slot}-q{row['number']:02d}",
             "subject": section.lower(),
@@ -116,24 +145,18 @@ def build(year: int, slot: int, dry_run: bool = False) -> dict:
                 "year": year,
                 "version": f"Slot {slot}",
                 "number": row["number"],
-                "file": f"sources/cat/{year}/slot-{slot}/2iim-{section_file[section]}.html",
+                "file": source_file,
                 "page": 0,
-                "key_file": (f"sources/cat/{year}/key-slot-{slot}.pdf"
-                             if os.path.exists(os.path.join(ROOT, "sources", "cat", str(year), f"key-slot-{slot}.pdf"))
-                             else f"sources/cat/{year}/key-hitbullseye.pdf"),
+                "key_file": key_file(year, slot),
             },
             "checks": {
                 "key_official": True,
-                "key_source": ("sources/cat/%d/key-slot-%d.pdf" % (year, slot)) if os.path.exists(
-                    os.path.join(ROOT, "sources", "cat", str(year), f"key-slot-{slot}.pdf")) else
-                    ("sources/cat/%d/key-hitbullseye.pdf" % year),
+                "key_source": key_file(year, slot),
                 "printed_number": row["number"],
                 "printed_option_order": "hitbullseye booklet, Actual CAT %d" % year,
-                "answer_source": ("convenor key (hitbullseye) and 2IIM agree on the number" if typed else
-                                  "convenor key (hitbullseye) and 2IIM agree on the option"),
-                "credit": ("question text and options: 2IIM Online CAT Coaching; printed numbering and option order: "
-                           "hitbullseye booklet 'Actual CAT %d'; answer key: IIM Kozhikode convenor key" % year),
-                "verify": "two sources agree",
+                "answer_source": answer_source,
+                "credit": credit,
+                "verify": verify,
                 "notes": row.get("note", ""),
             },
         })

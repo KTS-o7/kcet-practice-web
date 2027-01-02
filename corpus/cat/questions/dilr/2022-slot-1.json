@@ -44,7 +44,7 @@
     "id": "cat-2022-s1-q37",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "There are 15 girls and some boys among the graduating students in a class. They are planning a get-together, which can be either a 1-day event, or a 2-day event, or a 3-day event. There are 6 singers in the class, 4 of them are boys. There are 10 dancers in the class, 4 of them are girls. No dancer in the class is a singer.\n\nSome students are not interested in attending the get-together. Those students who are interested in attending a 3-day event are also interested in attending a 2-day event; those who are interested in attending a 2-day event are also interested in attending a 1-day event.\n\nThe following facts are also known:\n\n1. All the girls and 80% of the boys are interested in attending a 1-day event. 60% of the boys are interested in attending a 2-day event.\n\n2. Some of the girls are interested in attending a 1-day event, but not a 2-day event; some of the other girls are interested in attending both.\n\n3. 70% of the boys who are interested in attending a 2-day event are neither singers nor dancers. 60% of the girls who are interested in attending a 2-day event are neither singers nor dancers.\n\n4. No girl is interested in attending a 3-day event. All male singers and 2 of the dancers are interested in attending a 3-day event.\n\n5. The number of singers interested in attending a 2-day event is one more than the number of dancers interested in attending a 2-day event.\n\nWhat fraction of the class are interested in attending a 2-day event? 7 2 9 7",
+    "stem": "There are 15 girls and some boys among the graduating students in a class. They are planning a get-together, which can be either a 1-day event, or a 2-day event, or a 3-day event. There are 6 singers in the class, 4 of them are boys. There are 10 dancers in the class, 4 of them are girls. No dancer in the class is a singer.\n\nSome students are not interested in attending the get-together. Those students who are interested in attending a 3-day event are also interested in attending a 2-day event; those who are interested in attending a 2-day event are also interested in attending a 1-day event.\n\nThe following facts are also known:\n\n1. All the girls and 80% of the boys are interested in attending a 1-day event. 60% of the boys are interested in attending a 2-day event.\n\n2. Some of the girls are interested in attending a 1-day event, but not a 2-day event; some of the other girls are interested in attending both.\n\n3. 70% of the boys who are interested in attending a 2-day event are neither singers nor dancers. 60% of the girls who are interested in attending a 2-day event are neither singers nor dancers.\n\n4. No girl is interested in attending a 3-day event. All male singers and 2 of the dancers are interested in attending a 3-day event.\n\n5. The number of singers interested in attending a 2-day event is one more than the number of dancers interested in attending a 2-day event.\n\nWhat fraction of the class are interested in attending a 2-day event?",
     "explanation": "The boys: 0.6B of them attend the 2-day event and 0.7 of those are neither singers nor dancers, so 0.18B boys at the 2-day event are singer/dancer; that number must be at least 6 (4 male singers plus the 2 dancers who attend the 3-day event, and 3-day implies 2-day) and at most 10 (only 4 boy singers and 6 boy dancers exist), and it must be a whole number, as must 0.8B and 0.6B - which forces B = 50. So 30 boys attend the 2-day event. The girls: if G attend the 2-day event, 0.4G of them are singer/dancer, so 9 + 0.4G = 2D + 1 (fact 5, singers one more than dancers); G = 5 gives D = 5 and S = 6 (all six singers attend the 2-day event) and G = 10 would need 7 singers, so G = 5. Total at the 2-day event = 30 + 5 = 35, and the class has 50 + 15 = 65 students, so the fraction is 35/65 = 7/13.",
     "status": "verified",
     "in_syllabus": true,
@@ -85,7 +85,7 @@
     "id": "cat-2022-s1-q38",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "There are 15 girls and some boys among the graduating students in a class. They are planning a get-together, which can be either a 1-day event, or a 2-day event, or a 3-day event. There are 6 singers in the class, 4 of them are boys. There are 10 dancers in the class, 4 of them are girls. No dancer in the class is a singer.\n\nSome students are not interested in attending the get-together. Those students who are interested in attending a 3-day event are also interested in attending a 2-day event; those who are interested in attending a 2-day event are also interested in attending a 1-day event.\n\nThe following facts are also known:\n\n1. All the girls and 80% of the boys are interested in attending a 1-day event. 60% of the boys are interested in attending a 2-day event.\n\n2. Some of the girls are interested in attending a 1-day event, but not a 2-day event; some of the other girls are interested in attending both.\n\n3. 70% of the boys who are interested in attending a 2-day event are neither singers nor dancers. 60% of the girls who are interested in attending a 2-day event are neither singers nor dancers.\n\n4. No girl is interested in attending a 3-day event. All male singers and 2 of the dancers are interested in attending a 3-day event.\n\n5. The number of singers interested in attending a 2-day event is one more than the number of dancers interested in attending a 2-day event.\n\nWhat BEST can be concluded about the number of male dancers who are interested in attending a 1- day event?",
+    "stem": "There are 15 girls and some boys among the graduating students in a class. They are planning a get-together, which can be either a 1-day event, or a 2-day event, or a 3-day event. There are 6 singers in the class, 4 of them are boys. There are 10 dancers in the class, 4 of them are girls. No dancer in the class is a singer.\n\nSome students are not interested in attending the get-together. Those students who are interested in attending a 3-day event are also interested in attending a 2-day event; those who are interested in attending a 2-day event are also interested in attending a 1-day event.\n\nThe following facts are also known:\n\n1. All the girls and 80% of the boys are interested in attending a 1-day event. 60% of the boys are interested in attending a 2-day event.\n\n2. Some of the girls are interested in attending a 1-day event, but not a 2-day event; some of the other girls are interested in attending both.\n\n3. 70% of the boys who are interested in attending a 2-day event are neither singers nor dancers. 60% of the girls who are interested in attending a 2-day event are neither singers nor dancers.\n\n4. No girl is interested in attending a 3-day event. All male singers and 2 of the dancers are interested in attending a 3-day event.\n\n5. The number of singers interested in attending a 2-day event is one more than the number of dancers interested in attending a 2-day event.\n\nWhat BEST can be concluded about the number of male dancers who are interested in attending a 1-day event?",
     "explanation": "There are 10 dancers: 4 girls and 6 boys. Of the boys, 5 are among the 9 singer/dancer boys who attend the 2-day event (the other 4 of those 9 are the male singers, who attend the 3-day event and hence the 2-day event). The 6th male dancer is not at the 2-day event, so nothing forces him to be among the 80% of boys who attend the 1-day event: he may or may not be. The number of male dancers at the 1-day event is therefore 5 or 6.",
     "status": "verified",
     "in_syllabus": true,
@@ -278,7 +278,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve chose '11:49 am', the key says '11:39 pm'; the key stands a blind solve chose '11:49 am', the key says '11:39 pm'; the key stands a blind solve chose '11:49 am', the key says '11:39 pm'; the key stands a blind solve chose '11:49 am', the key says '11:39 pm'; the key stands a blind solve chose '11:49 am', the key says '11:39 pm'; the key stands a blind solve chose '11:49 am', the key says '11:39 pm'; the key stands a blind solve chose '11:49 am', the key says '11:39 pm'; the key stands a blind solve chose '11:49 am', the key says '11:39 pm'; the key stands a blind solve chose '11:49 am', the key says '11:39 pm'; the key stands a blind solve chose '11:49 am', the key says '11:39 pm'; the key stands a blind solve chose '11:49 am', the key says '11:39 pm'; the key stands",
+      "notes": "a blind solve chose '11:49 am', the key says '11:39 pm'; the key stands",
       "blind_solve": "11:49 am",
       "solver_agrees": []
     },
@@ -481,7 +481,7 @@
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
       "verify": "flagged",
-      "notes": "a blind solve chose 'Statement-1 only', the key says 'None of the statements'; the key stands a blind solve chose 'Statement-1 only', the key says 'None of the statements'; the key stands a blind solve chose 'Statement-1 only', the key says 'None of the statements'; the key stands a blind solve chose 'Statement-1 only', the key says 'None of the statements'; the key stands a blind solve chose 'Statement-1 only', the key says 'None of the statements'; the key stands a blind solve chose 'Statement-1 only', the key says 'None of the statements'; the key stands a blind solve chose 'Statement-1 only', the key says 'None of the statements'; the key stands a blind solve chose 'Statement-1 only', the key says 'None of the statements'; the key stands a blind solve chose 'Statement-1 only', the key says 'None of the statements'; the key stands a blind solve chose 'Statement-1 only', the key says 'None of the statements'; the key stands a blind solve chose 'Statement-1 only', the key says 'None of the statements'; the key stands",
+      "notes": "a blind solve chose 'Statement-1 only', the key says 'None of the statements'; the key stands",
       "blind_solve": "Statement-1 only",
       "solver_agrees": []
     },
@@ -574,5 +574,217 @@
       "Both (a) and (b)"
     ],
     "answer": 3
+  },
+  {
+    "id": "cat-2022-s1-q35",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "DIRECTIONS for questions 35 to 39: Read the information given below and answer the question that\nfollows.\nThere are 15 girls and some boys among the graduating students in a class. They are planning a get-together,\nwhich can be either a 1-day event, or a 2-day event, or a 3-day event. There are 6 singers in the class, 4 of\nthem are boys. There are 10 dancers in the class, 4 of them are girls. No dancer in the class is a singer.\nSome students are not interested in attending the get-together. Those students who are interested in attending a\n3-day event are also interested in attending a 2-day event; those who are interested in attending a 2-day event\nare also interested in attending a 1-day event.\nThe following facts are also known:\n1. All the girls and 80% of the boys are interested in attending a 1-day event. 60% of the boys are\ninterested in attending a 2-day event.\n2. Some of the girls are interested in attending a 1-day event, but not a 2-day event; some of the other\ngirls are interested in attending both.\n3. 70% of the boys who are interested in attending a 2-day event are neither singers nor dancers. 60% of\nthe girls who are interested in attending a 2-day event are neither singers nor dancers.\n4. No girl is interested in attending a 3-day event. All male singers and 2 of the dancers are interested in\nattending a 3-day event.\n5. The number of singers interested in attending a 2-day event is one more than the number of dancers\ninterested in attending a 2-day event.\n\nHow many boys are there in the class?",
+    "explanation": "Let B = boys. Boys in the 2-day event = 0.6B = M; 70% of them are neither singers nor dancers, so 0.3M are singer/dancer boys. All 4 male singers and the 2 dancers in the 3-day event are in the 2-day event, so 0.3M >= 6. Girls: with gs girl singers and gd girl dancers in the 2-day event, gs+gd = 0.4G, and fact 5 (singers = dancers + 1) gives 4+gs = (0.3M - 4) + gd + 1, i.e. 0.3M = gs + 7 - gd. Since gs<=2 and gd<=4, 0.3M <= 9; integrality (M multiple of 10, 0.6B = M) forces M = 30, hence B = 50. Check: 30 boys in 2 days (9 of them singer/dancers: 4 male singers + 5 male dancers), 5 girls in 2 days, so 35 of 65 students - i.e. 7/13, matching the fraction offered in the paper.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 35,
+      "file": "sources/cat/2022/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 35,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "50",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "50"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2022-s1-q43",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "DIRECTIONS for questions 40 to 44: Read the information given below and answer the question that\nfollows.\nGiven above is the schematic map of the metro lines in a city with rectangles denoting terminal stations (e.g.\nA), diamonds denoting junction stations (e.g. R) and small filled-up circles denoting other stations. Each train\nruns either in east-west or north-south direction, but not both. All trains stop for 2 minutes at each of the\njunction stations on the way and for 1 minute at each of the other stations. It takes 2 minutes to reach the next\nstation for trains going in east-west direction and 3 minutes to reach the next station for trains going in north-\nsouth direction. From each terminal station, the first train starts at 6 am; the last trains leave the terminal\nstations at midnight. Otherwise, during the service hours, there are metro service every 15 minutes in the\nnorth-south lines and every 10 minutes in the east-west lines. A train must rest for at least 15 minutes after\ncompleting a trip at the terminal station, before it can undertake the next trip in the reverse direction. (All\nquestions are related to this metro service only. Assume that if someone reaches a station exactly at the time a\ntrain is supposed to leave, (s)he can catch that train.)\n\nWhat is the minimum number of trains that are required to provide the service on the AB line (considering both north and south directions)?",
+    "explanation": "The AB line has 11 stations (A, two stops, junction R, three stops, junction T, two stops, B), so a one-way trip takes 10 x 3 = 30 minutes of running plus the station stops. A train that leaves A at a quarter-hour slot reaches B, rests the required 15 minutes, and can leave B on the next slot 60 minutes after its A departure, and likewise on its return - so each train alternates A and B departures every 60 minutes, i.e. one departure per 120 minutes from each terminal. Service runs from 6 am to midnight, giving 73 departure slots at each end (146 in total); 8 trains (four starting at each end, staggered by 15 minutes) cover exactly 73 + 73 slots, while 7 trains cannot. So the minimum number of trains for the AB line in both directions is 8.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [
+      "cat-2022-s1-756_489168_0_1011660_dilr_1011.jpg"
+    ],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 43,
+      "file": "sources/cat/2022/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 43,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "8",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "8"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2022-s1-q30",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "DIRECTIONS for questions 30 to 34: Read the information given below and answer the question that\nfollows.\nAdhara, Bithi, Chhaya, Dhanavi, Esther, and Fathima are the interviewers in a process that awards funding for\nnew initiatives. Every interviewer individually interviews each of the candidates individually and awards a\ntoken only if she recommends funding. A token has a face value of 2, 3, 5, 7, 11, or 13. Each interviewer\nawards tokens of a single face value only.\nOnce all six interviews are over for a candidate, the candidate receives a funding that is Rs.1000 times the\nproduct of the face values of all the tokens. For example, if a candidate has tokens with face values 2, 5, and 7,\nthen they get a funding of Rs.1000 × (2 × 5 × 7) = Rs.70,000.\nPragnyaa, Qahira, Rasheeda, Smera, and Tantra were five candidates who received funding. The funds they\nreceived, in descending order, were Rs.390,000, Rs.210,000, Rs.165,000, Rs.77,000, and Rs.66,000.\nThe following additional facts are known:\n1. Fathima awarded tokens to everyone except Qahira, while Adhara awarded tokens to no one except\nPragnyaa.\n2. Rashida received the highest number of tokens that anyone received, but she did not receive one from\nEsther.\n3. Bithi awarded a token to Smera but not to Qahira, while Dhanavi awarded a token to Qahira but not to\nSmera.\n\nHow many tokens did Qahira receive?",
+    "explanation": "Token counts: 390 = 2.3.5.13 (4 tokens), 210 = 2.3.5.7 (4), 165 = 3.5.11 (3), 77 = 7.11 (2), 66 = 2.3.11 (3). Adhara gave only Pragnyaa and 13 occurs only in 390, so Pragnyaa = 390; Rasheeda has the most tokens, so she = 210, and since she got no token from Esther, Esther's value must be 11. Qahira can receive tokens only from Chhaya, Dhanavi and Esther (Fathima skips her, Adhara gave only Pragnyaa, Bithi skipped her), so her funding has at most 3 prime factors. If she had 165 or 66, the 77-holder (7 and 11) would need a token from Fathima, but Fathima's value lies in {2,3,5} (she gives Pragnyaa and Rasheeda). Hence Qahira = 77 = 2 tokens.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 30,
+      "file": "sources/cat/2022/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 30,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "2"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2022-s1-q32",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "DIRECTIONS for questions 30 to 34: Read the information given below and answer the question that\nfollows.\nAdhara, Bithi, Chhaya, Dhanavi, Esther, and Fathima are the interviewers in a process that awards funding for\nnew initiatives. Every interviewer individually interviews each of the candidates individually and awards a\ntoken only if she recommends funding. A token has a face value of 2, 3, 5, 7, 11, or 13. Each interviewer\nawards tokens of a single face value only.\nOnce all six interviews are over for a candidate, the candidate receives a funding that is Rs.1000 times the\nproduct of the face values of all the tokens. For example, if a candidate has tokens with face values 2, 5, and 7,\nthen they get a funding of Rs.1000 × (2 × 5 × 7) = Rs.70,000.\nPragnyaa, Qahira, Rasheeda, Smera, and Tantra were five candidates who received funding. The funds they\nreceived, in descending order, were Rs.390,000, Rs.210,000, Rs.165,000, Rs.77,000, and Rs.66,000.\nThe following additional facts are known:\n1. Fathima awarded tokens to everyone except Qahira, while Adhara awarded tokens to no one except\nPragnyaa.\n2. Rashida received the highest number of tokens that anyone received, but she did not receive one from\nEsther.\n3. Bithi awarded a token to Smera but not to Qahira, while Dhanavi awarded a token to Qahira but not to\nSmera.\n\nHow many tokens did Chhaya award?",
+    "explanation": "Qahira's 77 = a 7-token and an 11-token; since Dhanavi gave Qahira a token, Dhanavi is the 7-valued interviewer and Esther the 11-valued one. Chhaya therefore holds 2 or 5 (Fathima must be 3, the only value common to both 165 and 66), so Chhaya sits in the {2,3,5} group that gave Pragnyaa and Rasheeda and also gave one of Smera/Tantra - 3 tokens in all.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 32,
+      "file": "sources/cat/2022/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 32,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "3"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2022-s1-q33",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "DIRECTIONS for questions 30 to 34: Read the information given below and answer the question that\nfollows.\nAdhara, Bithi, Chhaya, Dhanavi, Esther, and Fathima are the interviewers in a process that awards funding for\nnew initiatives. Every interviewer individually interviews each of the candidates individually and awards a\ntoken only if she recommends funding. A token has a face value of 2, 3, 5, 7, 11, or 13. Each interviewer\nawards tokens of a single face value only.\nOnce all six interviews are over for a candidate, the candidate receives a funding that is Rs.1000 times the\nproduct of the face values of all the tokens. For example, if a candidate has tokens with face values 2, 5, and 7,\nthen they get a funding of Rs.1000 × (2 × 5 × 7) = Rs.70,000.\nPragnyaa, Qahira, Rasheeda, Smera, and Tantra were five candidates who received funding. The funds they\nreceived, in descending order, were Rs.390,000, Rs.210,000, Rs.165,000, Rs.77,000, and Rs.66,000.\nThe following additional facts are known:\n1. Fathima awarded tokens to everyone except Qahira, while Adhara awarded tokens to no one except\nPragnyaa.\n2. Rashida received the highest number of tokens that anyone received, but she did not receive one from\nEsther.\n3. Bithi awarded a token to Smera but not to Qahira, while Dhanavi awarded a token to Qahira but not to\nSmera.\n\nHow many tokens did Smera receive?",
+    "explanation": "Smera receives Fathima's token (value 3, as 3 is the only value shared by both remaining fundings 165 = 3.5.11 and 66 = 2.3.11), Esther's 11-token, and a token from Bithi (Bithi gave Smera but not Qahira) - 3 tokens. Whether Smera's total is 165 or 66, the count is 3.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 33,
+      "file": "sources/cat/2022/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 33,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "3",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "3"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
   }
 ]

@@ -30,6 +30,12 @@ def main() -> None:
     total = agreed = flagged = 0
     for path in sorted(glob.glob(os.path.join(SOLVES, "*.json"))):
         name = os.path.basename(path)[:-5]              # 2021-slot-1
+        if name.startswith("typed-"):
+            continue
+        if name.startswith("new-"):        # the questions that are new since the last release
+            name = name[4:]
+        if name.startswith("todo-"):       # the questions a later round picked up
+            name = name[5:]
         year, _, slot = name.partition("-slot-")
         solve = json.load(open(path))
         if isinstance(solve, list):          # a solver wrote a bare list
@@ -49,6 +55,28 @@ def main() -> None:
                 total += 1
                 q["explanation"] = a.get("why", "") or q.get("explanation", "")
                 checks = q.setdefault("checks", {})
+                if q.get("selection") == "typed":
+                    # a typed answer: the student types the number the key gives
+                    value = a.get("value")
+                    checks["blind_solve"] = value
+                    if value is None:
+                        checks["verify"] = "not independently solved"
+                        checks["solver_agrees"] = []
+                        continue
+                    same = key_of(str(value)) == key_of(q["accepted_text"][0])
+                    if same:
+                        agreed += 1
+                        checks["solver_agrees"] = ["blind-solve"]
+                        checks["verify"] = "agreed"
+                    else:
+                        flagged += 1
+                        checks["solver_agrees"] = []
+                        checks["verify"] = "flagged"
+                        checks["notes"] = (checks.get("notes", "") + " " +
+                                            f"a blind solve typed {value!r}, the key says "
+                                            f"{q['accepted_text'][0]!r}; the key stands").strip()
+                    changed = True
+                    continue
                 checks["blind_solve"] = a.get("option_text")
                 if a.get("option_text") is None:
                     checks["verify"] = "not independently solved"

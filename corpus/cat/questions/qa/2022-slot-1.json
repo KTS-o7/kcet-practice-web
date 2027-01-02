@@ -85,7 +85,7 @@
     "id": "cat-2022-s1-q51",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "Let a, b, c be non-zero real numbers such that b2 < 4ac, and f(x) = ax2 + bx + c. If the set S consists of all integers m such that f(m) < 0, then the set S must necessarily be",
+    "stem": "Let $a, b, c$ be non-zero real numbers such that $b^2 \\lt 4 a c$, and $f(x)=a x^2+b x+c$. If the set $S$ consists of al integers $m$ such that $f(m)\\lt0$, then the set $S$ must necessarily be",
     "explanation": "b^2 < 4ac means the discriminant is negative, so f(x) = ax^2 + bx + c has no real roots; also ac > 0 so a and c have the same sign. If a > 0 then f(x) > 0 for every real x, so no integer m has f(m) < 0 and S is empty. If a < 0 then f(x) < 0 for every real x, so every integer belongs to S and S is the set of all integers. S is therefore either empty or all integers.",
     "status": "verified",
     "in_syllabus": true,
@@ -123,10 +123,51 @@
     "answer": 1
   },
   {
+    "id": "cat-2022-s1-q66",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Trains A and B start traveling at the same time towards each other with constant speeds from stations X and Y, respectively. Train A reaches station Y in 10 minutes while train B takes 9 minutes to reach station X after meeting train A. Then the total time taken, in minutes, by train B to travel from station Y to station X is",
+    "explanation": "Let the distance be D, train B's speed v, and the meeting time t. D = t(D/10 + v) and the distance B covers after meeting is 9v, so D = v(t + 9). Substituting: (t+9)(1 - t/10) = t, giving t^2 + 9t - 90 = 0, so t = 6. Hence D = v(6 + 9) = 15v and train B needs 15 minutes to travel from Y to X.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 66,
+      "file": "sources/cat/2022/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 66,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "15",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "12",
+      "10",
+      "6",
+      "15"
+    ],
+    "answer": 3
+  },
+  {
     "id": "cat-2022-s1-q61",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "The average of three integers is 13. When a natural number n is included, the average of these four integers remains an odd integer. The minimum possible value of n is",
+    "stem": "The average of three integers is 13 . When a natural number $n$ is included, the average of these four integers remains an odd integer. The minimum possible value of $n$ is",
     "explanation": "Three integers with average 13 have sum 39. Adding n gives average (39 + n)/4, which must be an odd integer, so 39 + n = 4(2k + 1), i.e. n = 8k - 35. The smallest natural value is at k = 5, giving n = 5; then (39 + 5)/4 = 11, which is odd. (n = 1 gives 10, even; n = 3, 4 give non-integers.)",
     "status": "verified",
     "in_syllabus": true,
@@ -159,7 +200,7 @@
       "3",
       "5",
       "4",
-      "1"
+      "1 1      n N"
     ],
     "answer": 1
   },
@@ -208,7 +249,7 @@
     "id": "cat-2022-s1-q56",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "The largest real value of a for which the equation |x + a| + |x - 1| = 2 has an infinite number of solutions for x is",
+    "stem": "The largest real value of $a$ for which the equation $|x+a|+|x-1|=2$ has an infinite number of solutions for $x$ is",
     "explanation": "|x + a| + |x - 1| = 2. For x between -a and 1 (when a >= -1) the expression is constant, equal to |(-a) - 1| = a + 1. The equation has infinitely many solutions exactly when this constant equals 2, i.e. a + 1 = 2, so a = 1 (then |x + 1| + |x - 1| = 2 for every x in [-1, 1]). For a > 1 the constant is a + 1 > 2, so the equation has no solution; for a < -1 the function is not constant on an interval and gives at most two solutions. Hence the largest (and only) such a is 1.",
     "status": "verified",
     "in_syllabus": true,
@@ -331,7 +372,7 @@
     "id": "cat-2022-s1-q58",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "For any natural number n, suppose the sum of the first n terms of an arithmetic progression is (n + 2n2). If the nth term of the progression is divisible by 9, then the smallest possible value of n is",
+    "stem": "For any natural number $n$, suppose the sum of the first $n$ terms of an arithmetic progression is $\\left(n+2 n^2\\right)$. If the $n^{\\text {th }}$ term of the progression is divisible by 9 , then the smallest possible value of $n$ is",
     "explanation": "S_n = n + 2n^2, so a_n = S_n - S_{n-1} = (n + 2n^2) - ((n - 1) + 2(n - 1)^2) = 4n - 1. We need 9 | (4n - 1): 4n = 1 (mod 9), and since 4 x 7 = 28 = 1 (mod 9), n = 7 (mod 9). The smallest natural n is 7.",
     "status": "verified",
     "in_syllabus": true,
@@ -413,7 +454,7 @@
     "id": "cat-2022-s1-q60",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "Let 0 ≤ a ≤ x ≤ 100 and f (x) = |x - a| + |x - 100| + |x - a - 50|. Then the maximum value of f(x) becomes 100 when a is equal to",
+    "stem": "Let $0 \\leq a \\leq x \\leq 100$ and $f(x)=|x-a|+|x-100|+|x-a-50|$. Then the maximum value of $f(x)$ becomes 100 when $a$ is equal to",
     "explanation": "f(x) = |x - a| + |x - 100| + |x - a - 50| on a in [0, x <= 100]. f is convex in x, so its maximum over [a, 100] is at an endpoint. At x = a: f = 0 + (100 - a) + 50 = 150 - a. At x = 100: f = (100 - a) + |50 - a|, which is 150 - 2a for a <= 50 and 50 for a >= 50 - both never above 150 - a on [0, 100]. So max f = 150 - a, and 150 - a = 100 gives a = 50. Check at a = 50: f(50) = 0 + 50 + 50 = 100 and f(100) = 50, so the maximum is indeed 100.",
     "status": "verified",
     "in_syllabus": true,
@@ -449,5 +490,171 @@
       "0"
     ],
     "answer": 0
+  },
+  {
+    "id": "cat-2022-s1-q57",
+    "subject": "qa",
+    "chapter": "counting",
+    "stem": "The number of ways of distributing 20 identical balloons among 4 children such that each child gets some balloons but no child gets an odd number of balloons, is",
+    "explanation": "Each child must get a positive even number of balloons. Writing each share as 2y_i with y_i >= 1 gives y_1+...+y_4 = 10 with all y_i >= 1, so the number of solutions is C(9,3) = 84.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 57,
+      "file": "sources/cat/2022/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 57,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "84",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "84"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2022-s1-q65",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Pinky is standing in a queue at a ticket counter. Suppose the ratio of the number of persons standing ahead of Pinky to the number of persons standing behind her in the queue is 3 : 5. If the total number of persons in the queue is less than 300, then the maximum possible number of persons standing ahead of Pinky is",
+    "explanation": "Let the people ahead and behind be 3k and 5k; the queue then has 8k + 1 people (including Pinky). Since 8k + 1 < 300, k <= 37, so the maximum number ahead is 3 x 37 = 111.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 65,
+      "file": "sources/cat/2022/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 65,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "111",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "111"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2022-s1-q53",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "In a village, the ratio of number of males to females is 5 : 4. The ratio of number of literate males to literate females is 2 : 3. The ratio of the number of illiterate males to illiterate females is 4 : 3. If 3600 males in the village are literate, then the total number of females in the village is",
+    "explanation": "Let literate males = 2m, literate females = 3m, illiterate males = 4n, illiterate females = 3n. Males : females = 5:4 gives 4(2m+4n) = 5(3m+3n), so 8m+16n = 15m+15n, i.e. n = 7m. With 2m = 3600, m = 1800 and n = 12600. Females = 3m + 3n = 5400 + 37800 = 43200 (check males = 3600 + 50400 = 54000, ratio 5:4).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 53,
+      "file": "sources/cat/2022/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 53,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "43200",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "43200"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2022-s1-q52",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Amal buys 110 kg of syrup and 120 kg of juice, syrup being 20% less costly than juice, per kg. He sells 10 kg of syrup at 10% profit and 20 kg of juice at 20% profit. Mixing the remaining juice and syrup, Amal sells the mixture at ₹ 308.32 per kg and makes an overall profit of 64%. Then, Amal's cost price for syrup, in rupees per kg, is",
+    "explanation": "Let the juice cost Rs j per kg; the syrup costs 20% less, 0.8j. Total cost = 110(0.8j) + 120j = 208j. Revenue = 10 kg syrup at 10% profit (8.8j) + 20 kg juice at 20% profit (24j) + 100 kg of mixture sold at Rs 308.32 per kg (Rs 30,832) = 32.8j + 30,832. With an overall profit of 64%, revenue = 1.64 x 208j = 341.12j, so 308.32j = 30,832 and j = 100. The syrup therefore costs Rs 80 per kg.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 1",
+      "year": 2022,
+      "version": "Slot 1",
+      "number": 52,
+      "file": "sources/cat/2022/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 52,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "a blind solve typed '80', the key says '160'; the key stands",
+      "blind_solve": "80",
+      "solver_agrees": []
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "160"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
   }
 ]

@@ -54,6 +54,13 @@ def pdf_text(path: str) -> str:
 def norm(s: str) -> str:
     s = (s or "").replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"')
     s = s.replace("—", "-").replace("–", "-").replace("−", "-")
+    # the running head and the page number, which the extractor prints inside the text
+    s = re.sub(r"\s*Actual CAT \d{4}\s*\d{0,3}\b", " ", s)
+    s = re.sub(r"\s*Slot\s*-\s*(I{1,3})\b", " ", s)
+    s = re.sub(r"\s*SECTION:\s*[A-Z &]+", " ", s)
+    # the bullets the source pages print in a symbol font
+    s = s.replace("\uf0b7", "\u2022 ")
+    s = re.sub(r"[\ue000-\uf8ff]", "", s)
     return re.sub(r"\s+", " ", s).strip()
 
 
@@ -145,6 +152,35 @@ def printed_range_for(lines, stem):
     return None
 
 
+SECTION_LINE = re.compile(r"^\s*(Section\s*-\s*[IVX]+|Verbal Ability|DI & Reasoning|Quantitative Ability)\b", re.I)
+
+
+def booklet_passages(lines, blocks: dict[int, dict]) -> dict[int, str]:
+    """The passage or case that belongs to each question.
+
+    A set of questions is introduced by a DIRECTIONS block, and the passage or the case is
+    printed after it; every question of the set needs it. Some booklets print the passage
+    without a DIRECTIONS block, right after the previous question.
+    """
+    lines = drop_page_noise(lines)
+    out: dict[int, str] = {}
+    set_text: list[str] = []
+    prev_end = 0
+    for num in sorted(blocks, key=lambda n: blocks[n]["start"]):
+        b = blocks[num]
+        text = [norm(l) for l in lines[prev_end:b["start"]] if l.strip()]
+        if any(l.upper().startswith("DIRECTIONS") for l in text):
+            start = max(i for i, l in enumerate(text) if l.upper().startswith("DIRECTIONS"))
+            set_text = text[start:]
+        elif any(SECTION_LINE.match(l) for l in text):
+            set_text = []
+        elif len(" ".join(text)) > 200:
+            set_text = text
+        out[num] = "\n".join(set_text)
+        prev_end = b["end"]
+    return out
+
+
 def booklet_lines(year, slot):
     """The booklet's lines for one slot."""
     letter = SLOT_LETTER[slot]
@@ -191,10 +227,47 @@ def split_slots(lines: list[str]) -> dict[str, list[str]]:
 
 
 QNUM = re.compile(r"^(\d{1,3})\.\s{2,}(\S.*)$")
-QNUM_Q = re.compile(r"^Q\.(\d{1,3})\s{2,}(\S.*)$")
+QNUM_Q = re.compile(r"^Q\.(\d{1,3})(?:\s+(\S.*))?$")
 QNUM_LABEL = re.compile(r"^Question No\.\s*:\s*(\d{1,3})\s*$")
 MARK = re.compile(r"(\d|[A-D])[.)]\s+")
 LETTER = {"A": 1, "B": 2, "C": 3, "D": 4}
+
+# the running head and the page number, which the extractor prints between the questions
+PAGE_NOISE = [
+    HEADER,
+    re.compile(r"^\s*Actual CAT \d{4}\s*$"),
+    re.compile(r"^\s*Slot\s*-\s*(I{1,3})\s*$"),
+    re.compile(r"^\s*\d{1,3}\s*$"),
+]
+
+
+def drop_page_noise(lines: list[str]) -> list[str]:
+    """The running head and the page number, which the PDF extractor prints inline."""
+    out = []
+    for line in lines:
+        s = line.strip()
+        if s and any(p.match(s) for p in PAGE_NOISE):
+            continue
+        out.append(line)
+    return out
+
+
+def option_marks(line: str) -> list[re.Match]:
+    """The option marks in one line of the booklet.
+
+    A mark starts a line, or follows a run of spaces, or follows the end of a sentence:
+    some booklets print "A) one answer B) the next" on a single line.
+    """
+    hits = []
+    for mm in MARK.finditer(line):
+        before = line[: mm.start()]
+        if before.strip() == "" or before.endswith("  "):
+            hits.append(mm)
+            continue
+        label = mm.group(1)
+        if before.rstrip().endswith((".", "?", "!", '"', "”")):
+            hits.append(mm)
+    return hits
 
 
 def booklet_questions(lines: list[str]) -> dict[int, dict]:
@@ -204,6 +277,7 @@ def booklet_questions(lines: list[str]) -> dict[int, dict]:
     followed by the wording, or "Q.25  <wording>". The options are numbered 1-4 or lettered A-D.
     """
     out: dict[int, dict] = {}
+    lines = drop_page_noise(lines)
     i = 0
     while i < len(lines):
         line = lines[i]
@@ -215,7 +289,7 @@ def booklet_questions(lines: list[str]) -> dict[int, dict]:
         else:
             m = QNUM_Q.match(line)
             if m:
-                num, stem = int(m.group(1)), m.group(2).strip()
+                num, stem = int(m.group(1)), (m.group(2) or "").strip()
             else:
                 m = QNUM_LABEL.match(line.strip())
                 if m:
@@ -227,25 +301,36 @@ def booklet_questions(lines: list[str]) -> dict[int, dict]:
         options: list[str] = []
         expect = 1
         indent = 0
+        blanks = 0
         j = i + 1
         if stem and MARK.match(stem):
             # the first option is printed on the question's own line
+            mm = MARK.match(stem)
+            label = mm.group(1)
+            pos = LETTER[label] if label in LETTER else int(label)
+            options.append(stem[mm.end():].strip())
+            expect = pos + 1
             stem = ""
         while j < len(lines):
             l2 = lines[j]
             s2 = l2.strip()
             if not s2:
+                blanks += 1
+                if blanks >= 3 and stem and not options:
+                    # a typed question, and the case of the next set follows
+                    break
                 j += 1
                 continue
+            blanks = 0
             if (QNUM.match(l2) or QNUM_Q.match(l2) or QNUM_LABEL.match(s2)
-                    or HEADER.match(s2) or s2.startswith("DIRECTIONS")):
+                    or HEADER.match(s2) or s2.startswith("DIRECTIONS")
+                    or SECTION_LINE.match(s2)):
                 break
-            hits = []
-            for mm in MARK.finditer(s2):
-                before = s2[: mm.start()]
-                if before.strip() == "" or before.endswith("  "):
-                    hits.append(mm)
+            hits = option_marks(s2)
             if hits:
+                if len(options) >= 4:
+                    # a fifth option: the line starts another list, so the question is over
+                    break
                 indent = len(l2) - len(l2.lstrip())
                 for k, mm in enumerate(hits):
                     label = mm.group(1)
@@ -259,7 +344,10 @@ def booklet_questions(lines: list[str]) -> dict[int, dict]:
                 j += 1
                 continue
             if options:
-                if len(l2) - len(l2.lstrip()) >= indent + 3:
+                if len(options) >= 4 and options[-1].rstrip().endswith((".", "!", "?")):
+                    # the question is over: what follows is the next set's case
+                    break
+                if len(l2) - len(l2.lstrip()) >= indent:
                     options[-1] += " " + s2
                     j += 1
                     continue
@@ -267,7 +355,7 @@ def booklet_questions(lines: list[str]) -> dict[int, dict]:
             stem = (stem + " " + s2).strip()
             j += 1
         if num not in out:
-            out[num] = {"stem": norm(stem), "options": options}
+            out[num] = {"stem": norm(stem), "options": options, "start": i, "end": j}
         i = j
     return out
 
@@ -378,6 +466,44 @@ def fetch_page(year: int, slot: int, section: str, idx: int) -> str | None:
 
 
 # ---------------------------------------------------------------- the import
+def section_counts(year: int, slot: int) -> dict:
+    """How many questions each section has in the printed paper.
+
+    The key file knows the counts of the paper it belongs to; the source pages only know
+    what they carry, and some of them are missing.
+    """
+    letter = SLOT_LETTER[slot]
+    path = os.path.join(ROOT, "sources", "cat", str(year), f"key-slot-{letter}.json")
+    counts = {"VARC": len(twoiim_questions(year, slot, "VARC")),
+              "DILR": len(twoiim_questions(year, slot, "DILR")),
+              "QA": len(twoiim_questions(year, slot, "Quant"))}
+    if os.path.exists(path):
+        sections = json.load(open(path)).get("sections", {})
+        for section in counts:
+            if sections.get(section):
+                counts[section] = len(sections[section])
+    return counts
+
+
+def case_before(printed_text: str, wording: str) -> str:
+    """The case the booklet prints above a question's own wording."""
+    if not printed_text or not wording:
+        return ""
+    stem = re.sub(r"\s+", " ", printed_text).strip()
+    wording = re.sub(r"\s+", " ", wording).strip()
+    for size in (60, 40, 25):
+        needle = wording[:size]
+        if len(needle) < 20:
+            break
+        pos = stem.lower().find(needle.lower())
+        if pos >= 0:
+            return stem[:pos].strip()
+    # the booklet prints the whole case and the question after it
+    if len(stem) > 150 and len(stem) > 1.5 * len(wording):
+        return stem
+    return ""
+
+
 def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
     out_dir = os.path.join(ROOT, "sources", "cat", str(year))
     letter = SLOT_LETTER[slot]
@@ -410,16 +536,18 @@ def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
             return report
         printed = booklet_questions(slots[letter])
 
-    # the offsets of each section inside the printed paper's numbering
-    counts = {"VARC": len(twoiim_questions(year, slot, "VARC")),
-              "DILR": len(twoiim_questions(year, slot, "DILR")),
-              "QA": len(twoiim_questions(year, slot, "Quant"))}
-    offsets = {"VARC": 0, "DILR": counts["VARC"], "QA": counts["VARC"] + counts["DILR"]}
-    answers = {}
+    # the offsets of each section inside the printed paper's numbering: the key file knows
+    # how many questions each section has, and it is the same paper the booklet prints.
     extracted_key = os.path.join(out_dir, f"key-slot-{letter}.json")
+    key_sections = {}
+    if os.path.exists(extracted_key):
+        key_sections = json.load(open(extracted_key)).get("sections", {})
+    counts = section_counts(year, slot)
+    offsets = {"VARC": 0, "DILR": counts["VARC"], "QA": counts["VARC"] + counts["DILR"]}
     # the key republished by Hitbullseye is the provisional one: IIM Kozhikode accepted one
     # objection in Shift 1 QA on 17 Dec 2025 and the log question's key changed from 2 to 0.
     final_fix = {48: "1"} if (year == 2025 and slot == 1) else {}
+    answers = {}
     if os.path.exists(extracted_key):
         # the key read out by hand: one entry per section, numbered inside its section
         data = json.load(open(extracted_key))
@@ -441,10 +569,13 @@ def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
 
     rows = []
     typed_candidates = []
+    claimed: set[int] = set()     # the printed numbers the source pages accounted for
     for section, sec in SECTION_OF.items():
         if section not in ("VARC", "DILR", "QA"):
             continue
         file_section = {"VARC": "VARC", "DILR": "DILR", "QA": "Quant"}[section]
+        # this section's stretch of the printed paper: the sections run one after another
+        lo, hi = offsets[section] + 1, offsets[section] + counts[section]
         section_questions = twoiim_questions(year, slot, file_section)
         for idx, q in enumerate(section_questions, start=1):
             if not q["options"]:
@@ -462,10 +593,12 @@ def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
                 # the key names the value of every typed question; the wording only says which
                 # group it is in, so the value picks the question out of that group.
                 hits = [n for n in numbers
-                        if n in answers and typed_value(answers[n][0]) == value]
+                        if lo <= n <= hi and n in answers and typed_value(answers[n][0]) == value
+                        and n not in claimed]
                 if len(hits) != 1:
                     report["skipped"].append({"section": section, "reason": f"the typed answer {value!r} does not pick one question"})
                     continue
+                claimed.update(hits)
                 typed_candidates.append((section, hits[0], value, stem, q))
                 continue
             if len(q["stem"]) < 200:
@@ -474,14 +607,18 @@ def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
                     full = parse_paper_page(page)
                     if full and full[0]["options"] and full[0]["key_text"]:
                         q = dict(q, stem=full[0]["stem"], key_text=full[0]["key_text"])
-            # find the printed question with the same wording and the same four options
+            # find the printed question with the same wording and the same four options.
+            # The printed number has to lie in this section's stretch of the paper: the
+            # sections run one after the other, so a match outside it is a false one.
             scored = []
             for num, pq in printed.items():
+                if not lo <= num <= hi:
+                    continue
                 opts = pq["options"]
                 sim = stem_similarity(q.get("question") or q["stem"], pq["stem"])
-                if sim < 0.55:
-                    continue
                 overlap = sum(1 for o in q["options"] if any(same_answer(o, p) for p in opts))
+                if sim < 0.55 and overlap < 4:
+                    continue
                 scored.append((sim, overlap, num, opts))
             scored.sort(key=lambda t: (-t[0], -t[1]))
             best = None
@@ -495,13 +632,24 @@ def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
                 report["skipped"].append({"section": section, "reason": "no printed match"})
                 continue
             num, opts = best
-            # the printed wording of the question, with the passage the set belongs to
+            if num in claimed:
+                # another question of this section already claimed this printed number
+                report["skipped"].append({"section": section, "number": num, "reason": "the printed number is already used"})
+                continue
+            claimed.add(num)
+            # the wording: the source pages carry it as clean text and LaTeX; the booklet
+            # prints it with the passage of the set and, for the older papers, with the
+            # maths as unreadable glyphs
             printed_stem = printed.get(num, {}).get("stem", "")
+            wording = norm(q.get("question") or q.get("stem") or "")
             group = q.get("group", "")
-            if printed_stem and len(printed_stem.strip()) > 20:
-                body = printed_stem.strip()
-                if len(group) > 400 and group[:120] not in body:
-                    body = group + "\n\n" + body
+            if len(group) > 400 and group[:120] not in wording:
+                body = group.strip() + "\n\n" + wording
+            elif len(wording) > 20:
+                body = wording
+            else:
+                body = printed_stem.strip() or wording
+            if body:
                 q = dict(q, stem=body)
             ans = answers.get(num)
             if not ans:
@@ -557,6 +705,8 @@ def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
                 "images": q.get("images", []),
                 "group": q.get("group", ""),
                 "note": rebuilt_note,
+                "printed_stem": printed_stem,
+                "wording": q.get("question") or q.get("stem", ""),
             })
     taken = {row["number"] for row in rows}
     for section, num, value, stem, q in typed_candidates:
@@ -570,6 +720,125 @@ def import_slot(year: int, slot: int, dry_run: bool = False) -> dict:
             "note": "", "typed": value,
         })
         taken.add(num)
+
+    # The questions the source pages do not carry: the booklet prints them all. CAT 2026
+    # has no source pages for the verbal section of the second and third slots, and the
+    # older booklets break across pages, so the booklet fills the gaps. The key names the
+    # answer and the booklet prints the options in the order the key counts, so the two
+    # agree by construction; there is no second reading to check them against.
+    for section in ("VARC", "DILR", "QA"):
+        lo, hi = offsets[section] + 1, offsets[section] + counts[section]
+        for num in range(lo, hi + 1):
+            if num in claimed or num in taken:
+                continue
+            pq = printed.get(num)
+            if not pq:
+                continue
+            ans = answers.get(num)
+            if not ans:
+                report["skipped"].append({"section": section, "number": num, "reason": "no key"})
+                continue
+            value, is_tita = ans
+            opts = list(pq.get("options") or [])
+            stem = (pq.get("stem") or "").strip()
+            if is_tita:
+                typed = typed_value(value)
+                if not typed:
+                    report["skipped"].append({"section": section, "number": num, "reason": "the typed answer is not one number"})
+                    continue
+                if opts:
+                    # a para-jumble: the booklet prints the four sentences to arrange and
+                    # the key gives the order as a four-digit number
+                    if len(typed) == 4 and all(c in "1234" for c in typed) and len(opts) == 4:
+                        sentences = "\n".join(f"{'ABCD'[i]}. {o}" for i, o in enumerate(opts))
+                        rows.append({
+                            "section": section, "number": num,
+                            "stem": (stem + "\n\n" + sentences).strip(),
+                            "options": [], "answer": -1, "images": [], "group": "",
+                            "note": "", "typed": typed, "from_booklet": True,
+                        })
+                        taken.add(num)
+                        continue
+                    report["skipped"].append({"section": section, "number": num, "reason": "the key says a typed answer, the booklet prints options"})
+                    continue
+                if not stem:
+                    report["skipped"].append({"section": section, "number": num, "reason": "the booklet prints no wording"})
+                    continue
+                rows.append({
+                    "section": section, "number": num,
+                    "stem": clean_math(re.sub(r"\s*\(?TITA\)?\s*$", "", norm(stem))),
+                    "options": [], "answer": -1, "images": [], "group": "",
+                    "note": "", "typed": typed, "from_booklet": True,
+                })
+                taken.add(num)
+                continue
+            if len(opts) != 4:
+                report["skipped"].append({"section": section, "number": num, "reason": f"the booklet prints {len(opts)} options"})
+                continue
+            if re.fullmatch(r"[A-D]", value):
+                idx = ord(value) - 65
+            elif value.isdigit() and 1 <= int(value) <= 4:
+                idx = int(value) - 1
+            else:
+                report["skipped"].append({"section": section, "number": num, "reason": f"key {value!r}"})
+                continue
+            if not stem:
+                report["skipped"].append({"section": section, "number": num, "reason": "the booklet prints no wording"})
+                continue
+            if garbled(stem) or any(garbled(o) for o in opts):
+                # the booklet prints this question's maths as unreadable glyphs
+                report["skipped"].append({"section": section, "number": num, "reason": "the booklet prints the maths as unreadable glyphs"})
+                continue
+            rows.append({
+                "section": section, "number": num, "stem": stem, "options": opts,
+                "answer": idx, "images": [], "group": "",
+                "note": "the wording and the options are read from the printed booklet",
+                "from_booklet": True,
+            })
+            taken.add(num)
+
+    # the passage of a set: the source pages carry it, unless that year's pages leave it
+    # out; the booklet prints it above the questions of the set
+    raw = drop_page_noise(booklet_lines(year, slot))
+    blocks = booklet_questions(raw)
+    passages = booklet_passages(raw, blocks)
+    for row in rows:
+        text = (passages.get(row["number"]) or "").strip()
+        if len(text) <= 200:
+            continue
+        group = (row.get("group") or "").strip()
+        if len(group) > 400 and group[:120] in row["stem"]:
+            # the source pages already carry the case
+            continue
+        if text[:100] in row["stem"]:
+            continue
+        row["group"] = group or text
+        row["stem"] = text + "\n\n" + row["stem"]
+
+    # Some booklets print the case of a set with the first question of the set, so the
+    # questions that follow it have no case of their own. The wording of the question
+    # says where the case ends, and every question of the set needs it.
+    by_number = {row["number"]: row for row in rows}
+    cases: dict[str, str] = {}
+    for num in sorted(by_number):
+        row = by_number[num]
+        key = passages.get(num) or ""
+        if key not in cases:
+            own = (row.get("group") or "").strip()
+            # the booklet's own reading of the question holds the case; the hand-read
+            # files hold only the question
+            block = blocks.get(num) or {}
+            stem = " ".join(l.strip() for l in raw[block["start"] + 1:block["end"]] if l.strip()) \
+                if block else (row.get("printed_stem") or "")
+            cases[key] = (own if len(own) > 150 else
+                          case_before(stem, row.get("wording") or ""))
+        if (row.get("group") or "").strip():
+            continue
+        case = cases[key]
+        if len(case) > 150 and case[:100] not in row["stem"]:
+            row["group"] = case
+            row["stem"] = case + "\n\n" + row["stem"]
+
     report["sections"] = {}
     for section in ("VARC", "DILR", "QA"):
         got = [r for r in rows if r["section"] == section]

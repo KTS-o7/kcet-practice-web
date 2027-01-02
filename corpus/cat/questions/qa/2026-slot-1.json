@@ -1,0 +1,850 @@
+[
+  {
+    "id": "cat-2026-s1-q59",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "For positive real numbers $x$ and $y$, the minimum possible value of $(\\frac{1}{5x} + 5y)(x + \\frac{1}{y})$, is",
+    "explanation": "(1/(5x) + 5y)(x + 1/y) = 1/5 + 1/(5xy) + 5xy + 5 = 26/5 + (5xy + 1/(5xy)). By AM-GM, 5xy + 1/(5xy) >= 2, with equality when 5xy = 1. The minimum is 26/5 + 2 = 36/5.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 59,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 59,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "option order rebuilt from the source page: the booklet prints this question's options as unreadable glyphs",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "$\\frac{36}{5}$",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "$\\frac{36}{5}$",
+      "6",
+      "5",
+      "$\\frac{26}{5}$"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "cat-2026-s1-q60",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "An amount of money invested for two years at a certain simple rate of interest, results in an amount that is 4% less than the amount that would have resulted if the interest had compounded annually for these two years. The rate of interest, in percentage, is",
+    "explanation": "Let the rate be r and the principal P. The simple interest amount is P(1 + 2r) and the compound amount is P(1 + r)^2. The first is 4% less: 1 + 2r = 0.96(1 + r)^2, i.e. 1 + 2r = 0.96 + 1.92r + 0.96r^2, so 0.96r^2 - 0.08r - 0.04 = 0, i.e. 24r^2 - 2r - 1 = 0. Thus r = (2 + 10)/48 = 1/4, i.e. 25%.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 60,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 60,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "25",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "15",
+      "5",
+      "25",
+      "20"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "cat-2026-s1-q47",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "If the roots of the equation ${x}^{4} - (\\frac{p}{3}){x}^{2} + qx + 16 = 0$ are in arithmetic progression, then $p + q$ equals",
+    "explanation": "With no x^3 term, the four roots in AP are symmetric about 0: -3d, -d, d, 3d. Their product is 9d^4 = 16 and the polynomial is (x^2 - d^2)(x^2 - 9d^2) = x^4 - 10d^2 x^2 + 9d^4 = x^4 - (40/3)x^2 + 16. Comparing with x^4 - (p/3)x^2 + qx + 16 gives p = 40 and q = 0, so p + q = 40.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 47,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 47,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "40",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "20",
+      "48",
+      "40",
+      "32"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "cat-2026-s1-q68",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "The domain of the real-valued function $f(x) = \\frac{x+2}{\\sqrt{x+3}-1}$ is",
+    "explanation": "sqrt(x + 3) requires x >= -3, and the denominator must be non-zero, so sqrt(x + 3) != 1, i.e. x != -2. At x = -2 the expression is 0/0 and is undefined, so it is excluded. Domain = [-3, -2) u (-2, infinity).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 68,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 68,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "[–3, –2) ∪ (–2, ∞)",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "[–3, –2) ∪ (–2, ∞)",
+      "(–2, ∞)",
+      "(–3, –2) ∪ ( –2, ∞)",
+      "[–3, ∞)"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "cat-2026-s1-q65",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "In triangle $ABC$, $AC = BC = 10$ cm and the altitude $CP$ meets $AB$ at $P$. If $E$ is a point on $BC$ such that $CE = 6$ cm and $PE$ is perpendicular to $BC$, then the area, in sq. cm, of triangle $ABC$ is",
+    "explanation": "Place C at the origin with B = (10, 0) and A = (10 cos theta, 10 sin theta). Since AC = BC, P is the midpoint of AB, so P = ((10 cos theta + 10)/2, 5 sin theta). With E = (6, 0) and PE perpendicular to BC, P's x-coordinate is 6, so 10 cos theta + 10 = 12 and cos theta = 0.2. Then A = (2, 4 sqrt 6), B = (10, 0), C = (0, 0), and the area = (1/2) x 10 x 4 sqrt 6 = 20 sqrt 6 sq cm.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 65,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 65,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "option order rebuilt from the source page: the booklet prints this question's options as unreadable glyphs",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "$20\\sqrt{6}$",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "$16\\sqrt{6}$",
+      "$20\\sqrt{6}$",
+      "$20\\sqrt{10}$",
+      "$16\\sqrt{10}$"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "cat-2026-s1-q54",
+    "subject": "qa",
+    "chapter": "numbers",
+    "stem": "Two cubes are such that the length of a side of one cube is the reciprocal of the length of a side of the other cube. If the sum of the total surface areas of these two cubes is 474 sq. cm, then the sum of the volumes of these two cubes, in cc, is",
+    "explanation": "Let the sides be a and b with ab = 1. Then 6(a^2 + b^2) = 474, so a^2 + b^2 = 79 and (a + b)^2 = 79 + 2 = 81, giving a + b = 9. Then a^3 + b^3 = (a + b)^3 - 3ab(a + b) = 729 - 27 = 702 cc.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 54,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 54,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "702",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "702",
+      "729",
+      "756",
+      "720"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "cat-2026-s1-q56",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "A solution $M$ is prepared by mixing a 10% acid solution $P$ with a 40% acid solution $Q$ in some ratio by volume. This solution is then combined with a 70% acid solution in the ratio $3 : 2$ by volume to obtain a 50% acid solution. All acid solutions consist of only acid and water. The ratio of the volumes of solutions $P$ and $Q$ used to form the solution $M$, is",
+    "explanation": "Let the acid fraction of M be m. Mixing M with 70% acid in the ratio 3:2 to give 50%: (3m + 2 x 0.7)/5 = 0.5, so 3m = 1.1 and m = 11/30. If P and Q are mixed in the ratio r : s, (0.1r + 0.4s)/(r + s) = 11/30, giving 3r + 12s = 11r + 11s, i.e. s = 8r. So P : Q = 1 : 8.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 56,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 56,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1 : 8",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "1 : 2",
+      "1 : 8",
+      "1 : 1",
+      "1 : 4"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "cat-2026-s1-q61",
+    "subject": "qa",
+    "chapter": "numbers",
+    "stem": "Let $N$ be a 4-digit natural number in which 4 and 7 appear as adjacent digits at least once. If $N$ is also divisible by 15, the number of possible distinct values of $N$ is",
+    "explanation": "The number must end in 0 or 5, have a digit sum divisible by 3, and contain 47 or 74 adjacently. With the pair in positions 1-2: 47 or 74 followed by d3 and d4 in {0,5} gives six numbers each, so 12. With the pair in positions 2-3: d1 in 1..9 followed by 47 or 74 and d4 in {0,5} gives six numbers each, so 12. The pair cannot occupy positions 3-4, since it must end in 7 or 4. Numbers counted twice are 4740 and 7470. Total = 12 + 12 - 2 = 22.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 61,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 61,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "22",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "21",
+      "23",
+      "22",
+      "25"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "cat-2026-s1-q53",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "An item $A$ is marked at 60% above its cost price and sold at a discount of 225 rupees on its marked price to earn a profit of 40%. Another item $B$ is sold at a price which is 375 rupees less than the selling price of item $A$ to earn a profit of 20%. If four units of item $A$ and six units of item $B$ are sold, then the total profit earned, in rupees, is",
+    "explanation": "Marked price of A = 1.6 x CP and selling price = 1.4 x CP, so the discount of 225 equals 0.2 x CP: CP(A) = 1125, SP(A) = 1575. SP(B) = 1575 - 375 = 1200, a 20% profit, so CP(B) = 1000. Total profit = 4 x (1575 - 1125) + 6 x (1200 - 1000) = 1800 + 1200 = 3000 rupees.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 53,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 53,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3000",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "3000",
+      "2800",
+      "2000",
+      "2400"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "cat-2026-s1-q63",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "If $\\alpha $, $\\beta $ and $\\gamma $ are the three roots of the equation ${2}^{6x-2} - 7 \\times {2}^{4x-2} + 7 \\times {2}^{2x-1} - 2 = 0$, then the maximum possible value of $\\alpha + 2\\beta + 3\\gamma $ is",
+    "explanation": "Put t = 2^(2x-1). Then 2^(6x-2) = 2t^3, 2^(4x-2) = t^2 and 2^(2x-1) = t, so the equation becomes 2t^3 - 7t^2 + 7t - 2 = 0 = (t - 1)(2t^2 - 5t + 2), giving t = 1, 2, 1/2 and hence x = 0.5, 1, 0. To maximise alpha + 2beta + 3gamma, give the largest root the largest coefficient: gamma = 1, beta = 0.5, alpha = 0, so the maximum is 0 + 1 + 3 = 4.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 63,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 63,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "17",
+      "2",
+      "4",
+      "8"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "cat-2026-s1-q58",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A manufacturer wanted to increase the price of an item by 31%, but by mistake, increased it by 13%, and thus got 162 rupees less than he would have. Had he actually increased the price by 31%, the final price, in rupees, of the item would have been",
+    "explanation": "The difference between a 31% and a 13% increase is 18% of the original price, and that equals 162, so the original price is 900. Had the price been raised by 31%, the final price would be 900 x 1.31 = 1179 rupees.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 58,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 58,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1179",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "1143",
+      "1179",
+      "1211",
+      "1183"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "cat-2026-s1-q67",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A panel of 5 members is to be selected from a pool of 8 doctors and 6 nurses, such that the panel has at least two doctors and at least one nurse. Moreover, two particular doctors refuse to be selected together. The number of feasible compositions of the panel is",
+    "explanation": "Split by the number of doctors d = 2, 3, 4 (so nurses 3, 2, 1). Without the restriction: C(8,2)C(6,3) + C(8,3)C(6,2) + C(8,4)C(6,1) = 560 + 840 + 420 = 1820. Subtract the panels containing both particular doctors: C(6,0)C(6,3) + C(6,1)C(6,2) + C(6,2)C(6,1) = 20 + 90 + 90 = 200. Feasible panels = 1820 - 200 = 1620.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 67,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 67,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1620",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "1512",
+      "1440",
+      "1620",
+      "1820"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "cat-2026-s1-q49",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "The two diagonals of a rhombus are of lengths 10 cm and 24 cm, respectively. The area of the quadrilateral, in sq cm, formed by joining the midpoints of the sides of the rhombus, is",
+    "explanation": "Area of the rhombus = (1/2) x 10 x 24 = 120 sq cm. The quadrilateral joining the midpoints of the sides of any quadrilateral has half the area of the original, so the answer is 60 sq cm.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 49,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 49,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "60",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "60"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s1-q51",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Anu, Balu and Charu can complete a certain task in 240, 288 and 480 hours, respectively, working alone. If all three of them worked to complete the task, and Anu and Balu worked 40% and 72% of the time Charu worked, respectively, then the number of hours that Charu worked was",
+    "explanation": "Rates: Anu 1/240, Balu 1/288, Charu 1/480 per hour. If Charu works h hours, Anu works 0.4h and Balu 0.72h. Total work = h(0.4/240 + 0.72/288 + 1/480) = h(1/600 + 1/400 + 1/480) = h(4/2400 + 6/2400 + 5/2400) = h/160. Setting this equal to 1 gives h = 160 hours.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 51,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 51,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "160",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "160"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s1-q66",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A fitness centre surveyed 500 members on usage of three facilities: cardio, weights and yoga. 300 members use cardio, 250 use weights, 200 use yoga, 35 use all three facilities and every member uses at least one facility. The difference between the number of members who use exactly one facility and those who use exactly two facilities, is",
+    "explanation": "Let n1, n2 be the numbers using exactly one and exactly two facilities. n1 + n2 + 35 = 500, so n1 + n2 = 465. Counting memberships: 300 + 250 + 200 = n1 + 2n2 + 3(35), so n1 + 2n2 = 645. Subtracting gives n2 = 180 and n1 = 285, so the difference is 285 - 180 = 105.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 66,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 66,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "105",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "105"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s1-q52",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Garima can buy 12 pens and 30 pencils for a total cost of 2160 rupees. Instead, if the prices of pen and pencil remain unchanged and she buys 30 pens and 12 pencils, her total cost increases by 10%. If the prices of pen and pencil increase by 15% and 25%, respectively, then the total amount, in rupees, required to buy one pen and two pencils is",
+    "explanation": "Let pen = p, pencil = q. 12p + 30q = 2160 and 30p + 12q = 2160 x 1.1 = 2376. Solving gives q = 48 and p = 60 (check: 30 x 60 + 12 x 48 = 2376). After the price rises the pen costs 60 x 1.15 = 69 and the pencil 48 x 1.25 = 60. One pen and two pencils = 69 + 120 = 189 rupees.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 52,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 52,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "189",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "189"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s1-q62",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "The number of coins with Ankit and Chanda initially were in the ratio $3 : 5$, while Bina had no coins. Ankit gave one-third of his coins to Bina while Chanda gave three less than a quarter of her coins to Bina. Then, the ratio of the numbers of coins of Ankit and Bina became $9 : 10$. The total number of coins that Ankit and Chanda initially had, was",
+    "explanation": "Let Ankit start with 3k and Chanda with 5k. Ankit gives a third of his coins to Bina, so he keeps 2k; Chanda gives 5k/4 - 3 to Bina, so Bina has k + 5k/4 - 3 = 9k/4 - 3. Then Ankit : Bina = 2k : (9k/4 - 3) = 9 : 10, so 20k = 9(9k/4 - 3) = 81k/4 - 27, giving k/4 = 27 and k = 108. Total initially = 8k = 864 coins.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 62,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 62,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "864",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "864"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s1-q64",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "The sum of the real roots of the equation $(x - 17)(x - 19)(x - 21)(x - 23) = 384$ is",
+    "explanation": "Put u = x - 20. Then (x-17)(x-19)(x-21)(x-23) = (u+3)(u+1)(u-1)(u-3) = (u^2 - 9)(u^2 - 1) = u^4 - 10u^2 + 9 = 384, so u^4 - 10u^2 - 375 = 0. With v = u^2: v^2 - 10v - 375 = 0, giving v = 25 or v = -15. Only v = 25 is real, so u = +/-5 and x = 25 or 15; the sum of the real roots is 40.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 64,
+      "file": "sources/cat/2026/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 64,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "40",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "40"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s1-q48",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Let a, b, c, d and e be natural numbers such that a < b = c < d < e, and c = a + 20. If the arithmetic mean of these numbers is 22, and the range is 30, then the maximum possible value of d is",
+    "explanation": "The total of the five numbers is 5 x 22 = 110 and the range is 30, so e = a + 30. With c = b = a + 20: a + (a+20) + (a+20) + d + (a+30) = 110, giving 4a + 70 + d = 110, i.e. d = 40 - 4a. Since d < e = a + 30 we need a > 2, and since d > c = a + 20 we need a < 4, so a = 3 and d = 28 (the numbers are 3, 23, 23, 28, 33 - mean 22, range 30).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 48,
+      "file": "sources/cat/2026/booklet-slot-I.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 48,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "28",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "28"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2026-s1-q57",
+    "subject": "qa",
+    "chapter": "numbers",
+    "stem": "If a, b are natural numbers such that , and the highest common factor of a and b is 3, then 2a + 3b equals",
+    "explanation": "The condition (recovered from the source question text, where it appears as an image) is a/b = (log_9 32^(1/3)) x (log_2 3 + log_4 9 + log_8 27). Now log_9 32^(1/3) = (5/3) log_9 2 = (5/6) log_3 2, and log_2 3 + log_4 9 + log_8 27 = log_2 3 + (1/2)log_2 9 + (1/3)log_2 27 = 3 log_2 3. So a/b = (5/6) log_3 2 x 3 log_2 3 = 5/2. With HCF(a, b) = 3 this gives a = 15, b = 6, and 2a + 3b = 30 + 18 = 48.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2026 Slot 1",
+      "year": 2026,
+      "version": "Slot 1",
+      "number": 57,
+      "file": "sources/cat/2026/booklet-slot-I.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2026/key-slot-I.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2026/key-slot-I.pdf",
+      "printed_number": 57,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2026",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2026'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "48",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "48"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  }
+]

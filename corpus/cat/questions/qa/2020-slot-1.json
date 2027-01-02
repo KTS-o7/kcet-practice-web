@@ -3,7 +3,7 @@
     "id": "cat-2020-s1-q66",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "If f(5 + x) = f(5- x) for every real x, and f(x) = 0 has four distinct real roots, then the sum of these roots is",
+    "stem": "If f(5 + x) = f(5 - x) for every real x and f(x) = 0 has four distinct real roots, then the sum of the roots is",
     "explanation": "f(5 + x) = f(5- x) x→x-5 ⇒ f(5 + x - 5) = f(5- x + 5) ⇒ f (x) = f (10 - x) Given, f (x) = 0 ∴ Also, f (10 - x) = 0 Given that these are four distinct solutions ⇒ f (α) = 0, f (β) = 0 ⇒ f (10 - α) = 0, f (10 - β) = 0 Sum of these roots = α + β + 10 - α + 10 - β = 20",
     "status": "verified",
     "in_syllabus": true,
@@ -79,7 +79,7 @@
     "id": "cat-2020-s1-q57",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "The number of real-valued solutions of the equation 2^x + 2^(-x) = 2 - (x - 2)^2 is",
+    "stem": "The number of real-valued solutions of the equation 2x + 2-x = 2 - (x - 2)2 is",
     "explanation": "2x + 2-x = 2 –(x-2)2 LHS equation will always be greater than or equal to 2, whereas RHS equation will always be less than or equal to 2. This means this can only be equal when LHS and RHS both are 2, which is not possible as they will be equal to 2 at two different values of x.",
     "status": "verified",
     "in_syllabus": true,
@@ -193,7 +193,7 @@
     "id": "cat-2020-s1-q73",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "The mean of all 4-digit even natural numbers of the form 'aabb', where a > 0, is",
+    "stem": "The mean of all 4 digit even natural numbers of the form 'aabb', where a>0, is",
     "explanation": "aa bb a>0 So, numbers are 1100 2200 1122 2222 1144 2244 1166 2266 1188 2288 ↓ ↓ Mean Mean and so on 1144 2244 Average of 1144, 2244, 3344, 4444, 5544, 6644, 7744, 8844, 9944 is 5544",
     "status": "verified",
     "in_syllabus": true,
@@ -231,7 +231,7 @@
     "id": "cat-2020-s1-q51",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "Among 100 students, x1 have birthdays in January, x2 have birthday in February, and so on. If x0 = max (x1, x2,……., x12), then the smallest possible value of x0 is",
+    "stem": "Among 100 students, x1 have birthdays in January, x2 have birthdays in February, and so on. If x0 = max(x1, x2, ..., x12), then the smallest possible value of x0 is",
     "explanation": "We want the least value of the maximum function, which is possible when the values inside the brackets are as close as possible. As number of students must be integer, therefore values of x1, x2……………..x12 can be 8 or 9 (i.e Actual CAT 2020 Slot I (Answer Keys) 8,8,8,8,8,8,8,8,9,9,9,9). Therefore max value of x0 is 9.",
     "status": "verified",
     "in_syllabus": true,
@@ -307,7 +307,7 @@
     "id": "cat-2020-s1-q76",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "How many distinct positive integer-valued solutions exist to the equation (x^2 - 7x + 11)^(x^2 - 13x + 42) = 1?",
+    "stem": "How many distinct positive integer-valued solutions exist to the equation (x2 - 7x + 11)(x2 - 13x + 42) = 1?",
     "explanation": "As a0 = 1 ⇒ x2 – 13x + 42 = 0 ⇒ x = 6, 7 Also, x2 – 7x + 11 =1, x2 – 7x + 10 = 0 ⇒ x = 2, 5 Also, x2 – 7x +11 = -1, x2 – 7x + 12 = 0 ⇒ x = 3, 4 Actual CAT 2020 Slot II (Answer Keys) Section : Verbal Ability",
     "status": "verified",
     "in_syllabus": true,
@@ -345,7 +345,7 @@
     "id": "cat-2020-s1-q63",
     "subject": "qa",
     "chapter": "geometry",
-    "stem": "A solid right circular cone of height 27 cm is cut into pieces along a plane parallel to its base at a height of 18 cm from the base. If the difference in volume of the two pieces is 225 cc, the volume, in cc, of the original cone is",
+    "stem": "A solid right circular cone of height 27 cm is cut into 2 pieces along a plane parallel to it's base at a height of 18 cm from the base. If the difference in the volume of the two pieces is 225 cc, the volume, in cc, of the original cone is",
     "explanation": "⇒ Volume of cone = 243",
     "status": "verified",
     "in_syllabus": true,
@@ -383,7 +383,7 @@
     "id": "cat-2020-s1-q65",
     "subject": "qa",
     "chapter": "geometry",
-    "stem": "A circle is inscribed in a rhombus with diagonals 12 cm and 16 cm. The ratio of the area of circle to the area of rhombus is",
+    "stem": "A circle is inscribed in a rhombus with diagonals 12 cm and 16 cm. The ratio of the area of the circle to the area of the rhombus is",
     "explanation": "Actual CAT 2020 Slot I (Answer Keys) Explanation:- By Pythagoras, AB will be = 10 cm Now, area of ∆ AOB = ½ × 6 / 8 Also ∆AOB = ½ × 10 × OC ⇒ ½ × 6 × 8 = ½ × 10 × OC ⇒ 4.8cm = r .",
     "status": "verified",
     "in_syllabus": true,
@@ -421,7 +421,7 @@
     "id": "cat-2020-s1-q55",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "Leaving home at the same time, Amal reaches office at 10:15 am if he travels at 8 km/hr, and at 9:40 am if he travels at 15 km/hr. Leaving home at 9:10, at what speed, in km/hr, must be travel so as to reach office exactly at 10 am?",
+    "stem": "Leaving home at the same time, Amal reaches office at 10:15 am if he travels at 8kmph, and at 9:40 am if he travels at 15kmph. Leaving home at 9:10 am, at what speed, in kmph, must he travel so as to reach office exactly at 10:00 am?",
     "explanation": "As, distance covered is same with both the speed, (where, t is the time taken in minutes by Amal when his speed is 8km/hr) This means, Amal started from his house at 9:00 AM and taken 75 minutes to reach office with the speed of 8 km/hr. Now, Amal starts at 9:10 Am and wanted to reach office at 10:00 AM, i.e. is 50 minutes.",
     "status": "verified",
     "in_syllabus": true,
@@ -494,10 +494,51 @@
     "answer": 3
   },
   {
+    "id": "cat-2020-s1-q54",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "If y is a negative number such that 2y2log35 = 5log23, then y equals",
+    "explanation": "Take log base 2 of 2^(y^2 log_3 5) = 5^(log_2 3): y^2 log_3 5 = log_2 5 x log_2 3. Since log_3 5 = log_2 5 / log_2 3, this gives y^2 (log_2 5 / log_2 3) = log_2 5 x log_2 3, hence y^2 = (log_2 3)^2, so y = +/- log_2 3. y is negative, so y = -log_2 3 = log_2(1/3). (Check the options: -log2(1/5) = log_2 5 > 0, log2(1/5) = -log_2 5, -log2(1/3) = +log_2 3, log2(1/3) = -log_2 3 - the negative value is log2(1/3).)",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 54,
+      "file": "sources/cat/2020/slot-1/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 54,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "log2(1/3)",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "-log2(1/5)",
+      "log2(1/5)",
+      "-log2(1/3)",
+      "log2(1/3)"
+    ],
+    "answer": 3
+  },
+  {
     "id": "cat-2020-s1-q68",
     "subject": "qa",
     "chapter": "geometry",
-    "stem": "On a rectangular metal sheet of area 135 sq in, a circle is painted such that the circle touches two opposite sides. If the area of the sheet left unpainted is two-thirds of the painted area then the perimeter of the rectangle in inches is",
+    "stem": "On a rectangular metal sheet of area 135 sq in, a circle is painted such that the circle touches opposite two sides. If the area of the sheet left unpainted is two-thirds of the painted area then the perimeter of the rectangle in inches is",
     "explanation": "Actual CAT 2020 Slot I (Answer Keys) Let the area of circle be x (let, ℓ be the other side of rectangle) Perimeter = 2 (ℓ + b)",
     "status": "verified",
     "in_syllabus": true,
@@ -573,7 +614,7 @@
     "id": "cat-2020-s1-q74",
     "subject": "qa",
     "chapter": "geometry",
-    "stem": "An alloy is prepared by mixing three metals A, B and c in the proportion 3 : 4 : 7 by volume. Weights of the same volume of the metals A, B and C are in the ratio 5 : 2 : 6. In 130 kg of the alloy, the weight, in kg, of the metal C is",
+    "stem": "An alloy is prepared by mixing metals A, B, C in the proportion 3 : 4 : 7 by volume. Weights of the same volume of metals A, B, C are in the ratio 5 : 2 : 6. In 130 kg of the alloy, the weight, in kg, of the metal C is",
     "explanation": "A B C Volume 3 4 7 Weight of 5 2 6 volume Weight 15 8 42 Actual CAT 2020 Slot I (Answer Keys)",
     "status": "verified",
     "in_syllabus": true,
@@ -606,5 +647,344 @@
       "96"
     ],
     "answer": 2
+  },
+  {
+    "id": "cat-2020-s1-q52",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A gentleman decided to treat a few children in the following manner. He gives half of his total stock of toffees and one extra to the first child, and then the half of the remaining stock along with one extra to the second and continues giving away in this fashion. His total stock exhausts after he takes care of 5 children. How many toffees were there in his stock initially?",
+    "explanation": "Let S0 be the initial stock. After each child, remaining stock S(k) = S(k-1)/2 - 1, and the stock is exhausted after the 5th child. Working backwards: S4 = 2 (so the 5th child gets 1 + 1 extra = 2), S3 = 2(S4 + 1) = 6, S2 = 2(6 + 1) = 14, S1 = 2(14 + 1) = 30, S0 = 2(30 + 1) = 62. Check: 62 - (31 + 1) = 30; 30 - (15 + 1) = 14; 14 - (7 + 1) = 6; 6 - (3 + 1) = 2; 2 - (1 + 1) = 0. Total = 62 toffees.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 52,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 52,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "62",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "62"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s1-q53",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Veeru invested Rs 10000 at 5% simple annual interest, and exactly after two years, Joy invested Rs 8000 at 10% simple annual interest. How many years after Veeru's investment, will their balances, i.e., principal plus accumulated interest, be equal?",
+    "explanation": "Let t be the years after Veeru's investment. Veeru's balance = 10000(1 + 0.05t). Joy invests at t = 2, so his balance = 8000(1 + 0.1(t - 2)). Setting them equal: 10000 + 500t = 8000 + 800t - 1600 = 6400 + 800t, so 3600 = 300t and t = 12. Check: Veeru = 10000(1.6) = 16000; Joy = 8000(1 + 0.1 x 10) = 16000. Answer: 12 years after Veeru's investment.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 53,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 53,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "12",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "12"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s1-q58",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "A solution, of volume 40 litres, has dye and water in the proportion 2 : 3. Water is added to the solution to change this proportion to 2 : 5. If one-fourths of this diluted solution is taken out, how many litres of dye must be added to the remaining solution to bring the proportion back to 2 : 3?",
+    "explanation": "40 litres with dye : water = 2 : 3 gives dye = 16, water = 24. Water is added so the ratio becomes 2 : 5, so dye stays 16 and water becomes 40 (total 56 litres). Taking out one quarter of the diluted solution leaves 42 litres containing 12 litres dye and 30 litres water. To restore 2 : 3, (12 + x)/30 = 2/3, so 12 + x = 20 and x = 8 litres of dye.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 58,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 58,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "8",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "8"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s1-q60",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "How many 3-digit numbers are there, for which the product of their digits is more than 2 but less than 7?",
+    "explanation": "The digit product must be 3, 4, 5 or 6. Product 3: digit sets {3} and {1,1,3} give 300, 113, 131, 311 = 4 numbers. Product 4: {4} and {1,2,2} give 400, 122, 212, 221 = 4 numbers. Product 5: {5} and {1,1,5} give 500, 115, 151, 511 = 4 numbers. Product 6: {6} gives 600; {1,1,6} gives 116, 161, 611; {1,2,3} gives 6 permutations = 10 numbers. Total = 4 + 4 + 4 + 10 = 22.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 60,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 60,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "a blind solve typed '22', the key says '21'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "22",
+      "solver_agrees": []
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "21"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s1-q62",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "If log_4 5 = (log_4 y)(log_6 √5), then y equals",
+    "explanation": "log_4 5 = (log_4 y)(log_6 sqrt(5)) = (log_4 y)(0.5 log_6 5). So log_4 y = 2 log_4 5 / log_6 5 = 2 (log 5 / log 4)(log 6 / log 5) = 2 log 6 / log 4 = log_4 36. Hence y = 36.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 62,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 62,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "36",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "36"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s1-q69",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "The number of distinct real roots of the equation (x + 1/x)^2 - 3(x + 1/x) + 2 = 0 equals",
+    "explanation": "Put t = x + 1/x (x not 0). Then t^2 - 3t + 2 = 0, so t = 1 or t = 2. For t = 1: x + 1/x = 1, i.e. x^2 - x + 1 = 0, whose discriminant 1 - 4 = -3 < 0, so no real roots. For t = 2: x + 1/x = 2, i.e. (x - 1)^2 = 0, so x = 1 (a single distinct real root). Number of distinct real roots = 1.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 69,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 69,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "1"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s1-q71",
+    "subject": "qa",
+    "chapter": "geometry",
+    "stem": "The area of the region satisfying the inequalities |x| - y ≤ 1, y ≥ 0 and y ≤ 1 is (in numerical value)",
+    "explanation": "|x| - y <= 1 means y >= |x| - 1, and we also need 0 <= y <= 1. For a given y in [0, 1], the condition |x| <= y + 1 gives a horizontal width of 2(y + 1). Area = integral from 0 to 1 of 2(y + 1) dy = 2(1/2 + 1) = 3 square units.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 71,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 71,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "a blind solve typed '3', the key says '3.5'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "3",
+      "solver_agrees": []
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "3.5"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2020-s1-q75",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "A person spent Rs 50000 to purchase a desktop computer and a laptop computer. He sold the desktop at 20% profit and the laptop at 10% loss. If overall he made a 2% profit then the purchase price, in rupees, of the desktop is",
+    "explanation": "Let the desktop cost D and the laptop L, with D + L = 50000. Overall 2% profit means the selling price is 51000. The desktop gives 20% profit and the laptop 10% loss, so 1.2D + 0.9L = 51000. Substituting L = 50000 - D: 1.2D + 45000 - 0.9D = 51000, so 0.3D = 6000 and D = 20000.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2020 Slot 1",
+      "year": 2020,
+      "version": "Slot 1",
+      "number": 75,
+      "file": "sources/cat/2020/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2020/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2020/key-hitbullseye.pdf",
+      "printed_number": 75,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2020",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2020'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "20000",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "20000"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
   }
 ]

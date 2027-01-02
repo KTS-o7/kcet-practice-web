@@ -1,10 +1,10 @@
 [
   {
-    "id": "cat-2023-s2-q35",
+    "id": "cat-2023-s2-q36",
     "subject": "dilr",
     "chapter": "data-interpretation",
-    "stem": "There are nine boxes arranged in a 3×3 array as shown in Tables 1 and 2. Each\n\nbox contains three sacks. Each sack has a certain number of coins, between 1 and 9, both\n\ninclusive.\n\nThe average number of coins per sack in the boxes are all distinct\n\nintegers. The total number of coins in each row is the same. The total number of coins in\n\neach column is also the same.\n\n\n\nTable 1 gives\n\ninformation regarding the median of the numbers of coins in the three sacks in a box for\n\nsome of the boxes. In Table 2 each box has a number which represents the number of sacks in\n\nthat box having more than 5 coins. That number is followed by a * if the sacks in that box\n\nsatisfy exactly one among the following three conditions, and it is followed by ** if two or\n\nmore of these conditions are satisfied.\n\ni) The minimum among the numbers of\n\ncoins in the three sacks in the box is 1.\n\nii) The median of the numbers of coins in the\n\nthree sacks is 1.\n\niii) The maximum among the numbers of coins in the three sacks in the\n\nbox is 9.\n\nThere are nine boxes arranged in a 3×3 array as shown in Tables 1 and 2. Each box contains three sacks. Each sack has a certain number of coins, between 1 and 9, both inclusive. The average number of coins per sack in the boxes are all distinct integers. The total number of coins in each row is the same. The total number of coins in each column is also the same. Table 1 gives information regarding the median of the numbers of coins in the three sacks in a box for some of the boxes. In Table 2 each box has a number which represents the number of sacks in that box having more than 5 coins. That number is followed by a * if the sacks in that box satisfy exactly one among the following three conditions, and it is followed by ** if two or more of these conditions are satisﬁed. i) The minimum among the numbers of coins in the three sacks in the box is 1. ii) The median of the numbers of coins in the three sacks is 1. iii) The maximum among the numbers of coins in the three sacks in the box is 9. What is the total number of coins in all the boxes in the 3rd row?",
-    "explanation": "Firstly, if all the given three conditions satisfy, the sum of number of coins in the box could be = 1 + 1 + 9 = 11, but that is not giving the average as distinct integer. Thus, either exactly one condition satisfies or exactly two conditions satisfy. For 1st row, 2nd column box, the median number of coins is 9, so the maximum number of coins is also 9. Thus as mentioned in Table 2, two sacks have more than 5 coins and exactly one condition (iii) satisfies. So, the third sack must contain coins less than or equal to 5. Also, the average number of coins per sack in any box is a distinct integer, so the only value that satisfies the coins in third sack = 3, such that the average coins in the box = (3 + 9 + 9)/3 = 7 For 2nd row, 1st column box, given that two or more conditions satisfies, but since the median number of coins = 2, so, exactly two conditions (i and iii) satisfies. Also, only one sack contains more than 5 coins. Thus the average coins in the box = 1 + 2 + 9 = 12/3 = 4 For 3rd row, 1st column, median number of coins in the box = 8, all three sacks contains more than 5 coins and only 1 condition satisfies. So, that condition must be (iii) condition i.e. the maximum coins = 9. Also, to make average an integer, the number of coins in third sack must be 7. The average number of coins in the box = (7 + 8 + 9)/3 = 8 For 3rd row, 2nd column, two conditions satisfies and two sacks contain more than 5 coins. Thus, the conditions that satisfy must be (i) and (iii). So, the only possible average in the box = (1 + 8 + 9)/3 = 6 Now, since for each and each column the total is same, so the average is also the same. Sum of distinct integers from 1 to 9 = 45, so the sum of each row and each column = 15, which is also the average of the boxes for each row and each column. Hence, the sum of number of coins in each row and each column must be = 45 The sum for 1st row, 1st column = 45 – (12 + 36) = 9 Only possible average = (1 + 1 + 7)/3 = 3 satisfying other given conditions as well The sum of 2nd row, 2nd column = 45 – (21 + 18) = 6 Only possible average = (1 + 2 + 3)/3 = 2 satisfying other given conditions as well The sum of 1st row, 3rd column = 45 – (9 + 21) = 15 Only possible average = (1 + 6 + 8)/3 = 5 satisfying other given conditions as well Actual CAT 2023 Slot II (Answer Keys) The sum of 2nd row, 3rd column = 45 – (12 + 6) = 27 Only possible average = (9 + 9 + 9)/3 = 9 satisfying other given conditions as well The sum of 3rd row, 3rd column = 45 – (24 + 18) = 3 Only possible average = (1 + 1 + 1)/3 = 1 satisfying other given conditions as well The rest of the information can be gathered as follows- 1st column 2nd column 3rd column Total Sum = 1 + 1 + 7 = 9 Sum = 3 + 9 + 9 = 21 Sum = 1 + 6 + 8 = 15 1st row 45 Average = 3 Average = 7 Average = 5 Sum = 1 + 2 + 9 = 12 Sum = 1 + 2 + 3 = 6 Sum = 9 + 9 + 9 = 27 2nd row 45 Average = 4 Average = 2 Average = 9 Sum = 7 + 8 + 9 = 24 Sum = 1 + 8 + 9 = 18 Sum = 1 + 1 + 1 = 3 3rd row 45 Average = 8 Average = 6 Average = 1 Total 45 45 45 The total number of coins in all the boxes in the 3rd row = 45",
+    "stem": "There are nine boxes arranged in a 3×3 array as shown in Tables 1 and 2. Each\n\nbox contains three sacks. Each sack has a certain number of coins, between 1 and 9, both\n\ninclusive.\n\nThe average number of coins per sack in the boxes are all distinct\n\nintegers. The total number of coins in each row is the same. The total number of coins in\n\neach column is also the same.\n\n\n\nTable 1 gives\n\ninformation regarding the median of the numbers of coins in the three sacks in a box for\n\nsome of the boxes. In Table 2 each box has a number which represents the number of sacks in\n\nthat box having more than 5 coins. That number is followed by a * if the sacks in that box\n\nsatisfy exactly one among the following three conditions, and it is followed by ** if two or\n\nmore of these conditions are satisfied.\n\ni) The minimum among the numbers of\n\ncoins in the three sacks in the box is 1.\n\nii) The median of the numbers of coins in the\n\nthree sacks is 1.\n\niii) The maximum among the numbers of coins in the three sacks in the\n\nbox is 9.\n\nHow many boxes have at least one sack containing 9 coins?",
+    "explanation": "Using Table 1 (medians) and Table 2 (number of sacks with more than 5 coins, with * meaning exactly one of the three conditions holds and ** meaning two or more), plus equal row and column totals and nine distinct integer box averages:\nB(1,2) = (1,9,9) (median 9, two sacks above 5, only max = 9 true); B(2,1) = (1,2,9) (median 2, one sack above 5, min = 1 and max = 9 true); B(3,1) = (7,8,9) (median 8, three sacks above 5, only max = 9 true);\nB(3,3) = (1,1,1) (no sack above 5, min = 1 and median = 1 true); B(2,3) = (9,9,9) (three sacks above 5, only max = 9 true); and the rest follow as B(1,1) = (1,1,7), B(1,3) = (1,6,8), B(2,2) = (1,2,3), B(3,2) = (1,8,9).\nEvery row and column then totals 45 and the nine averages are 1,2,3,4,5,6,7,8,9 (all distinct).\nBoxes containing a sack with 9 coins: (1,2), (2,1), (2,3), (3,1), (3,2) - five boxes.",
     "status": "verified",
     "in_syllabus": true,
     "images": [
@@ -15,7 +15,7 @@
       "name": "CAT 2023 Slot 2",
       "year": 2023,
       "version": "Slot 2",
-      "number": 35,
+      "number": 36,
       "file": "sources/cat/2023/slot-2/2iim-DILR.html",
       "page": 0,
       "key_file": "sources/cat/2023/key-hitbullseye.pdf"
@@ -23,21 +23,25 @@
     "checks": {
       "key_official": true,
       "key_source": "sources/cat/2023/key-hitbullseye.pdf",
-      "printed_number": 35,
+      "printed_number": 36,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "5",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "options": [
-      "15",
-      "45",
-      "36",
-      "30"
+      "3",
+      "8",
+      "4",
+      "5"
     ],
-    "answer": 1
+    "answer": 3
   },
   {
     "id": "cat-2023-s2-q31",
@@ -116,6 +120,48 @@
     "answer": 1
   },
   {
+    "id": "cat-2023-s2-q26",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "Odsville has five firms - Alfloo, Bzygoo, Czechy, Drjbna and Elavalaki. Each of\n\nthese firms was founded in some year and also closed down a few years later.\n\nEach firm raised Rs. 1 crore in its first and last year of existence. The amount each\n\nfirm raised every year increased until it reached a maximum, and then decreased until the\n\nfirm closed down. No firm raised the same amount of money in two consecutive years. Each\n\nannual increase and decrease was either by Rs. 1 crore or by Rs. 2 crores.\n\nThe\n\ntable below provides partial information about the five firms.\n\nFirm\n\nFirst year of existence\n\nLast year of\n\nexistence\n\nTotal amount raised (Rs. crores)\n\nAlfloo\n\n2009\n\n2016\n\n21\n\nBzygoo\n\n2012\n\n2015\n\nCzechy\n\n2013\n\n9\n\nDrjbna\n\n2011\n\n2015\n\n10\n\nElavalaki\n\n2010\n\n13\n\nWhat best can be concluded about the total amount of money raised in 2015?",
+    "explanation": "Each firm starts and ends at 1 crore and moves in steps of 1 or 2, so a four-year firm (Bzygoo, 2012-2015) must be 1,2,3,1 (total 7); Drjbna (five years, total 10) is 1,2,4,2,1; Czechy (total 9) is 1,2,3,2,1 over 2013-2017; Alfloo (eight years, total 21) is 1,2,3,5,4,3,2,1 or 1,2,3,4,5,3,2,1; and Elavalaki (total 13) is 1,3,5,3,1 (2010-2014) or 1,2,3,4,2,1 / 1,2,4,3,2,1 (2010-2015). Adding the 2015 amounts over all these possibilities gives only 7 or 8 crores, so the total raised in 2015 is either Rs. 7 crores or Rs. 8 crores.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 2",
+      "year": 2023,
+      "version": "Slot 2",
+      "number": 26,
+      "file": "sources/cat/2023/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 26,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "It is either Rs. 7 crores or Rs. 8 crores.",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "It is either Rs. 8 crores or Rs. 9 crores.",
+      "It is exactly Rs. 8 crores.",
+      "It is either Rs. 7 crores or Rs. 8 crores or Rs. 9 crores.",
+      "It is either Rs. 7 crores or Rs. 8 crores."
+    ],
+    "answer": 3
+  },
+  {
     "id": "cat-2023-s2-q28",
     "subject": "dilr",
     "chapter": "data-interpretation",
@@ -152,6 +198,48 @@
       "10"
     ],
     "answer": 0
+  },
+  {
+    "id": "cat-2023-s2-q29",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "Odsville has five firms - Alfloo, Bzygoo, Czechy, Drjbna and Elavalaki. Each of\n\nthese firms was founded in some year and also closed down a few years later.\n\nEach firm raised Rs. 1 crore in its first and last year of existence. The amount each\n\nfirm raised every year increased until it reached a maximum, and then decreased until the\n\nfirm closed down. No firm raised the same amount of money in two consecutive years. Each\n\nannual increase and decrease was either by Rs. 1 crore or by Rs. 2 crores.\n\nThe\n\ntable below provides partial information about the five firms.\n\nFirm\n\nFirst year of existence\n\nLast year of\n\nexistence\n\nTotal amount raised (Rs. crores)\n\nAlfloo\n\n2009\n\n2016\n\n21\n\nBzygoo\n\n2012\n\n2015\n\nCzechy\n\n2013\n\n9\n\nDrjbna\n\n2011\n\n2015\n\n10\n\nElavalaki\n\n2010\n\n13\n\nIf the total amount of money raised in 2014 is Rs. 12 crores, then which of the following is not possible?",
+    "explanation": "Requiring the 2014 total to be 12 crores leaves only four possible profiles, in which the 2013 amounts are Alfloo 5 or 4, Bzygoo 2, Czechy 1, Drjbna 4 and Elavalaki 4 or 3. Bzygoo's 2013 amount (2) can therefore never equal Elavalaki's (3 or 4), while 'Alfloo = Bzygoo in 2014' (3 = 3), 'Bzygoo more than Elavalaki in 2014' (3 > 2) and 'Alfloo = Drjbna in 2013' (4 = 4) all occur. Hence the last statement is not possible.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 2",
+      "year": 2023,
+      "version": "Slot 2",
+      "number": 29,
+      "file": "sources/cat/2023/slot-2/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 29,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Bzygoo raised the same amount of money as Elavalaki in 2013.",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "Alﬂoo raised the same amount of money as Bzygoo in 2014.",
+      "Bzygoo raised more money than Elavalaki in 2014.",
+      "Alﬂoo raised the same amount of money as Drjbna in 2013.",
+      "Bzygoo raised the same amount of money as Elavalaki in 2013."
+    ],
+    "answer": 3
   },
   {
     "id": "cat-2023-s2-q41",
@@ -233,7 +321,7 @@
     "id": "cat-2023-s2-q37",
     "subject": "dilr",
     "chapter": "data-interpretation",
-    "stem": "For how many boxes are the average and median of the numbers of coins contained in the three sacks in that box the same?",
+    "stem": "Table 1 gives information regarding the median of the numbers of coins in the three sacks in a box for some of the boxes. In\nTable 2 each box has a number which represents the number of sacks in that box having more than 5 coins. That number is\nfollowed by a * if the sacks in that box satisfy exactly one among the following three conditions, and it is followed by ** if two\nor more of these conditions are satisﬁed.\ni) The minimum among the numbers of coins in the three sacks in the box is 1.\nii) The median of the numbers of coins in the three sacks is 1.\niii) The maximum among the numbers of coins in the three sacks in the box is 9.\nWhat is the total number of coins in all the boxes in the 3rd row?\nA) 15 B) 45 C) 36 D) 30\n\nFor how many boxes are the average and median of the numbers of coins contained in the three sacks in that box the same?",
     "explanation": "Solving the 3x3 grid: averages 3,7,5,4,2,9,8,6,1 for (1,1),(1,2),(1,3),(2,1),(2,2),(2,3),(3,1),(3,2),(3,3); row and column sums are all 45. Average equals median in (2,2)=2, (2,3)=9, (3,1)=8, (3,3)=1 -> 4 boxes.",
     "status": "verified",
     "in_syllabus": true,
@@ -278,7 +366,7 @@
     "id": "cat-2023-s2-q38",
     "subject": "dilr",
     "chapter": "data-interpretation",
-    "stem": "How many sacks have exactly one coin?",
+    "stem": "Table 1 gives information regarding the median of the numbers of coins in the three sacks in a box for some of the boxes. In\nTable 2 each box has a number which represents the number of sacks in that box having more than 5 coins. That number is\nfollowed by a * if the sacks in that box satisfy exactly one among the following three conditions, and it is followed by ** if two\nor more of these conditions are satisﬁed.\ni) The minimum among the numbers of coins in the three sacks in the box is 1.\nii) The median of the numbers of coins in the three sacks is 1.\niii) The maximum among the numbers of coins in the three sacks in the box is 9.\nWhat is the total number of coins in all the boxes in the 3rd row?\nA) 15 B) 45 C) 36 D) 30\n\nHow many sacks have exactly one coin?",
     "explanation": "Counting the sacks with exactly one coin: (1,1) has two 1s, (2,1) one, (2,2) one, (3,2) one, (3,3) three -> 2+1+1+1+3 = 8.",
     "status": "verified",
     "in_syllabus": true,
@@ -321,7 +409,7 @@
     "id": "cat-2023-s2-q39",
     "subject": "dilr",
     "chapter": "data-interpretation",
-    "stem": "In how many boxes do all three sacks contain different numbers of coins?",
+    "stem": "Table 1 gives information regarding the median of the numbers of coins in the three sacks in a box for some of the boxes. In\nTable 2 each box has a number which represents the number of sacks in that box having more than 5 coins. That number is\nfollowed by a * if the sacks in that box satisfy exactly one among the following three conditions, and it is followed by ** if two\nor more of these conditions are satisﬁed.\ni) The minimum among the numbers of coins in the three sacks in the box is 1.\nii) The median of the numbers of coins in the three sacks is 1.\niii) The maximum among the numbers of coins in the three sacks in the box is 9.\nWhat is the total number of coins in all the boxes in the 3rd row?\nA) 15 B) 45 C) 36 D) 30\n\nIn how many boxes do all three sacks contain different numbers of coins?",
     "explanation": "All three sacks differ in (2,1), (2,2), (3,1), (3,2) -> 4 boxes.",
     "status": "verified",
     "in_syllabus": true,
@@ -527,5 +615,45 @@
       "correct": 3,
       "wrong": 0
     }
+  },
+  {
+    "id": "cat-2023-s2-q40",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "Odsville has five firms - Alfloo, Bzygoo, Czechy, Drjbna and Elavalaki. Each of\n\nthese firms was founded in some year and also closed down a few years later.\n\nEach firm raised Rs. 1 crore in its first and last year of existence. The amount each\n\nfirm raised every year increased until it reached a maximum, and then decreased until the\n\nfirm closed down. No firm raised the same amount of money in two consecutive years. Each\n\nannual increase and decrease was either by Rs. 1 crore or by Rs. 2 crores.\n\nThe\n\ntable below provides partial information about the five firms.\n\nFirm\n\nFirst year of existence\n\nLast year of\n\nexistence\n\nTotal amount raised (Rs. crores)\n\nAlfloo\n\n2009\n\n2016\n\n21\n\nBzygoo\n\n2012\n\n2015\n\nCzechy\n\n2013\n\n9\n\nDrjbna\n\n2011\n\n2015\n\n10\n\nElavalaki\n\n2010\n\n13\n\nAnjali, Bipasha, and Chitra visited an entertainment park that has four rides. Each ride lasts one hour and can accommodate one visitor at one point. All rides begin at 9 am and must be completed by 5 pm except for Ride-3, for which the last ride has to be completed by 1 pm. Ride gates open every 30 minutes, e.g. 10 am, 10:30 am, and so on. Whenever a ride gate opens, and there is no visitor inside, the ﬁrst visitor waiting in the queue buys the ticket just before taking the ride. The ticket prices are Rs. 20, Rs. 50, Rs. 30 and Rs. 40 for Rides 1 to 4, respectively. Each of the three visitors took at least one ride and did not necessarily take all rides. None of them took the same ride more than once. The movement time from one ride to another is negligible, and a visitor leaves the ride immediately after the completion of the ride. No one takes a break inside the park unless mentioned explicitly. The following information is also known.",
+    "explanation": "Chitra never waits, finishes by 11 am and spends 50, so she must have taken Ride-3 (1,2,3,2,1 pattern: 30) and Ride-1 (20), with her Ride-1 running 10:00-11:00 - which is why Anjali, who queued from 10:30, took Ride-1 at 11:00 and waited only there. All three spent the same by 12:15 pm, i.e. 50 each: Anjali has Ride-1 (20) and must add 30, so she takes Ride-3 at 12:00 (ending 1:00); Bipasha's first ride at 11:30 can only be Ride-2 (50), since one ticket bought before 12:15 must already equal 50. Bipasha's other two rides cannot include Ride-3 (its last ride must finish by 1 pm), so they are Ride-1 (20) and Ride-4 (40), the latter being the ride she shares with Anjali and for which she waits 30 minutes after her one-hour coffee break. Total = 50 + 20 + 40 = 110.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 2",
+      "year": 2023,
+      "version": "Slot 2",
+      "number": 40,
+      "file": "sources/cat/2023/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 40,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "the wording and the options are read from the printed booklet a blind solve chose '110', the key says 'Bipasha began her ﬁrst of three rides at 11:30 am. All three'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "110",
+      "solver_agrees": []
+    },
+    "options": [
+      "Chitra never waited in the queue and completed her visit by 11 am after spending Rs. 50 to pay for the ticket(s).",
+      "Anjali took Ride-1 at 11 am after waiting for 30 mins for Chitra to complete it. It was the only ride where Anjali waited.",
+      "Bipasha began her ﬁrst of three rides at 11:30 am. All three visitors incurred the same amount of ticket expense by 12:15 pm.",
+      "The last ride taken by Anjali and Bipasha was the same, where Bipasha waited 30 mins for Anjali to complete her ride. Before standing in the queue for that ride, Bipasha took a 1-hour coffee break after completing her previous ride."
+    ],
+    "answer": 2
   }
 ]

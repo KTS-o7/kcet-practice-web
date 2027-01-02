@@ -3,7 +3,7 @@
     "id": "cat-2025-s2-q49",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "  If If log 64 x 2  log8 y  3 log 512 y z  4, where x, y and z are positive real numbers, then the minimum possible value of (x + y + x) is",
+    "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nThere are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a\nball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball\nhaving a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\nThe following additional information is known:\n1. B1 and B6 each made a ping on H4, but B5 did not.\n2. B4 made a ping on H3, but B1 did not.\n3. All balls, except B3, made pings on H1.\n4. None of the balls, except B2, made a ping on H2.\n\nIf $ \\log _ { 64 } x ^ { 2 } + \\log _ { 8 } \\sqrt { y } + 3 \\log _ { 512 } ( \\sqrt { y } z ) = 4 $, where $ x , y $ and $ z $ are positive real numbers, then the minimum possible value of $ ( x + y + z ) $ is",
     "explanation": "log64x2 + log8y + 3log512 (z √y) = 4. Convert all logs to base 2 (since 64 = 26, 8 = 23, 512 = 29): log64x2 = (2log2x)/6 =1/3log2x ,log8√y = ½(log2y)/3 = 1/6log2y, and 3log512(z √y) = 3⋅log2(z √y)/9 =1/3(log2z + 1/2log2y) = 1/3log2z + 1/6log2y Adding the three pieces gives 1/3log2x + 1/6log2y + (1/3log2z + 1/6log2y) = 1/3(log2x + log2y + log2z) = 4. So, log2(xyz) =12 ⟹ xyz =212. By AM – GM for positive x, y, z x + y + z ≥ 3(xyz)1/3 = 3⋅24 = 48,with equality when x = y = z = 16. Hence the minimum possible value of x + y + z is 48.",
     "status": "verified",
     "in_syllabus": true,
@@ -16,11 +16,11 @@
       "number": 49,
       "file": "sources/cat/2025/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2025/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2025/key-slot-II.pdf",
       "printed_number": 49,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -38,51 +38,10 @@
     "answer": 3
   },
   {
-    "id": "cat-2025-s2-q60",
-    "subject": "qa",
-    "chapter": "algebra",
-    "stem": "  If 9 x  23  4 3 x  2 x  2  27  0 , then the products of all possible value of x is 2 2",
-    "explanation": "Put t = x^2+2x-2: the equation becomes y^2/9 - 4y + 27 = 0 with y = 3^t, i.e. y^2 - 36y + 243 = 0, so y = 27 or 9, giving x^2+2x-5=0 or x^2+2x-4=0; the product of all four roots is (-5)(-4) = 20.",
-    "status": "verified",
-    "in_syllabus": true,
-    "images": [],
-    "source": {
-      "type": "pyq",
-      "name": "CAT 2025 Slot 2",
-      "year": 2025,
-      "version": "Slot 2",
-      "number": 60,
-      "file": "sources/cat/2025/slot-2/2iim-Quant.html",
-      "page": 0,
-      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
-    },
-    "checks": {
-      "key_official": true,
-      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
-      "printed_number": 60,
-      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
-      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
-      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
-      "verify": "agreed",
-      "notes": "",
-      "blind_solve": "20",
-      "solver_agrees": [
-        "blind-solve"
-      ]
-    },
-    "options": [
-      "15",
-      "20",
-      "5",
-      "30"
-    ],
-    "answer": 1
-  },
-  {
     "id": "cat-2025-s2-q48",
     "subject": "qa",
     "chapter": "geometry",
-    "stem": "Let ABCDEF be a regular hexagon and P and Q be the midpoints of AB and CD, respectively. Then, the ratio of the areas of trapezium PBCQ and hexagon ABCDEF is",
+    "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nThere are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a\nball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball\nhaving a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\nThe following additional information is known:\n1. B1 and B6 each made a ping on H4, but B5 did not.\n2. B4 made a ping on H3, but B1 did not.\n3. All balls, except B3, made pings on H1.\n4. None of the balls, except B2, made a ping on H2.\n\nLet ABCDEF be a regular hexagon and P and Q be the midpoints of AB and CD, respectively. Then, the ratio of the areas of trapezium PBCQ and hexagon ABCDEF is",
     "explanation": "With side 2 the trapezium has parallel sides 3 and 2 and height sqrt(3)/2, giving area 5sqrt(3)/4, while the hexagon has area 6sqrt(3); the ratio is 5:24.",
     "status": "verified",
     "in_syllabus": true,
@@ -95,11 +54,11 @@
       "number": 48,
       "file": "sources/cat/2025/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2025/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2025/key-slot-II.pdf",
       "printed_number": 48,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -124,7 +83,7 @@
     "id": "cat-2025-s2-q53",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "Let an be the nth term of a decreasing infinite geometric progression if a1 + a2 + a3 = 52 and a1a2 + a2a3 + a3a1 = 624, then the sum of this geometric progression is",
+    "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nThere are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a\nball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball\nhaving a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\nThe following additional information is known:\n1. B1 and B6 each made a ping on H4, but B5 did not.\n2. B4 made a ping on H3, but B1 did not.\n3. All balls, except B3, made pings on H1.\n4. None of the balls, except B2, made a ping on H2.\n\nLet $ a _ { n } $ be the $ n ^ { \\text {th } } $ term of a decreasing infinite geometric progression. If $ a _ { 1 } + a _ { 2 } + a _ { 3 } = 52 $ and $ a _ { 1 } a _ { 2 } + a _ { 2 } a _ { 3 } + a _ { 3 } a _ { 1 } = 624 $, then the sum of this geometric progression is",
     "explanation": "Since a1a2+a2a3+a3a1 = a1 r (a1+a2+a3) = 624, we get a1 r = 12 and a1(1+r+r^2)=52, giving 3r^2-10r+3=0 so r=1/3 (decreasing) and a1=36; the sum is 36/(1-1/3) = 54.",
     "status": "verified",
     "in_syllabus": true,
@@ -137,11 +96,11 @@
       "number": 53,
       "file": "sources/cat/2025/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2025/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2025/key-slot-II.pdf",
       "printed_number": 53,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -165,7 +124,7 @@
     "id": "cat-2025-s2-q67",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "The ratio of expenditures of Lakshmi and Meenakshi is 2 : 3, and the ratio of income of Lakshmi to expenditure of Meenakshi is 6 : 7. If excess of income over expenditure is saved by Lakshmi and Meenakshi, and the ratio of their savings is 4 : 9, then the ratio of their incomes is",
+    "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nThere are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a\nball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball\nhaving a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\nThe following additional information is known:\n1. B1 and B6 each made a ping on H4, but B5 did not.\n2. B4 made a ping on H3, but B1 did not.\n3. All balls, except B3, made pings on H1.\n4. None of the balls, except B2, made a ping on H2.\n\nThe ratio of expenditures of Lakshmi and Meenakshi is 2 : 3, and the ratio of income of Lakshmi to expenditure of Meenakshi is 6 : 7. If excess of income over expenditure is saved by Lakshmi and Meenakshi, and the ratio of their savings is 4 : 9, then the ratio of their incomes is",
     "explanation": "Taking expenditures 2k and 3k, Lakshmi's income is (6/7)(3k) = 18k/7 so her saving is 4k/7 and Meenakshi's saving 9k/7, giving her income 30k/7; the income ratio is 18:30 = 3:5.",
     "status": "verified",
     "in_syllabus": true,
@@ -178,11 +137,11 @@
       "number": 67,
       "file": "sources/cat/2025/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2025/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2025/key-slot-II.pdf",
       "printed_number": 67,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -207,7 +166,7 @@
     "id": "cat-2025-s2-q50",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "The set of all real values of x for which (x2 - |x + 9| + x) > 0, is",
+    "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nThere are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a\nball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball\nhaving a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\nThe following additional information is known:\n1. B1 and B6 each made a ping on H4, but B5 did not.\n2. B4 made a ping on H3, but B1 did not.\n3. All balls, except B3, made pings on H1.\n4. None of the balls, except B2, made a ping on H2.\n\nThe set of all real values of $ x $ for which $ \\left( x ^ { 2 } - | x + 9 | + x \\right) > 0 $, is",
     "explanation": "For x >= -9 the expression is x^2-9 > 0, giving x < -3 or x > 3; for x < -9 it is (x+1)^2+8 > 0 always, so the set is (-inf,-3) union (3,inf).",
     "status": "verified",
     "in_syllabus": true,
@@ -220,11 +179,11 @@
       "number": 50,
       "file": "sources/cat/2025/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2025/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2025/key-slot-II.pdf",
       "printed_number": 50,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -249,7 +208,7 @@
     "id": "cat-2025-s2-q65",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "An item with a cost price of Rs. 1650 is sold at a certain discount on a fixed marked price to earn a profit of 20% on the cost price. If the discount was doubled, the profit would have been Rs. 110. The rate of discount, in percentage, at which the profit percentage would be equal to the rate of discount, is nearest to",
+    "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nThere are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a\nball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball\nhaving a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\nThe following additional information is known:\n1. B1 and B6 each made a ping on H4, but B5 did not.\n2. B4 made a ping on H3, but B1 did not.\n3. All balls, except B3, made pings on H1.\n4. None of the balls, except B2, made a ping on H2.\n\nAn item with a cost price of Rs. 1650 is sold at a certain discount on a fixed marked price to earn a profit of 20% on the cost price. If the discount was doubled, the profit would have been Rs. 110. The rate of discount, in percentage, at which the profit percentage would be equal to the rate of discount, is nearest to",
     "explanation": "From 1980 = MP(1-d) and 1760 = MP(1-2d) we get d = 10% and MP = 2200; setting profit% = discount% gives (550-2200r)/1650 = r, so r = 1/7 = 14.3%, nearest 14.",
     "status": "verified",
     "in_syllabus": true,
@@ -262,11 +221,11 @@
       "number": 65,
       "file": "sources/cat/2025/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2025/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2025/key-slot-II.pdf",
       "printed_number": 65,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -291,7 +250,7 @@
     "id": "cat-2025-s2-q47",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "The equations 3x2-5x + p = 0 and 2x2 - 2x + q = 0 have one common root. The sum of the other roots of these two equations is 8 1 2 2 8 3 2 3",
+    "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nThere are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a\nball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball\nhaving a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\nThe following additional information is known:\n1. B1 and B6 each made a ping on H4, but B5 did not.\n2. B4 made a ping on H3, but B1 did not.\n3. All balls, except B3, made pings on H1.\n4. None of the balls, except B2, made a ping on H2.\n\nThe equations $ 3 x ^ { 2 } - 5 x + p = 0 $ and $ 2 x ^ { 2 } - 2 x + q = 0 $ have one common root. The sum of the other roots of these two equations is",
     "explanation": "With the common root alpha: 3a^2-5a+p=0 and 2a^2-2a+q=0 give 4alpha = 2p-3q, so alpha = (2p-3q)/4; the other roots are 5/3-alpha and 1-alpha, whose sum is 8/3 - 2alpha = 8/3 - p + 3q/2.",
     "status": "verified",
     "in_syllabus": true,
@@ -304,11 +263,11 @@
       "number": 47,
       "file": "sources/cat/2025/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2025/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2025/key-slot-II.pdf",
       "printed_number": 47,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -332,7 +291,7 @@
     "id": "cat-2025-s2-q57",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "A mixture of coffee and cocoa, 16% of which is coffee, costs Rs 240 per kg. Another mixture of coffee and cocoa, of which 36% is coffee, costs Rs 320 per kg. If a new mixture of coffee and cocoa costs Rs 376 per kg, then the quantity, in kg, of coffee in 10 kg of this new mixture is",
+    "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nThere are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a\nball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball\nhaving a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\nThe following additional information is known:\n1. B1 and B6 each made a ping on H4, but B5 did not.\n2. B4 made a ping on H3, but B1 did not.\n3. All balls, except B3, made pings on H1.\n4. None of the balls, except B2, made a ping on H2.\n\nA mixture of coffee and cocoa, 16% of which is coffee, costs Rs 240 per kg. Another mixture of coffee and cocoa, of which 36% is coffee, costs Rs 320 per kg. If a new mixture of coffee and cocoa costs Rs 376 per kg, then the quantity, in kg, of coffee in 10 kg of this new mixture is",
     "explanation": "Solving 0.16C + 0.84K = 240 and 0.36C + 0.64K = 320 gives pure coffee at Rs 576/kg and cocoa at Rs 176/kg; a mixture at Rs 376/kg is 50% coffee, so 10 kg holds 5 kg of coffee.",
     "status": "verified",
     "in_syllabus": true,
@@ -345,11 +304,11 @@
       "number": 57,
       "file": "sources/cat/2025/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2025/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2025/key-slot-II.pdf",
       "printed_number": 57,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -374,7 +333,7 @@
     "id": "cat-2025-s2-q55",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "A loan of Rs 1000 is fully repaid by two installments of Rs 530 and Rs 594, paid at the end of first and second year, respectively. If the interest is compounded annually, then the rate of interest, in percentage, is",
+    "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nThere are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a\nball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball\nhaving a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\nThe following additional information is known:\n1. B1 and B6 each made a ping on H4, but B5 did not.\n2. B4 made a ping on H3, but B1 did not.\n3. All balls, except B3, made pings on H1.\n4. None of the balls, except B2, made a ping on H2.\n\nA loan of Rs 1000 is fully repaid by two installments of Rs 530 and Rs 594, paid at the end of first and second year, respectively. If the interest is compounded annually, then the rate of interest, in percentage, is",
     "explanation": "530/(1+r) + 594/(1+r)^2 = 1000 gives r = 0.08, i.e. 8% (check: 530/1.08 + 594/1.1664 = 490.74 + 509.26 = 1000).",
     "status": "verified",
     "in_syllabus": true,
@@ -387,11 +346,11 @@
       "number": 55,
       "file": "sources/cat/2025/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2025/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2025/key-slot-II.pdf",
       "printed_number": 55,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -415,8 +374,8 @@
   {
     "id": "cat-2025-s2-q62",
     "subject": "qa",
-    "chapter": "arithmetic",
-    "stem": "In a ∆ABC, points D and E are on the sides BC and AC, respectively. BE and AD intersect at point T such that AD : AT = 4 : 3, and BE : BT = 5 : 4. Point F lies on AC such that DF is parallel to BE. Then, BD : CD is",
+    "chapter": "geometry",
+    "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nThere are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a\nball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball\nhaving a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\nThe following additional information is known:\n1. B1 and B6 each made a ping on H4, but B5 did not.\n2. B4 made a ping on H3, but B1 did not.\n3. All balls, except B3, made pings on H1.\n4. None of the balls, except B2, made a ping on H2.\n\nIn a $ \\triangle A B C $, points D and E are on the sides BC and AC , respectively. BE and AD intersect at point T such that $ \\mathrm { AD } : A T = 4 : 3 $, and $ \\mathrm { BE } : \\mathrm { BT } = 5 : 4 $. Point F lies on AC such that DF is parallel to BE . Then, $ \\mathrm { BD } : \\mathrm { CD } $ is",
     "explanation": "With AT:TD = 3:1 and BT:TE = 4:1, mass points give (mB+mC)/mA = 3 and (mA+mC)/mB = 4, so mC:mB = 11:4, hence BD:DC = 11:4.",
     "status": "verified",
     "in_syllabus": true,
@@ -429,11 +388,11 @@
       "number": 62,
       "file": "sources/cat/2025/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2025/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2025/key-slot-II.pdf",
       "printed_number": 62,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -457,7 +416,7 @@
     "id": "cat-2025-s2-q51",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "A certain amount of money was divided among Pinu, Meena, Rinu and Seema. Pinu received 20% of the total amount and Meena received 40% of the remaining amount. If Seema received 20% less than Pinu, the ratio of the amounts received by Pinu and Rinu is",
+    "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nThere are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a\nball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball\nhaving a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\nThe following additional information is known:\n1. B1 and B6 each made a ping on H4, but B5 did not.\n2. B4 made a ping on H3, but B1 did not.\n3. All balls, except B3, made pings on H1.\n4. None of the balls, except B2, made a ping on H2.\n\nA certain amount of money was divided among Pinu, Meena, Rinu and Seema. Pinu received 20% of the total amount and Meena received 40% of the remaining amount. If Seema received 20% less than Pinu, the ratio of the amounts received by Pinu and Rinu is",
     "explanation": "Pinu gets 0.2T, Meena 0.4(0.8T)=0.32T, Seema 0.8(0.2T)=0.16T, so Rinu gets 0.32T; Pinu:Rinu = 0.2:0.32 = 5:8.",
     "status": "verified",
     "in_syllabus": true,
@@ -470,11 +429,11 @@
       "number": 51,
       "file": "sources/cat/2025/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2025/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2025/key-slot-II.pdf",
       "printed_number": 51,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -495,10 +454,52 @@
     "answer": 1
   },
   {
+    "id": "cat-2025-s2-q59",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nThere are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a\nball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball\nhaving a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\nThe following additional information is known:\n1. B1 and B6 each made a ping on H4, but B5 did not.\n2. B4 made a ping on H3, but B1 did not.\n3. All balls, except B3, made pings on H1.\n4. None of the balls, except B2, made a ping on H2.\n\nThe average number of copies of a book sold per day by a shopkeeper is 60 in the initial seven days and 63 in the initial eight days, after the book launch. On the ninth day, she sells 11 copies less than the eighth day, and the average number of copies sold per day from second day to ninth day becomes 66. The number of copies sold on the first day of the book launch is",
+    "explanation": "Sum of the first seven days = 7 x 60 = 420; sum of the first eight days = 8 x 63 = 504, so day 8 = 84. Day 9 = 84 - 11 = 73. Sum of all nine days = 504 + 73 = 577. The average from day 2 to day 9 is 66, so those eight days total 528, giving day 1 = 577 - 528 = 49 copies.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 2",
+      "year": 2025,
+      "version": "Slot 2",
+      "number": 59,
+      "file": "sources/cat/2025/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-slot-II.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-slot-II.pdf",
+      "printed_number": 59,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "49",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "49"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
     "id": "cat-2025-s2-q56",
     "subject": "qa",
     "chapter": "geometry",
-    "stem": "Two tangents drawn from a point $ P $ touch a circle with center $ O $ at points $ Q $ and $ R $. Points $ A $ and $ B $ lie on $ P Q $ and $ P R $, respectively, such that $ A B $ is also a tangent to the same circle. If $ \\angle A O B = 50 ^ { \\circ } $, then $ \\angle A P B $, in degrees, equals",
+    "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nThere are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a\nball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball\nhaving a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\nThe following additional information is known:\n1. B1 and B6 each made a ping on H4, but B5 did not.\n2. B4 made a ping on H3, but B1 did not.\n3. All balls, except B3, made pings on H1.\n4. None of the balls, except B2, made a ping on H2.\n\nTwo tangents drawn from a point $ P $ touch a circle with center $ O $ at points $ Q $ and $ R $. Points $ A $ and $ B $ lie on $ P Q $ and $ P R $, respectively, such that $ A B $ is also a tangent to the same circle. If $ \\angle A O B = 50 ^ { \\circ } $, then $ \\angle A P B $, in degrees, equals",
     "explanation": "The circle is tangent to PQ and PR at Q, R and also to AB, so O is the ex-centre opposite P of triangle PAB: angle AOB = 90 - P/2 = 50 -> P = 80.",
     "status": "verified",
     "in_syllabus": true,
@@ -511,11 +512,11 @@
       "number": 56,
       "file": "sources/cat/2025/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2025/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2025/key-slot-II.pdf",
       "printed_number": 56,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
@@ -538,10 +539,92 @@
     }
   },
   {
+    "id": "cat-2025-s2-q52",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nThere are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a\nball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball\nhaving a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\nThe following additional information is known:\n1. B1 and B6 each made a ping on H4, but B5 did not.\n2. B4 made a ping on H3, but B1 did not.\n3. All balls, except B3, made pings on H1.\n4. None of the balls, except B2, made a ping on H2.\n\nAnkita is twice as efficient as Bipin, while Bipin is twice as efficient as Chandan. All three of them start together on a job, and Bipin leaves the job after 20 days. If the job got completed in 60 days, the number of days needed by Chandan to complete the job alone, is",
+    "explanation": "Ankita is twice as efficient as Bipin, Bipin twice as efficient as Chandan. Let Chandan's rate be c; then Bipin 2c and Ankita 4c. In 60 days Ankita and Chandan work 60 x 4c + 60 x c = 300c; Bipin leaves after 20 days, working 20 x 2c = 40c. Total work = 340c + 40c = 380c, so Chandan alone needs 380 days.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 2",
+      "year": 2025,
+      "version": "Slot 2",
+      "number": 52,
+      "file": "sources/cat/2025/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-slot-II.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-slot-II.pdf",
+      "printed_number": 52,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "a blind solve typed '380', the key says '340'; the key stands",
+      "blind_solve": "380",
+      "solver_agrees": []
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "340"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2025-s2-q64",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nThere are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a\nball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball\nhaving a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\nThe following additional information is known:\n1. B1 and B6 each made a ping on H4, but B5 did not.\n2. B4 made a ping on H3, but B1 did not.\n3. All balls, except B3, made pings on H1.\n4. None of the balls, except B2, made a ping on H2.\n\nRita and Sneha can row a boat at 5 km/h and 6 km/h in still water, respectively. In a river flowing with a constant velocity, Sneha takes 48 minutes more to row 14 km upstream than to row the same distance downstream. If Rita starts from a certain location in the river, and returns downstream to the same location, taking a total of 100 minutes, then the total distance, in km, Rita will cover is",
+    "explanation": "Sneha (6 km/h) takes 48 min = 0.8 h longer upstream than downstream over 14 km: 14/(6 - v) - 14/(6 + v) = 0.8 -> 28v/(36 - v^2) = 0.8 -> v^2 + 35v - 36 = 0 -> v = 1 km/h. Rita (5 km/h) rows upstream at 4 km/h and back downstream at 6 km/h; total time 100 min = 5/3 h for a round trip of 2d km: d/4 + d/6 = 5/3 -> 5d/12 = 5/3 -> d = 4 km. Total distance covered = 2 x 4 = 8 km.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 2",
+      "year": 2025,
+      "version": "Slot 2",
+      "number": 64,
+      "file": "sources/cat/2025/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-slot-II.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-slot-II.pdf",
+      "printed_number": 64,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "8",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "8"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
     "id": "cat-2025-s2-q66",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "The sum of digits of the number $ ( 625 ) ^ { 65 } \\times ( 128 ) ^ { 36 } $, is",
+    "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nThere are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a\nball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball\nhaving a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\nThe following additional information is known:\n1. B1 and B6 each made a ping on H4, but B5 did not.\n2. B4 made a ping on H3, but B1 did not.\n3. All balls, except B3, made pings on H1.\n4. None of the balls, except B2, made a ping on H2.\n\nThe sum of digits of the number $ ( 625 ) ^ { 65 } \\times ( 128 ) ^ { 36 } $, is",
     "explanation": "625^65 x 128^36 = 5^260 x 2^252 = 10^252 x 5^8 = 10^252 x 390625 -> digit sum 3+9+0+6+2+5 = 25.",
     "status": "verified",
     "in_syllabus": true,
@@ -554,11 +637,11 @@
       "number": 66,
       "file": "sources/cat/2025/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2025/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2025/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2025/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2025/key-slot-II.pdf",
       "printed_number": 66,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
@@ -574,6 +657,130 @@
     "selection": "typed",
     "accepted_text": [
       "25"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2025-s2-q58",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nThere are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a\nball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball\nhaving a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\nThe following additional information is known:\n1. B1 and B6 each made a ping on H4, but B5 did not.\n2. B4 made a ping on H3, but B1 did not.\n3. All balls, except B3, made pings on H1.\n4. None of the balls, except B2, made a ping on H2.\n\nIf a, b, c and d are integers such that their sum is 46, then the minimum possible value of (a - b)2 + (a- c)2 + (a - d)2 is",
+    "explanation": "Minimise (a-b)^2 + (a-c)^2 + (a-d)^2 with a+b+c+d = 46, integers. Zero would need a = b = c = d = 46/4, not an integer. Taking a = 15 and b = 15, c = 15, d = 16 gives sum 46 and value 0 + 0 + 1 = 1. Hence the minimum is 1.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 2",
+      "year": 2025,
+      "version": "Slot 2",
+      "number": 58,
+      "file": "sources/cat/2025/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-slot-II.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-slot-II.pdf",
+      "printed_number": 58,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "a blind solve typed '1', the key says '2'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1",
+      "solver_agrees": []
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "2"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2025-s2-q61",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nThere are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a\nball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball\nhaving a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\nThe following additional information is known:\n1. B1 and B6 each made a ping on H4, but B5 did not.\n2. B4 made a ping on H3, but B1 did not.\n3. All balls, except B3, made pings on H1.\n4. None of the balls, except B2, made a ping on H2.\n\nSuppose a, b, c are three distinct natural number, such that 3ac = 8(a + b). Then, the smallest possible value of 3a + 2b + c is",
+    "explanation": "3ac = 8(a + b) with a, b, c distinct natural numbers; minimise 3a + 2b + c. From b = a(3c - 8)/8 we need 8 | a(3c - 8). Trying small a: a = 1 needs 3c = 8(1 + b), so b = 2 gives c = 8 -> 3 + 4 + 8 = 15; a = 2 needs 3c = 4(2 + b), so b = 1 gives c = 4 -> 6 + 2 + 4 = 12 (and 3ac = 24 = 8(a + b)); a = 3 forces b = 6, c = 8 -> 29; a = 4 gives b = 5, c = 6 -> 28. No smaller value exists, so the minimum is 12 (a = 2, b = 1, c = 4).",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 2",
+      "year": 2025,
+      "version": "Slot 2",
+      "number": 61,
+      "file": "sources/cat/2025/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-slot-II.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-slot-II.pdf",
+      "printed_number": 61,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "12",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "12"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2025-s2-q68",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "DIRECTIONS for questions 43-46: Read the information given below and answer the question that follows.\nThere are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4.\nEach ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a\nball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a \"ping\". Any ball\nhaving a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping.\nThe following additional information is known:\n1. B1 and B6 each made a ping on H4, but B5 did not.\n2. B4 made a ping on H3, but B1 did not.\n3. All balls, except B3, made pings on H1.\n4. None of the balls, except B2, made a ping on H2.\n\nIf m and n are integers such that (m + 2n) 92m + n) = 27, then the maximum possible value of 2m - 3n is",
+    "explanation": "For infinitely many solutions the second equation must be a multiple of the first: (2p + q, p + 2q) = k(2, 3) and k x 5 = 15, so k = 3. Hence 2p + q = 6 and p + 2q = 9, giving p = 1, q = 4. Then (p + q)^2 - (p - q)^2 = 4pq = 4 x 1 x 4 = 16.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2025 Slot 2",
+      "year": 2025,
+      "version": "Slot 2",
+      "number": 68,
+      "file": "sources/cat/2025/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2025/key-slot-II.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2025/key-slot-II.pdf",
+      "printed_number": 68,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2025",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2025'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "a blind solve typed '16', the key says '17'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "16",
+      "solver_agrees": []
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "17"
     ],
     "scoring": {
       "correct": 3,

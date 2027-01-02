@@ -3,7 +3,7 @@
     "id": "cat-2024-s2-q48",
     "subject": "qa",
     "chapter": "numbers",
-    "stem": "When 3333 is divide by 11, the remainder is",
+    "stem": "DIRECTION for the question 42 to 46: Read the information given below and answer the question that\nfollows\nEight gymnastics players numbered 1 through 8 underwent a training camp where they were coached by three\ncoaches - Xena, Yuki, and Zara. Each coach trained at least two players.\nYuki trained only even numbered players, while Zara trained only odd numbered players.\nAfter the camp, the coaches evaluated the players and gave integer ratings to the respective players trained by\nthem on a scale of 1 to 7, with 1 being the lowest rating and 7 the highest.\nThe following additional information is known.\n1. Xena trained more players than Yuki.\n2. Player-1 and Player-4 were trained by the same coach, while the coaches who trained Player-2, Player-3\nand Player-5 were all different.\n3. Player-5 and Player-7 were trained by the same coach and got the same rating. All other players got a\nunique rating.\n4. The average of the ratings of all the players was 4.\n5. Player-2 got the highest rating.\n6. The average of the ratings of the players trained by Yuki was twice that of the players trained by Xena and\ntwo more than that of the players trained by Zara.\n7. Player-4's rating was double of Player-8's and less than Player-5's.\n\nWhen $3^{333}$ is divided by 11 , the remainder is",
     "explanation": "[31 ] Remainder        3 11 [3 2 ] Remainder        9 11 [3 3 ] Remainder        5 11 [3 4 ] Remainder        4 11 [35 ] Remainder        1 11 3n So, the remainder cycle      is of 5 (3, 9, 5, 4, 1) 11 [3 333 ]                 [3 3 ] Hence, remainder           = remainder           =5 11                      11",
     "status": "verified",
     "in_syllabus": true,
@@ -16,11 +16,11 @@
       "number": 48,
       "file": "sources/cat/2024/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2024/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2024/key-slot-II.pdf",
       "printed_number": 48,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -41,7 +41,7 @@
     "id": "cat-2024-s2-q60",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "If x and y satisfy the equations |x| + x + y = 15 and x + |y| - y = 20, then (x - y) equals",
+    "stem": "DIRECTION for the question 42 to 46: Read the information given below and answer the question that\nfollows\nEight gymnastics players numbered 1 through 8 underwent a training camp where they were coached by three\ncoaches - Xena, Yuki, and Zara. Each coach trained at least two players.\nYuki trained only even numbered players, while Zara trained only odd numbered players.\nAfter the camp, the coaches evaluated the players and gave integer ratings to the respective players trained by\nthem on a scale of 1 to 7, with 1 being the lowest rating and 7 the highest.\nThe following additional information is known.\n1. Xena trained more players than Yuki.\n2. Player-1 and Player-4 were trained by the same coach, while the coaches who trained Player-2, Player-3\nand Player-5 were all different.\n3. Player-5 and Player-7 were trained by the same coach and got the same rating. All other players got a\nunique rating.\n4. The average of the ratings of all the players was 4.\n5. Player-2 got the highest rating.\n6. The average of the ratings of the players trained by Yuki was twice that of the players trained by Xena and\ntwo more than that of the players trained by Zara.\n7. Player-4's rating was double of Player-8's and less than Player-5's.\n\nIf $x$ and $y$ satisfy the equations $|x|+x+y=15$ and $x+|y|-y=20$, then $(x-y)$ equals",
     "explanation": "|x| + x + y = 15 and x + |y| – y = 20 Case I x ≥ 0 and y ≥ 0              Case III x < 0 and y ≥ 0 2x + y = 15 and x = 20              y = 15 and x = 20 (not possible) => y = -25 (not possible) Case II x ≥ 0 and y < 0             Case IV x < 0 and y < 0 2x + y = 15 and x – 2y = 20         y = 15 and x – 2y = 20 4x + 2y = 30 and x – 2y = 20        => x = 50 and y = 15 (not possible) => x = 10 and y = -5 => x – y = 10 – (-5) = 15 Hence, x – y = 15",
     "status": "verified",
     "in_syllabus": true,
@@ -54,11 +54,11 @@
       "number": 60,
       "file": "sources/cat/2024/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2024/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2024/key-slot-II.pdf",
       "printed_number": 60,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -79,7 +79,7 @@
     "id": "cat-2024-s2-q55",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "A function f maps the set of natural numbers to whole numbers, such that f (xy) = f (x) f (y) + f (x) + f (y) for all x, y and f (p) = 1 for every prime number p. Then, the value of f (160000) is",
+    "stem": "DIRECTION for the question 42 to 46: Read the information given below and answer the question that\nfollows\nEight gymnastics players numbered 1 through 8 underwent a training camp where they were coached by three\ncoaches - Xena, Yuki, and Zara. Each coach trained at least two players.\nYuki trained only even numbered players, while Zara trained only odd numbered players.\nAfter the camp, the coaches evaluated the players and gave integer ratings to the respective players trained by\nthem on a scale of 1 to 7, with 1 being the lowest rating and 7 the highest.\nThe following additional information is known.\n1. Xena trained more players than Yuki.\n2. Player-1 and Player-4 were trained by the same coach, while the coaches who trained Player-2, Player-3\nand Player-5 were all different.\n3. Player-5 and Player-7 were trained by the same coach and got the same rating. All other players got a\nunique rating.\n4. The average of the ratings of all the players was 4.\n5. Player-2 got the highest rating.\n6. The average of the ratings of the players trained by Yuki was twice that of the players trained by Xena and\ntwo more than that of the players trained by Zara.\n7. Player-4's rating was double of Player-8's and less than Player-5's.\n\nA function $f$ maps the set of natural numbers to whole numbers, such that $f(x y)=f(x) f(y)+f(x)+f(y)$ for all $x, y$ and $f(p)=1$ for every prime number $p$. Then, the value of $f(160000)$ is",
     "explanation": "f(xy) = f(x) f(y) + f(x) + f(y) Given, f(p) = 1 where p is a prime number => f(2) = 1 and f(5) = 1 => f(10) = f(2 × 5) = f(2) f(5) + f(2) + f(5) = 1 × 1 + 1 + 1 = 3 => f(100) = f(10 × 10) = f(10) f(10) + f(10) + f(10) = 3 × 3 + 3 + 3 = 15 => f(10000) = f(100 × 100) = f(100) f(100) + f(100) + f(100) = 15 × 15 + 15 + 15 = 255 Now, f(4) = f(2 × 2) = f(2) f(2) + f(2) + f(2) = 1 × 1 + 1 + 1 = 3 => f(16) = f(4 × 4) = f(4) f(4) + f(4) + f(4) = 3 × 3 + 3 + 3 = 15 Now, f(160000) = f(10000 × 16) = f(10000) f(16) + f(10000) + f(16) = 255 × 15 + 255 + 15 = 4095 1  1 1   1   1   1    1   1   1  ",
     "status": "verified",
     "in_syllabus": true,
@@ -92,11 +92,11 @@
       "number": 55,
       "file": "sources/cat/2024/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2024/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2024/key-slot-II.pdf",
       "printed_number": 55,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -117,7 +117,7 @@
     "id": "cat-2024-s2-q68",
     "subject": "qa",
     "chapter": "geometry",
-    "stem": "ABCD is a trapezium in which AB is parallel to CD. The sides AD and BC when extended, intersect at point E. If AB = 2 cm, CD = 1 cm, and perimeter of ABCD is 6 cm, then the perimeter, in cm, of ∆AEB is",
+    "stem": "DIRECTION for the question 42 to 46: Read the information given below and answer the question that\nfollows\nEight gymnastics players numbered 1 through 8 underwent a training camp where they were coached by three\ncoaches - Xena, Yuki, and Zara. Each coach trained at least two players.\nYuki trained only even numbered players, while Zara trained only odd numbered players.\nAfter the camp, the coaches evaluated the players and gave integer ratings to the respective players trained by\nthem on a scale of 1 to 7, with 1 being the lowest rating and 7 the highest.\nThe following additional information is known.\n1. Xena trained more players than Yuki.\n2. Player-1 and Player-4 were trained by the same coach, while the coaches who trained Player-2, Player-3\nand Player-5 were all different.\n3. Player-5 and Player-7 were trained by the same coach and got the same rating. All other players got a\nunique rating.\n4. The average of the ratings of all the players was 4.\n5. Player-2 got the highest rating.\n6. The average of the ratings of the players trained by Yuki was twice that of the players trained by Xena and\ntwo more than that of the players trained by Zara.\n7. Player-4's rating was double of Player-8's and less than Player-5's.\n\n$A B C D$ is a trapezium in which $A B$ is parallel to $C D$. The sides $A D$ and $B C$ when extended, intersect at point $E$. If $A B=2 \\mathrm{ cm}, C D=1 \\mathrm{ cm}$, and perimeter of $A B C D$ is 6 cm , then the perimeter, in cm , of $\\triangle A E B$ is",
     "explanation": "Given perimeter of trapezium ABCD = 6 => AB + BC + CD + DA = 6                                   E Let BC = y and DA = x => 2 + y + 1 + x = 6 => x + y = 3                                         x           y Since, AB//CD and CD = 1/2 AB => D is mid-points of AE                         D         1        C and C is mid-point of BE So, DE = x = AD And CE = y = BC                               x                       y Perimeter of AEB = AB + BE + AE = 2 + 2y + 2x                              A                            B 2 = 2 + 2(x + y) = 8 units",
     "status": "verified",
     "in_syllabus": true,
@@ -130,11 +130,11 @@
       "number": 68,
       "file": "sources/cat/2024/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2024/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2024/key-slot-II.pdf",
       "printed_number": 68,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -155,7 +155,7 @@
     "id": "cat-2024-s2-q47",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "A company has 40 employees whose names are listed in a certain order. In the year 2022, the average bonus of the first 30 employees was Rs. 40000, of the last 30 employees was Rs. 60000, and of the first 10 and last 10 employees together was Rs. 50000. Next year, the average bonus of the first 10 employees increased by 100%, of the last 10 employees increased by 200% and of the remaining employees was unchanged. Then, the average bonus, in rupees, of all the 40 employees together in the year 2023 was",
+    "stem": "DIRECTION for the question 42 to 46: Read the information given below and answer the question that\nfollows\nEight gymnastics players numbered 1 through 8 underwent a training camp where they were coached by three\ncoaches - Xena, Yuki, and Zara. Each coach trained at least two players.\nYuki trained only even numbered players, while Zara trained only odd numbered players.\nAfter the camp, the coaches evaluated the players and gave integer ratings to the respective players trained by\nthem on a scale of 1 to 7, with 1 being the lowest rating and 7 the highest.\nThe following additional information is known.\n1. Xena trained more players than Yuki.\n2. Player-1 and Player-4 were trained by the same coach, while the coaches who trained Player-2, Player-3\nand Player-5 were all different.\n3. Player-5 and Player-7 were trained by the same coach and got the same rating. All other players got a\nunique rating.\n4. The average of the ratings of all the players was 4.\n5. Player-2 got the highest rating.\n6. The average of the ratings of the players trained by Yuki was twice that of the players trained by Xena and\ntwo more than that of the players trained by Zara.\n7. Player-4's rating was double of Player-8's and less than Player-5's.\n\nA company has 40 employees whose names are listed in a certain order. In the year 2022, the average bonus of the first 30 employees was Rs. 40000, of the last 30 employees was Rs. 60000, and of the first 10 and last 10 employees together was Rs. 50000. Next year, the average bonus of the first 10 employees increased by 100%, of the last 10 employees increased by 200% and of the remaining employees was unchanged. Then, the average bonus, in rupees, of all the 40 employees together in the year 2023 was",
     "explanation": "In 2022, Let the sum of employees (1-10) = a Let the sum of employees (11-30) = b Let the sum of employees (31-40) = c Given a + b = 30 × 40000 = 12 lakhs and b + c = 30 × 60000 = 18 lakhs Also given, a + c = 20 × 50000 = 10 lakhs Adding all 3 equations, 2 (a + b + c) = 40 lakhs => a + b + c = 20 lakhs Solving, a = 2 lakhs, b = 10 lakhs and c = 8 lakhs Now, if average is increased by certain percentage, sum will also increased by the same percentage In 2023, Actual CAT 2024      29 Slot - II",
     "status": "verified",
     "in_syllabus": true,
@@ -168,11 +168,11 @@
       "number": 47,
       "file": "sources/cat/2024/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2024/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2024/key-slot-II.pdf",
       "printed_number": 47,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -193,7 +193,7 @@
     "id": "cat-2024-s2-q52",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "Anil invests Rs 22000 for 6 years in a scheme with 4% interest per annum, compounded half-yearly. Separately, Sunil invests a certain amount in the same scheme for 5 years, and then reinvests the entire amount he receives at the end of 5 years, for one year at 10% simple interest. If the amounts received by both at the end of 6 years are equal, then the initial investment, in rupees, made by Sunil is",
+    "stem": "DIRECTION for the question 42 to 46: Read the information given below and answer the question that\nfollows\nEight gymnastics players numbered 1 through 8 underwent a training camp where they were coached by three\ncoaches - Xena, Yuki, and Zara. Each coach trained at least two players.\nYuki trained only even numbered players, while Zara trained only odd numbered players.\nAfter the camp, the coaches evaluated the players and gave integer ratings to the respective players trained by\nthem on a scale of 1 to 7, with 1 being the lowest rating and 7 the highest.\nThe following additional information is known.\n1. Xena trained more players than Yuki.\n2. Player-1 and Player-4 were trained by the same coach, while the coaches who trained Player-2, Player-3\nand Player-5 were all different.\n3. Player-5 and Player-7 were trained by the same coach and got the same rating. All other players got a\nunique rating.\n4. The average of the ratings of all the players was 4.\n5. Player-2 got the highest rating.\n6. The average of the ratings of the players trained by Yuki was twice that of the players trained by Xena and\ntwo more than that of the players trained by Zara.\n7. Player-4's rating was double of Player-8's and less than Player-5's.\n\nAnil invests Rs 22000 for 6 years in a scheme with 4% interest per annum, compounded half-yearly. Separately, Sunil invests a certain amount in the same scheme for 5 years, and then reinvests the entire amount he receives at the end of 5 years, for one year at 10% simple interest. If the amounts received by both at the end of 6 years are equal, then the initial investment, in rupees, made by Sunil is",
     "explanation": "62  (4 / 2)  Amount received by Anil = 22000 1                      = 22000 (1.02)12   100  Let the amount invested by Sunil = P 52              1  (4 / 2)                10  Amount received by Sunil = P1                    1      = P (1.02)10 (1.1)       100            100  Given, 22000 (1.02)12 = P (1.02)10 (1.1) Solving, P = Rs 20808",
     "status": "verified",
     "in_syllabus": true,
@@ -206,11 +206,11 @@
       "number": 52,
       "file": "sources/cat/2024/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2024/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2024/key-slot-II.pdf",
       "printed_number": 52,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -231,7 +231,7 @@
     "id": "cat-2024-s2-q61",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "The roots α, β of the equation 3x2 + λx - 1 = 0, satisfy   15.  2 2 The value of (α3 + β3)2, is",
+    "stem": "DIRECTION for the question 42 to 46: Read the information given below and answer the question that\nfollows\nEight gymnastics players numbered 1 through 8 underwent a training camp where they were coached by three\ncoaches - Xena, Yuki, and Zara. Each coach trained at least two players.\nYuki trained only even numbered players, while Zara trained only odd numbered players.\nAfter the camp, the coaches evaluated the players and gave integer ratings to the respective players trained by\nthem on a scale of 1 to 7, with 1 being the lowest rating and 7 the highest.\nThe following additional information is known.\n1. Xena trained more players than Yuki.\n2. Player-1 and Player-4 were trained by the same coach, while the coaches who trained Player-2, Player-3\nand Player-5 were all different.\n3. Player-5 and Player-7 were trained by the same coach and got the same rating. All other players got a\nunique rating.\n4. The average of the ratings of all the players was 4.\n5. Player-2 got the highest rating.\n6. The average of the ratings of the players trained by Yuki was twice that of the players trained by Xena and\ntwo more than that of the players trained by Zara.\n7. Player-4's rating was double of Player-8's and less than Player-5's.\n\nThe roots $\\alpha, \\beta$ of the equation $3 x^2+\\lambda x-1=0$, satisfy $\\frac{1}{\\alpha^2}+\\frac{1}{\\beta^2}=15$. The value of $\\left(\\alpha^3+\\beta^3\\right)^2$, is",
     "explanation": "Given, 3x2 + λx – 1 = 0 α + β = -λ/3 and αβ = -1/3 1     1  2  15  2   2  2  15  2 2 (  ) 2  2  15 () 2 ( / 3) 2  2(1 / 3)  15 (1 / 3) 2 Actual CAT 2024 32 Slot - II",
     "status": "verified",
     "in_syllabus": true,
@@ -244,11 +244,11 @@
       "number": 61,
       "file": "sources/cat/2024/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2024/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2024/key-slot-II.pdf",
       "printed_number": 61,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -269,7 +269,7 @@
     "id": "cat-2024-s2-q54",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "A bus starts at 9 am and follows a fixed route every day. One day, it traveled at a constant speed of 60 km per hour and reached its destination 3.5 hours later than its scheduled arrival time. Next day, it traveled two-thirds of its route in one-third of its total scheduled travel time, and the remaining part of the route at 40 km per hour to reach just on time. The scheduled arrival time of the bus is",
+    "stem": "DIRECTION for the question 42 to 46: Read the information given below and answer the question that\nfollows\nEight gymnastics players numbered 1 through 8 underwent a training camp where they were coached by three\ncoaches - Xena, Yuki, and Zara. Each coach trained at least two players.\nYuki trained only even numbered players, while Zara trained only odd numbered players.\nAfter the camp, the coaches evaluated the players and gave integer ratings to the respective players trained by\nthem on a scale of 1 to 7, with 1 being the lowest rating and 7 the highest.\nThe following additional information is known.\n1. Xena trained more players than Yuki.\n2. Player-1 and Player-4 were trained by the same coach, while the coaches who trained Player-2, Player-3\nand Player-5 were all different.\n3. Player-5 and Player-7 were trained by the same coach and got the same rating. All other players got a\nunique rating.\n4. The average of the ratings of all the players was 4.\n5. Player-2 got the highest rating.\n6. The average of the ratings of the players trained by Yuki was twice that of the players trained by Xena and\ntwo more than that of the players trained by Zara.\n7. Player-4's rating was double of Player-8's and less than Player-5's.\n\nA bus starts at 9 am and follows a fixed route every day. One day, it traveled at a constant speed of 60 km per hour and reached its destination 3.5 hours later than its scheduled arrival time. Next day, it traveled two-thirds of its route in one-third of its total scheduled travel time, and the remaining part of the route at 40 km per hour to reach just on time. The scheduled arrival time of the bus is",
     "explanation": "Let the usual time taken = t hours Given, distance, d = 60 × (t + 3.5) Next day, 2d/3 of the distance covered in t/3 of the time Remaining distance, d/3 = 40 × 2t/3 => d = 80t => 80t = 60t + 210 => t = 10.5 hours The usual scheduled arrival time = 9 AM + 10.5 hrs = 7:30 PM",
     "status": "verified",
     "in_syllabus": true,
@@ -282,11 +282,11 @@
       "number": 54,
       "file": "sources/cat/2024/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2024/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2024/key-slot-II.pdf",
       "printed_number": 54,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -307,7 +307,7 @@
     "id": "cat-2024-s2-q59",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "Three circles of equal radii touch (but not cross) each other externally. Two other circles, X and Y, are drawn such that both touch (but not cross) each of the three previous circles. If the radius of X is more than that of Y, the ratio of the radii of X and Y is",
+    "stem": "DIRECTION for the question 42 to 46: Read the information given below and answer the question that\nfollows\nEight gymnastics players numbered 1 through 8 underwent a training camp where they were coached by three\ncoaches - Xena, Yuki, and Zara. Each coach trained at least two players.\nYuki trained only even numbered players, while Zara trained only odd numbered players.\nAfter the camp, the coaches evaluated the players and gave integer ratings to the respective players trained by\nthem on a scale of 1 to 7, with 1 being the lowest rating and 7 the highest.\nThe following additional information is known.\n1. Xena trained more players than Yuki.\n2. Player-1 and Player-4 were trained by the same coach, while the coaches who trained Player-2, Player-3\nand Player-5 were all different.\n3. Player-5 and Player-7 were trained by the same coach and got the same rating. All other players got a\nunique rating.\n4. The average of the ratings of all the players was 4.\n5. Player-2 got the highest rating.\n6. The average of the ratings of the players trained by Yuki was twice that of the players trained by Xena and\ntwo more than that of the players trained by Zara.\n7. Player-4's rating was double of Player-8's and less than Player-5's.\n\nThree circles of equal radii touch (but not cross) each other externally. Two other circles, $X$ and $Y$, are drawn such that both touch (but not cross) each of the three previous circles. If the radius of $X$ is more than that of $Y$, the ratio of the radii of $X$ and $Y$ is",
     "explanation": "The given shape can be drawn as follows. Due to symmetry, the center of both the circles X and Y coincides at O (let) Let the radius of e circles of equal radii = R Let the radius of smaller circle Y = OA And radius of larger circle X = OC = OA + AC = OA + 2R Also, joining the center of 3 circles having radius R forms an equilateral triangle with each side = 2R",
     "status": "verified",
     "in_syllabus": true,
@@ -320,11 +320,11 @@
       "number": 59,
       "file": "sources/cat/2024/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2024/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2024/key-slot-II.pdf",
       "printed_number": 59,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -345,7 +345,7 @@
     "id": "cat-2024-s2-q50",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "A vessel contained a certain amount of a solution of acid and water. When 2 litres of water was added to it, the new solution had 50% acid concentration. When 15 litres of acid was further added to this new solution, the final solution had 80% acid concentration. The ratio of water and acid in the original solution was",
+    "stem": "DIRECTION for the question 42 to 46: Read the information given below and answer the question that\nfollows\nEight gymnastics players numbered 1 through 8 underwent a training camp where they were coached by three\ncoaches - Xena, Yuki, and Zara. Each coach trained at least two players.\nYuki trained only even numbered players, while Zara trained only odd numbered players.\nAfter the camp, the coaches evaluated the players and gave integer ratings to the respective players trained by\nthem on a scale of 1 to 7, with 1 being the lowest rating and 7 the highest.\nThe following additional information is known.\n1. Xena trained more players than Yuki.\n2. Player-1 and Player-4 were trained by the same coach, while the coaches who trained Player-2, Player-3\nand Player-5 were all different.\n3. Player-5 and Player-7 were trained by the same coach and got the same rating. All other players got a\nunique rating.\n4. The average of the ratings of all the players was 4.\n5. Player-2 got the highest rating.\n6. The average of the ratings of the players trained by Yuki was twice that of the players trained by Xena and\ntwo more than that of the players trained by Zara.\n7. Player-4's rating was double of Player-8's and less than Player-5's.\n\nA vessel contained a certain amount of a solution of acid and water. When 2 litres of water was added to it, the new solution had 50% acid concentration. When 15 litres of acid was further added to this new solution, the final solution had 80% acid concentration. The ratio of water and acid in the original solution was",
     "explanation": "Let the initial water = w and initial acid = a Given, a = 50% (a + w + 2) => a = w + 2 Also, a + 15 = 80% (a + 15 + w + 2) => 5a + 75 = 8a + 60 => a = 5 and w = 3 Hence, initially water : acid = 3 : 5",
     "status": "verified",
     "in_syllabus": true,
@@ -358,11 +358,11 @@
       "number": 50,
       "file": "sources/cat/2024/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2024/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2024/key-slot-II.pdf",
       "printed_number": 50,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -375,7 +375,7 @@
       "4 : 5",
       "3 : 5",
       "5 : 3",
-      "5 : 4"
+      "5 : 4                   1          1"
     ],
     "answer": 1
   },
@@ -383,7 +383,7 @@
     "id": "cat-2024-s2-q63",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "When Rajesh's age was same as the present age of Garima, the ratio of their ages was 3 : 2. When Garima's age becomes the same as the present age of Rajesh, the ratio of the ages of Rajesh and Garima will become",
+    "stem": "DIRECTION for the question 42 to 46: Read the information given below and answer the question that\nfollows\nEight gymnastics players numbered 1 through 8 underwent a training camp where they were coached by three\ncoaches - Xena, Yuki, and Zara. Each coach trained at least two players.\nYuki trained only even numbered players, while Zara trained only odd numbered players.\nAfter the camp, the coaches evaluated the players and gave integer ratings to the respective players trained by\nthem on a scale of 1 to 7, with 1 being the lowest rating and 7 the highest.\nThe following additional information is known.\n1. Xena trained more players than Yuki.\n2. Player-1 and Player-4 were trained by the same coach, while the coaches who trained Player-2, Player-3\nand Player-5 were all different.\n3. Player-5 and Player-7 were trained by the same coach and got the same rating. All other players got a\nunique rating.\n4. The average of the ratings of all the players was 4.\n5. Player-2 got the highest rating.\n6. The average of the ratings of the players trained by Yuki was twice that of the players trained by Xena and\ntwo more than that of the players trained by Zara.\n7. Player-4's rating was double of Player-8's and less than Player-5's.\n\nWhen Rajesh's age was same as the present age of Garima, the ratio of their ages was 3 : 2. When Garima's age becomes the same as the present age of Rajesh, the ratio of the ages of Rajesh and Garima will become",
     "explanation": "Let the present age of Rajesh and Garima be R and G respectively Also, let Rajesh’s age was same as present age of Garima x years ago => x = R – G => G = R – x Rx 3  Gx 2 => 2G = 3G – 3x => G = 3x and R = 4x Now, Garima’s age becomes present age of Rajesh R  x 5x 5 Required ratio =           G  x 4x 4",
     "status": "verified",
     "in_syllabus": true,
@@ -396,11 +396,11 @@
       "number": 63,
       "file": "sources/cat/2024/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2024/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2024/key-slot-II.pdf",
       "printed_number": 63,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
@@ -421,7 +421,7 @@
     "id": "cat-2024-s2-q53",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "Amal and Vimal together can complete a task in 150 days, while Vimal and Sunil together can complete the same task in 100 days. Amal starts working on the task and works for 75 days, then Vimal takes over and works for 135 days. Finally, Sunil takes over and completes the remaining task in 45 days. If Amal had started the task alone and worked on all days, Vimal had worked on every second day, and Sunil had worked on every third day, then the number of days required to complete the task would have been",
+    "stem": "DIRECTION for the question 42 to 46: Read the information given below and answer the question that\nfollows\nEight gymnastics players numbered 1 through 8 underwent a training camp where they were coached by three\ncoaches - Xena, Yuki, and Zara. Each coach trained at least two players.\nYuki trained only even numbered players, while Zara trained only odd numbered players.\nAfter the camp, the coaches evaluated the players and gave integer ratings to the respective players trained by\nthem on a scale of 1 to 7, with 1 being the lowest rating and 7 the highest.\nThe following additional information is known.\n1. Xena trained more players than Yuki.\n2. Player-1 and Player-4 were trained by the same coach, while the coaches who trained Player-2, Player-3\nand Player-5 were all different.\n3. Player-5 and Player-7 were trained by the same coach and got the same rating. All other players got a\nunique rating.\n4. The average of the ratings of all the players was 4.\n5. Player-2 got the highest rating.\n6. The average of the ratings of the players trained by Yuki was twice that of the players trained by Xena and\ntwo more than that of the players trained by Zara.\n7. Player-4's rating was double of Player-8's and less than Player-5's.\n\nAmal and Vimal together can complete a task in 150 days, while Vimal and Sunil together can complete the same task in 100 days. Amal starts working on the task and works for 75 days, then Vimal takes over and works for 135 days. Finally, Sunil takes over and completes the remaining task in 45 days. If Amal had started the task alone and worked on all days, Vimal had worked on every second day, and Sunil had worked on every third day, then the number of days required to complete the task would have been",
     "explanation": "a + v = 1/150, v + s = 1/100 and 75a + 135v + 45s = 1 -> v = 1/300, a = 1/300, s = 1/150. Alternating schedule: in 6 days Amal works 6 days, Vimal 3, Sunil 2 -> 13/300 of the job per 6 days; 138 days give 299/300 and day 139 adds Amal's 1/300 -> 139 days.",
     "status": "verified",
     "in_syllabus": true,
@@ -434,11 +434,11 @@
       "number": 53,
       "file": "sources/cat/2024/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2024/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2024/key-slot-II.pdf",
       "printed_number": 53,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
@@ -464,7 +464,7 @@
     "id": "cat-2024-s2-q58",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "Bina incurs 19% loss when she sells a product at Rs. 4860 to Shyam, who in turn sells this product to Hari. If Bina would have sold this product to Shyam at the purchase price of Hari, she would have obtained 17% profit. Then, the profit, in rupees, made by Shyam is",
+    "stem": "DIRECTION for the question 42 to 46: Read the information given below and answer the question that\nfollows\nEight gymnastics players numbered 1 through 8 underwent a training camp where they were coached by three\ncoaches - Xena, Yuki, and Zara. Each coach trained at least two players.\nYuki trained only even numbered players, while Zara trained only odd numbered players.\nAfter the camp, the coaches evaluated the players and gave integer ratings to the respective players trained by\nthem on a scale of 1 to 7, with 1 being the lowest rating and 7 the highest.\nThe following additional information is known.\n1. Xena trained more players than Yuki.\n2. Player-1 and Player-4 were trained by the same coach, while the coaches who trained Player-2, Player-3\nand Player-5 were all different.\n3. Player-5 and Player-7 were trained by the same coach and got the same rating. All other players got a\nunique rating.\n4. The average of the ratings of all the players was 4.\n5. Player-2 got the highest rating.\n6. The average of the ratings of the players trained by Yuki was twice that of the players trained by Xena and\ntwo more than that of the players trained by Zara.\n7. Player-4's rating was double of Player-8's and less than Player-5's.\n\nBina incurs 19% loss when she sells a product at Rs. 4860 to Shyam, who in turn sells this product to Hari. If Bina would have sold this product to Shyam at the purchase price of Hari, she would have obtained 17% profit. Then, the profit, in rupees, made by Shyam is",
     "explanation": "Bina's cost = 4860/0.81 = 6000; at Hari's purchase price (1.17 x 6000 = 7020) Shyam bought at 4860 and sold at 7020, so his profit = 2160.",
     "status": "verified",
     "in_syllabus": true,
@@ -477,11 +477,11 @@
       "number": 58,
       "file": "sources/cat/2024/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2024/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2024/key-slot-II.pdf",
       "printed_number": 58,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
@@ -507,7 +507,7 @@
     "id": "cat-2024-s2-q64",
     "subject": "qa",
     "chapter": "counting",
-    "stem": "P, Q, R and S are four towns. One can travel between P and Q along 3 direct paths, between Q and S along 4 direct paths, and between P and R along 4 direct paths. There is no direct path between P and S, while there are few direct paths between Q and R, and between R and S. One can travel from P to S either via Q, or via R, or via Q followed by R, respectively, in exactly 62 possible ways. One can also travel from Q to R either directly, or via P, or via S, in exactly 27 possible ways. Then, the number of direct paths between Q and R is",
+    "stem": "DIRECTION for the question 42 to 46: Read the information given below and answer the question that\nfollows\nEight gymnastics players numbered 1 through 8 underwent a training camp where they were coached by three\ncoaches - Xena, Yuki, and Zara. Each coach trained at least two players.\nYuki trained only even numbered players, while Zara trained only odd numbered players.\nAfter the camp, the coaches evaluated the players and gave integer ratings to the respective players trained by\nthem on a scale of 1 to 7, with 1 being the lowest rating and 7 the highest.\nThe following additional information is known.\n1. Xena trained more players than Yuki.\n2. Player-1 and Player-4 were trained by the same coach, while the coaches who trained Player-2, Player-3\nand Player-5 were all different.\n3. Player-5 and Player-7 were trained by the same coach and got the same rating. All other players got a\nunique rating.\n4. The average of the ratings of all the players was 4.\n5. Player-2 got the highest rating.\n6. The average of the ratings of the players trained by Yuki was twice that of the players trained by Xena and\ntwo more than that of the players trained by Zara.\n7. Player-4's rating was double of Player-8's and less than Player-5's.\n\nP, Q, R and S are four towns. One can travel between P and Q along 3 direct paths, between Q and S along 4 direct paths, and between P and R along 4 direct paths. There is no direct path between P and S, while there are few direct paths between Q and R, and between R and S. One can travel from P to S either via Q, or via R, or via Q followed by R, respectively, in exactly 62 possible ways. One can also travel from Q to R either directly, or via P, or via S, in exactly 27 possible ways. Then, the number of direct paths between Q and R is",
     "explanation": "P to S: 12 + 4r + 3qr = 62; Q to R: q + 12 + 4r = 27 -> q(3r-1) = 35 and 4r = 15 - q; the only non-negative solution is q = 7 (r = 2).",
     "status": "verified",
     "in_syllabus": true,
@@ -520,11 +520,11 @@
       "number": 64,
       "file": "sources/cat/2024/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2024/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2024/key-slot-II.pdf",
       "printed_number": 64,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
@@ -550,7 +550,7 @@
     "id": "cat-2024-s2-q57",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "A fruit seller has a stock of mangoes, bananas and apples with at least one fruit of each type. At the beginning of a day, the number of mangoes make up 40% of his stock. That day, he sells half of the mangoes, 96 bananas and 40% of the apples. At the end of the day, he ends up selling 50% of the fruits. The smallest possible total number of fruits in the stock at the beginning of the day is",
+    "stem": "DIRECTION for the question 42 to 46: Read the information given below and answer the question that\nfollows\nEight gymnastics players numbered 1 through 8 underwent a training camp where they were coached by three\ncoaches - Xena, Yuki, and Zara. Each coach trained at least two players.\nYuki trained only even numbered players, while Zara trained only odd numbered players.\nAfter the camp, the coaches evaluated the players and gave integer ratings to the respective players trained by\nthem on a scale of 1 to 7, with 1 being the lowest rating and 7 the highest.\nThe following additional information is known.\n1. Xena trained more players than Yuki.\n2. Player-1 and Player-4 were trained by the same coach, while the coaches who trained Player-2, Player-3\nand Player-5 were all different.\n3. Player-5 and Player-7 were trained by the same coach and got the same rating. All other players got a\nunique rating.\n4. The average of the ratings of all the players was 4.\n5. Player-2 got the highest rating.\n6. The average of the ratings of the players trained by Yuki was twice that of the players trained by Xena and\ntwo more than that of the players trained by Zara.\n7. Player-4's rating was double of Player-8's and less than Player-5's.\n\nA fruit seller has a stock of mangoes, bananas and apples with at least one fruit of each type. At the beginning of a day, the number of mangoes make up 40% of his stock. That day, he sells half of the mangoes, 96 bananas and 40% of the apples. At the end of the day, he ends up selling 50% of the fruits. The smallest possible total number of fruits in the stock at the beginning of the day is",
     "explanation": "Same as the CAT 2023 fruit-seller question: smallest total stock 340 (mangoes 136, apples 15, bananas 189).",
     "status": "verified",
     "in_syllabus": true,
@@ -563,11 +563,11 @@
       "number": 57,
       "file": "sources/cat/2024/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2024/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2024/key-slot-II.pdf",
       "printed_number": 57,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
@@ -593,7 +593,7 @@
     "id": "cat-2024-s2-q65",
     "subject": "qa",
     "chapter": "geometry",
-    "stem": "The coordinates of the three vertices of a triangle are: (1, 2), (7, 2), and (1, 10). Then the radius of the incircle of the triangle is",
+    "stem": "DIRECTION for the question 42 to 46: Read the information given below and answer the question that\nfollows\nEight gymnastics players numbered 1 through 8 underwent a training camp where they were coached by three\ncoaches - Xena, Yuki, and Zara. Each coach trained at least two players.\nYuki trained only even numbered players, while Zara trained only odd numbered players.\nAfter the camp, the coaches evaluated the players and gave integer ratings to the respective players trained by\nthem on a scale of 1 to 7, with 1 being the lowest rating and 7 the highest.\nThe following additional information is known.\n1. Xena trained more players than Yuki.\n2. Player-1 and Player-4 were trained by the same coach, while the coaches who trained Player-2, Player-3\nand Player-5 were all different.\n3. Player-5 and Player-7 were trained by the same coach and got the same rating. All other players got a\nunique rating.\n4. The average of the ratings of all the players was 4.\n5. Player-2 got the highest rating.\n6. The average of the ratings of the players trained by Yuki was twice that of the players trained by Xena and\ntwo more than that of the players trained by Zara.\n7. Player-4's rating was double of Player-8's and less than Player-5's.\n\nThe coordinates of the three vertices of a triangle are: (1, 2), (7, 2), and (1, 10). Then the radius of the incircle of the triangle is",
     "explanation": "Right triangle with legs 6 and 8, hypotenuse 10; inradius = (6+8-10)/2 = 2.",
     "status": "verified",
     "in_syllabus": true,
@@ -606,11 +606,11 @@
       "number": 65,
       "file": "sources/cat/2024/slot-2/2iim-Quant.html",
       "page": 0,
-      "key_file": "sources/cat/2024/key-hitbullseye.pdf"
+      "key_file": "sources/cat/2024/key-slot-II.pdf"
     },
     "checks": {
       "key_official": true,
-      "key_source": "sources/cat/2024/key-hitbullseye.pdf",
+      "key_source": "sources/cat/2024/key-slot-II.pdf",
       "printed_number": 65,
       "printed_option_order": "hitbullseye booklet, Actual CAT 2024",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",

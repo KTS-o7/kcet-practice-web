@@ -76,6 +76,48 @@
     "answer": 3
   },
   {
+    "id": "cat-2023-s1-q28",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Faculty members in a management school can belong to one of four departments - Finance and Accounting (F&A), Marketing and Strategy (M&S), Operations and Quants (O&Q) and Behaviour and Human Resources (B&H). The numbers of faculty members in F&A, M&S, O&Q and B&H departments are 9, 7, 5 and 3 respectively.\n\nProf. Pakrasi, Prof. Qureshi, Prof. Ramaswamy and Prof. Samuel are four members of the school's faculty who were candidates for the post of the Dean of the school. Only one of the candidates was from O&Q.\n\nEvery faculty member, including the four candidates, voted for the post. In each department, all the faculty members who were not candidates voted for the same candidate. The rules for the election are listed below.\n\n1. There cannot be more than two candidates from a single department.\n\n2. A candidate cannot vote for himself/herself.\n\n3. Faculty members cannot vote for a candidate from their own department.\n\nAfter the election, it was observed that Prof. Pakrasi received 3 votes, Prof. Qureshi received 14 votes, Prof. Ramaswamy received 6 votes and Prof. Samuel received 1 vote. Prof. Pakrasi voted for Prof. Ramaswamy, Prof. Qureshi for Prof. Samuel, Prof. Ramaswamy for Prof. Qureshi and Prof. Samuel for Prof. Pakrasi.\n\nWhat best can be concluded about the candidate from O&Q?",
+    "explanation": "Window ACs are 25% of all the ACs sold, 6 Window Non-inverter and 36 Split Inverter ACs were sold, and 20% of the inverter ACs were Window: 9 = 0.2(9+36), so there were 15 Window ACs and 60 ACs in all. Window counts are forced: D1 = 5 (its Split count is twice its Window count, i.e. 10), D2 = 6, D3 = 2, D4 = 2 (D2 sold three times D3's and D4's Window ACs, D2 and D3 alone sold the 6 Window Non-inverters, 4 and 2, and every dealer sold at least two Window ACs). With D1 selling 13 inverter ACs (5 Window inverter + 8 Split inverter) and Split inverter counts of y for D3 and D4 and 2y for D2, 8 + 4y = 36 gives y = 7: D3 = 7, D4 = 7, D2 = 14. Totals: D1 = 15 ACs, D3 = 12 ACs, D2 = 20 + s, D4 = 9 + (4 - s), where s is D2's share of the 4 Split Non-inverters outside D1 and D3. The claim that D1 and D3 together sold more ACs (15 + 12 = 27) than D2 and D4 (20 + s + 9 + 4 - s = 33) therefore never holds, so it is necessarily false. The other statements do hold: D2 (at least 20) sold the most, and D1 and D3 sold an equal number of Split ACs (10 each); D4's Split count (7 + its share of 4) may or may not exceed D3's 10.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 1",
+      "year": 2023,
+      "version": "Slot 1",
+      "number": 28,
+      "file": "sources/cat/2023/slot-1/2iim-DILR.html",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 28,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the option",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "It was either Prof. Ramaswamy or Prof. Samuel.",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "options": [
+      "It was Prof. Ramaswamy.",
+      "It was Prof. Samuel.",
+      "It was either Prof. Pakrasi or Prof. Qureshi.",
+      "It was either Prof. Ramaswamy or Prof. Samuel."
+    ],
+    "answer": 3
+  },
+  {
     "id": "cat-2023-s1-q29",
     "subject": "dilr",
     "chapter": "logical-reasoning",
@@ -301,7 +343,7 @@
       "F1",
       "E2",
       "E1",
-      "F2"
+      "F2 Section : Quantitative Ability"
     ],
     "answer": 2
   },
@@ -608,7 +650,7 @@
     "id": "cat-2023-s1-q43",
     "subject": "dilr",
     "chapter": "data-interpretation",
-    "stem": "What is the maximum possible quoted price (in lakhs of Rs.) for a vacant house in Column-E?",
+    "stem": "Some of the houses are occupied. The remaining ones are vacant and are the only ones available for sale.\nThe road adjacency value of a house is the number of its sides adjacent to a road. For example, the road adjacency values of C2,\nF2, and B1 are 2, 1, and 0, respectively. The neighbour count of a house is the number of sides of that house adjacent to\noccupied houses in the same block. For example, E1 and C1 can have the maximum possible neighbour counts of 3 and 2,\nrespectively.\nThe base price of a vacant house is Rs. 10 lakhs if the house does not have a parking space, and Rs. 12 lakhs if it does. The\nquoted price (in lakhs of Rs.) of a vacant house is calculated as (base price) + 5 × (road adjacency value) + 3 × (neighbour\ncount).\nThe following information is also known.\n1. The maximum quoted price of a house in Block XX is Rs. 24 lakhs. The minimum quoted price of a house in block YY is Rs. 15\nlakhs, and one such house is in Column-E.\n2. Row-1 has two occupied houses, one in each block.\n3. Both houses in Column-E are vacant. Each of Column-D and Column-F has at least one occupied house.\n4. There is only one house with parking space in Block YY.\nHow many houses are vacant in Block XX? (in numerial value)\n\nWhat is the maximum possible quoted price (in lakhs of Rs.) for a vacant house in Column-E?",
     "explanation": "In Block YY, E1 is the single house with a parking space (it is the 15-lakh house: 12 + 3x1) and the only parking space, so E2 gets no parking. E2's quoted price = 10 + 5x1 (front road) + 3x(neighbours). F1 is occupied and D2 is occupied (Column D needs an occupied house as D1 is vacant), so E2 can have at most 2 occupied neighbours -> 10+5+6 = 21.",
     "status": "verified",
     "in_syllabus": true,
@@ -648,5 +690,45 @@
       "correct": 3,
       "wrong": 0
     }
+  },
+  {
+    "id": "cat-2023-s1-q25",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "Faculty members in a management school can belong to one of four departments - Finance and Accounting (F&A), Marketing and Strategy (M&S), Operations and Quants (O&Q) and Behaviour and Human Resources (B&H). The numbers of faculty members in F&A, M&S, O&Q and B&H departments are 9, 7, 5 and 3 respectively. Prof. Pakrasi, Prof. Qureshi, Prof. Ramaswamy and Prof. Samuel are four members of the school's faculty who were candidates for the post of the Dean of the school. Only one of the candidates was from O&Q. Every faculty member, including the four candidates, voted for the post. In each department, all the faculty members who were not candidates voted for the same candidate. The rules for the election are listed below.",
+    "explanation": "Vote counts after removing the four candidates' own votes (P voted for R, Q for S, R for Q, S for P) leave the non-candidate votes at P = 2, Q = 13, R = 5, S = 0, to be supplied by whole departments (9 + 7 + 5 + 3 = 24 faculty). The only workable split is F&A 9 and O&Q 4 voting for Q (13), M&S 5 voting for R (5) and B&H 2 voting for P (2), which forces M&S to hold two candidates, and the rules (no vote for a candidate from one's own department, plus P for R, Q for S, R for Q, S for P) then force those two to be Pakrasi and Qureshi.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2023 Slot 1",
+      "year": 2023,
+      "version": "Slot 1",
+      "number": 25,
+      "file": "sources/cat/2023/booklet-hitbullseye.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2023/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2023/key-hitbullseye.pdf",
+      "printed_number": 25,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2023",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2023'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "the wording and the options are read from the printed booklet a blind solve chose 'Prof. Pakrasi and Prof. Qureshi', the key says 'Faculty members cannot vote for a candidate from their own d'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "Prof. Pakrasi and Prof. Qureshi",
+      "solver_agrees": []
+    },
+    "options": [
+      "There cannot be more than two candidates from a single department.",
+      "A candidate cannot vote for himself/herself.",
+      "Faculty members cannot vote for a candidate from their own department. After the election, it was observed that Prof. Pakrasi received 3 votes, Prof. Qureshi received 14 votes, Prof. Ramaswamy received 6 votes and Prof. Samuel received 1 vote. Prof. Pakrasi voted for Prof. Ramaswamy, Prof. Qureshi for Prof. Samuel, Prof. Ramaswamy for Prof. Qureshi and Prof. Samuel for Prof. Pakrasi. Which two candidates can belong to the same department?",
+      "Prof. Ramaswamy and Prof. Samuel"
+    ],
+    "answer": 2
   }
 ]

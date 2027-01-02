@@ -3,7 +3,7 @@
     "id": "cat-2022-s2-q66",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "If a and b are non-negative real numbers such that a + 2b = 6, then the average of the maximum and minimum possible values of (a + b) is",
+    "stem": "If $a$ and $b$ are non-negative real numbers such that $a+2 b=6$, then the average of the maximum and minimum possible values of $(a+b)$ is",
     "explanation": "With a + 2b = 6 and a, b >= 0, a + b is maximised at 6 (b = 0) and minimised at 3 (a = 0), so the average of the extremes is (6 + 3)/2 = 4.5.",
     "status": "verified",
     "in_syllabus": true,
@@ -44,7 +44,7 @@
     "id": "cat-2022-s2-q47",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "Manu earns Rs. 4000 per month and wants to save an average of Rs. 550 per month in a year. In the first nine months, his monthly expense was Rs. 3500, and he foresees that, tenth month onward, his monthly expense will increase to Rs. 3700. In order to meet his yearly savings target, his monthly earnings, in rupees, from the tenth month onward should be",
+    "stem": "Manu earns ₹4000 per month and wants to save an average of ₹550 per month in a year. In the first nine months, his monthly expense was ₹3500, and he foresees that, tenth month onward, his monthly expense will increase to ₹3700. In order to meet his yearly savings target, his monthly earnings, in rupees, from the tenth month onward should be",
     "explanation": "Annual savings target = 12 x 550 = 6600; first 9 months save 4000 - 3500 = 500 each, i.e. 4500; the last 3 months must save (6600 - 4500)/3 = 700, so earnings = 3700 + 700 = 4400.",
     "status": "verified",
     "in_syllabus": true,
@@ -126,7 +126,7 @@
     "id": "cat-2022-s2-q57",
     "subject": "qa",
     "chapter": "arithmetic",
-    "stem": "On day one, there are 100 particles in laboratory experiment. On day n, where n ≥ 2, one out of every n particles produces another particle. If the total number of particles in the laboratory experiment increases to 1000 on day m, then m equals.",
+    "stem": "On day one, there are 100 particles in a laboratory experiment. On day $n$, where $n \\geq 2$, one out of every $n$ particles produces another particle. If the total number of particles in the laboratory experiment increases to 1000 on day $m$, then $m$ equals",
     "explanation": "Each day the population multiplies by (n+1)/n, so from day 1 to day m the total is 100 x (m+1)/2; setting this to 1000 gives m = 19.",
     "status": "verified",
     "in_syllabus": true,
@@ -249,7 +249,7 @@
     "id": "cat-2022-s2-q61",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "For some natural number n, assume that (15,000)! is divisible by (n!)!. The largest possible value of n is",
+    "stem": "For some natural number $n$, assume that $(15,000)$ ! is divisible by $(n !) !$. The largest possible value of $n$ is",
     "explanation": "m! divides N! only when m <= N, so we need n! <= 15000; 7! = 5040 <= 15000 while 8! = 40320 > 15000, so the largest n is 7.",
     "status": "verified",
     "in_syllabus": true,
@@ -331,7 +331,7 @@
     "id": "cat-2022-s2-q63",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "Consider the arithmetic progression 3, 7, 11, ….. and let An denote the sum of the first n 1 25 terms of this progression. Then the value of  An is 25 n1",
+    "stem": "Consider the arithmetic progression $3,7,11, \\ldots$ and let $A_n$ denote the sum of the first $n$ terms of this progression. Then the value of $\\frac{1}{25} \\sum_{n=1}^{25} A_n$ is",
     "explanation": "A_n = 2n^2 + n, so sum over n = 1..25 is 2 x (25x26x51/6) + 325 = 11050 + 325 = 11375, and 11375/25 = 455.",
     "status": "verified",
     "in_syllabus": true,
@@ -372,7 +372,7 @@
     "id": "cat-2022-s2-q45",
     "subject": "qa",
     "chapter": "algebra",
-    "stem": "Let f(x) be quadratic polynomial in x such that f (x) ≥ 0 for all real numbers x. if f(2) = 0 and f(4) = 6, then f(-2) is equal to",
+    "stem": "Let $f(x)$ be a quadratic polynomial in $x$ such that $f(x) \\geq 0$ for all real numbers $x$. If $f(2)=0$ and $f(4)=6$, then $f(-2)$ is equal to",
     "explanation": "f(x) >= 0 with f(2) = 0 forces a double root at 2, so f(x) = a(x-2)^2; f(4) = 4a = 6 gives a = 1.5, hence f(-2) = 1.5 x 16 = 24.",
     "status": "verified",
     "in_syllabus": true,
@@ -413,7 +413,7 @@
     "id": "cat-2022-s2-q54",
     "subject": "qa",
     "chapter": "geometry",
-    "stem": "The length of each side of an equilateral triangle ABC is 3cm. Let D be a point on BC such that the area of triangle ADC is half the area of triangle ABD. Then the length of AD, in cm, is",
+    "stem": "The length of each side of an equilateral triangle $\\mathrm{ABC}$ is $3 \\mathrm{ cm}$. Let $\\mathrm{D}$ be a point on $\\mathrm{BC}$ such that the area of triangle $\\mathrm{ADC}$ is half the area of triangle $\\mathrm{ABD}$. Then the length of $\\mathrm{AD}$, in $\\mathrm{cm}$, is",
     "explanation": "Area(ADC) = half of Area(ABD) with common altitude from A gives DC = 1 and BD = 2; placing B(0,0), C(3,0), A(1.5, 3√3/2), D(2,0) gives AD^2 = 0.25 + 27/4 = 7.",
     "status": "verified",
     "in_syllabus": true,
@@ -490,5 +490,299 @@
       "20"
     ],
     "answer": 1
+  },
+  {
+    "id": "cat-2022-s2-q48",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Working alone, the times taken by Anu, Tanu and Manu to complete any job are in the ratio 5 : 8 : 10. They accept a job which they can finish in 4 days if they all work together for 8 hours per day. However, Anu and Tanu work together for the first 6 days, working 6 hours 40 minutes per day. Then, the number of hours that Manu will take to complete the remaining job working alone is",
+    "explanation": "Times in ratio 5:8:10, and together they finish in 4 days x 8 hours = 32 hours, so 1/5k + 1/8k + 1/10k = 1/32 gives k = 13.6; Anu 68 h, Tanu 108.8 h, Manu 136 h. Anu+Tanu rate = 1/68 + 1/108.8 = 13/544 job per hour. Over 6 days x 6h40m = 40 hours they do 40 x 13/544 = 520/544, leaving 24/544 = 3/68 of the job. Manu's rate is 1/136 per hour, so he needs (3/68) x 136 = 6 hours.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 2",
+      "year": 2022,
+      "version": "Slot 2",
+      "number": 48,
+      "file": "sources/cat/2022/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 48,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "6",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "6"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2022-s2-q51",
+    "subject": "qa",
+    "chapter": "arithmetic",
+    "stem": "Regular polygons A and B have number of sides in the ratio 1 : 2 and interior angles in the ratio 3 : 4. Then the number of sides of B equals",
+    "explanation": "Let A have n sides and B have 2n. Interior angles ratio = ((n-2)/n) / ((2n-2)/(2n)) = (n-2)/(n-1) = 3/4, so 4n - 8 = 3n - 3, giving n = 5. Hence B has 10 sides.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 2",
+      "year": 2022,
+      "version": "Slot 2",
+      "number": 51,
+      "file": "sources/cat/2022/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 51,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "10",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "10"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2022-s2-q62",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "The average of a non-decreasing sequence of $N$ numbers $a_1, a_2, \\ldots, a_N$ is 300 . If $a_1$ is replaced by $6 a_1$, the new average becomes 400 . Then, the number of possible values of $a_1$ is",
+    "explanation": "Sum = 300N; after replacing a1 by 6a1 the sum is 300N + 5a1 = 400N, so a1 = 20N. Since the sequence is non-decreasing, a1 is the minimum, so a1 <= 300 (the average), giving N <= 15; N = 1 is impossible since then a1 would have to equal both 300 and 20. Every N from 2 to 15 is achievable (e.g. remaining terms equal and >= a1), giving a1 in {40, 60, ..., 300}, i.e. 14 possible values.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 2",
+      "year": 2022,
+      "version": "Slot 2",
+      "number": 62,
+      "file": "sources/cat/2022/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 62,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "14",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "14"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2022-s2-q65",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "The number of distinct integer values of $n$ satisfying $\\frac{4-\\log _2 n}{3-\\log _4 n}\\lt0$, is",
+    "explanation": "Let x = log2 n, so log4 n = x/2 and the inequality is (4 - x)/(3 - x/2) < 0 (with n != 64). The expression is negative only when 4 < x < 6, i.e. 16 < n < 64. The integers 17 to 63 give 63 - 17 + 1 = 47 values.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 2",
+      "year": 2022,
+      "version": "Slot 2",
+      "number": 65,
+      "file": "sources/cat/2022/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 65,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "47",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "47"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2022-s2-q50",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "In an examination, there were 75 questions. 3 marks were awarded for each correct answer, 1 mark was deducted for each wrong answer and 1 mark was awarded for each unattempted question. Rayan scored a total of 97 marks in the examination. If the number of unattempted questions was higher than the number of attempted questions, then the maximum number of correct answers that Rayan could have given in the examination is",
+    "explanation": "Let C, W, U be correct, wrong, unattempted. C + W + U = 75 and 3C - W + U = 97, so 4C + 2U = 172, i.e. 2C + U = 86. Unattempted > attempted means U > 75 - U, so U >= 38. To maximise C take the smallest such U: U = 38 (must be even), giving C = (86 - 38)/2 = 24 and W = 13; check 3(24) - 13 + 38 = 97 and 38 > 24 + 13 = 37. Any larger C would force U <= 36, violating the condition.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 2",
+      "year": 2022,
+      "version": "Slot 2",
+      "number": 50,
+      "file": "sources/cat/2022/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 50,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "24",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "24"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2022-s2-q46",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "The number of integer solutions of the equation $\\left(x^2-10\\right)^{\\left(x^2-3 x-10\\right)}=1$ is",
+    "explanation": "A^B = 1 with A = x^2-10 and B = x^2-3x-10. Base = 1: x^2 = 11, no integer x. Base = -1 with even exponent: x^2 = 9 gives x = 3 (B = -10, even) and x = -3 (B = 8, even), both valid. Exponent = 0 with base != 0: x^2-3x-10 = 0 gives x = 5 (base 15) and x = -2 (base -6), both valid. Base 0 needs x^2 = 10, not an integer. So four integer solutions: -3, -2, 3, 5.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 2",
+      "year": 2022,
+      "version": "Slot 2",
+      "number": 46,
+      "file": "sources/cat/2022/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 46,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "4",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "4"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2022-s2-q60",
+    "subject": "qa",
+    "chapter": "algebra",
+    "stem": "Mr. Pinto invests one-fifth of his capital at 6%, one-third at 10% and the remaining at 1%, each rate being simple interest per annum. Then, the minimum number of years required for the cumulative interest income from these investments to equal or exceed his initial capital is",
+    "explanation": "Weighted rate per annum = (1/5)(6) + (1/3)(10) + (7/15)(1) = 1.2 + 3.333 + 0.4667 = 5% (remaining fraction = 1 - 1/5 - 1/3 = 7/15). Simple interest of 5% per year on the capital equals the capital in 100/5 = 20 years, so the minimum number of years is 20.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2022 Slot 2",
+      "year": 2022,
+      "version": "Slot 2",
+      "number": 60,
+      "file": "sources/cat/2022/slot-2/2iim-Quant.html",
+      "page": 0,
+      "key_file": "sources/cat/2022/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2022/key-hitbullseye.pdf",
+      "printed_number": 60,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2022",
+      "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
+      "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2022'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "blind_solve": "20",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "20"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
   }
 ]

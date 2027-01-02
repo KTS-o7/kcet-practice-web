@@ -2,8 +2,8 @@
   {
     "id": "cat-2017-s1-q59",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "If the underlying principle is to be satisfied in such a way that the journey between any two cities can be performed using only direct (non-stop) flights, then the minimum number of direct flights to be scheduled is:",
+    "chapter": "data-interpretation",
+    "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nIf the underlying principle is to be satisfied in such a way that the journey between any two cities can be performed using only direct (non-stop) flights, then the minimum number of direct flights to be scheduled is:",
     "explanation": "For any pair of cities, say A and B, to satisfy the underlying principle, there must be a morning flight from A to B, an evening flight from B to A and a morning flight from B to A and an evening flight from A to B. Only then can a person from A or B travel to B or A and return the same day. Hence, there must be four flights between any pair of cities. Number of ways of selecting two cities from ten cities Hence, the minimum number of flights that must be scheduled = 45 ×4 = 180.",
     "status": "verified",
     "in_syllabus": true,
@@ -40,8 +40,8 @@
   {
     "id": "cat-2017-s1-q60",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "Suppose three of the ten cities are to be developed as hubs. A hub is a city which is connected with every other city by direct flights each way, both in the morning as well as in the evening. The only direct flights which will be scheduled are originating and/or terminating in one of the hubs. Then the minimum number of direct flights that need to be scheduled so that the underlying principle of the airline to serve all the ten cities is met without visiting more than one hub during one trip is:",
+    "chapter": "data-interpretation",
+    "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nSuppose three of the ten cities are to be developed as hubs. A hub is a city which is connected with every other city by direct flights each way, both in the morning as well as in the evening. The only direct flights which will be scheduled are originating and/or terminating in one of the hubs. Then the minimum number of direct flights that need to be scheduled so that the underlying principle of the airline to serve all the ten cities is met without visiting more than one hub during one trip is:",
     "explanation": "Let the ten cities be represented by A through J. Among these ten cities, consider A, B and C to be hubs and the other seven cities to be non-hub cities. It is given that any direct flight should originate and/or terminate at a hub. Consider city D, which not a hub. D should be connected to each of A, B and C. Between D and each of A, B and C, there must be four flights (from the above solution). Hence, from D, there must be 4 × 3 = 12 flights to the three hubs, A, B and C. Similarly, for each of the other six non-hub cities, there must be 12 flights connecting each non-hub city with the three hubs. Hence, a total of 12 ×7 = 84 flights will connect a non-hub city with a hub. In addition to this, the three hubs must be connected amongst themselves. Since there must be four flights between any pair of cities, there must be a total of 4 × 3 = 12 flights connecting any pair of hubs. Hence, the total minimum number of flights that should be scheduled = 84 + 12 = 96.",
     "status": "verified",
     "in_syllabus": true,
@@ -80,8 +80,8 @@
   {
     "id": "cat-2017-s1-q64",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "If all the cars follow the police order, what is the difference in travel time (in minutes) between a car which takes the route A-N- B and a car that takes the route A-M-B?",
+    "chapter": "data-interpretation",
+    "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nIf all the cars follow the police order, what is the difference in travel time (in minutes) between a car which takes the route A-N-B and a car that takes the route A-M-B?",
     "explanation": "Actual CAT 2017 Slot I (Answer Keys) Explanation:- According to the police order 2 cars each would pass through A – M – B and A – N – B. Then time taken through A – M – B = 29.9 and time taken through A – N – B = 30.0 ∴ Difference = 0.1",
     "status": "verified",
     "in_syllabus": true,
@@ -118,8 +118,8 @@
   {
     "id": "cat-2017-s1-q66",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "If all the cars follow the police order, what is the minimum travel time (in minutes) from A to B? (Assume that the police department would never order all the cars to take the same route.)",
+    "chapter": "data-interpretation",
+    "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nA new one-way road is built from M to N. Each car now has three possible routes to travel from A to B: A-M-B, A-N-B and A-M-N-B. On the road from M to N, one car takes 7 minutes and each additional car increases the travel time per car by 1 minute. Assume that any car taking the A-M-N-B route travels the A-M portion at the same time as other cars taking the A-M-B route, and the N-B portion at the same time as other cars taking the A-N-B route. If all the cars follow the police order, what is the minimum travel time (in minutes) from A to B? (Assume that the police department would never order all the cars to take the same route.)",
     "explanation": "When all cars follow the police order the time taken would be A-M-B (1 car) = 12 + 20 = 32 minutes. A-M-N-B (2cars) = 12 + 8 + 12 = 32 minutes. A-N-B (1 car) = 20 + 12 =32 minutes. Section : Quantitative Ability",
     "status": "verified",
     "in_syllabus": true,
@@ -156,8 +156,8 @@
   {
     "id": "cat-2017-s1-q43",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "What best can be concluded about the number of candidates sitting for the separate test for BIE who were at or above the 90th percentile overall in CET?",
+    "chapter": "data-interpretation",
+    "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nWhat best can be concluded about the number of candidates sitting for the separate test for BIE who were at or above the 90th percentile overall in CET?",
     "explanation": "It is given that 200 candidates scored above 90th percentile overall in CET. Let the following Venn diagram represent the number of persons who scored above 80 percentile in CET in each of the three sections: From 1, h = 0. From 2, d + e + f = 150 From 3, a = b = c Since there are a total of 200 candidates, 3a + g = 200 – 150 = 50 From 4, (2a + f) : (2a + e) : (2a + d) = 4 : 2 : 1 Therefore, 6a + (d + e + f) is divisible by 4 + 2 + 1 = 7. Since d + e + f = 150, 6a + 150 is divisible by 7, i.e., 6a + 3 is divisible by 7. Hence, a = 3, 10, 17, . . . Further, since 3a + g = 50, a must be less than 17. Therefore, only two cases are possible for the value of a, i.e., 3 or 10. We can calculate the values of the other variables for the two cases. a = 3 or 10 d = 18 or 10 e = 42 or 40 f = 90 or 100 g = 41 or 20 Among the candidates who are at or above 90th percentile, the candidates who are at or above 80th percentile in at least two sections are selected for AET. Hence, the candidates represented by d, e, f and g are selected for AET. BIE will consider the candidates who are appearing for AET and are at or above 80th percentile in P. Hence, BIE will consider the candidates represented by d, e and g, which can be 104 or 80. BIE will conduct a separate test for the other students who are at or above 80th percentile in P. Given that there are a total of 400 candidates at or above 80th percentile in P, and since there are 104 or 80 candidates at or above 80th percentile in P and are at or above 90th percentile overall, there must be 296 or 320 candidates at or above 80th percentile in P who scored less than 90th percentile overall. The number of candidates sitting for separate test for BIE who were at or above 90th percentile in CET (a) is either 3 or 10.",
     "status": "verified",
     "in_syllabus": true,
@@ -195,7 +195,7 @@
     "id": "cat-2017-s1-q46",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "If the number of candidates who are at or above the 90th percentile overall and also are at or above the 80th percentile in P in CET, is more than 100, how many candidates had to sit for the separate test for BIE?",
+    "stem": "BIE uses a different process for selection. If any candidate is appearing in the AET by AIE, BIE considers their AET score for final\nselection provided the candidate is at or above the 80th percentile in P. Any other candidate at or above the 80th percentile in\nP in CET, but who is not eligible for the AET, is required to appear in a separate test to be conducted by BIE for being\nconsidered for final selection. Altogether, there are 400 candidates this year who are at or above the 80th percentile in P.\nWhat best can be concluded about the number of candidates sitting for the separate test for BIE who were at or above the 90th\npercentile overall in CET?\nA) 3 or 10 B) 10 C) 5 D) 7 or 10\n\nIf the number of candidates who are at or above the 90th percentile overall and also are at or above the 80th percentile in P in CET, is more than 100, how many candidates had to sit for the separate test for BIE?",
     "explanation": "It is given that 200 candidates scored above 90th percentile overall in CET. Let the following Venn diagram represent the number of persons who scored above 80 percentile in CET in each of the three sections: From 1, h = 0. From 2, d + e + f = 150 From 3, a = b = c Since there are a total of 200 candidates, 3a + g = 200 – 150 = 50 From 4, (2a + f) : (2a + e) : (2a + d) = 4 : 2 : 1 Therefore, 6a + (d + e + f) is divisible by 4 + 2 + 1 = 7. Since d + e + f = 150, 6a + 150 is divisible by 7, i.e., 6a + 3 is divisible by 7. Hence, a = 3, 10, 17, . . . Further, since 3a + g = 50, a must be less than 17. Therefore, only two cases are possible for the value of a, i.e., 3 or 10. We can calculate the values of the other variables for the two cases. a = 3 or 10 d = 18 or 10 e = 42 or 40 f = 90 or 100 g = 41 or 20 Among the candidates who are at or above 90th percentile, the candidates who are at or above 80th percentile in at least two sections are selected for AET. Hence, the candidates represented by d, e, f and g are selected for AET. BIE will consider the candidates who are appearing for AET and are at or above 80th percentile in P. Hence, BIE will consider the candidates represented by d, e and g, which can be 104 or 80. BIE will conduct a separate test for the other students who are at or above 80th percentile in P. Given that there are a total of 400 candidates at or above 80th percentile in P, and since there are 104 or 80 candidates at or above 80th percentile in P and are at or above 90th percentile overall, there must be 296 or 320 candidates at or above 80th percentile in P who scored less than 90th percentile overall. Actual CAT 2017 Slot I (Answer Keys) From the given condition, the number of candidates at or above 90th percentile overall and at or above 80th percentile in P in CET = 104. The number of candidates who have to sit for separate test = 296 + 3 = 299",
     "status": "verified",
     "in_syllabus": true,
@@ -232,8 +232,8 @@
   {
     "id": "cat-2017-s1-q35",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "At what time is the order placed by Client 1 completely served?",
+    "chapter": "data-interpretation",
+    "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nAssume that only one client's order can be processed at any given point of time. So, Anish or Bani cannot start preparing a new order while previous order is being prepared. At what time is the order placed by client 1 completely served?",
     "explanation": "As the item which take the maximum time is burger, client 1 will be completely served by 10.00 + 10 minutes = 10.10",
     "status": "verified",
     "in_syllabus": true,
@@ -270,8 +270,8 @@
   {
     "id": "cat-2017-s1-q36",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "At what time is the order placed by Client 3 completely served?",
+    "chapter": "data-interpretation",
+    "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nAssume that only one client's order can be processed at any given point of time. So, Anish or Bani cannot start preparing a new order while previous order is being prepared. At what time is the order placed by client 3 completely served?",
     "explanation": "The time taken for the different clients are Client 1 – 10.00 – 10.10 (burger) Client 2 – 10.10 – 10.15 (fries) Client 3 – 10.15 – 10.25 (burger)",
     "status": "verified",
     "in_syllabus": true,
@@ -308,8 +308,8 @@
   {
     "id": "cat-2017-s1-q37",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "At what time is the order placed by Client 2 completely served?",
+    "chapter": "data-interpretation",
+    "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nSuppose the employees are allowed to process multiple orders at a time, but the preference would be to finish orders of clients who placed their orders earlier. At what time is the order placed by client 2 completely served?",
     "explanation": "When they are allowed to process multiple orders, the time taken would be Client 1 – 10.00 – 10.10 (Anish) Client 2 – 10.05 – 10.10 (Bani) The second client can be served by 10.10",
     "status": "verified",
     "in_syllabus": true,
@@ -346,8 +346,8 @@
   {
     "id": "cat-2017-s1-q38",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "Also assume that the fourth client came in only at 10:35. Between 10:00 and 10:30, for how many minutes is exactly one of the employees idle?",
+    "chapter": "data-interpretation",
+    "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nSuppose the employees are allowed to process multiple orders at a time, but the preference would be to finish orders of clients who placed their orders earlier. Also assume that the fourth client came in only at 10:35. Between 10:00 and 10:30, for how many minutes is exactly one of the employees idle?",
     "explanation": "The time for which exactly one employee would be free would be 10.02 – 10.05 – (Bani) – 3 Minutes. 10.10 – 10.17 (Anish/Bani) – 7 minutes (depending on who prepares the order for client 3. After 10.17 both of them would be free. ∴ One of them would be free for 3 + 7 = 10 minutes.",
     "status": "verified",
     "in_syllabus": true,
@@ -384,8 +384,8 @@
   {
     "id": "cat-2017-s1-q39",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "What percentage of kids from S were studying in P?",
+    "chapter": "data-interpretation",
+    "stem": "A study to look at the early teaming of rural kids was carried out in a number of villages spanning three states, chosen from the North East (NE), the West (W) and the South (S). 50 four-year old kids each were sampled from each of the 150 villages from NE, 250 villages from W arid 200 villages from S. It was found that of the 30000 surveyed feds 55% studied in primary schools run by government (G), 37% in private schools (P) white the remaining 8% did not go to school (O). The kids surveyed were further divided into two groups based on whether their mothers dropped out of school before completing primary education or not. The table below gives the number of kids in different types of schools for mothers who dropped out- of school before completing primary education: G P O Total NE 4200 500 300 5000 W 4200 1900 1200 7300 S 5100 300 300 5700 Total 13500 2700 1800 18000 It is also known that: 1. In S, 60% of the surveyed kids were m G. Moreover, in S, all surveyed kids whose mothers had completed primary education were in school. 2. In NE, among the O kids, 50% had mothers who had dropped out before completing primary education. 3. The number of kids in G in NE was the same as the number of kids in G in W.\n\nWhat percentage of kids from S were studying in P?",
     "explanation": "With the table given for kids in different schools whose mothers had dropped out of school we will be adding another value for each value already present and the new value will represent the number of kids in different types of schools for kids whose mothers completed primary education. G P O Total Dropped Dropped Dropped Completed Completed Completed out out out NE 4200 1050 500 1150 300 300 7500 W 4200 1050 1900 3850 1200 300 12500 S 5100 900 300 3400 300 0 10000 Actual CAT 2017 Slot I (Answer Keys) Total 13,500 3000 2700 8400 1800 600 30000 300 + 3400 = 3700 students out of 10,000 from S were studying in P, i.e., 37%",
     "status": "verified",
     "in_syllabus": true,
@@ -422,8 +422,8 @@
   {
     "id": "cat-2017-s1-q40",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "Among the kids in W whose mothers had completed primary education, how many were not in school?",
+    "chapter": "data-interpretation",
+    "stem": "A study to look at the early teaming of rural kids was carried out in a number of villages spanning three states, chosen from the North East (NE), the West (W) and the South (S). 50 four-year old kids each were sampled from each of the 150 villages from NE, 250 villages from W arid 200 villages from S. It was found that of the 30000 surveyed feds 55% studied in primary schools run by government (G), 37% in private schools (P) white the remaining 8% did not go to school (O). The kids surveyed were further divided into two groups based on whether their mothers dropped out of school before completing primary education or not. The table below gives the number of kids in different types of schools for mothers who dropped out- of school before completing primary education: G P O Total NE 4200 500 300 5000 W 4200 1900 1200 7300 S 5100 300 300 5700 Total 13500 2700 1800 18000 It is also known that: 1. In S, 60% of the surveyed kids were m G. Moreover, in S, all surveyed kids whose mothers had completed primary education were in school. 2. In NE, among the O kids, 50% had mothers who had dropped out before completing primary education. 3. The number of kids in G in NE was the same as the number of kids in G in W.\n\nAmong the kids in W whose mothers had completed primary education, how many were not in school?",
     "explanation": "With the table given for kids in different schools whose mothers had dropped out of school we will be adding another value for each value already present and the new value will represent the number of kids in different types of schools for kids whose mothers completed primary education. G P O Total Dropped Dropped Dropped Completed Completed Completed out out out NE 4200 1050 500 1150 300 300 7500 W 4200 1050 1900 3850 1200 300 12500 S 5100 900 300 3400 300 0 10000 Total 13,500 3000 2700 8400 1800 600 30000 In W, 300 kids whose mothers had completed primary education were not in school.",
     "status": "verified",
     "in_syllabus": true,
@@ -460,8 +460,8 @@
   {
     "id": "cat-2017-s1-q41",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "What number of the surveyed kids now were in G in W?",
+    "chapter": "data-interpretation",
+    "stem": "A study to look at the early teaming of rural kids was carried out in a number of villages spanning three states, chosen from the North East (NE), the West (W) and the South (S). 50 four-year old kids each were sampled from each of the 150 villages from NE, 250 villages from W arid 200 villages from S. It was found that of the 30000 surveyed feds 55% studied in primary schools run by government (G), 37% in private schools (P) white the remaining 8% did not go to school (O). The kids surveyed were further divided into two groups based on whether their mothers dropped out of school before completing primary education or not. The table below gives the number of kids in different types of schools for mothers who dropped out- of school before completing primary education: G P O Total NE 4200 500 300 5000 W 4200 1900 1200 7300 S 5100 300 300 5700 Total 13500 2700 1800 18000 It is also known that: 1. In S, 60% of the surveyed kids were m G. Moreover, in S, all surveyed kids whose mothers had completed primary education were in school. 2. In NE, among the O kids, 50% had mothers who had dropped out before completing primary education. 3. The number of kids in G in NE was the same as the number of kids in G in W.\n\nIn a follow up survey of the same kids two years later, it was found that all the kids were now in school. Of the kids who were not in school earlier, in one region, 25% were in G now, whereas the rest were enrolled in P; in the second region, all such kids were in G now; while in the third region, 50% of such kids had now joined G while the rest had joined P. As a result, in all three regions put together, 50% of the kids who were earlier out of school had joined G. It was also seen that no surveyed kid had changed schools. What number of the surveyed kids now were in G in W?",
     "explanation": "With the table given for kids in different schools whose mothers had dropped out of school we will be adding another value for each value already present and the new value will represent the number of kids in different types of schools for kids whose mothers completed primary education. G P O Total Dropped Dropped Dropped Completed Completed Completed out out out NE 4200 1050 500 1150 300 300 7500 W 4200 1050 1900 3850 1200 300 12500 S 5100 900 300 3400 300 0 10000 Total 13,500 3000 2700 8400 1800 600 30000 As there were initially 2400 students who were not in school and now 1200 of them are in G, with the mentioned percentages the only possibility is 50% of students in W, 25% of students in NE and 100% of students in S who were not going to school shifted to G. ∴ 50% of W = 50% of 1500 = 750 25% of NE = 25% of 600 = 150 100% of S = 100% of 300 = 300 Total = 1200 ∴ now 4200 + 1050 + 750 = 6000 students were in G is W.",
     "status": "verified",
     "in_syllabus": true,
@@ -498,8 +498,8 @@
   {
     "id": "cat-2017-s1-q42",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "What percentage of the surveyed kids in S, whose mothers had dropped out before completing primary education, were in G now?",
+    "chapter": "data-interpretation",
+    "stem": "A study to look at the early teaming of rural kids was carried out in a number of villages spanning three states, chosen from the North East (NE), the West (W) and the South (S). 50 four-year old kids each were sampled from each of the 150 villages from NE, 250 villages from W arid 200 villages from S. It was found that of the 30000 surveyed feds 55% studied in primary schools run by government (G), 37% in private schools (P) white the remaining 8% did not go to school (O). The kids surveyed were further divided into two groups based on whether their mothers dropped out of school before completing primary education or not. The table below gives the number of kids in different types of schools for mothers who dropped out- of school before completing primary education: G P O Total NE 4200 500 300 5000 W 4200 1900 1200 7300 S 5100 300 300 5700 Total 13500 2700 1800 18000 It is also known that: 1. In S, 60% of the surveyed kids were m G. Moreover, in S, all surveyed kids whose mothers had completed primary education were in school. 2. In NE, among the O kids, 50% had mothers who had dropped out before completing primary education. 3. The number of kids in G in NE was the same as the number of kids in G in W.\n\nIn a follow up survey of the same kids two years later, it was found that all the kids were now in school. Of the kids who were not in school earlier, in one region, 25% were in G now, whereas the rest were enrolled in P; in the second region, all such kids were in G now; while in the third region, 50% of such kids had now joined G while the rest had joined P. As a result, in all three regions put together, 50% of the kids who were earlier out of school had joined G. It was also seen that no surveyed kid had changed schools. What percentage of the surveyed kids in S, whose mothers had dropped out before completing primary education, were in G now?",
     "explanation": "With the table given for kids in different schools whose mothers had dropped out of school we will be adding another value for each value already present and the new value will represent the number of kids in different types of schools for kids whose mothers completed primary education. G P O Total Dropped Dropped Dropped Completed Completed Completed out out out NE 4200 1050 500 1150 300 300 7500 W 4200 1050 1900 3850 1200 300 12500 S 5100 900 300 3400 300 0 10000 Total 13,500 3000 2700 8400 1800 600 30000 Actual CAT 2017 Slot I (Answer Keys) As explained in the previous question, all 300 in S who were not going to school, now shifted to G. Now of the 5700 students whose mothers had dropped out in S regions, 5400 are in G.",
     "status": "verified",
     "in_syllabus": true,
@@ -537,7 +537,7 @@
     "id": "cat-2017-s1-q49",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "What is the maximum score they can have?",
+    "stem": "Benga and Delma, two countries categorized as happy, are tied with the same total score. What is the maximum score they can have?",
     "explanation": "The given data can be represented in a table as follows. Scores S F C 0 1 2 1 2 1 3 3 3 2 4 Actual CAT 2017 Slot I (Answer Keys) 4 3 1 1 5 2 3 6 1 1 7 1 1 Total 10 10 10 A and C had a total score of 7, with identical scores in all these parameters. So it can only be 1, 2 and 4 or 3, 3 and 1. As Zooma has a score of 17, and all three countries in the happy category had the highest score in exactly one parameter, he can only have a 7 in F, 6 in S and 4 in C as a score of 7 in S and 6 in C would be the scores of the other two countries and he cannot have a 7, 7 and 5 as there is no country which scored a 5 in C. In the table given, among the highest scores, a score of 7 in F, 6 in S and 4 in S were the score of Zoom. The best possible scores remaining for Benga and Dalma would be Benga Dalma S–5 S–7 C–6 C–3 F–5 F–5 16 15 As it is given that both had the some total score it can only be 15 for both , i.e. Benga’s score in S or F was one less than the maximum possible.",
     "status": "verified",
     "in_syllabus": true,
@@ -612,8 +612,8 @@
   {
     "id": "cat-2017-s1-q55",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "How many individuals in this layout can be reached by just one individual?",
+    "chapter": "data-interpretation",
+    "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nHow many individuals in this layout can be reached by just one individual?",
     "explanation": "Actual CAT 2017 Slot I (Answer Keys) Explanation:- The heights of the platforms given is as below 6 1 2 4 3 9 5 3 2 8 7 8 4 6 5 3 9 5 1 2 1 7 6 3 9 The number of persons who can be reached by just one individual is circled A total of 7 persons can be reached by just one individual.",
     "status": "verified",
     "in_syllabus": true,
@@ -650,8 +650,8 @@
   {
     "id": "cat-2017-s1-q56",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "Which of the following is true for any individual at a platform of height 1 m in this layout?",
+    "chapter": "data-interpretation",
+    "stem": "Individuals (all of same height) are seated on these platforms. We say an individual A can reach art individual B if all the three\nfollowing conditions are met:\n(i) A and B are In the same row or column\n(ii) A is at a lower height than B\n(iii) If there is/are any individuals (s) between A and B, such individual(s) must be at a height tower\nthan that of A.\nThus in the table given above, consider the Individual seated at height 8 on 3rd row and 2nd column. He can be reached by\nfour individuals. He can be reached by the individual on his left at height 7, by the two individuals on his right at heights of 4\nand 6 and by the individual above at height 5.\nRows in the layout are numbered from top to bottom and columns are numbered from left to right.\nHow many individuals in this layout can be reached by just one individual?\nA) 3 B) 5 C) 7 D) 8\n\nWhich of the following is true for any individual at a platform of height 1m in this layout?",
     "explanation": "The heights of the platforms given is as below 6 1 2 4 3 9 5 3 2 8 7 8 4 6 5 3 9 5 1 2 1 7 6 3 9 For individual at a platform of height 1, they cannot be reached by anyone as condition (II) will be violated.",
     "status": "verified",
     "in_syllabus": true,
@@ -688,8 +688,8 @@
   {
     "id": "cat-2017-s1-q57",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "We can find two individuals who cannot be reached by anyone in",
+    "chapter": "data-interpretation",
+    "stem": "Individuals (all of same height) are seated on these platforms. We say an individual A can reach art individual B if all the three\nfollowing conditions are met:\n(i) A and B are In the same row or column\n(ii) A is at a lower height than B\n(iii) If there is/are any individuals (s) between A and B, such individual(s) must be at a height tower\nthan that of A.\nThus in the table given above, consider the Individual seated at height 8 on 3rd row and 2nd column. He can be reached by\nfour individuals. He can be reached by the individual on his left at height 7, by the two individuals on his right at heights of 4\nand 6 and by the individual above at height 5.\nRows in the layout are numbered from top to bottom and columns are numbered from left to right.\nHow many individuals in this layout can be reached by just one individual?\nA) 3 B) 5 C) 7 D) 8\n\nWe can find two individuals who cannot be reached by anyone in",
     "explanation": "The heights of the platforms given is as below 6 1 2 4 3 9 5 3 2 8 7 8 4 6 5 3 9 5 1 2 1 7 6 3 9 Only in the fourth column can we find two individuals who cannot be reached by anyone. In the fourth column the individual at height 2 and the individual at height 1 cannot be reached by anyone.",
     "status": "verified",
     "in_syllabus": true,
@@ -726,8 +726,8 @@
   {
     "id": "cat-2017-s1-q58",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "Which of the following statements is true about this layout?",
+    "chapter": "data-interpretation",
+    "stem": "Individuals (all of same height) are seated on these platforms. We say an individual A can reach art individual B if all the three\nfollowing conditions are met:\n(i) A and B are In the same row or column\n(ii) A is at a lower height than B\n(iii) If there is/are any individuals (s) between A and B, such individual(s) must be at a height tower\nthan that of A.\nThus in the table given above, consider the Individual seated at height 8 on 3rd row and 2nd column. He can be reached by\nfour individuals. He can be reached by the individual on his left at height 7, by the two individuals on his right at heights of 4\nand 6 and by the individual above at height 5.\nRows in the layout are numbered from top to bottom and columns are numbered from left to right.\nHow many individuals in this layout can be reached by just one individual?\nA) 3 B) 5 C) 7 D) 8\n\nWhich of the following statements is true about this layout?",
     "explanation": "The heights of the platforms given is as below 6 1 2 4 3 9 5 3 2 8 7 8 4 6 5 3 9 5 1 2 1 7 6 3 9 Statement 1 is wrong as no individual in row 1 can be reached by 5 or more individuals. Statement 2 is wrong as row 3 has no individual who cannot be reached by anyone. Statement 4 is wrong as the individual at height 9 in column 1 can be reached by only 4 individuals. ∴ Only statement 3 is correct. Actual CAT 2017 Slot I (Answer Keys)",
     "status": "verified",
     "in_syllabus": true,
@@ -764,8 +764,8 @@
   {
     "id": "cat-2017-s1-q51",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "The number of times in which the composition of team T 2 and the number of times in which composition of team T 4 remained unchanged in two successive months are:",
+    "chapter": "data-interpretation",
+    "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nThe number of times in which the composition of team T2 and the number of times in which composition of team T4 remained unchanged in two successive months are:",
     "explanation": "Actual CAT 2017 Slot I (Answer Keys) Explanation:- Given that there are 10 SE and 11 RE. In the first month, since T1 has one more SE than T2, who in turn has one more SE than T3, … till T5, the number of SEs in T1, T2, T3, T4 and T5 must be 4, 3, 2, 1 and 0. Also, the team that is assigned the challenging project has one more employee than the rest. Hence, the team that is assigned the challenging project will have 5 employees, while the other teams will have 4 employees. Since T1 is assigned the Challenging project in the first month, T1 will have 5 employees, and the other teams will have 4 employees each. The following table provides the composition of the teams in the first month: Team SE RE Total T1 4 1 5 T2 3 1 4 T3 2 2 4 T4 1 3 4 T5 0 4 4 In the second month, T2 will be allotted the challenging project. From a, two SEs will be transferred from T1 to T2. One RE is transferred from T2 to T1. From b, one SE will be transferred from T1 to T5, one RE will be transferred from T5 to T1. Similar transfers will happen between T2 and T4. The following table provides the number of employees in each team in the second month: Team SE RE Total T1 1 3 4 T2 4 1 5 T3 2 2 4 T4 2 2 4 T5 1 3 4 In the third month, T3 will be allotted the challenging project. From a, two SEs will be transferred from T2 to T3. One RE is transferred from T3 to T2. From b, one SE will be transferred from T1 to T5, one RE will be transferred from T5 to T1. Also, one SE will be transferred from T2 to T4 and one RE will be transferred from T4 to T2. The following table provides the number of employees in each team in the third month: Team SE RE Total T1 0 4 4 T2 1 3 4 T3 4 1 5 T4 3 1 4 T5 2 2 4 In the fourth month, T4 will be allotted the challenging project. From a, two SEs will be transferred from T3 to T4. One RE is transferred from T4 to T3. Team SE RE Total T1 0 4 4 T2 1 3 4 T3 2 2 4 T4 5 0 5 T5 2 2 4 Actual CAT 2017 Slot I (Answer Keys) From b, one SE must be transferred from T1 to T5. However, since there are no SEs in T1, this will not happen. Also, one SE must be transferred from T2 to T4 and one RE must be transferred from T4 to T2. However, there are no REs in T4. Hence, this transfer will not happen. The following table provides the number of employees in each team in the fourth month: In the fifth month, T5 will be allotted the challenging project. From a, two SEs will be transferred from T4 to T5. One RE is transferred from T5 to T4. From b, one SE must be transferred from T1 to T5. However, since there are no SEs in T1, this will not happen. Also, one SE will be transferred from T2 to T4 and one RE will be transferred from T4 to T2. The following table provides the number of employees in each team in the fifth month: Team SE RE Total T1 0 4 4 T2 0 4 4 T3 2 2 4 T4 4 0 4 T5 4 1 5 The composition of T2 did not change once between the third and the fourth months. The composition of T4 changed between any two successive months. Hence, the answer is (1, 0).",
     "status": "verified",
     "in_syllabus": true,
@@ -802,8 +802,8 @@
   {
     "id": "cat-2017-s1-q52",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "The number of SE in T1 and T5 for the projects in the third month are, respectively:",
+    "chapter": "data-interpretation",
+    "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nThe number of SE in T1 and T5 for the projects in the third month are, respectively:",
     "explanation": "Given that there are 10 SE and 11 RE. In the first month, since T1 has one more SE than T2, who in turn has one more SE than T3, … till T5, the number of SEs in T1, T2, T3, T4 and T5 must be 4, 3, 2, 1 and 0. Also, the team that is assigned the challenging project has one more employee than the rest. Hence, the team that is assigned the challenging project will have 5 employees, while the other teams will have 4 employees. Since T1 is assigned the Challenging project in the first month, T1 will have 5 employees, and the other teams will have 4 employees each. The following table provides the composition of the teams in the first month: Team SE RE Total T1 4 1 5 T2 3 1 4 T3 2 2 4 T4 1 3 4 T5 0 4 4 In the second month, T2 will be allotted the challenging project. From a, two SEs will be transferred from T1 to T2. One RE is transferred from T2 to T1. From b, one SE will be transferred from T1 to T5, one RE will be transferred from T5 to T1. Similar transfers will happen between T2 and T4. The following table provides the number of employees in each team in the second month: Team SE RE Total T1 1 3 4 T2 4 1 5 T3 2 2 4 T4 2 2 4 T5 1 3 4 Actual CAT 2017 Slot I (Answer Keys) In the third month, T3 will be allotted the challenging project. From a, two SEs will be transferred from T2 to T3. One RE is transferred from T3 to T2. From b, one SE will be transferred from T1 to T5, one RE will be transferred from T5 to T1. Also, one SE will be transferred from T2 to T4 and one RE will be transferred from T4 to T2. The following table provides the number of employees in each team in the third month: Team SE RE Total T1 0 4 4 T2 1 3 4 T3 4 1 5 T4 3 1 4 T5 2 2 4 In the fourth month, T4 will be allotted the challenging project. From a, two SEs will be transferred from T3 to T4. One RE is transferred from T4 to T3. Team SE RE Total T1 0 4 4 T2 1 3 4 T3 2 2 4 T4 5 0 5 T5 2 2 4 From b, one SE must be transferred from T1 to T5. However, since there are no SEs in T1, this will not happen. Also, one SE must be transferred from T2 to T4 and one RE must be transferred from T4 to T2. However, there are no REs in T4. Hence, this transfer will not happen. The following table provides the number of employees in each team in the fourth month: In the fifth month, T5 will be allotted the challenging project. From a, two SEs will be transferred from T4 to T5. One RE is transferred from T5 to T4. From b, one SE must be transferred from T1 to T5. However, since there are no SEs in T1, this will not happen. Also, one SE will be transferred from T2 to T4 and one RE will be transferred from T4 to T2. The following table provides the number of employees in each team in the fifth month: Team SE RE Total T1 0 4 4 T2 0 4 4 T3 2 2 4 T4 4 0 4 T5 4 1 5 Number of SE in T1 in third month = 0 Number of SE in T5 in third month = 2. Hence, the answer is (0, 2)",
     "status": "verified",
     "in_syllabus": true,
@@ -840,8 +840,8 @@
   {
     "id": "cat-2017-s1-q53",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "Which of the following CANNOT be the total credit points earned by any employee from the projects?",
+    "chapter": "data-interpretation",
+    "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nWhich of the following CANNOT be the total credit points earned by any employee from the projects?",
     "explanation": "Given that there are 10 SE and 11 RE. In the first month, since T1 has one more SE than T2, who in turn has one more SE than T3, … till T5, the number of SEs in T1, T2, T3, T4 and T5 must be 4, 3, 2, 1 and 0. Also, the team that is assigned the challenging project has one more employee than the rest. Hence, the team that is assigned the challenging project will have 5 employees, while the other teams will have 4 employees. Since T1 is assigned the Challenging project in the first month, T1 will have 5 employees, and the other teams will have 4 Actual CAT 2017 Slot I (Answer Keys) employees each. The following table provides the composition of the teams in the first month: Team SE RE Total T1 4 1 5 T2 3 1 4 T3 2 2 4 T4 1 3 4 T5 0 4 4 In the second month, T2 will be allotted the challenging project. From a, two SEs will be transferred from T1 to T2. One RE is transferred from T2 to T1. From b, one SE will be transferred from T1 to T5, one RE will be transferred from T5 to T1. Similar transfers will happen between T2 and T4. The following table provides the number of employees in each team in the second month: Team SE RE Total T1 1 3 4 T2 4 1 5 T3 2 2 4 T4 2 2 4 T5 1 3 4 In the third month, T3 will be allotted the challenging project. From a, two SEs will be transferred from T2 to T3. One RE is transferred from T3 to T2. From b, one SE will be transferred from T1 to T5, one RE will be transferred from T5 to T1. Also, one SE will be transferred from T2 to T4 and one RE will be transferred from T4 to T2. The following table provides the number of employees in each team in the third month: Team SE RE Total T1 0 4 4 T2 1 3 4 T3 4 1 5 T4 3 1 4 T5 2 2 4 In the fourth month, T4 will be allotted the challenging project. From a, two SEs will be transferred from T3 to T4. One RE is transferred from T4 to T3. Team SE RE Total T1 0 4 4 T2 1 3 4 T3 2 2 4 T4 5 0 5 T5 2 2 4 From b, one SE must be transferred from T1 to T5. However, since there are no SEs in T1, this will not happen. Also, one SE must be transferred from T2 to T4 and one RE must be transferred from T4 to T2. However, there are no REs in T4. Hence, this transfer will not happen. The following table provides the number of employees in each team in the fourth month: In the fifth month, T5 will be allotted the challenging project. From a, two SEs will be transferred from T4 to T5. One RE is transferred from T5 to T4. Actual CAT 2017 Slot I (Answer Keys) From b, one SE must be transferred from T1 to T5. However, since there are no SEs in T1, this will not happen. Also, one SE will be transferred from T2 to T4 and one RE will be transferred from T4 to T2. The following table provides the number of employees in each team in the fifth month: Team SE RE Total T1 0 4 4 T2 0 4 4 T3 2 2 4 T4 4 0 4 T5 4 1 5 Given that challenging projects has 200 credits and standard projects have 100 credits. In each type of project, the credits are equally shared by the employees in the team. Hence, for a challenging project an employee earns 200/5 = 40 credits For a standard project, an employee earns 100/4 = 25 credits. For the five months, an employee can work in five challenging projects OR four challenging projects and one standard project OR three challenging projects and two standard projects OR two challenging projects and three challenging projects OR one challenging project and four standard projects OR five standard projects. In each case, an employee will earn 200 or 185 or 170 or 155 or 140 or 125 credits. Hence, it is not possible for an employee to earn 150 credits.",
     "status": "verified",
     "in_syllabus": true,
@@ -878,8 +878,8 @@
   {
     "id": "cat-2017-s1-q54",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "One of the employees named Aneek scored 185 points. Which of the following CANNOT be true?",
+    "chapter": "data-interpretation",
+    "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nOne of the employees named Aneek scored 185 points. Which of the following CANNOT be true?",
     "explanation": "Given that there are 10 SE and 11 RE. In the first month, since T1 has one more SE than T2, who in turn has one more SE than T3, … till T5, the number of SEs in T1, T2, T3, T4 and T5 must be 4, 3, 2, 1 and 0. Also, the team that is assigned the challenging project has one more employee than the rest. Hence, the team that is assigned the challenging project will have 5 employees, while the other teams will have 4 employees. Since T1 is assigned the Challenging project in the first month, T1 will have 5 employees, and the other teams will have 4 employees each. The following table provides the composition of the teams in the first month: Team SE RE Total T1 4 1 5 T2 3 1 4 T3 2 2 4 T4 1 3 4 T5 0 4 4 In the second month, T2 will be allotted the challenging project. From a, two SEs will be transferred from T1 to T2. One RE is transferred from T2 to T1. From b, one SE will be transferred from T1 to T5, one RE will be transferred from T5 to T1. Similar transfers will happen between T2 and T4. The following table provides the number of employees in each team in the second month: Team SE RE Total T1 1 3 4 T2 4 1 5 T3 2 2 4 T4 2 2 4 T5 1 3 4 In the third month, T3 will be allotted the challenging project. From a, two SEs will be transferred from T2 to T3. One RE is transferred from T3 to T2. Actual CAT 2017 Slot I (Answer Keys) From b, one SE will be transferred from T1 to T5, one RE will be transferred from T5 to T1. Also, one SE will be transferred from T2 to T4 and one RE will be transferred from T4 to T2. The following table provides the number of employees in each team in the third month: Team SE RE Total T1 0 4 4 T2 1 3 4 T3 4 1 5 T4 3 1 4 T5 2 2 4 In the fourth month, T4 will be allotted the challenging project. From a, two SEs will be transferred from T3 to T4. One RE is transferred from T4 to T3. Team SE RE Total T1 0 4 4 T2 1 3 4 T3 2 2 4 T4 5 0 5 T5 2 2 4 From b, one SE must be transferred from T1 to T5. However, since there are no SEs in T1, this will not happen. Also, one SE must be transferred from T2 to T4 and one RE must be transferred from T4 to T2. However, there are no REs in T4. Hence, this transfer will not happen. The following table provides the number of employees in each team in the fourth month: In the fifth month, T5 will be allotted the challenging project. From a, two SEs will be transferred from T4 to T5. One RE is transferred from T5 to T4. From b, one SE must be transferred from T1 to T5. However, since there are no SEs in T1, this will not happen. Also, one SE will be transferred from T2 to T4 and one RE will be transferred from T4 to T2. The following table provides the number of employees in each team in the fifth month: Team SE RE Total T1 0 4 4 T2 0 4 4 T3 2 2 4 T4 4 0 4 T5 4 1 5 Since Aneek secured 185 credits, he worked in four challenging projects and one standard project. Option A: Aneek could have worked in T1 in first month (in challenging project), T2 in second month (in challenging project), T3 in third month (in challenging project), T4 in fourth month (in challenging project) and fifth month (in standard project). Hence, this is possible. Option B: Aneek could have worked in T1 in first month (in challenging project), T2 in second month (in challenging project), T4 in third month (in standard project), T4 in fourth month (in challenging project) and T5 in fifth month (in challenging project). Hence, this is possible. Option C: Aneek could have worked in T2 in first month (in standard project), T2 in second month (in challenging project), T3 in third month (in challenging project), T4 in fourth month (in challenging project) and T5 in fifth month (in challenging project). Hence, this is possible. Option D: Aneek could have worked in T1 in first month (in challenging project). He can work in T1 or T5 in the second month. In either case, he cannot work in T3 without working in T2 first. If we assume, he worked in T3 in the first month, he could not have worked in four teams in the five months. Similarly, we can rule out the other possibilities for this option. Hence, this is the answer.",
     "status": "verified",
     "in_syllabus": true,
@@ -916,9 +916,9 @@
   {
     "id": "cat-2017-s1-q63",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "How many cars would be asked to take the route A-N-B, that is Akala-Nanur-Bakala route, by the police department?",
-    "explanation": "As there are four cars and as the time through each route is nearly the same, two cars should go through A-M-B and the other two through A-N-B. In case three cars are directed to go through any of the routes, one of the three cars can break the police order and reduce its travel time.",
+    "chapter": "data-interpretation",
+    "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nHow many cars would be asked to take the route A-N-B, that is Akala-Nanur-Bakala route, by the police department?",
+    "explanation": "Two routes: A-M-B and A-N-B.  On A-M and N-B one car takes 6 minutes and each additional car adds 3 minutes; on A-N one car takes 20 minutes and each additional car adds 1 minute; on M-B one car takes 20 minutes and each additional car adds 0.9 minute.  With four cars split as a on A-M-B and b = 4 - a on A-N-B, a car on A-M-B spends (6 + 3(a-1)) + (20 + 0.9(a-1)) minutes and a car on A-N-B spends (20 + (b-1)) + (6 + 3(b-1)).  Checking every split for the required property - that no car can shorten its trip by switching routes while the others keep their routes - only a = 2, b = 2 works.  So the police department asks two cars to take A-N-B.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -939,9 +939,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -955,9 +959,9 @@
   {
     "id": "cat-2017-s1-q65",
     "subject": "dilr",
-    "chapter": "logical-reasoning",
-    "stem": "A new one-way road is built from M to N. Each car now has three possible routes to travel from A to B: A-M-B, A-N-B and A-M-N-B. On the road from M to N, one car takes 7 minutes and each additional car increases the travel time per car by 1 minute. Assume that any car taking the A-M-N-B route travels the A-M portion at the same time as other cars taking the A-M-B route, and the N-B portion at the same time as other cars taking the A-N-B route. How many cars would the police department order to take the A-M-N-B route so that it is not possible for any car to reduce its travel time by not following the order while the other cars follow the order? (Assume that the police department would never order all the cars to take the same route.)",
-    "explanation": "No car should be able to reduce its travel time by not following the order and all the cars cannot take the same route. So either two or three cars should go through A-M. If two cars go through M-B, one car can break the police order and go through M-N and reach B in 9 + 7 + 12 = 28 minutes as compared to 29.9 minutes had both gone through A- M-B. If two cars go through A-M and one is directed to go through M-N, one of the cars which was directed to go through A- N can break the police order and go through A-M-B and save time as follows: Original time (A-N-B) = 21 + 12 = (three cars) = 33 New time = 12 (3 cars) + 20 .9 = 32.9 The police department cannot direct both cars to go through M-N as in that case all four cars would go through N-B In case three cars are directed to go through A-M, either one car can be directed through M-N or two cars can be directed through M-N. If one car is directed through M-N, one of the two cars directed through M-B, can break the police order and go through M- N, and save time as shown. Original time (A-M-B) = 12 (3 cars) + 20.9 = 32.9 New time (A-M-N-B) = 12 + 8 + 12 = 32 minutes. ∴ two cars must be directed through M-N such that any car breaking the police order cannot reduce the travel time.",
+    "chapter": "data-interpretation",
+    "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nA new one-way road is built from M to N. Each car now has three possible routes to travel from A to B: A-M-B, A-N-B and A-M-N-B. On the road from M to N, one car takes 7 minutes and each additional car increases the travel time per car by 1 minute. Assume that any car taking the A-M-N-B route travels the A-M portion at the same time as other cars taking the A-M-B route, and the N-B portion at the same time as other cars taking the A-N-B route. How many cars would the police department order to take the A-M-N-B route so that it is not possible for any car to reduce its travel time by not following the order while the other cars follow the order? (Assume that the police department would never order all the cars to take the same route.)",
+    "explanation": "With the new M-N road (one car 7 minutes, each additional car adds 1 minute) the possible routes are A-M-B, A-N-B and A-M-N-B, and an A-M-N-B car shares the A-M portion with the A-M-B cars and the N-B portion with the A-N-B cars.  With four cars split as a, b, c over the three routes, testing every split for the same no-gain property (and excluding the case where all cars take one route) leaves exactly one stable split: one car on A-M-B, one on A-N-B and two on A-M-N-B.  So two cars are ordered to take the A-M-N-B route.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -978,9 +982,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "2",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -995,8 +1003,8 @@
     "id": "cat-2017-s1-q44",
     "subject": "dilr",
     "chapter": "logical-reasoning",
-    "stem": "If the number of candidates who are at or above the 90th percentile overall and also at or above the 80th percentile in all three sections in CET is actually a multiple of 5, what is the number of candidates who are at or above the 90th percentile overall and at or above the 80th percentile in both P and M in CET?",
-    "explanation": "It is given that 200 candidates scored above 90th percentile overall in CET. Let the following Venn diagram represent the number of persons who scored above 80 percentile in CET in each of the three sections: Actual CAT 2017 Slot I (Answer Keys) From 1, h = 0. From 2, d + e + f = 150 From 3, a = b = c Since there are a total of 200 candidates, 3a + g = 200 – 150 = 50 From 4, (2a + f) : (2a + e) : (2a + d) = 4 : 2 : 1 Therefore, 6a + (d + e + f) is divisible by 4 + 2 + 1 = 7. Since d + e + f = 150, 6a + 150 is divisible by 7, i.e., 6a + 3 is divisible by 7. Hence, a = 3, 10, 17, . . . Further, since 3a + g = 50, a must be less than 17. Therefore, only two cases are possible for the value of a, i.e., 3 or 10. We can calculate the values of the other variables for the two cases. a = 3 or 10 d = 18 or 10 e = 42 or 40 f = 90 or 100 g = 41 or 20 Among the candidates who are at or above 90th percentile, the candidates who are at or above 80th percentile in at least two sections are selected for AET. Hence, the candidates represented by d, e, f and g are selected for AET. BIE will consider the candidates who are appearing for AET and are at or above 80th percentile in P. Hence, BIE will consider the candidates represented by d, e and g, which can be 104 or 80. BIE will conduct a separate test for the other students who are at or above 80th percentile in P. Given that there are a total of 400 candidates at or above 80th percentile in P, and since there are 104 or 80 candidates at or above 80th percentile in P and are at or above 90th percentile overall, there must be 296 or 320 candidates at or above 80th percentile in P who scored less than 90th percentile overall. From the given condition, g is a multiple of 5. Hence, g = 20. The number of candidates at or above 90th percentile overall and at or above 80th percentile in both P and M = e + g = 60.",
+    "stem": "BIE uses a different process for selection. If any candidate is appearing in the AET by AIE, BIE considers their AET score for final\nselection provided the candidate is at or above the 80th percentile in P. Any other candidate at or above the 80th percentile in\nP in CET, but who is not eligible for the AET, is required to appear in a separate test to be conducted by BIE for being\nconsidered for final selection. Altogether, there are 400 candidates this year who are at or above the 80th percentile in P.\nWhat best can be concluded about the number of candidates sitting for the separate test for BIE who were at or above the 90th\npercentile overall in CET?\nA) 3 or 10 B) 10 C) 5 D) 7 or 10\n\nIf the number of candidates who are at or above the 90th percentile overall and also at or above the 80th percentile in all three sections in CET is actually a multiple of 5, what is the number of candidates who are at or above the 90th percentile overall and at or above the 80th percentile in both P and M in CET?",
+    "explanation": "Let x be the number at or above the 80th percentile only in P (the same as only in C and only in M), t the number at or above it in all three sections, and p, m, c the numbers at or above it in exactly two sections (P&C, P&M, C&M).  Nobody is below the 80th percentile in all three sections, and 150 are at or above it in exactly two, so 3x + p + m + c + t = 200 with p + m + c = 150, giving 3x + t = 50.  The numbers below the 80th percentile in P, C and M are 2x + c, 2x + m and 2x + p, in the ratio 4 : 2 : 1.  Solving with all counts non-negative gives two candidate solutions: (x, t, p, m, c) = (3, 41, 18, 42, 90) and (10, 20, 10, 40, 100).  The question adds the condition that the number at or above the 80th percentile in all three sections is a multiple of 5, which selects t = 20, i.e. x = 10, p = 10, m = 40, c = 100.  The number at or above the 90th percentile overall AND at or above the 80th percentile in both P and M is then m + t = 40 + 20 = 60.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1017,9 +1025,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "60",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1035,7 +1047,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is Amda's score in F?",
-    "explanation": "The given data can be represented in a table as follows. Scores S F C 0 1 2 1 2 1 3 3 3 2 4 4 3 1 1 5 2 3 6 1 1 7 1 1 Total 10 10 10 A and C had a total score of 7, with identical scores in all these parameters. So it can only be 1, 2 and 4 or 3, 3 and 1. As Zooma has a score of 17, and all three countries in the happy category had the highest score in exactly one parameter, he can only have a 7 in F, 6 in S and 4 in C as a score of 7 in S and 6 in C would be the scores of the other two countries and he cannot have a 7, 7 and 5 as there is no country which scored a 5 in C. Amda can have a distribution of 3, 3, 1 or 4, 2, 1. In either case the only possible score of F is 1 as no other parameter has a score of 1 for two countries.",
+    "explanation": "From the frequency chart: S takes 3 three times, 4 three times, 5 twice, 6 once, 7 once; F takes 1 twice, 2 once, 3 twice, 4 once, 5 three times, 7 once; C takes 1 once, 2 three times, 3 four times, 4 once, 6 once.  Amda and Calla have identical scores in all three parameters and a total of 7, so their common triple must use values that occur at least twice in each distribution; the only possibilities are (3, 1, 3) and (4, 1, 2).  In both cases Amda's F score is 1, so Amda's score in F is 1.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1056,9 +1068,13 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "1",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
@@ -1074,7 +1090,7 @@
     "subject": "dilr",
     "chapter": "logical-reasoning",
     "stem": "What is Zooma's score in S?",
-    "explanation": "The given data can be represented in a table as follows. Scores S F C 0 1 2 1 2 1 3 3 3 2 4 4 3 1 1 5 2 3 6 1 1 7 1 1 Total 10 10 10 A and C had a total score of 7, with identical scores in all these parameters. So it can only be 1, 2 and 4 or 3, 3 and 1. As Zooma has a score of 17, and all three countries in the happy category had the highest score in exactly one parameter, he can only have a 7 in F, 6 in S and 4 in C as a score of 7 in S and 6 in C would be the scores of the other two countries and he cannot have a 7, 7 and 5 as there is no country which scored a 5 in C. As explained before Zooma’s score in C has to be 6.",
+    "explanation": "Same chart and facts as the previous question: Amda and Calla have an identical triple summing to 7, either (3, 1, 3) or (4, 1, 2); Zooma's total is 17; and each of the three happy countries (total 14-19) attains the maximum score in exactly one parameter.  Enumerating every assignment of the remaining three scores to the other eight countries that satisfies all of these conditions (including that no other country has a total below 7 and that exactly three countries are happy) forces Zooma's S score to be 6.",
     "status": "verified",
     "in_syllabus": true,
     "images": [],
@@ -1095,13 +1111,142 @@
       "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
       "answer_source": "convenor key (hitbullseye) and 2IIM agree on the number",
       "credit": "question text and options: 2IIM Online CAT Coaching; printed numbering and option order: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
-      "verify": "two sources agree",
+      "verify": "agreed",
       "notes": "",
-      "explanation_source": "publisher's write-up in the answer key"
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "6",
+      "solver_agrees": [
+        "blind-solve"
+      ]
     },
     "selection": "typed",
     "accepted_text": [
       "6"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2017-s1-q45",
+    "subject": "dilr",
+    "chapter": "logical-reasoning",
+    "stem": "BIE uses a different process for selection. If any candidate is appearing in the AET by AIE, BIE considers their AET score for final\nselection provided the candidate is at or above the 80th percentile in P. Any other candidate at or above the 80th percentile in\nP in CET, but who is not eligible for the AET, is required to appear in a separate test to be conducted by BIE for being\nconsidered for final selection. Altogether, there are 400 candidates this year who are at or above the 80th percentile in P.\nWhat best can be concluded about the number of candidates sitting for the separate test for BIE who were at or above the 90th\npercentile overall in CET?\nA) 3 or 10 B) 10 C) 5 D) 7 or 10\n\nIf the number of candidates who are at or above the 90th percentile overall and also at or above the 80th percentile in all three sections in CET is actually a multiple of 5, then how many candidates were shortlisted for the AET for AIE?",
+    "explanation": "From the same solution (x = 10, t = 20, p = 10, m = 40, c = 100): the AET shortlist needs candidates at or above the 80th percentile in at least two sections AND at or above the 90th percentile overall, i.e. those at or above the 80th percentile in exactly two sections (150) plus those at or above it in all three (t = 20), so 150 + 20 = 170.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 45,
+      "file": "sources/cat/2017/booklet-slot-I.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 45,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "agreed",
+      "notes": "",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "170",
+      "solver_agrees": [
+        "blind-solve"
+      ]
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "170"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2017-s1-q61",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nThen the minimum number of direct flights that satisfies the underlying principle of the airline is:",
+    "explanation": "The ten cities form groups G1 = {A, B, C}, G2 (3 cities), G3 (2 cities), G4 (2 cities), and direct flights are allowed only between two cities of G1, between A and any G2 city, between B and any G3 city and between C and any G4 city - ten allowed links in all.  For any person to reach any other city in the morning and return by evening, the set of operated links must connect all ten cities, and each operated link must carry four flights (X->Y and Y->X, each in the morning and in the evening).  The minimum connected set of allowed links has nine members (A-B, A-C, A with each of the three G2 cities, B with each of the two G3 cities, C with each of the two G4 cities), so the minimum number of direct flights is 9 x 4 = 36.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 61,
+      "file": "sources/cat/2017/booklet-slot-I.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 61,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "a blind solve typed '36', the key says '40'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "36",
+      "solver_agrees": []
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "40"
+    ],
+    "scoring": {
+      "correct": 3,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "cat-2017-s1-q62",
+    "subject": "dilr",
+    "chapter": "data-interpretation",
+    "stem": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fires at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders. Healthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served. The table below gives the orders of three clients and the times at which they placed their oders; Client No. Time Order 1 burger, 3 portions of fries, 1 order of ice 1 10:00 cream 2 10:05 2 portions of fries, 1 order of ice cream 3 10:07 1 burger, 1 portion of fires\n\nWhat would be the maximum reduction in the number of direct flights as compared to the situation before the operational difficulties arose?",
+    "explanation": "After the difficulties at A, A flies only to and from B, and the G2 cities are moved into G3 or G4, so the allowed links become A-B, B-C, B with every G3 city and C with every G4 city - nine links however the three G2 cities are split, since all seven cities outside G1 still need one link each and A, B, C still need two.  Each link again requires four flights, so the airline still needs 36 flights: the reduction is 0.",
+    "status": "verified",
+    "in_syllabus": true,
+    "images": [],
+    "source": {
+      "type": "pyq",
+      "name": "CAT 2017 Slot 1",
+      "year": 2017,
+      "version": "Slot 1",
+      "number": 62,
+      "file": "sources/cat/2017/booklet-slot-I.pdf",
+      "page": 0,
+      "key_file": "sources/cat/2017/key-hitbullseye.pdf"
+    },
+    "checks": {
+      "key_official": true,
+      "key_source": "sources/cat/2017/key-hitbullseye.pdf",
+      "printed_number": 62,
+      "printed_option_order": "hitbullseye booklet, Actual CAT 2017",
+      "answer_source": "the convenor key, counted against the printed options",
+      "credit": "question text and options: hitbullseye booklet 'Actual CAT 2017'; answer key: IIM Kozhikode convenor key",
+      "verify": "flagged",
+      "notes": "a blind solve typed '0', the key says '4'; the key stands",
+      "explanation_source": "publisher's write-up in the answer key",
+      "blind_solve": "0",
+      "solver_agrees": []
+    },
+    "selection": "typed",
+    "accepted_text": [
+      "4"
     ],
     "scoring": {
       "correct": 3,
